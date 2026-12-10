@@ -1,0 +1,6 @@
+page,registry_path,status,evidence
+Dashboard,outputs/application/dashboard/dashboard_artifact_source_registry.csv,PASS,Accepted Dashboard contract and 15 sources exercised by checksum/schema regression tests.
+Dataset,outputs/application/dataset/dataset_artifact_source_registry.csv,PASS,Dataset report records 17 accepted summary sources; source-validation tests passed.
+Data Analytics,outputs/application/analytics/analytics_artifact_source_registry.csv,PASS,Analytics service verification evidence: 36 allowlisted content sources; restricted table remains excluded.
+Cross-page canonical metrics,outputs/final_evaluation/test/final_test_metrics.csv,PASS,Canonical metric artifact SHA-256 matches Dashboard contract (c8b11a801c49bef5e8178b2ea5e9e430c2e2c9fef7c300456d8ef2f112557bed); regression test matched all method rows/full precision.
+9D.3.3 exception,outputs/application/analytics/remediation/9d3_3/exception_approval_record.json,PASS,Exception remains scoped to the historical evidence gap; no access authorization expansion.

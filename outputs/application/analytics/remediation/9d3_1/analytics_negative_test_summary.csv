@@ -1,0 +1,14 @@
+﻿scenario,status,evidence
+unknown_id,PASS,denied before hash/parser
+restricted_daily_id_synthetic,PASS,denied before hash/parser; no real file access
+invalid_operation_hash,PASS,denied; no content I/O
+invalid_operation_preview,PASS,denied; no content I/O
+invalid_operation_schema_probe,PASS,denied; no content I/O
+invalid_operation_cache_get,PASS,denied; no content I/O
+invalid_operation_read_pickle,PASS,denied; no content I/O
+invalid_scope,PASS,denied; no content I/O
+registry_path_mismatch,PASS,denied before hash
+workspace_escape,PASS,synthetic path containment rejection
+authorized_summary,PASS,authorization observed before checksum/parser
+authorized_figure,PASS,verified allowlisted PNG
+analytics_page_regression,PASS,AppTest 6 tabs/7 charts/12 gallery

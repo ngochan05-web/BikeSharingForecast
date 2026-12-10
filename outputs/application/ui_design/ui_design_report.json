@@ -1,0 +1,75 @@
+{
+  "step": "9C",
+  "application_name": "BikeFlow AI",
+  "decision_confirmation": "outputs/application/ui_design/ui_decision_confirmation.json",
+  "technical_acceptance": true,
+  "acceptance_summary": {
+    "PASS": 18,
+    "FAIL": 0,
+    "PENDING": 4
+  },
+  "input_handoff": {
+    "path": "outputs/application/model_service/demo/step9c_handoff.json",
+    "technical_acceptance": true,
+    "ready_for_ui_design": true,
+    "research_authorizations_false": true
+  },
+  "environment": {
+    "python": "3.13.7",
+    "streamlit": "1.67.0",
+    "plotly": "7.2.0",
+    "pandas": "3.1.1",
+    "pandas_requirements_pin": "3.0.6",
+    "pandas_pin_matches": false
+  },
+  "page_count": 7,
+  "page_render_checks": 7,
+  "navigation_route_checks": 7,
+  "visual_qa": {
+    "screenshot_inspections": 4,
+    "screenshots_persisted": 0,
+    "responsive_matrix": "PENDING beyond observed browser window"
+  },
+  "pytest": {
+    "passed": 1007,
+    "failed": 0,
+    "skipped": 0,
+    "added_tests": 16,
+    "exit_code": 0
+  },
+  "old_node_ids_preserved": true,
+  "pip_check": {
+    "status": "PASS",
+    "output": "No broken requirements found."
+  },
+  "sha256_protection": {
+    "prechange_protected_path_count": 1896,
+    "unchanged_count": 1893,
+    "allowed_modification_count": 3,
+    "allowed_modified_paths": [
+      "README.md",
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md"
+    ],
+    "unexpected_modification_count": 0,
+    "missing_count": 0,
+    "new_path_inventory": "Recorded in after snapshot."
+  },
+  "execution_counters": {
+    "actual_model_deserialization": 0,
+    "actual_demo_prediction": 0,
+    "research_fit": 0,
+    "research_predict": 0,
+    "research_refit": 0,
+    "dataset_access": 0,
+    "external_api_calls": 0
+  },
+  "known_limitations": [
+    "The application pages are shells; data, charts, model evaluation, and interactive prediction remain for later steps.",
+    "Exact desktop/laptop/tablet/mobile viewport matrix was not separately exercised.",
+    "Browser screenshots were inspected but could not be persisted as project image files with the available browser-control interface.",
+    "Four non-blocking provenance limitations from 9B.3 remain unchanged."
+  ],
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

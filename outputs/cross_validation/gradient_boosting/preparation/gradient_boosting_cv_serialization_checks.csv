@@ -1,0 +1,7 @@
+check_id,status,evidence
+timestamp_iso_1,PASS,"ISO timestamp, origin=00:00 daily, hour index 0-23"
+checkpoint_roundtrip_1,PASS,8 ordered rows; embedded sha256 verified
+no_integer_timestamp_1,PASS,timestamp helper rejects numeric row positions
+timestamp_iso_2,PASS,"ISO timestamp, origin=00:00 daily, hour index 0-23"
+checkpoint_roundtrip_2,PASS,8 ordered rows; embedded sha256 verified
+no_integer_timestamp_2,PASS,timestamp helper rejects numeric row positions

@@ -1,0 +1,98 @@
+{
+  "step": "9D.4",
+  "registry_type": "supplemental_current_integration_page_registry",
+  "historical_registry": "outputs/application/ui_design/ui_page_registry.json",
+  "historical_registry_modified": false,
+  "pages": [
+    {
+      "page_id": "dashboard",
+      "title": "Tổng quan",
+      "navigation_label": "Tổng quan",
+      "route": "/",
+      "module": "bikeflow_app.pages.dashboard",
+      "integration_status": "INTEGRATED_ACCEPTED",
+      "status_evidence": "outputs/application/dashboard/step9d2_handoff.json",
+      "model_loading_authorized": false,
+      "prediction_authorized": false
+    },
+    {
+      "page_id": "dataset",
+      "title": "Dữ liệu",
+      "navigation_label": "Dữ liệu",
+      "route": "/dataset",
+      "module": "bikeflow_app.pages.dataset",
+      "integration_status": "INTEGRATED_ACCEPTED",
+      "status_evidence": "outputs/application/dataset/step9d3_handoff.json",
+      "model_loading_authorized": false,
+      "prediction_authorized": false
+    },
+    {
+      "page_id": "data-analytics",
+      "title": "Phân tích dữ liệu",
+      "navigation_label": "Phân tích dữ liệu",
+      "route": "/data-analytics",
+      "module": "bikeflow_app.pages.data_analytics",
+      "integration_status": "INTEGRATED_ACCEPTED_WITH_DOCUMENTED_EXCEPTION",
+      "status_evidence": "outputs/application/analytics/remediation/9d3_3/step9d4_final_handoff.json",
+      "model_loading_authorized": false,
+      "prediction_authorized": false
+    },
+    {
+      "page_id": "model-evaluation",
+      "title": "Đánh giá mô hình",
+      "navigation_label": "Đánh giá mô hình",
+      "route": "/model-evaluation",
+      "module": "bikeflow_app.pages.model_evaluation",
+      "integration_status": "SHELL_ONLY_NOT_IN_SCOPE_OF_9D4",
+      "status_evidence": "outputs/application/ui_design/ui_page_registry.json",
+      "model_loading_authorized": false,
+      "prediction_authorized": false
+    },
+    {
+      "page_id": "demand-prediction",
+      "title": "Dự đoán nhu cầu",
+      "navigation_label": "Dự đoán nhu cầu",
+      "route": "/demand-prediction",
+      "module": "bikeflow_app.pages.demand_prediction",
+      "integration_status": "SHELL_ONLY_NOT_IN_SCOPE_OF_9D4",
+      "status_evidence": "outputs/application/ui_design/ui_page_registry.json",
+      "model_loading_authorized": false,
+      "prediction_authorized": false
+    },
+    {
+      "page_id": "future-scenarios",
+      "title": "Kịch bản tương lai",
+      "navigation_label": "Kịch bản tương lai",
+      "route": "/future-scenarios",
+      "module": "bikeflow_app.pages.future_scenarios",
+      "integration_status": "SHELL_ONLY_NOT_IN_SCOPE_OF_9D4",
+      "status_evidence": "outputs/application/ui_design/ui_page_registry.json",
+      "model_loading_authorized": false,
+      "prediction_authorized": false
+    },
+    {
+      "page_id": "bike-operations",
+      "title": "Hỗ trợ vận hành",
+      "navigation_label": "Hỗ trợ vận hành",
+      "route": "/bike-operations",
+      "module": "bikeflow_app.pages.bike_operations",
+      "integration_status": "SHELL_ONLY_NOT_IN_SCOPE_OF_9D4",
+      "status_evidence": "outputs/application/ui_design/ui_page_registry.json",
+      "model_loading_authorized": false,
+      "prediction_authorized": false
+    }
+  ],
+  "page_count": 7,
+  "accepted_pages": [
+    "dashboard",
+    "dataset",
+    "data-analytics"
+  ],
+  "remaining_shell_pages": [
+    "model-evaluation",
+    "demand-prediction",
+    "future-scenarios",
+    "bike-operations"
+  ],
+  "scope_note": "The 9C registry records shell design state. This supplemental registry reflects later accepted page handoffs and keeps the four out-of-scope pages at their existing shell state."
+}

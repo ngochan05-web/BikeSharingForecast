@@ -1,0 +1,374 @@
+{
+  "scope": "Step 7C.1 synthetic technical validation only",
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "temporal_contract_reference": "outputs/cross_validation/temporal_cv_contract_confirmed.json",
+  "outer_temporal_boundaries": {
+    "train": {
+      "start": "2011-01-01 00:00:00",
+      "end": "2012-03-15 23:00:00",
+      "start_date": "2011-01-01",
+      "end_date": "2012-03-15",
+      "row_count": 10437,
+      "actual_ratio": 0.6005523908165027
+    },
+    "validation": {
+      "start": "2012-03-16 00:00:00",
+      "end": "2012-08-07 23:00:00",
+      "start_date": "2012-03-16",
+      "end_date": "2012-08-07",
+      "row_count": 3478,
+      "actual_ratio": 0.2001265895621152
+    },
+    "test": {
+      "start": "2012-08-08 00:00:00",
+      "end": "2012-12-31 23:00:00",
+      "start_date": "2012-08-08",
+      "end_date": "2012-12-31",
+      "row_count": 3464,
+      "actual_ratio": 0.19932101962138213
+    }
+  },
+  "fold_count": 5,
+  "gap_hours": 0,
+  "forecast_origin_schedule": {
+    "origin_time": "00:00 on each validation calendar day",
+    "issued_predictions_per_origin": 24,
+    "missing_actual_hours": "Do not impute or score missing actuals; score only observed target timestamps.",
+    "confirmation_source": "group follow-up response for Step 7A.1"
+  },
+  "forecast_mode": "fixed-origin 24-hour operational target; each origin issues 24 consecutive hourly predictions.",
+  "forecast_horizon_hours": 24,
+  "weather_policy": {
+    "retrospective_cv": "historical observed weather may be used as retrospective input",
+    "operational_forecast": "must use weather forecast or explicit scenario available at forecast origin",
+    "observed_weather_is_forecast": false,
+    "operational_weather_source_verified": false
+  },
+  "label_availability_assumption": {
+    "assumption": "Targets for completed hours are available at the forecast origin with no additional publication delay.",
+    "gap_hours": 0,
+    "verified_from_vendor": false,
+    "status": "research assumption confirmed by group; operational publication timing unverified"
+  },
+  "research_dataset_loaded": false,
+  "research_rows_fit_or_predicted": 0,
+  "research_cv_executed": false,
+  "ml_cv_completed": false,
+  "tuning_completed": false,
+  "test_evaluated": false,
+  "final_model_selected": false,
+  "academic_acceptance": false,
+  "synthetic_pipeline_validation_completed": true,
+  "synthetic_fold_count": 2,
+  "technical_readiness": {
+    "status": "PASS",
+    "ready_for_retrospective_linear_cv": true,
+    "ready_for_operational_forecast": false,
+    "basis": "All confirmed-contract and synthetic pipeline checks passed; actual research CV has not run."
+  },
+  "checks": [
+    {
+      "check_id": "confirmed_schema",
+      "category": "contract",
+      "expected": "18 candidates; 11 raw + 7 derived",
+      "actual": "18",
+      "status": "PASS",
+      "evidence": "confirmed schema JSON and transformer constants"
+    },
+    {
+      "check_id": "feature_groups",
+      "category": "contract",
+      "expected": "7 categorical, 3 binary, 8 numeric; disjoint",
+      "actual": "7/3/8",
+      "status": "PASS",
+      "evidence": "confirmed 7A.1 feature groups"
+    },
+    {
+      "check_id": "confirmed_cv_contract",
+      "category": "contract",
+      "expected": "five folds, gap=0, daily 00:00, horizon=24",
+      "actual": "5 folds; gap=0; horizon=24",
+      "status": "PASS",
+      "evidence": "confirmed contract and policy JSON"
+    },
+    {
+      "check_id": "baseline_cv_handoff",
+      "category": "contract",
+      "expected": "completed, with 7B ML readiness left false",
+      "actual": "False",
+      "status": "PASS",
+      "evidence": "7B handoff/report; not modified"
+    },
+    {
+      "check_id": "leakage_feature_exclusion",
+      "category": "leakage_protection",
+      "expected": "forbidden metadata/targets and two target-guided peak flags absent",
+      "actual": "[]",
+      "status": "PASS",
+      "evidence": "confirmed candidate schema"
+    },
+    {
+      "check_id": "pipeline_cloneability",
+      "category": "synthetic_preprocessing",
+      "expected": "linear/tree preprocessing and LR factories clone successfully",
+      "actual": "True",
+      "status": "PASS",
+      "evidence": "sklearn.base.clone on fresh factory outputs"
+    },
+    {
+      "check_id": "synthetic_fold_A_linear_matrix",
+      "category": "synthetic_preprocessing",
+      "expected": "finite matrix with aligned feature names",
+      "actual": "csr_matrix (3, 41) float64",
+      "status": "PASS",
+      "evidence": "synthetic fold train fitted; validation transformed only"
+    },
+    {
+      "check_id": "synthetic_fold_A_linear_scaler",
+      "category": "fold_isolation",
+      "expected": "linear scaler uses train only; tree has no scaler",
+      "actual": "True",
+      "status": "PASS",
+      "evidence": "scaler mean/variance compared with synthetic fold train; tree branch checked"
+    },
+    {
+      "check_id": "unknown_categories_ignored",
+      "category": "synthetic_preprocessing",
+      "expected": "valid unseen validation categories transform without refit",
+      "actual": "season,mnth,hr,weekday,weathersit,day_period,hour_workingday",
+      "status": "PASS",
+      "evidence": "OneHotEncoder(handle_unknown='ignore'); encoder categories captured before validation transform"
+    },
+    {
+      "check_id": "synthetic_fold_A_tree_matrix",
+      "category": "synthetic_preprocessing",
+      "expected": "finite matrix with aligned feature names",
+      "actual": "csr_matrix (3, 41) float64",
+      "status": "PASS",
+      "evidence": "synthetic fold train fitted; validation transformed only"
+    },
+    {
+      "check_id": "synthetic_fold_A_tree_scaler",
+      "category": "fold_isolation",
+      "expected": "linear scaler uses train only; tree has no scaler",
+      "actual": "True",
+      "status": "PASS",
+      "evidence": "scaler mean/variance compared with synthetic fold train; tree branch checked"
+    },
+    {
+      "check_id": "synthetic_fold_A_linear_model_fit_predict",
+      "category": "synthetic_model",
+      "expected": "fresh LinearRegression Pipeline fits train and predicts validation",
+      "actual": "n=3; features=41",
+      "status": "PASS",
+      "evidence": "only synthetic fold fixture; no research rows"
+    },
+    {
+      "check_id": "synthetic_fold_A_metric_compatibility",
+      "category": "synthetic_metrics",
+      "expected": "finite raw/clipped MAE, RMSE and R2 contract",
+      "actual": "{'n_samples': 3, 'mae': 6.261076832619939, 'rmse': 6.362401246688482, 'r2': -2.79501402723717, 'r2_status': 'defined'}",
+      "status": "PASS",
+      "evidence": "src.metrics.calculate_regression_metrics via CV Evaluate helper"
+    },
+    {
+      "check_id": "synthetic_fold_B_linear_matrix",
+      "category": "synthetic_preprocessing",
+      "expected": "finite matrix with aligned feature names",
+      "actual": "csr_matrix (3, 41) float64",
+      "status": "PASS",
+      "evidence": "synthetic fold train fitted; validation transformed only"
+    },
+    {
+      "check_id": "synthetic_fold_B_linear_scaler",
+      "category": "fold_isolation",
+      "expected": "linear scaler uses train only; tree has no scaler",
+      "actual": "True",
+      "status": "PASS",
+      "evidence": "scaler mean/variance compared with synthetic fold train; tree branch checked"
+    },
+    {
+      "check_id": "synthetic_fold_B_tree_matrix",
+      "category": "synthetic_preprocessing",
+      "expected": "finite matrix with aligned feature names",
+      "actual": "csr_matrix (3, 41) float64",
+      "status": "PASS",
+      "evidence": "synthetic fold train fitted; validation transformed only"
+    },
+    {
+      "check_id": "synthetic_fold_B_tree_scaler",
+      "category": "fold_isolation",
+      "expected": "linear scaler uses train only; tree has no scaler",
+      "actual": "True",
+      "status": "PASS",
+      "evidence": "scaler mean/variance compared with synthetic fold train; tree branch checked"
+    },
+    {
+      "check_id": "synthetic_fold_B_linear_model_fit_predict",
+      "category": "synthetic_model",
+      "expected": "fresh LinearRegression Pipeline fits train and predicts validation",
+      "actual": "n=3; features=41",
+      "status": "PASS",
+      "evidence": "only synthetic fold fixture; no research rows"
+    },
+    {
+      "check_id": "synthetic_fold_B_metric_compatibility",
+      "category": "synthetic_metrics",
+      "expected": "finite raw/clipped MAE, RMSE and R2 contract",
+      "actual": "{'n_samples': 3, 'mae': 3.999999999481974, 'rmse': 4.082482904097523, 'r2': -0.5624999995858007, 'r2_status': 'defined'}",
+      "status": "PASS",
+      "evidence": "src.metrics.calculate_regression_metrics via CV Evaluate helper"
+    },
+    {
+      "check_id": "clipping_policy",
+      "category": "synthetic_prediction",
+      "expected": "clipped=max(0, raw), raw retained, no rounding",
+      "actual": "[0.0, 1.25, 0.0]",
+      "status": "PASS",
+      "evidence": "shared Bước 6 clipping helper"
+    },
+    {
+      "check_id": "clone_fitted_is_unfitted",
+      "category": "synthetic_model",
+      "expected": "clone is valid and strips learned state",
+      "actual": "True",
+      "status": "PASS",
+      "evidence": "sklearn.clone on fitted synthetic Pipeline"
+    },
+    {
+      "check_id": "fold_estimators_independent",
+      "category": "fold_isolation",
+      "expected": "fit B does not reuse fold A preprocessing state",
+      "actual": "True",
+      "status": "PASS",
+      "evidence": "two synthetic distributions yield independent scaler state"
+    },
+    {
+      "check_id": "pipeline_configuration",
+      "category": "synthetic_model",
+      "expected": "fit_intercept=True, positive=False",
+      "actual": "{'fit_intercept': True, 'positive': False}",
+      "status": "PASS",
+      "evidence": "scikit-learn estimator actual parameters"
+    }
+  ],
+  "check_summary": {
+    "PASS": 23
+  },
+  "matrix_diagnostics": [
+    {
+      "fixture_id": "synthetic_fold_A",
+      "strategy": "linear",
+      "input_rows": 3,
+      "raw_column_count": 11,
+      "engineered_column_count": 18,
+      "transformed_column_count": 41,
+      "matrix_type": "csr_matrix",
+      "dtype": "float64",
+      "unknown_validation_categories": "season,mnth,hr,weekday,weathersit,day_period,hour_workingday",
+      "finite_values": true,
+      "input_mutated": false
+    },
+    {
+      "fixture_id": "synthetic_fold_A",
+      "strategy": "tree",
+      "input_rows": 3,
+      "raw_column_count": 11,
+      "engineered_column_count": 18,
+      "transformed_column_count": 41,
+      "matrix_type": "csr_matrix",
+      "dtype": "float64",
+      "unknown_validation_categories": "season,mnth,hr,weekday,weathersit,day_period,hour_workingday",
+      "finite_values": true,
+      "input_mutated": false
+    },
+    {
+      "fixture_id": "synthetic_fold_B",
+      "strategy": "linear",
+      "input_rows": 3,
+      "raw_column_count": 11,
+      "engineered_column_count": 18,
+      "transformed_column_count": 41,
+      "matrix_type": "csr_matrix",
+      "dtype": "float64",
+      "unknown_validation_categories": "",
+      "finite_values": true,
+      "input_mutated": false
+    },
+    {
+      "fixture_id": "synthetic_fold_B",
+      "strategy": "tree",
+      "input_rows": 3,
+      "raw_column_count": 11,
+      "engineered_column_count": 18,
+      "transformed_column_count": 41,
+      "matrix_type": "csr_matrix",
+      "dtype": "float64",
+      "unknown_validation_categories": "",
+      "finite_values": true,
+      "input_mutated": false
+    }
+  ],
+  "baseline_reference": {
+    "strongest_baseline_method": "hour_workingday_mean",
+    "strongest_baseline_mean_fold_mae": 48.917016725237545,
+    "strongest_baseline_pooled_oof_mae": 48.88074402434355,
+    "hourly_mean_mean_fold_mae": 63.06759493880717,
+    "hourly_mean_pooled_oof_mae": 63.043438122272235,
+    "hourly_mean_20pct_thresholds": [
+      {
+        "reference_method": "hourly_mean",
+        "aggregation_scope": "mean_fold_mae",
+        "reference_mae": 63.06759493880717,
+        "target_reduction_pct": 20.0,
+        "target_mae": 50.45407595104574,
+        "evaluation_scope": "outer-train temporal CV; future ML CV only"
+      },
+      {
+        "reference_method": "hourly_mean",
+        "aggregation_scope": "pooled_oof_mae",
+        "reference_mae": 63.043438122272235,
+        "target_reduction_pct": 20.0,
+        "target_mae": 50.43475049781779,
+        "evaluation_scope": "outer-train temporal CV; future ML CV only"
+      }
+    ]
+  },
+  "known_limitations": [
+    "Synthetic fit/predict checks do not establish research CV performance.",
+    "Operational weather forecasts and label publication delay remain unverified.",
+    "Confirmed 18-feature CV policy is not final feature selection.",
+    "Original 7B ready_for_ml_cv=false state is preserved."
+  ],
+  "pending_items": [
+    "Group must review final feature choices and academic interpretation.",
+    "Step 7C.2 must run actual Linear Regression CV only after its own preflight.",
+    "Weather forecast source and operational label availability remain unverified."
+  ],
+  "artifact_references": [
+    "cv_pipeline_configuration.json",
+    "cv_pipeline_synthetic_checks.csv",
+    "cv_pipeline_synthetic_feature_names.csv",
+    "cv_pipeline_synthetic_diagnostics.csv",
+    "cv_pipeline_report.json",
+    "step7c2_handoff.json"
+  ],
+  "test_results": {
+    "pytest_items_before": 423,
+    "pytest_items_after": 457,
+    "pytest_items_added": 34,
+    "old_node_ids_preserved": 423,
+    "removed_old_node_ids": 0,
+    "full_suite_passed": 457,
+    "full_suite_failed": 0,
+    "full_suite_skipped": 0,
+    "new_module_tests_passed": 34,
+    "pip_check": "No broken requirements found."
+  },
+  "protected_file_verification": {
+    "protected_file_count": 312,
+    "sha256_matched": 312,
+    "changed_count": 0,
+    "missing_count": 0
+  }
+}

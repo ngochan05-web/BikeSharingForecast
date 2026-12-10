@@ -1,0 +1,26 @@
+﻿check_id,status,blocking,evidence
+before_snapshot_precedes_edits,PASS,False,D snapshot created before source/test/document/report edits.
+historical_incident_preserved,PASS,False,Two-row incident record unchanged.
+historical_ANA47_FAIL_and_handoff_preserved,PASS,False,Original FAIL and 9D.4 readiness=false unchanged.
+historical_snapshot_structure_and_digest_format,PASS,False,"A/B/C/D path uniqueness, digest syntax and missing counters verified."
+9D3_before_after_reconciliation,PASS,False,Four changed paths equal declared changes; no missing entries.
+four_way_safe_digest_reconciliation,PASS,False,"2,012 path rows reconciled from saved A/B/C/D metadata."
+first_patch_exact_byte_scope,PENDING,True,No digest for Analytics Service in A; B is post-patch; no Git/backup evidence.
+known_B_to_C_changes_within_allowlist,PASS,False,Three modified paths are all declared allowed; no unexpected changes.
+C_to_D_common_path_integrity,PASS,False,No changed digests among common paths.
+historical_snapshot_bytes_cross_checked_against_D,PASS,False,Five historical verification files match D-saved digests.
+Figure02_original_provenance,PASS,False,Accepted Step 4 EDA metadata and source code identify daily/monthly inputs.
+Figure02_digest_unchanged_all_snapshots_and_current,PASS,False,One identical digest across A/B/C/D and current approved PNG.
+Figure02_not_regenerated_in_9D3,PASS,False,9D.3 execution log records EDA execution zero; UI reads saved PNG.
+Figure02_impact_assessment_qualified,PASS,False,No PNG change/regeneration observed; no absolute no-disclosure claim.
+current_access_control_verified,PASS,False,14 remediation tests remain included and passing in full suite.
+restricted_dataset_access_or_hash_in_9D3_2,PASS,False,Actual restricted reads/hashes and dataset access/hashes are zero.
+analytics_dashboard_dataset_and_navigation_regression,PASS,False,Full suite covers existing pages/services.
+old_1058_node_ids_preserved,PASS,False,"1,058 prior IDs preserved; 11 new tests."
+full_pytest,PASS,False,"1,069 passed; 0 failed; 0 skipped."
+pip_check,PASS,False,No broken requirements found.
+final_current_state_sha,PASS,False,2011 safe paths; 2009 unchanged; 2 allowed changes; 0 missing; 0 unexpected.
+limitations_and_four_provenance_ids_preserved,PASS,False,All stated historical limitations retained.
+incident_closure_authorized,PENDING,False,Group review remains required; no incident closure authorization.
+academic_acceptance_false,PASS,False,academic_acceptance=false.
+operational_readiness_false,PASS,False,operational_readiness=false.

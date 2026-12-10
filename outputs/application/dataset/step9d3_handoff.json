@@ -1,0 +1,41 @@
+{
+  "step": "9D.2",
+  "dashboard_technical_acceptance": true,
+  "dataset_full_integration_complete": true,
+  "dataset_artifact_sources_verified": true,
+  "dataset_dictionary_verified": true,
+  "dataset_quality_summary_verified": true,
+  "dataset_cleaning_summary_verified": true,
+  "dataset_feature_schema_verified": true,
+  "dataset_temporal_split_verified": true,
+  "dataset_runtime_rendering_verified": true,
+  "dataset_technical_acceptance": true,
+  "ready_for_data_analytics_page_integration": true,
+  "data_analytics_full_integration_complete": false,
+  "model_evaluation_full_integration_complete": false,
+  "interactive_prediction_implemented": false,
+  "actual_model_loading_authorized": false,
+  "actual_demo_prediction_authorized": false,
+  "research_dataset_access_authorized": false,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "research_refit_authorized": false,
+  "external_api_calls_authorized": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "acceptance_checks": {
+    "pass": 21,
+    "fail": 0,
+    "pending": 5,
+    "blocking_pending": 0
+  },
+  "inherited_provenance_pending_preserved": true,
+  "pending": [
+    "saved source count discrepancy",
+    "Pandas pin mismatch",
+    "viewport matrix/screenshot persistence",
+    "four inherited provenance items"
+  ],
+  "source_report": "outputs/application/dataset/dataset_report.json",
+  "next_step": "9D.3 only; not executed"
+}

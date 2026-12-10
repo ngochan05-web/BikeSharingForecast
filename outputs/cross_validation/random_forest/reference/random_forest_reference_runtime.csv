@@ -1,0 +1,2 @@
+attempt_id,fit_calls,predict_calls,successful_folds,total_fit_seconds,total_predict_seconds,total_seconds,python_version,sklearn_version,execution_scope
+e53dc953-997c-4728-ac8b-3094c9f0d275,5,5,5,188.80315499999983,0.6678107000000182,192.41876279999997,3.13.7,1.9.1,five reference fits; outer-train only

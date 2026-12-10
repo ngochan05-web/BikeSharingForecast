@@ -1,0 +1,6 @@
+﻿area,status,evidence
+Vietnamese page title and labels,PASS,Streamlit AppTest render
+single-hour and fixed-origin modes,PASS,AppTest mode switch
+disabled prediction and export controls,PASS,AppTest disabled state
+desktop/tablet/mobile viewports,PENDING,No browser viewport evidence collected
+saved runtime screenshot,PENDING,No actual screenshot captured

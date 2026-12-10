@@ -1,0 +1,6 @@
+fold_id,train_rows,validation_rows,raw_feature_count,engineered_feature_count,transformed_feature_count,train_matrix_shape,validation_matrix_shape,train_matrix_type,validation_matrix_type,matrix_dtype,encoder_isolation_pass,scaler_isolation_pass,feature_names_alignment_pass,fitted_state_unchanged_after_predict,finite_values_pass,fit_warning_count
+fold_1,5186,1040,11,18,109,5186x109,1040x109,csr_matrix,csr_matrix,float64,True,True,True,True,True,0
+fold_2,6226,1055,11,18,110,6226x110,1055x110,csr_matrix,csr_matrix,float64,True,True,True,True,True,0
+fold_3,7281,1055,11,18,113,7281x113,1055x113,csr_matrix,csr_matrix,float64,True,True,True,True,True,0
+fold_4,8336,1050,11,18,114,8336x114,1050x114,csr_matrix,csr_matrix,float64,True,True,True,True,True,0
+fold_5,9386,1051,11,18,114,9386x114,1051x114,csr_matrix,csr_matrix,float64,True,True,True,True,True,0

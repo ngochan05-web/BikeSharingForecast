@@ -1,0 +1,23 @@
+check_id,status,blocking,evidence
+9b2_technical_handoff,PASS,True,9B.2 runtime inspection is accepted; its load grant remains consumed and prediction was not granted there.
+9b2_acceptance_report,PASS,True,Historical 9B.2 report records exactly one load and no predictions.
+final_model_lineage,PASS,True,"Lock, final refit, acceptance and canonical contract identify the Random Forest Reference."
+fresh_9b3_load_authorization,PASS,True,New DEC12 record authorizes only one load; no 9B.3 load attempt was consumed.
+fresh_9b3_prediction_authorization,PASS,True,New DEC13 record permits exactly one single-row call and one 24-row batch.
+dec14_export_policy,PASS,True,Existing DEC14 confirmation allows app-only export; no historical record is replaced.
+trusted_model_bytes,PASS,True,"Registered artifact bytes, canonical contract and final-refit manifest agree."
+environment_compatibility,PASS,True,"Model verifier matched recorded Python/sklearn/NumPy/pandas/joblib versions; SciPy 1.18.1 matches requirements, with no direct historical sidecar comparison."
+fixture_validation,PASS,True,"Both saved synthetic fixtures pass canonical schema, calendar and horizon checks."
+no_research_or_data_scope,PASS,True,"Research, refit, dataset and external capabilities remain denied; load/predict grants are separate."
+single_hour_prediction_and_export,PASS,True,one actual pipeline prediction; rows=1; aligned identities/timestamps; finite; clipped; full-precision CSV round-trip
+daily_scenario_prediction_and_export,PASS,True,one actual pipeline prediction; rows=24; aligned identities/timestamps; finite; clipped; full-precision CSV round-trip
+runtime_model_inspection,PASS,True,Attribute-only inspection after the fresh 9B.3 load; no standalone transform/predict.
+runtime_configuration_and_schema,PASS,True,"11 raw, 18 parent, 114 transformed; RF fitted trees=100"
+one_time_load_budget,PASS,True,attempts=1; successes=1; failures=0
+two_call_prediction_budget,PASS,True,attempts=2; successes=2; failures=0
+exact_25_results,PASS,True,single=1; daily=24; total=25
+model_bytes_unchanged,PASS,True,sha256 before=0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a; after=0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a
+research_data_scope,PASS,True,"No research fit/predict/refit, dataset access, target access, or external API call."
+no_accuracy_metrics_without_ground_truth,PASS,True,Hypothetical fixture predictions are not compared with actual demand; no MAE/RMSE/R2 computed.
+demo_figure_created,PASS,False,One 300-DPI chart generated from saved 24-row demo prediction output.
+figure_visual_qa,PASS,True,"Opened and inspected rendered PNG; title, both axis labels, 24 hourly points and synthetic-assumption note legible."

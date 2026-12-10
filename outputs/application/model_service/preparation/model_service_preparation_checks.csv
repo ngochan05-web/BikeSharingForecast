@@ -1,0 +1,15 @@
+check_id,status,blocking,evidence
+reconciled_handoff,PASS,True,9A.1 canonical handoff
+canonical_input_contract,PASS,True,Verified saved contract; no inference
+raw_11_feature_schema,PASS,True,Ordered canonical input
+parent_18_feature_schema,PASS,True,Fitted pipeline owns engineering
+transformed_114_metadata,PASS,True,Not application input width
+decision_confirmation,PASS,True,Supplemental user confirmation
+input_validator,PASS,True,21 synthetic tests include schema/domain rejection
+artifact_service,PASS,True,Allowlist/path traversal/dataset denial implementation
+authorization_guard,PASS,True,No auth record; model/demo capabilities denied
+model_verification_without_deserialization,PASS,True,Bytes + manifest + sidecar + environment checked; deserialized=false
+synthetic_prediction,PASS,True,Single-hour and 24-hour fake predictors
+csv_export,PASS,True,App-only CSV bytes; formula text escaped; no file write
+full_pytest,PASS,True,983 passed; 0 failed/skipped in final run
+pip_check,PASS,True,pip check

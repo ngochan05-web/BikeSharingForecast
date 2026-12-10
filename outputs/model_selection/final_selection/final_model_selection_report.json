@@ -1,0 +1,361 @@
+{
+  "step": "7F.4",
+  "technical_reporting_complete": true,
+  "selection_policy_applied": true,
+  "selected_method_id": "random_forest_reference",
+  "runner_up_method_id": "random_forest_tuned",
+  "selection_status": "unique_policy_winner",
+  "selected_configuration_lock": "final_model_configuration_lock.json",
+  "selected_configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "input_handoff": "outputs\\model_selection\\outer_validation\\step7f4_handoff.json",
+  "input_handoff_verified": true,
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "split_fingerprint": "03d20253e0445e9b828be14112e4b5ae089fb4d9cb8307d299786694f5cb0871",
+  "scope": {
+    "methods": 8,
+    "outer_train_rows": 10437,
+    "outer_validation_rows": 3478,
+    "prediction_identities": 27824,
+    "outer_test_target_rows_accessed": 0
+  },
+  "research_execution_accounting": {
+    "new_research_fit_calls": 0,
+    "new_research_predict_calls": 0,
+    "selection_source": "saved Step 7F.3 artifacts only"
+  },
+  "metric_recomputation": {
+    "max_absolute_difference": 0.0,
+    "tolerance": 1e-09,
+    "raw_and_clipped_variants": 16
+  },
+  "selection_policy": {
+    "primary": "clipped MAE ascending",
+    "secondary": "clipped RMSE ascending",
+    "tertiary": "clipped R2 descending when defined",
+    "rtol": 1e-10,
+    "atol": 1e-10,
+    "no_method_id_or_cv_sd_tiebreak": true,
+    "no_composite_score": true
+  },
+  "top_two": {
+    "selected_mae": 90.40283668775157,
+    "runner_up_mae": 90.45270342150661,
+    "absolute_difference": 0.049866733755038695,
+    "relative_difference_pct_of_runner_up": 0.05513017507355348,
+    "numerical_tie": false,
+    "statistical_significance_tested": false,
+    "practical_equivalence_claimed": false
+  },
+  "success_criterion": {
+    "hourly_mean_outer_validation_mae": 134.10333654150375,
+    "threshold_mae": 107.28266923320301,
+    "achieving_methods": [
+      "random_forest_reference",
+      "random_forest_tuned",
+      "gradient_boosting_tuned",
+      "gradient_boosting_reference",
+      "linear_regression_cv"
+    ],
+    "final_test_success": "not evaluated"
+  },
+  "sha_count_reconciliation": {
+    "classification": "reporting_metadata_count_error",
+    "historical_before_snapshot_protected_count": 1047,
+    "historical_before_snapshot_file_record_count": 1048,
+    "unique_path_count": 1048,
+    "duplicate_path_count": 0,
+    "additional_7f3_runner_path": "src/outer_validation_research.py",
+    "additional_runner_sha256_matches_separate_preexecution_record": true,
+    "historical_after_unchanged_count": 1042,
+    "historical_after_allowed_modified_count": 6,
+    "historical_after_unexpected_modified_count": 0,
+    "historical_after_missing_count": 0,
+    "after_group_sum": 1048,
+    "historical_source_files_currently_match_snapshots": true,
+    "source_snapshots_modified": false,
+    "explanation": "The 7F.3 before snapshot carries forward 1,047 protected paths but includes the separately inventoried 7F.3 runner as a 1,048th SHA record. The after groups contain 1,042 unchanged + 6 allowed changes = 1,048 unique paths. No path is duplicated or missing; the runner has a separate matching pre-execution digest. This is a count-field/reporting discrepancy, not an artifact-content mismatch."
+  },
+  "integrity_checks": [
+    {
+      "check_id": "handoff_ready",
+      "status": "PASS",
+      "evidence": "7F.4 ready_for_final_model_selection=true"
+    },
+    {
+      "check_id": "eight_methods_and_checkpoints",
+      "status": "PASS",
+      "evidence": "8 eligible methods; 8 verified checkpoint payloads"
+    },
+    {
+      "check_id": "prediction_identity_and_alignment",
+      "status": "PASS",
+      "evidence": "27,824 unique method-row identities; exact actual/timestamp pairing"
+    },
+    {
+      "check_id": "independent_metric_recomputation",
+      "status": "PASS",
+      "evidence": "maximum absolute difference=0"
+    },
+    {
+      "check_id": "confirmed_selection_policy",
+      "status": "PASS",
+      "evidence": "unique winner=random_forest_reference; MAE primary, RMSE/R² tie-breaks"
+    },
+    {
+      "check_id": "sha_1047_1048_reconciliation",
+      "status": "PASS",
+      "evidence": "metadata-only discrepancy reconciled; no historical hash mismatch"
+    },
+    {
+      "check_id": "outer_test_isolation",
+      "status": "PASS",
+      "evidence": "No outer-test target file loaded or parsed by this module"
+    },
+    {
+      "check_id": "no_new_research_fit_predict",
+      "status": "PASS",
+      "evidence": "Reporting uses saved artifacts only"
+    },
+    {
+      "check_id": "configuration_lock_source",
+      "status": "PASS",
+      "evidence": "selected configuration copied from registry and matched to checkpoint fingerprint"
+    },
+    {
+      "check_id": "academic_acceptance",
+      "status": "PENDING",
+      "evidence": "technical report only; student/academic review remains pending"
+    },
+    {
+      "check_id": "visual_qa",
+      "status": "PASS",
+      "evidence": "20 generated figures reviewed via contact sheet; plots 04 and 20 also opened at full resolution"
+    }
+  ],
+  "figures": [
+    {
+      "path": "outputs/model_selection/final_selection/figures/01_validation_mae_comparison.png",
+      "sha256": "741ff33e26120aa7d7df23bfd7fff6365e1744fe2d08f49890a119f17b0fad05",
+      "size_bytes": 185100,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/02_validation_rmse_comparison.png",
+      "sha256": "0a7a752d7efda13f0e4ce8ad49f80fa3a63ad0e9037899f08adf10607fd743b9",
+      "size_bytes": 185356,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/03_validation_r2_comparison.png",
+      "sha256": "b1dfcd939424a995f75ff8484b06dfa269001daaecfbfc0e8640115083ea326f",
+      "size_bytes": 171710,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/04_cv_validation_mae_comparison.png",
+      "sha256": "b26f40294ee9fabe218519162aea8f6889499a4f5ef7a2542ca65585d3e69d91",
+      "size_bytes": 173614,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/05_baseline_mae_improvement.png",
+      "sha256": "c9cae30a6eabe632e51ec6096730068b37d3ed3d522ed85707a1c235e8b0dfe0",
+      "size_bytes": 91713,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/06_success_threshold.png",
+      "sha256": "78019ed6e4ee9c0ddc334dfc3609684f7f0b4a9e6201e7a3993b06ceab48e6d5",
+      "size_bytes": 202655,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/07_rf_reference_tuned_comparison.png",
+      "sha256": "1350da2415349a5debb9cdd4fe03ffd6eaaa90876aaa56b79c051022446a609b",
+      "size_bytes": 88349,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/08_gb_reference_tuned_comparison.png",
+      "sha256": "fbe9b64028fcd51dc1c7d8a76e848ebbeb5b47dbd1a7c34635793c708c1128c3",
+      "size_bytes": 89717,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/09_top_candidate_comparison.png",
+      "sha256": "08478f06c58e0b6f95c6ee49280b1713ac69b96ba5f81afc18f0966a7930aa82",
+      "size_bytes": 74578,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/10_selected_model_actual_vs_predicted.png",
+      "sha256": "cb521293a83a3623a3d4fa4653c0d9ac5b84c6d9ef6bdc7d573f8bc5ea9de022",
+      "size_bytes": 1029520,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/11_selected_model_prediction_timeline.png",
+      "sha256": "a483aedbecf311846fb7d08cb2abcfe580dc0631394ad5b181faafac91b41ce4",
+      "size_bytes": 374129,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/12_selected_model_residual_distribution.png",
+      "sha256": "f4000de7f9e1efae7d9e09d6d61eb0bfa4b98f6f6dedc3b1b25d0c827466aa94",
+      "size_bytes": 78159,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/13_selected_model_hourly_mae.png",
+      "sha256": "0579b891716549cfec3edd9ba4bf615fe2be5d4d238020f7e69c3e7b4f40b5ab",
+      "size_bytes": 73450,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/14_selected_model_hourly_bias.png",
+      "sha256": "05019ae35b994c485cfc9a5a200b15a67401eedeadb565951d20decc6215ae19",
+      "size_bytes": 88876,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/15_selected_model_demand_level_errors.png",
+      "sha256": "6cb8814bdeb4e7c2c05b49c440310f013cfa6505e88edf2d86efc3020747e5fa",
+      "size_bytes": 155567,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/16_paired_absolute_error_comparison.png",
+      "sha256": "c39a5e7d612adbabac6e183c54abacd3175194606b45a75d3fbf475d98cfcb31",
+      "size_bytes": 97735,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/17_raw_clipped_metric_comparison.png",
+      "sha256": "e0e6aebfeaf71bd380dd226bbabd7f108eccb1f165d6875c81c6d4230136382b",
+      "size_bytes": 189898,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/18_fit_predict_runtime_comparison.png",
+      "sha256": "2bd45214ed8aa11e22b56abb60b10189a65f850a7f450c8089597f304511929e",
+      "size_bytes": 172700,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/19_model_complexity_comparison.png",
+      "sha256": "c0638985d4af775993a9f2de84c93d3292fd07c0fde9e0b358ec233b6e368bf3",
+      "size_bytes": 195641,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    },
+    {
+      "path": "outputs/model_selection/final_selection/figures/20_selected_model_feature_importance.png",
+      "sha256": "64fd1e7beaa6375e1517d0e56275c7b0cf986d80971d370c14f9bbae93877943",
+      "size_bytes": 233449,
+      "png_signature_valid": true,
+      "dpi": 300,
+      "visual_qa": "PASS: included in reviewed 20-figure contact sheet; key figures 04 and 20 opened at full resolution"
+    }
+  ],
+  "figure_count": 20,
+  "visual_qa": "PASS: all 20 figures visually reviewed in contact sheet; figures 04 and 20 reviewed at full resolution",
+  "artifact_manifest": "final_model_artifact_manifest.csv",
+  "artifact_manifest_entries": 45,
+  "notebook": {
+    "path": "notebooks/06_cross_validation_and_tuning.ipynb",
+    "updated": true,
+    "cell_count": 62,
+    "code_cell_count": 34,
+    "executed_code_cells": 34,
+    "execution_errors": 0,
+    "execution_python": ".venv/Scripts/python.exe",
+    "old_cells_preserved": 54,
+    "new_section_code_cells": 6,
+    "execution": "passed; artifact-reading cells only"
+  },
+  "pytest": {
+    "before_count": 635,
+    "after_count": 663,
+    "new_items": 28,
+    "old_node_ids_preserved": 635,
+    "removed_node_ids": 0,
+    "passed": 663,
+    "failed": 0,
+    "skipped": 0,
+    "inventory": "outputs/verification/final_model_selection_7f4_test_inventory.json"
+  },
+  "pip_check": {
+    "status": "passed",
+    "output": "No broken requirements found."
+  },
+  "sha256_protection": {
+    "status": "verified",
+    "before_snapshot": "outputs/verification/final_model_selection_7f4_protected_sha256_before.json",
+    "after_snapshot": "outputs/verification/final_model_selection_7f4_protected_sha256_after.json",
+    "protected_paths": 1070,
+    "unchanged_paths": 1065,
+    "changed_within_allowed_scope": 5,
+    "changed_outside_scope": 0,
+    "missing_paths": 0,
+    "changed_paths": [
+      "README.md",
+      "docs/AI_USAGE.md",
+      "docs/final_model_selection.md",
+      "docs/project_progress.md",
+      "notebooks/06_cross_validation_and_tuning.ipynb"
+    ],
+    "new_allowed_artifacts_recorded_in_after_snapshot": 56
+  },
+  "known_limitations": [
+    "Outer validation was used in Step 6 and is not untouched.",
+    "CV tuning ranking has selection bias.",
+    "Near MAE differences are descriptive, not tests of significance or practical equivalence.",
+    "Observed weather is not forecast weather.",
+    "Gap=0 depends on assumed label availability.",
+    "CV feature schema has not been academically finalized.",
+    "Washington D.C. 2011–2012 results do not establish accuracy for Vietnam or 2026–2028."
+  ],
+  "final_model_selected": true,
+  "final_model_refitted": false,
+  "test_evaluated": false,
+  "ready_for_test_execution": false,
+  "operational_readiness": false,
+  "academic_acceptance": false
+}

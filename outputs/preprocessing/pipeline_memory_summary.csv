@@ -1,0 +1,3 @@
+strategy,rows,columns,matrix_type,dtype,nonzero_count,density,actual_matrix_bytes,estimated_dense_bytes,memory_reduction_percentage,calculation_method
+linear,10437,116,csr_matrix,float64,169786,0.14023880557565424,2079184,9685536,78.53310338219795,Sparse: data.nbytes + indices.nbytes + indptr.nbytes; dense estimate: rows * columns * dtype.itemsize.
+tree,10437,116,csr_matrix,float64,166626,0.13762872803322398,2041264,9685536,78.92461501356249,Sparse: data.nbytes + indices.nbytes + indptr.nbytes; dense estimate: rows * columns * dtype.itemsize.

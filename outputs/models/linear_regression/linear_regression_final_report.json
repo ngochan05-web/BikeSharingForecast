@@ -1,0 +1,208 @@
+{
+  "project_name": "BikeSharingForecast",
+  "model_name": "Linear Regression",
+  "stage": "initial_experiment_technical_acceptance",
+  "generated_at_local_date": "2026-12-06",
+  "technical_acceptance": true,
+  "academic_acceptance": false,
+  "ready_for_next_model_technical_work": true,
+  "test_evaluated": false,
+  "tuning_completed": false,
+  "cross_validation_completed": false,
+  "model_exported": false,
+  "acceptance_check_count": 22,
+  "check_status_counts": {
+    "PASS": 19,
+    "PENDING": 3
+  },
+  "split_counts": {
+    "train": 10437,
+    "validation": 3478,
+    "test": 3464
+  },
+  "metric_summary": [
+    {
+      "split": "train",
+      "prediction_type": "raw",
+      "n_samples": 10437,
+      "mae": 44.33005292556373,
+      "rmse": 60.07456094409264,
+      "r2": 0.8016174719449489,
+      "r2_status": "defined",
+      "primary_for_initial_experiment": false
+    },
+    {
+      "split": "train",
+      "prediction_type": "clipped",
+      "n_samples": 10437,
+      "mae": 41.33700526178824,
+      "rmse": 58.49457331799899,
+      "r2": 0.8119153452413772,
+      "r2_status": "defined",
+      "primary_for_initial_experiment": true
+    },
+    {
+      "split": "validation",
+      "prediction_type": "raw",
+      "n_samples": 3478,
+      "mae": 104.07526478547847,
+      "rmse": 142.50799847214736,
+      "r2": 0.5633599519142013,
+      "r2_status": "defined",
+      "primary_for_initial_experiment": false
+    },
+    {
+      "split": "validation",
+      "prediction_type": "clipped",
+      "n_samples": 3478,
+      "mae": 103.49065022977514,
+      "rmse": 142.39452400857797,
+      "r2": 0.5640550394774899,
+      "r2_status": "defined",
+      "primary_for_initial_experiment": true
+    }
+  ],
+  "validation_hourly_mean_mae_improvement_pct": 22.82768430765648,
+  "target_reduction_at_least_20pct_met_on_validation": true,
+  "coefficient_count": 116,
+  "intercept": 93.93096650458446,
+  "notebook_status": {
+    "code_cells": 9,
+    "executed_cells": 9,
+    "errors": 0
+  },
+  "test_execution": {
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+    "result": "274 passed in 13.28s"
+  },
+  "pip_check": "No broken requirements found.",
+  "protected_sha256": {
+    "files_compared": 93,
+    "unchanged": true
+  },
+  "generated_artifacts": [
+    "outputs/models/linear_regression/linear_regression_artifact_manifest.csv",
+    "outputs/models/linear_regression/linear_regression_acceptance_checks.csv",
+    "outputs/models/linear_regression/linear_regression_handoff.json",
+    "outputs/models/linear_regression/linear_regression_final_report.json"
+  ],
+  "pending_student_work": {
+    "feature_decisions": 20,
+    "observations": 12,
+    "changed_evidence_features": [
+      "hr",
+      "weekday",
+      "workingday",
+      "is_weekend",
+      "is_rush_hour",
+      "day_period"
+    ]
+  },
+  "changed_feature_review_details": [
+    {
+      "candidate_feature": "hr",
+      "feature_type": "time",
+      "previous_evidence_snapshot_available": false,
+      "previous_evidence": null,
+      "current_evidence": "Top mean giờ=[17, 18, 8]; thấp=[4, 3, 5] | weekday UCI 0=Chủ nhật, 6=Thứ bảy; cao nhất=(2, '17'), mean=427.5238, n=63; thấp nhất=(3, '3'), mean=3.6034, n=58 | workingday 0/1 count=[3307, 7130]; peaks={0: [13, 14, 15], 1: [17, 18, 8]}; workingday=1, 07-09h: mean=260.3913 so với mean nhóm=147.9050; workingday=1, 16-19h: mean=315.2970 so với mean nhóm=147.9050; workingday=0, 12-16h: mean=280.2604 so với mean nhóm=138.7747",
+      "evidence_change_reason": "Unknown: the previous evidence payload was not retained; only a changed evidence signature is recorded.",
+      "evidence_source": "outputs/eda/feature_evidence.csv",
+      "feature_rule": null,
+      "model_consideration": "Candidate only; group decision remains pending.",
+      "leakage_risk": "No direct target leakage in the declared input schema.",
+      "current_proposed_action": "consider",
+      "student_decision": "",
+      "review_status": "pending_student_review_evidence_changed"
+    },
+    {
+      "candidate_feature": "weekday",
+      "feature_type": "calendar",
+      "previous_evidence_snapshot_available": false,
+      "previous_evidence": null,
+      "current_evidence": "weekday UCI 0=Chủ nhật, 6=Thứ bảy; cao nhất=(2, '17'), mean=427.5238, n=63; thấp nhất=(3, '3'), mean=3.6034, n=58",
+      "evidence_change_reason": "Unknown: the previous evidence payload was not retained; only a changed evidence signature is recorded.",
+      "evidence_source": "outputs/eda/feature_evidence.csv",
+      "feature_rule": null,
+      "model_consideration": "Candidate only; group decision remains pending.",
+      "leakage_risk": "No direct target leakage in the declared input schema.",
+      "current_proposed_action": "consider",
+      "student_decision": "",
+      "review_status": "pending_student_review_evidence_changed"
+    },
+    {
+      "candidate_feature": "workingday",
+      "feature_type": "calendar",
+      "previous_evidence_snapshot_available": false,
+      "previous_evidence": null,
+      "current_evidence": "workingday 0/1 count=[3307, 7130]; peaks={0: [13, 14, 15], 1: [17, 18, 8]}; workingday=1, 07-09h: mean=260.3913 so với mean nhóm=147.9050; workingday=1, 16-19h: mean=315.2970 so với mean nhóm=147.9050; workingday=0, 12-16h: mean=280.2604 so với mean nhóm=138.7747",
+      "evidence_change_reason": "Unknown: the previous evidence payload was not retained; only a changed evidence signature is recorded.",
+      "evidence_source": "outputs/eda/feature_evidence.csv",
+      "feature_rule": null,
+      "model_consideration": "Candidate only; group decision remains pending.",
+      "leakage_risk": "No direct target leakage in the declared input schema.",
+      "current_proposed_action": "consider",
+      "student_decision": "",
+      "review_status": "pending_student_review_evidence_changed"
+    },
+    {
+      "candidate_feature": "is_weekend",
+      "feature_type": "derived_calendar",
+      "previous_evidence_snapshot_available": false,
+      "previous_evidence": null,
+      "current_evidence": "weekday UCI 0=Chủ nhật, 6=Thứ bảy; cao nhất=(2, '17'), mean=427.5238, n=63; thấp nhất=(3, '3'), mean=3.6034, n=58 | workingday 0/1 count=[3307, 7130]; peaks={0: [13, 14, 15], 1: [17, 18, 8]}; workingday=1, 07-09h: mean=260.3913 so với mean nhóm=147.9050; workingday=1, 16-19h: mean=315.2970 so với mean nhóm=147.9050; workingday=0, 12-16h: mean=280.2604 so với mean nhóm=138.7747",
+      "evidence_change_reason": "Unknown: the previous evidence payload was not retained; only a changed evidence signature is recorded.",
+      "evidence_source": "outputs/eda/feature_evidence.csv",
+      "feature_rule": null,
+      "model_consideration": "Candidate only; group decision remains pending.",
+      "leakage_risk": "No target dependence; review fixed rule and whether its calendar assumptions transfer.",
+      "current_proposed_action": "evaluate_in_step_5",
+      "student_decision": "",
+      "review_status": "pending_student_review_evidence_changed"
+    },
+    {
+      "candidate_feature": "is_rush_hour",
+      "feature_type": "derived_hypothesis",
+      "previous_evidence_snapshot_available": false,
+      "previous_evidence": null,
+      "current_evidence": "Top mean giờ=[17, 18, 8]; thấp=[4, 3, 5] | workingday 0/1 count=[3307, 7130]; peaks={0: [13, 14, 15], 1: [17, 18, 8]}; workingday=1, 07-09h: mean=260.3913 so với mean nhóm=147.9050; workingday=1, 16-19h: mean=315.2970 so với mean nhóm=147.9050; workingday=0, 12-16h: mean=280.2604 so với mean nhóm=138.7747",
+      "evidence_change_reason": "Unknown: the previous evidence payload was not retained; only a changed evidence signature is recorded.",
+      "evidence_source": "outputs/eda/feature_evidence.csv",
+      "feature_rule": null,
+      "model_consideration": "Candidate only; group decision remains pending.",
+      "leakage_risk": "No target dependence; review fixed rule and whether its calendar assumptions transfer.",
+      "current_proposed_action": "hypothesis_only",
+      "student_decision": "",
+      "review_status": "pending_student_review_evidence_changed"
+    },
+    {
+      "candidate_feature": "day_period",
+      "feature_type": "derived_time",
+      "previous_evidence_snapshot_available": false,
+      "previous_evidence": null,
+      "current_evidence": "Top mean giờ=[17, 18, 8]; thấp=[4, 3, 5] | workingday 0/1 count=[3307, 7130]; peaks={0: [13, 14, 15], 1: [17, 18, 8]}; workingday=1, 07-09h: mean=260.3913 so với mean nhóm=147.9050; workingday=1, 16-19h: mean=315.2970 so với mean nhóm=147.9050; workingday=0, 12-16h: mean=280.2604 so với mean nhóm=138.7747",
+      "evidence_change_reason": "Unknown: the previous evidence payload was not retained; only a changed evidence signature is recorded.",
+      "evidence_source": "outputs/eda/feature_evidence.csv",
+      "feature_rule": null,
+      "model_consideration": "Candidate only; group decision remains pending.",
+      "leakage_risk": "No target dependence; review fixed rule and whether its calendar assumptions transfer.",
+      "current_proposed_action": "evaluate_in_step_5",
+      "student_decision": "",
+      "review_status": "pending_student_review_evidence_changed"
+    }
+  ],
+  "limitations": [
+    "The 20-feature schema is the group's fixed initial candidate experiment, not a final feature-selection decision.",
+    "Six feature-register items remain pending review because their evidence signature changed; prior evidence snapshots were not retained, so exact old-versus-new numeric deltas cannot be reconstructed.",
+    "Some predictors are deterministically related; coefficient interpretation may be limited by redundancy/multicollinearity.",
+    "Rush-hour hypotheses were informed by train EDA; this is not an independent discovery within each future CV fold.",
+    "Historical weather observations are not future-known inputs in operation; operational use requires forecast/scenario weather.",
+    "No test evaluation, cross-validation, hyperparameter tuning, or second model is included in this phase.",
+    "One chronological validation period only; no test evaluation.",
+    "No cross-validation, hyperparameter tuning, or other model in this phase.",
+    "Rush-hour candidate rules were informed by train EDA and can bias later within-train cross-validation folds.",
+    "Historical weather observations are not future-known; operations require weather forecasts/scenarios.",
+    "Six changed-evidence items lack stored prior numeric snapshots; final feature decisions remain with the group."
+  ],
+  "test_protection": "Only split boundaries and row count were used as metadata; test features/target were not loaded for fit, prediction, metrics, or selection.",
+  "status": "technical_complete_student_review_pending"
+}

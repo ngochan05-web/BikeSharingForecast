@@ -1,0 +1,64 @@
+{
+  "step": "7E handoff",
+  "technical_acceptance": true,
+  "ready_for_gradient_boosting_cv_preparation": true,
+  "ready_for_gradient_boosting_cv_execution": false,
+  "gradient_boosting_cv_started": false,
+  "gradient_boosting_tuning_started": false,
+  "gradient_boosting_tuning_plan_approved": false,
+  "outer_validation_evaluated": false,
+  "test_evaluated": false,
+  "final_model_selected": false,
+  "final_model_refitted": false,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "readiness_reason": "Preparation may proceed only after all mandatory RF technical checks, especially timestamp alignment, pass; this handoff does not authorize or perform Gradient Boosting CV.",
+  "preserve_artifacts": [
+    "outputs/cross_validation/random_forest/preparation/",
+    "outputs/cross_validation/random_forest/reference/",
+    "outputs/cross_validation/random_forest/tuning/",
+    "outputs/cross_validation/random_forest/reporting/"
+  ],
+  "transferred_evidence": {
+    "confirmed_contract": "outputs/cross_validation/temporal_cv_contract_confirmed.json",
+    "feature_schema": "outputs/cross_validation/cv_feature_schema_confirmed.json",
+    "fold_membership": "outputs/cross_validation/temporal_cv_membership.csv",
+    "baseline_cv": "outputs/cross_validation/baselines/",
+    "linear_regression_cv": "outputs/cross_validation/linear_regression/",
+    "rf_reference": "outputs/cross_validation/random_forest/reference/",
+    "rf_tuned": "outputs/cross_validation/random_forest/tuning/",
+    "timestamp_recovery_report": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_timestamp_recovery_report.json",
+    "serialization_regression_tests": "tests/test_random_forest_cv_acceptance.py"
+  },
+  "known_limitations": [
+    "Tuning has candidate-selection bias because candidates used the same temporal folds.",
+    "No independent outer-validation or test evaluation was performed.",
+    "Observed weather does not establish forecast-weather availability at forecast origin.",
+    "Gap=0 depends on the group's label-availability assumption.",
+    "The 18-feature schema is not final feature selection.",
+    "Washington, D.C. 2011–2012 results do not establish performance in Vietnam or 2026–2028.",
+    "Tuned feature importance is unavailable because refitting was prohibited.",
+    "Runtime for the failed attempt was not recorded and is not estimated."
+  ],
+  "academic_pending": true,
+  "verification_summary": {
+    "checks": {
+      "PASS": 32,
+      "FAIL": 0,
+      "PENDING": 1
+    },
+    "pytest": {
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+      "before_count": 524,
+      "after_count": 532,
+      "added_count": 8,
+      "old_node_ids_preserved": 524,
+      "removed_count": 0,
+      "passed": 532,
+      "failed": 0,
+      "skipped": 0,
+      "status": "PASS"
+    },
+    "pip_check": "PASS"
+  }
+}

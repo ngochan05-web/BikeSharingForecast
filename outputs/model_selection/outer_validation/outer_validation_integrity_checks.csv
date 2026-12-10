@@ -1,0 +1,17 @@
+﻿check_id,status,evidence
+eight_unique_method_evaluations,PASS,"['global_mean', 'hourly_mean', 'hour_workingday_mean', 'linear_regression_cv', 'random_forest_reference', 'random_forest_tuned', 'gradient_boosting_reference', 'gradient_boosting_tuned']"
+eight_validated_research_checkpoints,PASS,8 checkpoints verified
+prediction_identity_count,PASS,27824 rows; expected 27824
+unique_method_row_pairs,PASS,27824 pairs
+3478_predictions_each_method,PASS,"{'global_mean': 3478, 'hourly_mean': 3478, 'hour_workingday_mean': 3478, 'linear_regression_cv': 3478, 'random_forest_reference': 3478, 'random_forest_tuned': 3478, 'gradient_boosting_reference': 3478, 'gradient_boosting_tuned': 3478}"
+same_timestamps_all_methods,PASS,3478 common timestamps
+actual_alignment_all_methods,PASS,3478 unique actual timestamp pairs
+row_identifier_timestamp_alignment,PASS,actual row IDs/timestamps compared with scoped validation metadata in order
+forecast_origin_and_hour_index,PASS,origin midnight and hour index 0-23 derived from typed validation timestamp
+clipping_formula,PASS,"all 27,824 rows recomputed"
+residual_absolute_squared_error,PASS,actual - clipped_prediction convention; all rows recomputed
+metric_recomputation,PASS,max absolute recomputation difference=0
+metric_rows_16,PASS,16 raw/clipped rows
+configuration_fingerprints,PASS,all method IDs bound to locked registry fingerprints
+outer_test_target_isolation,PASS,nrows=13915; no test values parsed
+fit_predict_budget,PASS,"historical attempts: fits=9/9, predicts=9/9; completed checkpoints=8/8; Linear Regression retries=1"

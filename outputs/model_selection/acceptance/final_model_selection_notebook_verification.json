@@ -1,0 +1,10 @@
+{
+  "path": "notebooks/06_cross_validation_and_tuning.ipynb",
+  "sha256": "8010cc76a3bfbbb2fdf5571c9facfd1a6486c9883c4784629a40fee12953ac79",
+  "cell_count": 62,
+  "code_cell_count": 34,
+  "successful_executed_code_cells": 34,
+  "execution_rerun": false,
+  "source_preservation_evidence": "7F.4 report: 54 prior cell sources preserved",
+  "status": "PASS"
+}

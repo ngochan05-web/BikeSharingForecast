@@ -1,0 +1,15 @@
+{
+  "step": "8D",
+  "source_artifact_read_count": 8,
+  "source_data_access_count": 0,
+  "research_fit_count": 0,
+  "research_predict_count": 0,
+  "model_deserialization_count": 0,
+  "importance_recomputed_from_estimator": false,
+  "figure_count_new": 9,
+  "figure_count_reused": 2,
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

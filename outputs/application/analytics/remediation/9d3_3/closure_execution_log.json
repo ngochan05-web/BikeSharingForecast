@@ -1,0 +1,68 @@
+{
+  "step": "9D.3.3",
+  "recorded_at_utc": "2026-12-08T20:46:37.938479+00:00",
+  "pytest_targeted": {
+    "command": "pytest -v tests/test_application_analytics_9d3.py tests/test_application_analytics_remediation_9d3_1.py tests/test_application_analytics_evidence_reconciliation_9d3_2.py tests/test_application_dashboard_9d1.py tests/test_application_dataset_9d2.py tests/test_application_ui_9c.py --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+    "passed": 78,
+    "failed": 0,
+    "exit_code": 0
+  },
+  "pytest_full": {
+    "command": ".venv\\Scripts\\python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+    "passed": 1069,
+    "failed": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "log": "outputs/verification/application_9d3_3_pytest_full.log"
+  },
+  "pip_check": {
+    "status": "PASS",
+    "output": "No broken requirements found."
+  },
+  "execution_counters": {
+    "daily_demand_reads": 0,
+    "daily_demand_hashes": 0,
+    "restricted_artifact_reads": 0,
+    "raw_processed_dataset_access": 0,
+    "raw_processed_dataset_hashing": 0,
+    "model_deserialization": 0,
+    "prediction": 0,
+    "research_fit": 0,
+    "research_predict": 0,
+    "research_refit": 0,
+    "preprocessing_transform": 0,
+    "research_eda": 0,
+    "figure_02_regeneration": 0,
+    "research_statistics_recomputation": 0,
+    "external_api_calls": 0
+  },
+  "note": "Counters are scoped to 9D.3.3 and do not reset historical incident counters.",
+  "closure_continuation": {
+    "timestamp_utc": "2026-12-08T20:55:24+00:00",
+    "preclosure_snapshot": "outputs/verification/application_9d3_3_closure_protected_sha256_before.json",
+    "group_confirmation": "DEC-01 through DEC-05 confirmed; see group_decision_confirmation.json",
+    "exception_authorized": true,
+    "incident_closed": true,
+    "incident_closure_status": "CLOSED_WITH_DOCUMENTED_EXCEPTION",
+    "tests_rerun_in_continuation": false,
+    "test_reuse_basis": "No application source or test source changed; all 110 source/test files compared with the pre-closure snapshot remained unchanged. Prior targeted/full suite evidence and 1,069-node inventory were verified.",
+    "sha256_after": "outputs/verification/application_9d3_3_closure_protected_sha256_after.json",
+    "execution_counters": {
+      "daily_demand_reads": 0,
+      "daily_demand_hashes": 0,
+      "restricted_artifact_reads": 0,
+      "raw_processed_dataset_access": 0,
+      "raw_processed_dataset_hashing": 0,
+      "model_deserialization": 0,
+      "prediction": 0,
+      "research_fit": 0,
+      "research_predict": 0,
+      "research_refit": 0,
+      "preprocessing_transform": 0,
+      "research_eda": 0,
+      "figure_02_regeneration": 0,
+      "research_statistics_recomputation": 0,
+      "external_api_calls": 0
+    }
+  }
+}

@@ -1,0 +1,22 @@
+﻿hyperparameter,value,candidate_count,mean_candidate_mean_fold_mae,population_sd_candidate_mean_fold_mae,mean_fit_seconds,interpretation_scope
+n_estimators,100,12,53.29177617763721,3.6950656635044474,1.8293704416667727,descriptive among frozen non-factorial candidates
+n_estimators,200,11,50.03740905805947,1.5477077721909418,4.745932790909137,descriptive among frozen non-factorial candidates
+n_estimators,300,7,48.350142958238976,0.6444037769060419,9.011234871427275,descriptive among frozen non-factorial candidates
+learning_rate,0.03,6,52.579978794886465,2.98119149483147,5.359177616668603,descriptive among frozen non-factorial candidates
+learning_rate,0.05,11,51.96861597605669,3.7114993561086274,3.4376854818176734,descriptive among frozen non-factorial candidates
+learning_rate,0.1,13,49.32532045938702,1.938668936590294,5.174364930768206,descriptive among frozen non-factorial candidates
+max_depth,2,5,53.836985882261885,4.919416861757209,2.259577559999889,descriptive among frozen non-factorial candidates
+max_depth,3,14,51.39107067899107,2.571656168541577,3.4748740357146226,descriptive among frozen non-factorial candidates
+max_depth,4,7,48.753441120738614,0.9143845101605624,8.435036428571038,descriptive among frozen non-factorial candidates
+max_depth,5,4,49.60745192890473,1.6245334528680686,4.56124269999782,descriptive among frozen non-factorial candidates
+min_samples_split,10,10,51.60336734079067,2.6231029617264463,3.06072503999967,descriptive among frozen non-factorial candidates
+min_samples_split,2,8,50.275158188060374,2.7544842040927024,5.831259012499231,descriptive among frozen non-factorial candidates
+min_samples_split,5,12,50.84407296379865,3.849568743329668,4.998252300000179,descriptive among frozen non-factorial candidates
+min_samples_leaf,1,14,50.59631970772222,2.0904034843056785,4.293291892857139,descriptive among frozen non-factorial candidates
+min_samples_leaf,3,12,51.90345036859538,4.2901923176206695,4.496179399999771,descriptive among frozen non-factorial candidates
+min_samples_leaf,5,4,49.29348353667947,1.5571502736787954,5.794027699998878,descriptive among frozen non-factorial candidates
+subsample,0.8,12,49.42487502153912,1.3767638388827055,4.809832016666102,descriptive among frozen non-factorial candidates
+subsample,1.0,18,51.95918412330579,3.6997835773842938,4.4176869944444155,descriptive among frozen non-factorial candidates
+max_features,0.5,9,50.53306938196045,2.7361442233545086,3.527727700000671,descriptive among frozen non-factorial candidates
+max_features,None,15,50.14260132676356,2.3019853679196034,6.56398215333223,descriptive among frozen non-factorial candidates
+max_features,sqrt,6,53.57119502314604,4.395999553367556,1.1711780833338707,descriptive among frozen non-factorial candidates

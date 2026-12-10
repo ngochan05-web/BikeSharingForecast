@@ -1,0 +1,158 @@
+{
+  "step": "9D.2",
+  "baseline_snapshot": "outputs/verification/application_9d2_protected_sha256_before.json",
+  "baseline_snapshot_sha256": "5e0db6f956347963c26fcf58e2362393e6a454251d114f03ab5b30d505150c8c",
+  "baseline_paths": 1951,
+  "unchanged": 1947,
+  "allowed_modifications": 4,
+  "allowed_modified_paths": [
+    "README.md",
+    "bikeflow_app/pages/dataset.py",
+    "docs/AI_USAGE.md",
+    "docs/project_progress.md"
+  ],
+  "unexpected_modifications": [],
+  "missing": [],
+  "newly_created_paths": 24,
+  "new_path_checksums": [
+    {
+      "path": "bikeflow_app/services/dataset_service.py",
+      "sha256": "25cecc0e32132e9db1db81771b7e8d8d2000f0defb77c4e1a0dbf7cd2d698085",
+      "size_bytes": 25615,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "bikeflow_app/ui/dataset_view.py",
+      "sha256": "2cc55a524fe88dfc7855f8ae4085ae52ad19abeef9d87807de3459a0a025609f",
+      "size_bytes": 18719,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "docs/application_dataset.md",
+      "sha256": "a68dbe9c23ef055dd050ed35d0fb2eda27054faec59466da48746f385dcff3f3",
+      "size_bytes": 5576,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/application/dataset/dataset_acceptance_checks.csv",
+      "sha256": "636471d5964c7ea7beb1864a34eacf04d5c57207514e9d68ae9c89c2ce1a7dee",
+      "size_bytes": 1680,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/application/dataset/dataset_artifact_source_registry.csv",
+      "sha256": "ddcd9022a56788abbb2d33af600b8f4f381b34f11e3161c73511b82869a118e9",
+      "size_bytes": 4152,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/application/dataset/dataset_cleaning_verification.csv",
+      "sha256": "00ff9f1676c2d73f25b826dcfbbc1bf4be0b7c09e890ad1e4bfa92e94838e279",
+      "size_bytes": 223,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/application/dataset/dataset_component_inventory.csv",
+      "sha256": "ff51a2cd2861a18c781319843e86d1eca9b63281086bfc6420b4422e4ef4c73b",
+      "size_bytes": 645,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/application/dataset/dataset_data_contract.json",
+      "sha256": "f453874b4fc129a761593e3bca5ba484feacea0f7745b4ddf0c0f4dfd2d1480c",
+      "size_bytes": 14253,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/application/dataset/dataset_data_validation_report.json",
+      "sha256": "95ca208caba2e8fd5942c1bb5c333d9f7a82d75d952409488dc31f22e2038320",
+      "size_bytes": 713,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/application/dataset/dataset_dependency_consistency_report.json",
+      "sha256": "a013ab23937f8c9e40883bdcc89b173fe138a37f6d6b141788b04bafa84ab048",
+      "size_bytes": 375,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/application/dataset/dataset_dictionary_verification.csv",
+      "sha256": "f33fba13a3ff43ed0ad10cfac768d1a49cd444fb9141495a3db814c1f0d52b33",
+      "size_bytes": 844,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/application/dataset/dataset_execution_log.json",
+      "sha256": "63c2b99c5bc68c446c5d16735183dba1ef575527441b33c6b8f85341626824ce",
+      "size_bytes": 684,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/application/dataset/dataset_feature_schema_verification.csv",
+      "sha256": "2c3ef1b664d247558b24b403d69f34803b18b1361db6e330c6feee510c32c000",
+      "size_bytes": 810,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/application/dataset/dataset_quality_verification.csv",
+      "sha256": "46033799b26e7e4075014223432d5865983bac6fdaa68994eb3998b671a59641",
+      "size_bytes": 1655,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/application/dataset/dataset_report.json",
+      "sha256": "adab4cb583b8bd7ff06c4617259bbdd29550fc26922a9a6c004e6071e04452f8",
+      "size_bytes": 5495,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/application/dataset/dataset_split_verification.csv",
+      "sha256": "7eed147aee38e9428ef2d67b340c72c1c58794bfc977ff5d89a284f3ff77ae58",
+      "size_bytes": 274,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/application/dataset/dataset_visual_qa.csv",
+      "sha256": "7ca71dfa3135e89ba6a084a724bb3b6874ceaddcee3dd26d26c023bd31844642",
+      "size_bytes": 418,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/application/dataset/step9d3_handoff.json",
+      "sha256": "7caa99badc955188acfc90196330e843d84e40bd7cd9244c10bd9f3c85623099",
+      "size_bytes": 1497,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/verification/application_9d2_protected_sha256_before.json",
+      "sha256": "5e0db6f956347963c26fcf58e2362393e6a454251d114f03ab5b30d505150c8c",
+      "size_bytes": 619552,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/verification/application_9d2_test_inventory.json",
+      "sha256": "7c61dd2908803658c5a1b961edadad3ee9d6cb462e0664a6cc2cdf62acd4d35e",
+      "size_bytes": 1885,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "outputs/verification/application_9d2_test_inventory_before.json",
+      "sha256": "07b7ede4cd01790a9f0b2dcfbf84ea269838d62b864504d26f8cbd0cf9f422fe",
+      "size_bytes": 103741,
+      "status": "NEW_OR_STEP_OUTPUT"
+    },
+    {
+      "path": "tests/test_application_dataset_9d2.py",
+      "sha256": "658c7c4d4d7c1b8813716fb12817d3e48428057557094e3a3f4150c5f964237f",
+      "size_bytes": 9658,
+      "status": "NEW_OR_STEP_OUTPUT"
+    }
+  ],
+  "not_reverified_due_to_access_scope": [
+    "data/raw dataset files",
+    "data/processed dataset files"
+  ],
+  "dataset_files_opened_or_hashed": 0,
+  "manifest_self_reference_excluded": true,
+  "after_snapshot_self_reference_excluded": true
+}

@@ -1,0 +1,11 @@
+{
+  "command": "python -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+  "returncode": 0,
+  "collected": 595,
+  "passed": 595,
+  "failed": 0,
+  "skipped": 0,
+  "summary_line": "============================ 595 passed in 19.38s =============================",
+  "python_executable": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\.venv\\Scripts\\python.exe",
+  "research_fit_predict_calls": 0
+}

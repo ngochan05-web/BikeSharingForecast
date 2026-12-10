@@ -1,0 +1,4 @@
+﻿statistic,min,median,mean,max
+depth,30.0,34.5,34.79,44.0
+node_count,16531.0,16717.0,16726.28,16925.0
+leaf_count,8266.0,8359.0,8363.64,8463.0

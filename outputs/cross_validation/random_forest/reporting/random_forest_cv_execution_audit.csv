@@ -1,0 +1,10 @@
+﻿audit_id,expected,actual,status,evidence
+successful_candidate_fold_evaluations,100,100,PASS,Tuning handoff and 100 valid checkpoints
+successful_research_fit_calls,100,100,PASS,Persisted cumulative execution totals
+successful_research_predict_calls,100,100,PASS,Persisted cumulative execution totals
+cumulative_fit_calls_including_failed_attempt,101,101,PASS,Includes one failed candidate-fold attempt after fitting
+cumulative_predict_calls_including_failed_attempt,101,101,PASS,Includes one failed candidate-fold attempt after prediction
+failed_candidate_fold_attempts,1,1,PASS,Execution log; failed attempt is distinct from 100 valid checkpoints
+postprocessing_failures,2,2,PASS,Resolved using existing checkpoints; did not create additional fit/predict calls
+reporting_fit_predict_calls,0,0,PASS,Reporting-only module has no fit/predict invocation
+failed_attempt_runtime,not recorded,not recorded in source artifact,PENDING,No duration assigned or estimated

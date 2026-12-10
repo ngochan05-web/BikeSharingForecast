@@ -1,0 +1,11 @@
+﻿source_artifact,method,metric,value,tolerance,max_cross_source_difference,status,notes
+outputs/final_evaluation/test/final_test_metrics.csv,random_forest_reference,mae,86.25909276366437,1e-10,0.0,PASS,
+outputs/final_evaluation/test/final_test_metrics.csv,random_forest_reference,rmse,123.08346027901418,1e-10,0.0,PASS,
+outputs/final_evaluation/test/final_test_metrics.csv,random_forest_reference,r2,0.6877159934807124,1e-10,0.0,PASS,
+outputs/final_evaluation/acceptance/final_evaluation_recomputed_metrics.csv,random_forest_reference,mae,86.25909276366437,1e-10,0.0,PASS,
+outputs/final_evaluation/acceptance/final_evaluation_recomputed_metrics.csv,random_forest_reference,rmse,123.08346027901418,1e-10,0.0,PASS,
+outputs/final_evaluation/acceptance/final_evaluation_recomputed_metrics.csv,random_forest_reference,r2,0.6877159934807124,1e-10,0.0,PASS,
+outputs/final_evaluation/test/final_test_evaluation_report.json,random_forest_reference,mae,86.25909276366437,1e-10,0.0,PASS,
+outputs/final_evaluation/test/final_test_evaluation_report.json,random_forest_reference,rmse,123.08346027901418,1e-10,0.0,PASS,
+outputs/final_evaluation/test/final_test_evaluation_report.json,random_forest_reference,r2,0.6877159934807124,1e-10,0.0,PASS,
+docs/final_test_research.md,random_forest_reference,r2_display_precision,0.687715,1e-10,0,PASS,historical document truncation; canonical artifacts agree

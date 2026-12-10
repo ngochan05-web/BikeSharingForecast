@@ -1,0 +1,8 @@
+﻿chart_id,data_source,axes,hover_or_limitation,verification
+hourly_mean_line,hourly_demand,Hour / mean rentals per hour,hour and count hover,PASS
+weekday_hour_heatmap,hour_weekday_mean + hour_weekday_count,UCI weekday 0=Sunday; hour,Mean and n hover,PASS
+monthly_mean_bars,monthly_demand,year_month / observed mean,Observed/expected/missing hours,PASS
+season_code_bars,seasonal_demand,season code / mean,count,PASS
+weather_category_bars,weather_demand,category / mean,count; category 4 small-n warning,PASS
+environment_bins,temperature/humidity/windspeed aggregates,saved normalized bins / mean_cnt,count,PASS
+correlation_heatmap,saved Pearson or Spearman matrix,feature ? feature / coefficient,coefficient,PASS

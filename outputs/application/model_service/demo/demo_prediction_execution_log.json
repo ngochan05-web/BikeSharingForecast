@@ -1,0 +1,58 @@
+{
+  "step": "9B.3",
+  "actual_model_deserialization_attempts": 1,
+  "actual_successful_model_deserializations": 1,
+  "actual_model_loading_failures": 0,
+  "actual_demo_predict_attempts": 2,
+  "actual_successful_demo_predict_calls": 2,
+  "actual_demo_prediction_failures": 0,
+  "single_hour_prediction_rows": 1,
+  "24_hour_prediction_rows": 24,
+  "total_prediction_rows": 25,
+  "automatic_retries": 0,
+  "research_fit_calls": 0,
+  "research_predict_calls": 0,
+  "research_refit_calls": 0,
+  "standalone_research_preprocessing_transform_calls": 0,
+  "dataset_access_calls": 0,
+  "external_api_calls": 0,
+  "pipeline_internal_preprocessing_during_predict": 2,
+  "model_sha256_before": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "model_sha256_after": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "model_artifact_unchanged": true,
+  "model_reference_released": true,
+  "model_loading_duration_seconds": 0.7271340999996028,
+  "model_reload_ledger": {
+    "step": "9B.3",
+    "status": "succeeded",
+    "model_id": "random_forest_reference",
+    "model_sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+    "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+    "max_deserialization_attempts": 1,
+    "attempt_number": 1,
+    "automatic_retry": false
+  },
+  "prediction_attempt_ledgers": [
+    {
+      "step": "9B.3",
+      "status": "succeeded",
+      "attempt_number": 1,
+      "row_count": 1,
+      "scenario_id": "single_hour",
+      "automatic_retry": false,
+      "prediction_call_authorized": true,
+      "error": null
+    },
+    {
+      "step": "9B.3",
+      "status": "succeeded",
+      "attempt_number": 2,
+      "row_count": 24,
+      "scenario_id": "fixed_origin_24_hour",
+      "automatic_retry": false,
+      "prediction_call_authorized": true,
+      "error": null
+    }
+  ],
+  "prediction_errors": []
+}

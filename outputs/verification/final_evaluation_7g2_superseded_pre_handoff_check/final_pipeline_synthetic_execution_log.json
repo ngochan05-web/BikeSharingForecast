@@ -1,0 +1,141 @@
+{
+  "scope": "synthetic",
+  "attempts": [
+    {
+      "attempt_number": 1,
+      "operation": "fit",
+      "method_id": "global_mean",
+      "scope": "synthetic",
+      "status": "COMPLETE",
+      "diagnostic": false
+    },
+    {
+      "attempt_number": 2,
+      "operation": "fit",
+      "method_id": "hourly_mean",
+      "scope": "synthetic",
+      "status": "COMPLETE",
+      "diagnostic": false
+    },
+    {
+      "attempt_number": 3,
+      "operation": "fit",
+      "method_id": "hour_workingday_mean",
+      "scope": "synthetic",
+      "status": "COMPLETE",
+      "diagnostic": false
+    },
+    {
+      "attempt_number": 4,
+      "operation": "fit",
+      "method_id": "random_forest_reference",
+      "scope": "synthetic",
+      "status": "COMPLETE",
+      "diagnostic": false
+    },
+    {
+      "attempt_number": 5,
+      "operation": "diagnostic_predict",
+      "method_id": "global_mean",
+      "scope": "synthetic",
+      "status": "COMPLETE",
+      "diagnostic": true
+    },
+    {
+      "attempt_number": 6,
+      "operation": "predict",
+      "method_id": "global_mean",
+      "scope": "synthetic",
+      "status": "COMPLETE",
+      "diagnostic": false
+    },
+    {
+      "attempt_number": 7,
+      "operation": "diagnostic_predict",
+      "method_id": "hourly_mean",
+      "scope": "synthetic",
+      "status": "COMPLETE",
+      "diagnostic": true
+    },
+    {
+      "attempt_number": 8,
+      "operation": "predict",
+      "method_id": "hourly_mean",
+      "scope": "synthetic",
+      "status": "COMPLETE",
+      "diagnostic": false
+    },
+    {
+      "attempt_number": 9,
+      "operation": "diagnostic_predict",
+      "method_id": "hour_workingday_mean",
+      "scope": "synthetic",
+      "status": "COMPLETE",
+      "diagnostic": true
+    },
+    {
+      "attempt_number": 10,
+      "operation": "predict",
+      "method_id": "hour_workingday_mean",
+      "scope": "synthetic",
+      "status": "COMPLETE",
+      "diagnostic": false
+    },
+    {
+      "attempt_number": 11,
+      "operation": "diagnostic_predict",
+      "method_id": "random_forest_reference",
+      "scope": "synthetic",
+      "status": "COMPLETE",
+      "diagnostic": true
+    },
+    {
+      "attempt_number": 12,
+      "operation": "predict",
+      "method_id": "random_forest_reference",
+      "scope": "synthetic",
+      "status": "COMPLETE",
+      "diagnostic": false
+    },
+    {
+      "attempt_number": 13,
+      "operation": "evaluate",
+      "method_id": "global_mean",
+      "scope": "synthetic",
+      "status": "STARTED",
+      "diagnostic": false
+    },
+    {
+      "attempt_number": 14,
+      "operation": "evaluate",
+      "method_id": "hourly_mean",
+      "scope": "synthetic",
+      "status": "STARTED",
+      "diagnostic": false
+    },
+    {
+      "attempt_number": 15,
+      "operation": "evaluate",
+      "method_id": "hour_workingday_mean",
+      "scope": "synthetic",
+      "status": "STARTED",
+      "diagnostic": false
+    },
+    {
+      "attempt_number": 16,
+      "operation": "evaluate",
+      "method_id": "random_forest_reference",
+      "scope": "synthetic",
+      "status": "STARTED",
+      "diagnostic": false
+    }
+  ],
+  "physical_fit_calls": 4,
+  "physical_test_predict_calls": 4,
+  "diagnostic_predict_calls": 4,
+  "evaluation_operations": 4,
+  "failed_attempts": 0,
+  "resume_reuses": 0,
+  "research_fit_calls": 0,
+  "research_predict_calls": 0
+}

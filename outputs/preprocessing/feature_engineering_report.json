@@ -1,0 +1,624 @@
+{
+  "source_dataset": "data/processed/hour_cleaned.csv",
+  "boundary_source": "outputs/eda/eda_scope.json",
+  "split_sizes": {
+    "train": 10437,
+    "validation": 3478,
+    "test": 3464
+  },
+  "original_feature_count": 11,
+  "engineered_feature_count": 9,
+  "total_feature_count": 20,
+  "engineered_feature_shapes": {
+    "train": [
+      10437,
+      20
+    ],
+    "validation": [
+      3478,
+      20
+    ],
+    "test": [
+      3464,
+      20
+    ]
+  },
+  "feature_rules": {
+    "hour_sin": {
+      "source_columns": "hr",
+      "feature_type": "numerical_cyclical",
+      "formula_or_rule": "sin(2*pi*hr/24)",
+      "expected_domain": "[-1, 1]"
+    },
+    "hour_cos": {
+      "source_columns": "hr",
+      "feature_type": "numerical_cyclical",
+      "formula_or_rule": "cos(2*pi*hr/24)",
+      "expected_domain": "[-1, 1]"
+    },
+    "month_sin": {
+      "source_columns": "mnth",
+      "feature_type": "numerical_cyclical",
+      "formula_or_rule": "sin(2*pi*(mnth-1)/12)",
+      "expected_domain": "[-1, 1]"
+    },
+    "month_cos": {
+      "source_columns": "mnth",
+      "feature_type": "numerical_cyclical",
+      "formula_or_rule": "cos(2*pi*(mnth-1)/12)",
+      "expected_domain": "[-1, 1]"
+    },
+    "is_weekend": {
+      "source_columns": "weekday",
+      "feature_type": "binary",
+      "formula_or_rule": "1 nếu weekday thuộc {0, 6}; ngược lại 0",
+      "expected_domain": "{0, 1}"
+    },
+    "is_rush_hour": {
+      "source_columns": "workingday, hr",
+      "feature_type": "binary",
+      "formula_or_rule": "workingday=1 và hr thuộc [07,09] hoặc [16,19] (hai đầu mút gồm cả hai)",
+      "expected_domain": "{0, 1}"
+    },
+    "is_nonworking_peak": {
+      "source_columns": "workingday, hr",
+      "feature_type": "binary",
+      "formula_or_rule": "workingday=0 và hr thuộc [12,16] (hai đầu mút gồm cả hai)",
+      "expected_domain": "{0, 1}"
+    },
+    "day_period": {
+      "source_columns": "hr",
+      "feature_type": "categorical",
+      "formula_or_rule": "00-05 night; 06-11 morning; 12-17 afternoon; 18-23 evening",
+      "expected_domain": "{night, morning, afternoon, evening}"
+    },
+    "hour_workingday": {
+      "source_columns": "hr, workingday",
+      "feature_type": "categorical_interaction",
+      "formula_or_rule": "h{hr:02d}_w{workingday}; tối đa 48 nhãn",
+      "expected_domain": "h00_w0 đến h23_w1"
+    }
+  },
+  "train_feature_statistics": [
+    {
+      "feature": "season",
+      "dtype": "int64",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 4,
+      "min": 1,
+      "max": 4
+    },
+    {
+      "feature": "mnth",
+      "dtype": "int64",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 12,
+      "min": 1,
+      "max": 12
+    },
+    {
+      "feature": "hr",
+      "dtype": "int64",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 24,
+      "min": 0,
+      "max": 23
+    },
+    {
+      "feature": "holiday",
+      "dtype": "int64",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 2,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "feature": "weekday",
+      "dtype": "int64",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 7,
+      "min": 0,
+      "max": 6
+    },
+    {
+      "feature": "workingday",
+      "dtype": "int64",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 2,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "feature": "weathersit",
+      "dtype": "int64",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 4,
+      "min": 1,
+      "max": 4
+    },
+    {
+      "feature": "temp",
+      "dtype": "float64",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 48,
+      "min": 0.02,
+      "max": 0.96
+    },
+    {
+      "feature": "atemp",
+      "dtype": "float64",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 65,
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "feature": "hum",
+      "dtype": "float64",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 88,
+      "min": 0.0,
+      "max": 1.0
+    },
+    {
+      "feature": "windspeed",
+      "dtype": "float64",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 30,
+      "min": 0.0,
+      "max": 0.8507
+    },
+    {
+      "feature": "hour_sin",
+      "dtype": "float64",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 21,
+      "min": -1.0,
+      "max": 1.0
+    },
+    {
+      "feature": "hour_cos",
+      "dtype": "float64",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 22,
+      "min": -1.0,
+      "max": 1.0
+    },
+    {
+      "feature": "month_sin",
+      "dtype": "float64",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 11,
+      "min": -1.0,
+      "max": 1.0
+    },
+    {
+      "feature": "month_cos",
+      "dtype": "float64",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 11,
+      "min": -1.0,
+      "max": 1.0
+    },
+    {
+      "feature": "is_weekend",
+      "dtype": "int8",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 2,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "feature": "is_rush_hour",
+      "dtype": "int8",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 2,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "feature": "is_nonworking_peak",
+      "dtype": "int8",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 2,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "feature": "day_period",
+      "dtype": "category",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 4
+    },
+    {
+      "feature": "hour_workingday",
+      "dtype": "category",
+      "count": 10437,
+      "missing_count": 0,
+      "unique_count": 48
+    }
+  ],
+  "train_peak_window_evidence": [
+    {
+      "group_name": "workingday_morning_07_09",
+      "workingday": 1,
+      "hour_range": "07-09",
+      "observation_count": 897,
+      "mean_cnt": 260.39130434782606,
+      "median_cnt": 234.0,
+      "std_cnt": 122.68868327868869,
+      "min_cnt": 18,
+      "max_cnt": 662
+    },
+    {
+      "group_name": "workingday_evening_16_19",
+      "workingday": 1,
+      "hour_range": "16-19",
+      "observation_count": 1202,
+      "mean_cnt": 315.2970049916805,
+      "median_cnt": 297.0,
+      "std_cnt": 153.49183264517475,
+      "min_cnt": 21,
+      "max_cnt": 782
+    },
+    {
+      "group_name": "workingday_other_hours",
+      "workingday": 1,
+      "hour_range": "ngoài 07-09 và 16-19",
+      "observation_count": 5031,
+      "mean_cnt": 87.85629099582587,
+      "median_cnt": 72.0,
+      "std_cnt": 77.13719555473675,
+      "min_cnt": 1,
+      "max_cnt": 651
+    },
+    {
+      "group_name": "nonworking_peak_12_16",
+      "workingday": 0,
+      "hour_range": "12-16",
+      "observation_count": 695,
+      "mean_cnt": 280.26043165467627,
+      "median_cnt": 304.0,
+      "std_cnt": 121.1493461232698,
+      "min_cnt": 7,
+      "max_cnt": 512
+    },
+    {
+      "group_name": "nonworking_other_hours",
+      "workingday": 0,
+      "hour_range": "ngoài 12-16",
+      "observation_count": 2612,
+      "mean_cnt": 101.12825421133232,
+      "median_cnt": 65.0,
+      "std_cnt": 101.6850373227783,
+      "min_cnt": 1,
+      "max_cnt": 498
+    }
+  ],
+  "cyclic_encoding_checks": {
+    "train": {
+      "hour_values_in_minus1_plus1": true,
+      "month_values_in_minus1_plus1": true,
+      "hour_unit_circle_max_abs_error": 2.220446049250313e-16,
+      "month_unit_circle_max_abs_error": 1.1102230246251565e-16
+    },
+    "validation": {
+      "hour_values_in_minus1_plus1": true,
+      "month_values_in_minus1_plus1": true,
+      "hour_unit_circle_max_abs_error": 2.220446049250313e-16,
+      "month_unit_circle_max_abs_error": 1.1102230246251565e-16
+    },
+    "test": {
+      "hour_values_in_minus1_plus1": true,
+      "month_values_in_minus1_plus1": true,
+      "hour_unit_circle_max_abs_error": 2.220446049250313e-16,
+      "month_unit_circle_max_abs_error": 0.0
+    },
+    "boundary_continuity": {
+      "hours_23_to_0_sin_delta": 0.25881904510252157,
+      "hours_23_to_0_cos_delta": 0.03407417371093191,
+      "months_12_to_1_sin_delta": 0.5000000000000004,
+      "months_12_to_1_cos_delta": 0.13397459621556163,
+      "hours_23_to_0_distance": 0.261052384440104,
+      "hours_23_to_0_closer_than_opposite_phase": true,
+      "months_12_to_1_distance": 0.517638090205042,
+      "months_12_to_1_closer_than_opposite_phase": true,
+      "interpretation": "Cặp sin/cos đặt hai đầu chu kỳ lân cận trên đường tròn; sai khác biên là bước góc rời rạc, không phải phép đồng nhất 23 với 0."
+    }
+  },
+  "calendar_consistency_checks": {
+    "train": {
+      "mismatch_count": 0,
+      "checked_against": [
+        "dteday",
+        "timestamp"
+      ]
+    },
+    "validation": {
+      "mismatch_count": 0,
+      "checked_against": [
+        "dteday",
+        "timestamp"
+      ]
+    },
+    "test": {
+      "mismatch_count": 0,
+      "checked_against": [
+        "dteday",
+        "timestamp"
+      ]
+    }
+  },
+  "feature_target_alignment": {
+    "train": true,
+    "validation": true,
+    "test": true
+  },
+  "feature_validation": {
+    "train": {
+      "row_count": 10437,
+      "feature_count": 20,
+      "missing_values": 0,
+      "finite_numeric_values": true,
+      "hour_cycle_unit_circle": true,
+      "month_cycle_unit_circle": true,
+      "peak_flags_mutually_exclusive": true,
+      "target_columns_absent": true
+    },
+    "validation": {
+      "row_count": 3478,
+      "feature_count": 20,
+      "missing_values": 0,
+      "finite_numeric_values": true,
+      "hour_cycle_unit_circle": true,
+      "month_cycle_unit_circle": true,
+      "peak_flags_mutually_exclusive": true,
+      "target_columns_absent": true
+    },
+    "test": {
+      "row_count": 3464,
+      "feature_count": 20,
+      "missing_values": 0,
+      "finite_numeric_values": true,
+      "hour_cycle_unit_circle": true,
+      "month_cycle_unit_circle": true,
+      "peak_flags_mutually_exclusive": true,
+      "target_columns_absent": true
+    }
+  },
+  "missing_value_checks": {
+    "train": {
+      "season": 0,
+      "mnth": 0,
+      "hr": 0,
+      "holiday": 0,
+      "weekday": 0,
+      "workingday": 0,
+      "weathersit": 0,
+      "temp": 0,
+      "atemp": 0,
+      "hum": 0,
+      "windspeed": 0,
+      "hour_sin": 0,
+      "hour_cos": 0,
+      "month_sin": 0,
+      "month_cos": 0,
+      "is_weekend": 0,
+      "is_rush_hour": 0,
+      "is_nonworking_peak": 0,
+      "day_period": 0,
+      "hour_workingday": 0
+    },
+    "validation": {
+      "season": 0,
+      "mnth": 0,
+      "hr": 0,
+      "holiday": 0,
+      "weekday": 0,
+      "workingday": 0,
+      "weathersit": 0,
+      "temp": 0,
+      "atemp": 0,
+      "hum": 0,
+      "windspeed": 0,
+      "hour_sin": 0,
+      "hour_cos": 0,
+      "month_sin": 0,
+      "month_cos": 0,
+      "is_weekend": 0,
+      "is_rush_hour": 0,
+      "is_nonworking_peak": 0,
+      "day_period": 0,
+      "hour_workingday": 0
+    },
+    "test": {
+      "season": 0,
+      "mnth": 0,
+      "hr": 0,
+      "holiday": 0,
+      "weekday": 0,
+      "workingday": 0,
+      "weathersit": 0,
+      "temp": 0,
+      "atemp": 0,
+      "hum": 0,
+      "windspeed": 0,
+      "hour_sin": 0,
+      "hour_cos": 0,
+      "month_sin": 0,
+      "month_cos": 0,
+      "is_weekend": 0,
+      "is_rush_hour": 0,
+      "is_nonworking_peak": 0,
+      "day_period": 0,
+      "hour_workingday": 0
+    }
+  },
+  "finite_value_checks": {
+    "train": true,
+    "validation": true,
+    "test": true
+  },
+  "leakage_checks": {
+    "target_passed_to_feature_functions": false,
+    "target_and_components_absent_from_X": true,
+    "metadata_datetime_absent_from_X": true,
+    "yr_used": false,
+    "feature_generation_uses_future_or_target": false
+  },
+  "dataset_integrity": {
+    "protected_input_sha256": {
+      "data/processed/hour_cleaned.csv": {
+        "before": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+        "after": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+        "unchanged": true
+      },
+      "outputs/eda/eda_scope.json": {
+        "before": "dcdd1de542c868aef38fbec07ba6f96a2970a880c27efc99e51109b5d3182db3",
+        "after": "dcdd1de542c868aef38fbec07ba6f96a2970a880c27efc99e51109b5d3182db3",
+        "unchanged": true
+      },
+      "outputs/eda/eda_observations.csv": {
+        "before": "3d9946d267807665ea39ff98ea3d631897d7b7a94d8a71a8549b999f0a0aaf26",
+        "after": "3d9946d267807665ea39ff98ea3d631897d7b7a94d8a71a8549b999f0a0aaf26",
+        "unchanged": true
+      },
+      "outputs/eda/feature_evidence.csv": {
+        "before": "a435594d241e536713c7d010031047625873120ce84e16bd222a1f1fb3f9c956",
+        "after": "a435594d241e536713c7d010031047625873120ce84e16bd222a1f1fb3f9c956",
+        "unchanged": true
+      },
+      "outputs/eda/eda_report.json": {
+        "before": "ff4c0488aac4ba411b6b2c25d777ae17f787fda418f3d854cf92aeda9bf886d8",
+        "after": "ff4c0488aac4ba411b6b2c25d777ae17f787fda418f3d854cf92aeda9bf886d8",
+        "unchanged": true
+      },
+      "outputs/preprocessing/feature_schema.json": {
+        "before": "b9ca2088b3c413412c60867bce2a95dca872c7e814c8217b6e67270207c7e5a5",
+        "after": "b9ca2088b3c413412c60867bce2a95dca872c7e814c8217b6e67270207c7e5a5",
+        "unchanged": true
+      },
+      "outputs/preprocessing/split_summary.csv": {
+        "before": "5cda6199741aeabc3a74187a24bc993d374cc7991cdabc84f973a171d6d319a8",
+        "after": "5cda6199741aeabc3a74187a24bc993d374cc7991cdabc84f973a171d6d319a8",
+        "unchanged": true
+      },
+      "outputs/preprocessing/split_report.json": {
+        "before": "469694f7d832fb9776c735e5ca4490b8075c1e9ca1ef64638a486d4409b5bba8",
+        "after": "469694f7d832fb9776c735e5ca4490b8075c1e9ca1ef64638a486d4409b5bba8",
+        "unchanged": true
+      }
+    },
+    "protected_inputs_unchanged": true
+  },
+  "limitations": [
+    "Giờ cao điểm 07-09, 16-19 và nonworking 12-16 là quy tắc ứng viên lấy cảm hứng từ train, chưa được xác nhận tối ưu.",
+    "workingday=0 bao gồm ngày nghỉ cuối tuần và ngày lễ trong tuần; is_weekend được suy ra riêng từ weekday.",
+    "Cyclical encoding giả định các bước giờ/tháng cách đều trên vòng; chưa so sánh bằng mô hình.",
+    "Thời tiết quan sát lịch sử vẫn phải được thay bằng forecast/kịch bản khi dự đoán vận hành.",
+    "Các đặc trưng không gian theo trạm, lag và rolling chưa thuộc phạm vi này."
+  ],
+  "technical_validation": {
+    "module_execution": "completed",
+    "pytest": "not_run_by_module",
+    "notebook": "not_run_by_module",
+    "figures_visual_review": "pending_manual_check",
+    "figures": [
+      {
+        "path": "outputs/preprocessing/figures/01_cyclical_encoding.png",
+        "exists": true,
+        "bytes": 379152,
+        "visual_review": "pending_manual_check"
+      },
+      {
+        "path": "outputs/preprocessing/figures/02_peak_hour_features.png",
+        "exists": true,
+        "bytes": 297313,
+        "visual_review": "pending_manual_check"
+      }
+    ]
+  },
+  "student_review": {
+    "feature_decisions": "pending_student_review",
+    "academic_review_complete": false,
+    "student_decision_count": 0
+  },
+  "status": {
+    "technical_complete": true,
+    "student_review_pending": true,
+    "academic_review_complete": false
+  },
+  "split_integrity": {
+    "timestamps_disjoint": true,
+    "instants_disjoint": true,
+    "no_rows_lost_or_added": true,
+    "reconstruction_matches": true,
+    "source_unchanged": true
+  },
+  "eda_evidence_source": {
+    "figure10": "outputs/eda/feature_evidence.csv; train-only workingday/hour statistics",
+    "evidence_rows_available": [
+      "atemp",
+      "casual",
+      "cnt",
+      "day_period",
+      "holiday",
+      "hour_sin/hour_cos",
+      "hr",
+      "hr_workingday_interaction",
+      "hum",
+      "instant",
+      "is_evening_rush",
+      "is_morning_rush",
+      "is_rush_hour",
+      "is_weekend",
+      "mnth",
+      "month_sin/month_cos",
+      "registered",
+      "season",
+      "temp",
+      "weathersit",
+      "weekday",
+      "windspeed",
+      "workingday",
+      "yr"
+    ],
+    "source_scope": {
+      "train": {
+        "start": "2011-01-01 00:00:00",
+        "end": "2012-03-15 23:00:00",
+        "row_count": 10437
+      },
+      "validation": {
+        "start": "2012-03-16 00:00:00",
+        "end": "2012-08-07 23:00:00",
+        "row_count": 3478
+      },
+      "test": {
+        "start": "2012-08-08 00:00:00",
+        "end": "2012-12-31 23:00:00",
+        "row_count": 3464
+      }
+    },
+    "split_summary_rows": 3
+  }
+}

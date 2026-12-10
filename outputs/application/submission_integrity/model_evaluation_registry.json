@@ -1,0 +1,950 @@
+{
+  "contract_id": "bikeflow_model_evaluation_artifact_sources",
+  "contract_version": "1.0",
+  "status": "ALLOWLIST_PREPARED",
+  "generated_at_utc": "2026-12-08T21:50:40.268787+00:00",
+  "authorization_policy": "Only fixed source IDs and operations listed here are allowed. Verify the expected SHA-256 before parsing or image decoding; no caller-supplied paths.",
+  "metadata_manifests": [
+    {
+      "source_id": "cv",
+      "relative_path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+      "expected_sha256": "1cda51ae051cff5630464d9d00b91124e864afcb5d79bbe94348000c19cbec6c",
+      "allowed_operation": "read_metadata_only"
+    },
+    {
+      "source_id": "selection",
+      "relative_path": "outputs/model_selection/acceptance/final_model_selection_artifact_manifest.csv",
+      "expected_sha256": "feb9f0dc058089ac66ae246e73e47f724bdabda7bddd1773306d36c4ae4089b6",
+      "allowed_operation": "read_metadata_only"
+    },
+    {
+      "source_id": "final_test",
+      "relative_path": "outputs/final_evaluation/test/final_test_artifact_manifest.csv",
+      "expected_sha256": "4ec3cc028d3f85f4e13c500d5b1b3a6ce63acb99a3fdcdbd8a0652826beadb04",
+      "allowed_operation": "read_metadata_only"
+    },
+    {
+      "source_id": "final_reporting",
+      "relative_path": "outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv",
+      "expected_sha256": "28aed4526241fa2a305346898b4ff342695560e2ee53c7733c8b8ab4c72c5cc0",
+      "allowed_operation": "read_metadata_only"
+    },
+    {
+      "source_id": "final_figures",
+      "relative_path": "outputs/final_evaluation/reporting/final_figure_manifest.csv",
+      "expected_sha256": "885fc15ccc68b12505a914d0924877cbc58400637a30a793eac16f1135d6da09",
+      "allowed_operation": "read_metadata_only"
+    },
+    {
+      "source_id": "residual",
+      "relative_path": "outputs/error_analysis/residual/residual_analysis_artifact_manifest.csv",
+      "expected_sha256": "c2fd42165cb2ae8a33bb983457f1e5b63f0387843185304dc7a6433c7e5a5c01",
+      "allowed_operation": "read_metadata_only"
+    },
+    {
+      "source_id": "grouped",
+      "relative_path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+      "expected_sha256": "f4c615bf76a972a9314702aae1a009e531c45f9be6b28a3610921289286bb525",
+      "allowed_operation": "read_metadata_only"
+    },
+    {
+      "source_id": "importance",
+      "relative_path": "outputs/error_analysis/interpretation/model_interpretation_artifact_manifest.csv",
+      "expected_sha256": "78279e7048b7f2c6f516841445f654dbc2732107d90d150a8999f371bcf316f8",
+      "allowed_operation": "read_metadata_only"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "baseline_report",
+      "relative_path": "outputs/baselines/baseline_report.json",
+      "classification": "accepted_saved_report",
+      "allowed_operation": "read_json",
+      "scope": "step6_initial",
+      "file_kind": "json",
+      "expected_sha256": "04bdbe8fd919f7c76f7504a79ae3298c9eee9b98f44d0189021b64c63ad6b905",
+      "provenance": [
+        {
+          "manifest_path": "outputs/verification/application_9e_protected_sha256_before.json",
+          "status": "PASS_PROTECTED_STAGE_REPORT"
+        }
+      ]
+    },
+    {
+      "source_id": "baseline_metrics",
+      "relative_path": "outputs/baselines/baseline_metrics.csv",
+      "classification": "aggregate_train_validation_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "step6_initial",
+      "file_kind": "csv",
+      "expected_sha256": "03e04d5040065522fed73631004272d6cb55bc5c93677d8bf403cf58d4211ff8",
+      "provenance": [
+        {
+          "manifest_path": "outputs/verification/application_9e_protected_sha256_before.json",
+          "status": "PASS_PROTECTED_STAGE_REPORT"
+        }
+      ]
+    },
+    {
+      "source_id": "baseline_improvement",
+      "relative_path": "outputs/baselines/baseline_improvement.csv",
+      "classification": "aggregate_improvement",
+      "allowed_operation": "read_csv",
+      "scope": "step6_initial",
+      "file_kind": "csv",
+      "expected_sha256": "edc4bbc5bc1f8f4cea9888738383d8d775ade1d9addc703caed558176bc501a3",
+      "provenance": [
+        {
+          "manifest_path": "outputs/verification/application_9e_protected_sha256_before.json",
+          "status": "PASS_PROTECTED_STAGE_REPORT"
+        }
+      ]
+    },
+    {
+      "source_id": "baseline_cv_summary",
+      "relative_path": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "classification": "aggregate_fold_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "cv",
+      "file_kind": "csv",
+      "expected_sha256": "f8f37f9454ddc61af64bff29c423d84a6e889f43b32e7e1e7b332c63d3e88594",
+      "provenance": [
+        {
+          "manifest_path": "outputs/verification/application_9e_protected_sha256_before.json",
+          "status": "PASS_PROTECTED_STAGE_REPORT"
+        }
+      ]
+    },
+    {
+      "source_id": "baseline_cv_fold",
+      "relative_path": "outputs/cross_validation/baselines/baseline_cv_fold_metrics.csv",
+      "classification": "fold_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "cv",
+      "file_kind": "csv",
+      "expected_sha256": "4ddfe1c8dadfe74698c27451f3cf13ebcc9aa7a1b04fd87aa08e2e1fa153800d",
+      "provenance": [
+        {
+          "manifest_path": "outputs/verification/application_9e_protected_sha256_before.json",
+          "status": "PASS_PROTECTED_STAGE_REPORT"
+        }
+      ]
+    },
+    {
+      "source_id": "baseline_cv_report",
+      "relative_path": "outputs/cross_validation/baselines/baseline_cv_report.json",
+      "classification": "accepted_cv_protocol_summary",
+      "allowed_operation": "read_json",
+      "scope": "cv",
+      "file_kind": "json",
+      "expected_sha256": "f8a89414eeda4bc82bb541862897f40f9c5fe55aea4772022cc6181dfee1273b",
+      "provenance": [
+        {
+          "manifest_path": "outputs/verification/application_9e_protected_sha256_before.json",
+          "status": "PASS_PROTECTED_STAGE_REPORT"
+        }
+      ]
+    },
+    {
+      "source_id": "temporal_fold_summary",
+      "relative_path": "outputs/cross_validation/temporal_cv_fold_summary.csv",
+      "classification": "fold_date_and_count_summary",
+      "allowed_operation": "read_csv",
+      "scope": "cv",
+      "file_kind": "csv",
+      "expected_sha256": "2814e63d540df003d4cfb2a2f8cd60615c974afdda8bb02de51b56fa5169ff48",
+      "provenance": [
+        {
+          "manifest_path": "outputs/verification/application_9e_protected_sha256_before.json",
+          "status": "PASS_PROTECTED_STAGE_REPORT"
+        }
+      ]
+    },
+    {
+      "source_id": "rf_cv_fold_metrics",
+      "relative_path": "outputs/cross_validation/random_forest/reference/random_forest_reference_fold_metrics.csv",
+      "classification": "fold_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "cv",
+      "file_kind": "csv",
+      "expected_sha256": "1d2d1989cfad8a0a2cf4803985a91407f51a2b0d492e0187691803d2e57320c2",
+      "provenance": [
+        {
+          "manifest_path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "rf_cv_summary",
+      "relative_path": "outputs/cross_validation/random_forest/reference/random_forest_reference_summary_metrics.csv",
+      "classification": "aggregate_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "cv",
+      "file_kind": "csv",
+      "expected_sha256": "eacc4c9adf4339c5694e327aa17e5b7e69e09188eb16dec9d80a33054dbaacd1",
+      "provenance": [
+        {
+          "manifest_path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "rf_cv_fold_comparison",
+      "relative_path": "outputs/cross_validation/random_forest/reporting/random_forest_cv_fold_comparison.csv",
+      "classification": "aggregate_fold_comparison",
+      "allowed_operation": "read_csv",
+      "scope": "cv",
+      "file_kind": "csv",
+      "expected_sha256": "01743edcfe929f570421d39657f9dcd5e7286143a05ab539c28c1a8b91ebb9a2",
+      "provenance": [
+        {
+          "manifest_path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "rf_cv_candidate_summary",
+      "relative_path": "outputs/cross_validation/random_forest/reporting/random_forest_cv_candidate_analysis.csv",
+      "classification": "aggregate_candidate_summary",
+      "allowed_operation": "read_csv",
+      "scope": "cv",
+      "file_kind": "csv",
+      "expected_sha256": "f3e873e000e1df37df8f41e63855c5b14fa65eeab40fbe66c8600acb3d55380c",
+      "provenance": [
+        {
+          "manifest_path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "rf_tuning_summary",
+      "relative_path": "outputs/cross_validation/random_forest/tuning/random_forest_tuning_summary_metrics.csv",
+      "classification": "aggregate_candidate_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "tuning",
+      "file_kind": "csv",
+      "expected_sha256": "2452442c3494396b787adf7d180c72084d67b169eff1994e1cdf6a3ba27e926f",
+      "provenance": [
+        {
+          "manifest_path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "rf_tuning_ranking",
+      "relative_path": "outputs/cross_validation/random_forest/tuning/random_forest_tuning_candidate_ranking.csv",
+      "classification": "aggregate_candidate_ranking",
+      "allowed_operation": "read_csv",
+      "scope": "tuning",
+      "file_kind": "csv",
+      "expected_sha256": "658339a0350a274b7ab11065a83b62c104e077492457ea27454b4b04b83f3bf0",
+      "provenance": [
+        {
+          "manifest_path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "tuning_report",
+      "relative_path": "outputs/cross_validation/random_forest/tuning/random_forest_tuning_report.json",
+      "classification": "accepted_tuning_summary",
+      "allowed_operation": "read_json",
+      "scope": "tuning",
+      "file_kind": "json",
+      "expected_sha256": "0f39fa38137ed90c76ccd95f94e436f8075b9bfecdec2a767922478ec0d322f6",
+      "provenance": [
+        {
+          "manifest_path": "outputs/verification/application_9e_protected_sha256_before.json",
+          "status": "PASS_PROTECTED_STAGE_REPORT"
+        }
+      ]
+    },
+    {
+      "source_id": "rf_hyperparameter_summary",
+      "relative_path": "outputs/cross_validation/random_forest/reporting/random_forest_cv_hyperparameter_summary.csv",
+      "classification": "aggregate_hyperparameter_summary",
+      "allowed_operation": "read_csv",
+      "scope": "tuning",
+      "file_kind": "csv",
+      "expected_sha256": "0cb620aa94f96f227be852956cdecacce0589177d04beda03515be65970885e4",
+      "provenance": [
+        {
+          "manifest_path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "selection_decision",
+      "relative_path": "outputs/model_selection/final_selection/final_model_selection_decision.json",
+      "classification": "locked_decision",
+      "allowed_operation": "read_json",
+      "scope": "selection",
+      "file_kind": "json",
+      "expected_sha256": "c7c0d50fd0b3d6ae23aa596870ded3ff9f38000e62ac6f4d6dbcf655f0422c5c",
+      "provenance": [
+        {
+          "manifest_path": "outputs/model_selection/acceptance/final_model_selection_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "configuration_lock",
+      "relative_path": "outputs/model_selection/final_selection/final_model_configuration_lock.json",
+      "classification": "locked_configuration",
+      "allowed_operation": "read_json",
+      "scope": "selection",
+      "file_kind": "json",
+      "expected_sha256": "0b1caafd4e2dabe537d101552b1116ea0a4b82a634eab40e1a7e96083640d638",
+      "provenance": [
+        {
+          "manifest_path": "outputs/model_selection/acceptance/final_model_selection_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "selection_comparison",
+      "relative_path": "outputs/model_selection/final_selection/final_model_comparison.csv",
+      "classification": "outer_validation_aggregate_comparison",
+      "allowed_operation": "read_csv",
+      "scope": "selection",
+      "file_kind": "csv",
+      "expected_sha256": "8e1e98d304b93112d9958a72f467d34f095faf9a11d868a8f70df03a79ef511d",
+      "provenance": [
+        {
+          "manifest_path": "outputs/model_selection/acceptance/final_model_selection_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "selection_report",
+      "relative_path": "outputs/model_selection/final_selection/final_model_selection_report.json",
+      "classification": "accepted_selection_report",
+      "allowed_operation": "read_json",
+      "scope": "selection",
+      "file_kind": "json",
+      "expected_sha256": "1c7a06036f794d8286ddf5be537d543c06f50f6282f3e472225a124748f79a31",
+      "provenance": [
+        {
+          "manifest_path": "outputs/model_selection/acceptance/final_model_selection_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "final_test_metrics",
+      "relative_path": "outputs/final_evaluation/test/final_test_metrics.csv",
+      "classification": "aggregate_final_test_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "final_test",
+      "file_kind": "csv",
+      "expected_sha256": "c8b11a801c49bef5e8178b2ea5e9e430c2e2c9fef7c300456d8ef2f112557bed",
+      "provenance": [
+        {
+          "manifest_path": "outputs/final_evaluation/test/final_test_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "final_baseline_comparison",
+      "relative_path": "outputs/final_evaluation/reporting/final_baseline_comparison.csv",
+      "classification": "aggregate_final_test_comparison",
+      "allowed_operation": "read_csv",
+      "scope": "final_test",
+      "file_kind": "csv",
+      "expected_sha256": "32d27d49a9bfdf72215d9e6370d31f9ece96e348e5e075f998659927a0ef36f6",
+      "provenance": [
+        {
+          "manifest_path": "outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "final_success_assessment",
+      "relative_path": "outputs/final_evaluation/reporting/final_success_assessment.csv",
+      "classification": "accepted_success_assessment",
+      "allowed_operation": "read_csv",
+      "scope": "final_test",
+      "file_kind": "csv",
+      "expected_sha256": "0490b9ab93c7bd28ed133a23451b447dd0b17135e7fc913be5e22b3c9041a29b",
+      "provenance": [
+        {
+          "manifest_path": "outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "residual_metrics",
+      "relative_path": "outputs/error_analysis/residual/extended_error_metrics.csv",
+      "classification": "aggregate_error_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "f712819aea6120bcef768fa441dc17b00f95ffee4ead2956a7e2a6a5a8de97f0",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/residual/residual_analysis_artifact_manifest.csv",
+          "status": "verified; Step 8B"
+        }
+      ]
+    },
+    {
+      "source_id": "residual_statistics",
+      "relative_path": "outputs/error_analysis/residual/residual_statistics.csv",
+      "classification": "aggregate_residual_statistics",
+      "allowed_operation": "read_csv",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "85c53143423f264f12204d6e4a688f2d6990a2db08d7b7d7633939750021f5d8",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/residual/residual_analysis_artifact_manifest.csv",
+          "status": "verified; Step 8B"
+        }
+      ]
+    },
+    {
+      "source_id": "prediction_direction",
+      "relative_path": "outputs/error_analysis/residual/prediction_direction_summary.csv",
+      "classification": "aggregate_direction_counts",
+      "allowed_operation": "read_csv",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "125f306f26da5c01510e180f7c4d85d43fbd5e9b952335bfd20f34b796a61ad6",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/residual/residual_analysis_artifact_manifest.csv",
+          "status": "verified; Step 8B"
+        }
+      ]
+    },
+    {
+      "source_id": "error_concentration",
+      "relative_path": "outputs/error_analysis/residual/error_concentration_summary.csv",
+      "classification": "aggregate_concentration",
+      "allowed_operation": "read_csv",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "439b9157b49b212eb84f06b8b75927680e8e7942d9198612ff7b4fc929d91ae0",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/residual/residual_analysis_artifact_manifest.csv",
+          "status": "verified; Step 8B"
+        }
+      ]
+    },
+    {
+      "source_id": "residual_report",
+      "relative_path": "outputs/error_analysis/residual/residual_analysis_report.json",
+      "classification": "accepted_residual_report",
+      "allowed_operation": "read_json",
+      "scope": "error",
+      "file_kind": "json",
+      "expected_sha256": "c0ab71831c5a9f5cb5ba386401e3e94daba72e2b3ea1f694ceb12816378ee560",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/residual/residual_analysis_artifact_manifest.csv",
+          "status": "verified; Step 8B"
+        }
+      ]
+    },
+    {
+      "source_id": "group_hourly",
+      "relative_path": "outputs/error_analysis/grouped/hourly_error_metrics.csv",
+      "classification": "group_level_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "b7d1e5a8eaebe8efe7a012f9e61b574f1569f7ae020d1faa0008993cb63fb5ce",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "group_weekday",
+      "relative_path": "outputs/error_analysis/grouped/weekday_error_metrics.csv",
+      "classification": "group_level_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "f31c7f0f747f892ff34fc9540f737982a351e1608b1346cfc906451b6c6923b1",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "group_workingday",
+      "relative_path": "outputs/error_analysis/grouped/workingday_error_metrics.csv",
+      "classification": "group_level_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "58b9348bae039320f88747fc3d19af1a1461ec78752195d6eb3b6950fb779d21",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "group_holiday",
+      "relative_path": "outputs/error_analysis/grouped/holiday_error_metrics.csv",
+      "classification": "group_level_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "848fab15a8724fd542b2b90abc9b7ea7a8dc5403b8bfa66024acfd89922e565a",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "group_day_period",
+      "relative_path": "outputs/error_analysis/grouped/day_period_error_metrics.csv",
+      "classification": "group_level_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "7f25ab5cc535eb19b7b533f8646ad057c9b20b75a07937c15c1c425c69c7d8c7",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "group_peak_hour",
+      "relative_path": "outputs/error_analysis/grouped/peak_hour_error_metrics.csv",
+      "classification": "group_level_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "e2ac37880fbb7ce8882c843e572a7440796098ad8c18cd992fe884ee199f53ed",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "group_month",
+      "relative_path": "outputs/error_analysis/grouped/monthly_error_metrics.csv",
+      "classification": "group_level_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "8d0992f5560fefa63061f48c97a4c30adef2392775d546c7f3451806bb0e730d",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "group_season",
+      "relative_path": "outputs/error_analysis/grouped/season_error_metrics.csv",
+      "classification": "group_level_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "43e8d7f0001f59c707d08dd24a30e29366f1cc9e5dccd035ced09685093a1c45",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "group_weather",
+      "relative_path": "outputs/error_analysis/grouped/weather_error_metrics.csv",
+      "classification": "group_level_metrics",
+      "allowed_operation": "read_csv",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "821badde12182c3f9791b7794cbdf34bab5827dd9ab0b3546dad0f163fb67bf7",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "grouped_report",
+      "relative_path": "outputs/error_analysis/grouped/grouped_error_analysis_report.json",
+      "classification": "accepted_grouped_report",
+      "allowed_operation": "read_json",
+      "scope": "error",
+      "file_kind": "json",
+      "expected_sha256": "bf647622a7771764a5f008eb8d521286bbc8b54b1090d11c66ac0d1e6d9400e0",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "feature_family",
+      "relative_path": "outputs/error_analysis/interpretation/feature_family_importance.csv",
+      "classification": "aggregate_mdi_family",
+      "allowed_operation": "read_csv",
+      "scope": "importance",
+      "file_kind": "csv",
+      "expected_sha256": "9fc531d4c2e3149d1c9457348c85e4c8b43bfe13734d1482867682b1f8fbf3fe",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/interpretation/model_interpretation_artifact_manifest.csv",
+          "status": "PRESENT"
+        }
+      ]
+    },
+    {
+      "source_id": "parent_importance",
+      "relative_path": "outputs/error_analysis/interpretation/grouped_feature_importance.csv",
+      "classification": "aggregate_parent_feature_mdi",
+      "allowed_operation": "read_csv",
+      "scope": "importance",
+      "file_kind": "csv",
+      "expected_sha256": "4d1933a5b31a9416ce6c127230cbf93c6c610438255f71ee16ad6e8fb909821e",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/interpretation/model_interpretation_artifact_manifest.csv",
+          "status": "PRESENT"
+        }
+      ]
+    },
+    {
+      "source_id": "transformed_importance",
+      "relative_path": "outputs/error_analysis/interpretation/transformed_feature_importance.csv",
+      "classification": "aggregate_transformed_feature_mdi",
+      "allowed_operation": "read_csv",
+      "scope": "importance",
+      "file_kind": "csv",
+      "expected_sha256": "7c2088c763143b1bc6c43b68efb435bc26e11ef2e5f17bc26f3c5dd70c9cc797",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/interpretation/model_interpretation_artifact_manifest.csv",
+          "status": "PRESENT"
+        }
+      ]
+    },
+    {
+      "source_id": "importance_report",
+      "relative_path": "outputs/error_analysis/interpretation/model_interpretation_report.json",
+      "classification": "accepted_mdi_summary",
+      "allowed_operation": "read_json",
+      "scope": "importance",
+      "file_kind": "json",
+      "expected_sha256": "9e0cee4ff8b79df5546c787aca5f1ba419afd6018585634eb884f714bad1b4a1",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/interpretation/model_interpretation_artifact_manifest.csv",
+          "status": "PRESENT"
+        }
+      ]
+    },
+    {
+      "source_id": "gb_reference_summary",
+      "relative_path": "outputs/cross_validation/gradient_boosting/reference/gradient_boosting_reference_summary_metrics.csv",
+      "classification": "accepted Gradient Boosting CV aggregate summary",
+      "allowed_operation": "read_csv",
+      "scope": "step7_temporal_cv",
+      "file_kind": "csv",
+      "expected_sha256": "1c0b0a29cb84d5930bb4f809954b631a541f9e211971691781af30fd0c2e0b97",
+      "provenance": [
+        {
+          "manifest_path": "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "gb_cv_method_comparison",
+      "relative_path": "outputs/cross_validation/gradient_boosting/reporting/gradient_boosting_cv_method_comparison.csv",
+      "classification": "accepted aggregate CV method comparison",
+      "allowed_operation": "read_csv",
+      "scope": "step7_temporal_cv",
+      "file_kind": "csv",
+      "expected_sha256": "a4ccf1e6804d00ed7427dd740788030be2405faf6789bae5e9f53a6cebee02c6",
+      "provenance": [
+        {
+          "manifest_path": "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "gb_tuning_ranking",
+      "relative_path": "outputs/cross_validation/gradient_boosting/tuning/gradient_boosting_tuning_ranking.csv",
+      "classification": "accepted candidate-level tuning aggregate",
+      "allowed_operation": "read_csv",
+      "scope": "step7_temporal_cv_tuning",
+      "file_kind": "csv",
+      "expected_sha256": "d4f879548012101a908e3f8628dc27b359ca052e0297ff37aad2edc9be912ea6",
+      "provenance": [
+        {
+          "manifest_path": "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "gb_tuning_summary",
+      "relative_path": "outputs/cross_validation/gradient_boosting/tuning/gradient_boosting_tuning_summary_metrics.csv",
+      "classification": "accepted candidate-level tuning metrics",
+      "allowed_operation": "read_csv",
+      "scope": "step7_temporal_cv_tuning",
+      "file_kind": "csv",
+      "expected_sha256": "763091e85ec8c6831bccf447d3d9a9750afc9ff0e2f7a941fa06f2c455ca724a",
+      "provenance": [
+        {
+          "manifest_path": "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "gb_tuning_report",
+      "relative_path": "outputs/cross_validation/gradient_boosting/tuning/gradient_boosting_tuning_report.json",
+      "classification": "accepted tuning execution summary",
+      "allowed_operation": "read_json",
+      "scope": "step7_temporal_cv_tuning",
+      "file_kind": "json",
+      "expected_sha256": "1a9e0cb9462a104b4fc5df1c045e6eb58b20426bcc830a913f4e61d3b74e39ec",
+      "provenance": [
+        {
+          "manifest_path": "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "limitations_report",
+      "relative_path": "outputs/error_analysis/limitations/research_limitations_report.json",
+      "classification": "accepted_limitations",
+      "allowed_operation": "read_json",
+      "scope": "limitations",
+      "file_kind": "json",
+      "expected_sha256": "8d0055ff262c9520881c821d521f17d94ec7dafed234fab3cb98ed57fe644b95",
+      "provenance": [
+        {
+          "manifest_path": "outputs/verification/application_9e_protected_sha256_before.json",
+          "status": "PASS_PROTECTED_STAGE_REPORT"
+        }
+      ]
+    },
+    {
+      "source_id": "selection_acceptance",
+      "relative_path": "outputs/model_selection/acceptance/final_model_selection_acceptance_report.json",
+      "classification": "acceptance_metadata",
+      "allowed_operation": "read_json",
+      "scope": "selection",
+      "file_kind": "json",
+      "expected_sha256": "31717777fd2033ec778b73681c866649eb9eeee25a509fbd81f5e52174b6aeeb",
+      "provenance": [
+        {
+          "manifest_path": "outputs/verification/application_9e_protected_sha256_before.json",
+          "status": "PASS_PROTECTED_STAGE_REPORT"
+        }
+      ]
+    },
+    {
+      "source_id": "final_acceptance",
+      "relative_path": "outputs/final_evaluation/acceptance/final_evaluation_acceptance_report.json",
+      "classification": "acceptance_metadata",
+      "allowed_operation": "read_json",
+      "scope": "final_test",
+      "file_kind": "json",
+      "expected_sha256": "12c05324a7a7c0a8039927d86003e3cfa8b3673537da07f1abfb37b9dd98ea39",
+      "provenance": [
+        {
+          "manifest_path": "outputs/verification/application_9e_protected_sha256_before.json",
+          "status": "PASS_PROTECTED_STAGE_REPORT"
+        }
+      ]
+    },
+    {
+      "source_id": "step8_acceptance",
+      "relative_path": "outputs/error_analysis/acceptance/error_analysis_final_acceptance_report.json",
+      "classification": "acceptance_metadata",
+      "allowed_operation": "read_json",
+      "scope": "error",
+      "file_kind": "json",
+      "expected_sha256": "7b8c427ac46d334439976282b07ba5cd7056135646fb575afae0564ea5a8faba",
+      "provenance": [
+        {
+          "manifest_path": "outputs/verification/application_9e_protected_sha256_before.json",
+          "status": "PASS_PROTECTED_STAGE_REPORT"
+        }
+      ]
+    },
+    {
+      "source_id": "figure_final_mae",
+      "relative_path": "outputs/final_evaluation/reporting/figures/01_final_test_mae_comparison.png",
+      "classification": "accepted_summary_figure",
+      "allowed_operation": "read_figure",
+      "scope": "final_test",
+      "file_kind": "png",
+      "expected_sha256": "885029784640360ece4fb34c91c61204d869b79318c34bab0249d8cb606487c0",
+      "provenance": [
+        {
+          "manifest_path": "outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "figure_final_rmse",
+      "relative_path": "outputs/final_evaluation/reporting/figures/02_final_test_rmse_comparison.png",
+      "classification": "accepted_summary_figure",
+      "allowed_operation": "read_figure",
+      "scope": "final_test",
+      "file_kind": "png",
+      "expected_sha256": "00a570dd010f0c9f842e35490d517a9d609c6efd0c0780d4fff6f47045157d8e",
+      "provenance": [
+        {
+          "manifest_path": "outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "figure_final_r2",
+      "relative_path": "outputs/final_evaluation/reporting/figures/03_final_test_r2_comparison.png",
+      "classification": "accepted_summary_figure",
+      "allowed_operation": "read_figure",
+      "scope": "final_test",
+      "file_kind": "png",
+      "expected_sha256": "cd4253982aa0a3605c025b9aadfb6214dc3041e21dfc5484ae6d9d156d978944",
+      "provenance": [
+        {
+          "manifest_path": "outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "figure_residual_hist",
+      "relative_path": "outputs/error_analysis/residual/figures/01_residual_histogram.png",
+      "classification": "accepted_summary_figure",
+      "allowed_operation": "read_figure",
+      "scope": "error",
+      "file_kind": "png",
+      "expected_sha256": "be09ecc5f5db9275085504690ecbf4be551616320dc1efeba913a82bb19bda5a",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/residual/residual_analysis_artifact_manifest.csv",
+          "status": "verified; Step 8B"
+        }
+      ]
+    },
+    {
+      "source_id": "figure_grouped_hourly",
+      "relative_path": "outputs/error_analysis/grouped/figures/01_hourly_mae.png",
+      "classification": "accepted_summary_figure",
+      "allowed_operation": "read_figure",
+      "scope": "error",
+      "file_kind": "png",
+      "expected_sha256": "ccd3e295bf86dcfa4f270f2e95bb0729748a5d42b7c104f495edaa61913b5c1e",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "figure_importance_family",
+      "relative_path": "outputs/error_analysis/interpretation/figures/03_feature_family_importance.png",
+      "classification": "accepted_summary_figure",
+      "allowed_operation": "read_figure",
+      "scope": "importance",
+      "file_kind": "png",
+      "expected_sha256": "c7c88c3056f66f80108f25c495fcea7fc35388646d85ae52245ede7cf78036cb",
+      "provenance": [
+        {
+          "manifest_path": "outputs/error_analysis/interpretation/model_interpretation_artifact_manifest.csv",
+          "status": "PRESENT"
+        }
+      ]
+    },
+    {
+      "source_id": "initial_model_metrics",
+      "relative_path": "outputs/models/comparison/initial_model_metrics.csv",
+      "classification": "Step 6 initial Train/Validation aggregate metrics; descriptive eligibility recorded in Step 6 report",
+      "allowed_operation": "read_csv",
+      "scope": "step6_initial_train_validation",
+      "file_kind": "csv",
+      "expected_sha256": "4a0b3a3cebb88d0ec892ae7f0132ab8a47744c6fb09a8019cbf978540a337360",
+      "provenance": [
+        {
+          "manifest_path": "outputs/models/comparison/artifact_manifest.csv",
+          "historical_sha256": "eec48220af568e7f047781248d5c7d2b798c44af71b2674a6eba8073c79417d3"
+        },
+        {
+          "report_path": "outputs/models/comparison/initial_model_comparison_report.json",
+          "historical_sha256": "b43915dacd8f25f62cd7e1da985ec328265d169aecfb43810ef7762b46a5ca67",
+          "initial_comparison_completed": true,
+          "academic_acceptance": "PENDING"
+        }
+      ]
+    },
+    {
+      "source_id": "initial_model_report",
+      "relative_path": "outputs/models/comparison/initial_model_comparison_report.json",
+      "classification": "Step 6 initial model comparison summary report; academic acceptance pending",
+      "allowed_operation": "read_json",
+      "scope": "step6_initial_train_validation",
+      "file_kind": "json",
+      "expected_sha256": "b43915dacd8f25f62cd7e1da985ec328265d169aecfb43810ef7762b46a5ca67",
+      "provenance": [
+        {
+          "manifest_path": "outputs/models/comparison/artifact_manifest.csv",
+          "historical_sha256": "eec48220af568e7f047781248d5c7d2b798c44af71b2674a6eba8073c79417d3"
+        },
+        {
+          "report_status": "initial_comparison_completed",
+          "academic_acceptance": "PENDING"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": [],
+  "restricted_classes": [
+    "raw_or_processed_dataset",
+    "OOF_row_predictions",
+    "Final_Test_row_predictions",
+    "row_level_residuals",
+    "top_error_records",
+    "restricted_daily_table",
+    "serialized_model"
+  ],
+  "research_execution_authorized": false
+}

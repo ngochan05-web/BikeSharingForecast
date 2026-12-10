@@ -1,0 +1,89 @@
+{
+  "step": "Step 9 handoff",
+  "source_step": "8F",
+  "step8_technical_acceptance": true,
+  "error_analysis_technical_acceptance": true,
+  "error_analysis_protocol_verified": true,
+  "residual_analysis_complete": true,
+  "grouped_error_analysis_complete": true,
+  "model_interpretation_complete": true,
+  "limitations_and_practical_applications_complete": true,
+  "canonical_final_test_metrics_preserved": true,
+  "final_model_selected": true,
+  "final_model_configuration_locked": true,
+  "final_model_refitted": true,
+  "final_test_evaluation_complete": true,
+  "error_analysis_visualization_verified": true,
+  "error_analysis_notebook_verified": true,
+  "ready_for_demo_application_preparation": true,
+  "demo_application_complete": false,
+  "demo_model_loading_authorized": false,
+  "demo_prediction_authorized": false,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "research_dataset_access_authorized": false,
+  "metadata_only_access_authorized": false,
+  "research_model_deserialization_authorized": false,
+  "model_selection_reopened": false,
+  "test_evaluation_reopened": false,
+  "future_forecast_validated": false,
+  "geographic_transfer_validated": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "locked_model": {
+    "method_id": "random_forest_reference",
+    "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+    "configuration_source": "outputs/model_selection/final_selection/final_model_configuration_lock.json"
+  },
+  "model_artifact": {
+    "path": "outputs/final_evaluation/refit/models/random_forest_reference.joblib",
+    "checksum_source": "outputs/final_evaluation/acceptance/final_evaluation_acceptance_report.json",
+    "sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+    "provenance_status": "PASS",
+    "loaded_during_8f": false
+  },
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "environment_versions": {
+    "source": "outputs/final_evaluation/refit/models/random_forest_reference.json",
+    "versions": {
+      "python_version": "3.13.7",
+      "scikit_learn_version": "1.9.1",
+      "numpy_version": "2.5.5",
+      "pandas_version": "3.1.1"
+    },
+    "complete": true
+  },
+  "input_contract": {
+    "raw_schema": [],
+    "feature_engineering_contract": "outputs/cross_validation/cv_feature_schema_confirmed.json",
+    "preprocessing_strategy": "tree: OHE + numeric/binary passthrough",
+    "validation_contract": "outputs/preprocessing/prediction_input_contract.json",
+    "prediction_policy": null
+  },
+  "final_test_metrics": {
+    "n_samples": 3464,
+    "mae": 86.25909276366437,
+    "rmse": 123.08346027901418,
+    "r2": 0.6877159934807124,
+    "r2_status": "defined"
+  },
+  "saved_evaluation_artifacts": [
+    "outputs/final_evaluation/test/final_test_predictions_frozen.csv",
+    "outputs/final_evaluation/test/final_test_actual_targets.csv",
+    "outputs/final_evaluation/test/final_test_metrics.csv",
+    "outputs/final_evaluation/test/final_test_evaluation_report.json"
+  ],
+  "saved_visualization_manifest": "outputs/final_evaluation/reporting/final_figure_manifest.csv",
+  "known_limitations": [
+    "Step 7 historical before-digest gap",
+    "Gradient Boosting temporary-log provenance pending",
+    "Dataset was not rehashed after 8C metadata-only access",
+    "Observed weather is not forecast weather",
+    "Results are from Capital Bikeshare, Washington, D.C., 2011-2012",
+    "Hourly system demand does not establish station-level inventory or dispatch need"
+  ],
+  "academic_review_required": true,
+  "next_step_scope": "Prepare a demo application protocol only after the group reviews this handoff; no model loading or prediction authorization is granted here.",
+  "blocking_failures": 0,
+  "blocking_pending": 0
+}

@@ -1,0 +1,73 @@
+{
+  "step": "9D.3.2",
+  "snapshot_before": "outputs/verification/application_9d3_2_protected_sha256_before.json",
+  "snapshot_before_timestamp_utc": "2026-12-08T20:17:12.771813+00:00",
+  "historical_logs_changed": false,
+  "daily_demand_file_opened": false,
+  "daily_demand_file_hashed": false,
+  "restricted_artifact_content_reads": 0,
+  "raw_processed_dataset_access": 0,
+  "raw_processed_dataset_hashing": 0,
+  "actual_model_deserialization": 0,
+  "actual_prediction": 0,
+  "research_fit": 0,
+  "research_predict": 0,
+  "research_refit": 0,
+  "preprocessing_transform": 0,
+  "research_eda_execution": 0,
+  "figure02_regeneration": 0,
+  "research_statistics_recomputation": 0,
+  "external_api_calls": 0,
+  "approved_figure_png_integrity_checks": 1,
+  "snapshot_integrity_cross_checks": 5,
+  "four_way_comparison_rows": 2012,
+  "synthetic_tests": {
+    "collected": 11,
+    "passed": 11,
+    "failed": 0,
+    "status": "PASS"
+  },
+  "full_pytest": {
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+    "passed": 1069,
+    "failed": 0,
+    "skipped": 0,
+    "status": "PASS",
+    "old_node_ids_preserved": 1058
+  },
+  "pip_check": {
+    "command": ".\\.venv\\Scripts\\python.exe -m pip check",
+    "status": "PASS",
+    "output": "No broken requirements found."
+  },
+  "git_repository_available": false,
+  "git_check": "git rev-parse --show-toplevel reported not a Git repository",
+  "temporary_or_pre_patch_backup_found": false,
+  "scope_note": "The saved SHA digest for daily_demand.csv in the 9D.3 before/after JSON was compared as metadata only. The current daily file was never opened, statted, or hashed.",
+  "current_safe_sha": {
+    "paths": 2011,
+    "unchanged": 2009,
+    "allowed_modifications": [
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md"
+    ],
+    "unexpected_modifications": [],
+    "missing": []
+  },
+  "incident_counters_cumulative_reset": false,
+  "backup_and_git_search": {
+    "git_repository_available": false,
+    "git_command_result": "git rev-parse --show-toplevel reported not a Git repository",
+    "analytics_service_backup_or_patch_found": false,
+    "unrelated_filename_found": "outputs/verification/application_9b1_protected_sha256_after_pre_9b2_repair_backup.bin",
+    "unrelated_file_content_opened": false,
+    "assessment": "Filename indicates a 9B.2 protected snapshot repair backup and does not provide an Analytics Service pre-patch source backup. No file contents were read.",
+    "filename_listing_limit": "A recursive path listing received Access denied for outputs/models/gradient_boosting; no contents from that location were read."
+  },
+  "historical_digest_metadata_comparisons": {
+    "four_way_path_rows": 2012,
+    "daily_aggregate_before_after_saved_digest_pair": 1,
+    "figure02_saved_snapshot_digests_plus_current_png": 5,
+    "snapshot_json_cross_checks_against_D": 5
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "step": "9D.3.1 supplemental handoff",
+  "incident_id": "ANALYTICS-9D3-ACCESS-001",
+  "historical_access_violation_occurred": true,
+  "historical_execution_compliance_passed": false,
+  "historical_acceptance_report_preserved": true,
+  "historical_blocking_fail_preserved": true,
+  "incident_remediation_complete": false,
+  "remediation_status": "REMEDIATED_PENDING_REVIEW",
+  "current_access_control_verified": true,
+  "current_regression_verification_passed": true,
+  "sha_protection_complete": false,
+  "ready_for_incident_closure_review": false,
+  "incident_closure_authorized": false,
+  "incident_closed": false,
+  "data_analytics_final_technical_acceptance": false,
+  "ready_for_dashboard_dataset_analytics_integration_acceptance": false,
+  "actual_model_loading_authorized": false,
+  "actual_demo_prediction_authorized": false,
+  "research_dataset_access_authorized": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "pending_blockers": [
+    "No pre-patch SHA-256 baseline for Analytics service; exact historical source delta cannot be certified."
+  ],
+  "pending_review_items": [
+    "Review unresolved Figure 02 source contribution without reopening daily_demand.csv.",
+    "Review preserved incident record and impact uncertainty.",
+    "Review remaining historical provenance and visual QA PENDING items."
+  ],
+  "original_9d3_handoff": "outputs/application/analytics/step9d4_handoff.json",
+  "original_handoff_modified": false,
+  "remediation_report": "outputs/application/analytics/remediation/9d3_1/analytics_remediation_report.json",
+  "sha_snapshot_after": "outputs/verification/application_9d3_1_protected_sha256_after.json"
+}

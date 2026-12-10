@@ -1,0 +1,609 @@
+﻿method_id,diagnostic,value,status,reason,feature_name
+global_mean,model_complexity,constant/group means,available,baseline has no learned tree/coefficient diagnostics,
+hourly_mean,model_complexity,constant/group means,available,baseline has no learned tree/coefficient diagnostics,
+hour_workingday_mean,model_complexity,constant/group means,available,baseline has no learned tree/coefficient diagnostics,
+linear_regression_cv,intercept,118.41988979291968,available,,
+linear_regression_cv,coefficient_count,114,available,,
+linear_regression_cv,coefficient,-10.092383830037473,available,,categorical__season_1
+linear_regression_cv,coefficient,-19.86508828020014,available,,categorical__season_2
+linear_regression_cv,coefficient,1.4705992165371553,available,,categorical__season_3
+linear_regression_cv,coefficient,28.486872893623723,available,,categorical__season_4
+linear_regression_cv,coefficient,3.0491471504474257,available,,categorical__mnth_1
+linear_regression_cv,coefficient,-0.1114749617531215,available,,categorical__mnth_2
+linear_regression_cv,coefficient,-4.000313926077248,available,,categorical__mnth_3
+linear_regression_cv,coefficient,-3.2541671598231434,available,,categorical__mnth_4
+linear_regression_cv,coefficient,25.601969931065398,available,,categorical__mnth_5
+linear_regression_cv,coefficient,4.551352737986455,available,,categorical__mnth_6
+linear_regression_cv,coefficient,-29.66071487365184,available,,categorical__mnth_7
+linear_regression_cv,coefficient,-8.816202510580853,available,,categorical__mnth_8
+linear_regression_cv,coefficient,15.475885382863282,available,,categorical__mnth_9
+linear_regression_cv,coefficient,10.968061584097983,available,,categorical__mnth_10
+linear_regression_cv,coefficient,-4.949948217478122,available,,categorical__mnth_11
+linear_regression_cv,coefficient,-8.85359513706984,available,,categorical__mnth_12
+linear_regression_cv,coefficient,-3.1679439847088298,available,,categorical__hr_0
+linear_regression_cv,coefficient,-2.0828606800135523,available,,categorical__hr_1
+linear_regression_cv,coefficient,0.44437936281392554,available,,categorical__hr_2
+linear_regression_cv,coefficient,-3.909908751258662,available,,categorical__hr_3
+linear_regression_cv,coefficient,-8.170737929127473,available,,categorical__hr_4
+linear_regression_cv,coefficient,-6.985157415687188,available,,categorical__hr_5
+linear_regression_cv,coefficient,-22.763844703610083,available,,categorical__hr_6
+linear_regression_cv,coefficient,18.697340919953852,available,,categorical__hr_7
+linear_regression_cv,coefficient,67.05853667679989,available,,categorical__hr_8
+linear_regression_cv,coefficient,4.2373955312497245,available,,categorical__hr_9
+linear_regression_cv,coefficient,-22.981699630541303,available,,categorical__hr_10
+linear_regression_cv,coefficient,-22.12298992349541,available,,categorical__hr_11
+linear_regression_cv,coefficient,0.789854909220618,available,,categorical__hr_12
+linear_regression_cv,coefficient,-10.123868970434517,available,,categorical__hr_13
+linear_regression_cv,coefficient,-23.770295024787668,available,,categorical__hr_14
+linear_regression_cv,coefficient,-24.001455143568613,available,,categorical__hr_15
+linear_regression_cv,coefficient,-0.5660804641245714,available,,categorical__hr_16
+linear_regression_cv,coefficient,58.12936897522358,available,,categorical__hr_17
+linear_regression_cv,coefficient,49.04415230466361,available,,categorical__hr_18
+linear_regression_cv,coefficient,14.01651488190619,available,,categorical__hr_19
+linear_regression_cv,coefficient,-9.049563725223214,available,,categorical__hr_20
+linear_regression_cv,coefficient,-15.143501761225085,available,,categorical__hr_21
+linear_regression_cv,coefficient,-16.475835068959004,available,,categorical__hr_22
+linear_regression_cv,coefficient,-21.101800385049927,available,,categorical__hr_23
+linear_regression_cv,coefficient,-1.7088253752926954,available,,categorical__weekday_0
+linear_regression_cv,coefficient,-2.15294957606463,available,,categorical__weekday_1
+linear_regression_cv,coefficient,-0.3422174108277712,available,,categorical__weekday_2
+linear_regression_cv,coefficient,-2.949226906061545,available,,categorical__weekday_3
+linear_regression_cv,coefficient,-0.6630686675962957,available,,categorical__weekday_4
+linear_regression_cv,coefficient,2.970658990369218,available,,categorical__weekday_5
+linear_regression_cv,coefficient,4.845628945499149,available,,categorical__weekday_6
+linear_regression_cv,coefficient,29.268421753460252,available,,categorical__weathersit_1
+linear_regression_cv,coefficient,20.421442240268117,available,,categorical__weathersit_2
+linear_regression_cv,coefficient,-22.265002960926314,available,,categorical__weathersit_3
+linear_regression_cv,coefficient,-27.42486103278969,available,,categorical__weathersit_4
+linear_regression_cv,coefficient,0.4575242814959668,available,,categorical__day_period_afternoon
+linear_regression_cv,coefficient,1.2899662461035786,available,,categorical__day_period_evening
+linear_regression_cv,coefficient,22.1247388703539,available,,categorical__day_period_morning
+linear_regression_cv,coefficient,-23.872229397911934,available,,categorical__day_period_night
+linear_regression_cv,coefficient,22.890832881369896,available,,categorical__hour_workingday_h00_w0
+linear_regression_cv,coefficient,-26.058776866079334,available,,categorical__hour_workingday_h00_w1
+linear_regression_cv,coefficient,22.76451384746546,available,,categorical__hour_workingday_h01_w0
+linear_regression_cv,coefficient,-24.847374527483034,available,,categorical__hour_workingday_h01_w1
+linear_regression_cv,coefficient,21.554752312794147,available,,categorical__hour_workingday_h02_w0
+linear_regression_cv,coefficient,-21.11037294998088,available,,categorical__hour_workingday_h02_w1
+linear_regression_cv,coefficient,11.492413818124215,available,,categorical__hour_workingday_h03_w0
+linear_regression_cv,coefficient,-15.402322569382486,available,,categorical__hour_workingday_h03_w1
+linear_regression_cv,coefficient,1.7624161387239219,available,,categorical__hour_workingday_h04_w0
+linear_regression_cv,coefficient,-9.933154067848426,available,,categorical__hour_workingday_h04_w1
+linear_regression_cv,coefficient,-6.997136324218687,available,,categorical__hour_workingday_h05_w0
+linear_regression_cv,coefficient,0.011978908530428089,available,,categorical__hour_workingday_h05_w1
+linear_regression_cv,coefficient,-41.39101698199733,available,,categorical__hour_workingday_h06_w0
+linear_regression_cv,coefficient,18.627172278382698,available,,categorical__hour_workingday_h06_w1
+linear_regression_cv,coefficient,-81.9650613453874,available,,categorical__hour_workingday_h07_w0
+linear_regression_cv,coefficient,100.6624022653386,available,,categorical__hour_workingday_h07_w1
+linear_regression_cv,coefficient,-110.73659896238344,available,,categorical__hour_workingday_h08_w0
+linear_regression_cv,coefficient,177.79513563918005,available,,categorical__hour_workingday_h08_w1
+linear_regression_cv,coefficient,-27.826790378081892,available,,categorical__hour_workingday_h09_w0
+linear_regression_cv,coefficient,32.06418590932971,available,,categorical__hour_workingday_h09_w1
+linear_regression_cv,coefficient,34.88210004914776,available,,categorical__hour_workingday_h10_w0
+linear_regression_cv,coefficient,-57.863799679684114,available,,categorical__hour_workingday_h10_w1
+linear_regression_cv,coefficient,49.825415486855434,available,,categorical__hour_workingday_h11_w0
+linear_regression_cv,coefficient,-71.9484054103537,available,,categorical__hour_workingday_h11_w1
+linear_regression_cv,coefficient,66.80860389431562,available,,categorical__hour_workingday_h12_w0
+linear_regression_cv,coefficient,-66.01874898509669,available,,categorical__hour_workingday_h12_w1
+linear_regression_cv,coefficient,65.36504735023613,available,,categorical__hour_workingday_h13_w0
+linear_regression_cv,coefficient,-75.4889163206692,available,,categorical__hour_workingday_h13_w1
+linear_regression_cv,coefficient,63.954461095178814,available,,categorical__hour_workingday_h14_w0
+linear_regression_cv,coefficient,-87.72475611996366,available,,categorical__hour_workingday_h14_w1
+linear_regression_cv,coefficient,58.30072084093056,available,,categorical__hour_workingday_h15_w0
+linear_regression_cv,coefficient,-82.30217598449777,available,,categorical__hour_workingday_h15_w1
+linear_regression_cv,coefficient,32.458339176816594,available,,categorical__hour_workingday_h16_w0
+linear_regression_cv,coefficient,-33.024419640939485,available,,categorical__hour_workingday_h16_w1
+linear_regression_cv,coefficient,-44.95542874731427,available,,categorical__hour_workingday_h17_w0
+linear_regression_cv,coefficient,103.08479772253924,available,,categorical__hour_workingday_h17_w1
+linear_regression_cv,coefficient,-51.40993269540089,available,,categorical__hour_workingday_h18_w0
+linear_regression_cv,coefficient,100.45408500006802,available,,categorical__hour_workingday_h18_w1
+linear_regression_cv,coefficient,-30.20579844596823,available,,categorical__hour_workingday_h19_w0
+linear_regression_cv,coefficient,44.22231332787359,available,,categorical__hour_workingday_h19_w1
+linear_regression_cv,coefficient,-27.419284874167854,available,,categorical__hour_workingday_h20_w0
+linear_regression_cv,coefficient,18.369721148940393,available,,categorical__hour_workingday_h20_w1
+linear_regression_cv,coefficient,-19.810228858439555,available,,categorical__hour_workingday_h21_w0
+linear_regression_cv,coefficient,4.666727097214817,available,,categorical__hour_workingday_h21_w1
+linear_regression_cv,coefficient,-11.44274534754585,available,,categorical__hour_workingday_h22_w0
+linear_regression_cv,coefficient,-5.033089721414699,available,,categorical__hour_workingday_h22_w1
+linear_regression_cv,coefficient,-5.090074535615251,available,,categorical__hour_workingday_h23_w0
+linear_regression_cv,coefficient,-16.01172584943318,available,,categorical__hour_workingday_h23_w1
+linear_regression_cv,coefficient,32.25813057991932,available,,numerical__temp
+linear_regression_cv,coefficient,15.940158341514852,available,,numerical__atemp
+linear_regression_cv,coefficient,-12.482694414402172,available,,numerical__hum
+linear_regression_cv,coefficient,-4.866027570950353,available,,numerical__windspeed
+linear_regression_cv,coefficient,-45.67449476886572,available,,numerical__hour_sin
+linear_regression_cv,coefficient,-39.598378021049335,available,,numerical__hour_cos
+linear_regression_cv,coefficient,9.512239401974924,available,,numerical__month_sin
+linear_regression_cv,coefficient,5.016466685379855,available,,numerical__month_cos
+linear_regression_cv,coefficient,-10.327284174756524,available,,binary__holiday
+linear_regression_cv,coefficient,7.190480604521208,available,,binary__workingday
+linear_regression_cv,coefficient,3.1368035702094126,available,,binary__is_weekend
+random_forest_reference,estimator_count,100,available,,
+random_forest_reference,tree_depth_mean,33.92,available,,
+random_forest_reference,tree_depth_min,30,available,,
+random_forest_reference,tree_depth_max,41,available,,
+random_forest_reference,node_count_mean,12425.72,available,,
+random_forest_reference,leaf_count_mean,6213.36,available,,
+random_forest_reference,feature_importance_sum,1.0000000000000002,available,,
+random_forest_reference,feature_importance,0.002939187970310621,available,"Predictive importance, not causal evidence",categorical__season_1
+random_forest_reference,feature_importance,0.001630172473737704,available,"Predictive importance, not causal evidence",categorical__season_2
+random_forest_reference,feature_importance,0.0004232248835217249,available,"Predictive importance, not causal evidence",categorical__season_3
+random_forest_reference,feature_importance,0.003629456546094348,available,"Predictive importance, not causal evidence",categorical__season_4
+random_forest_reference,feature_importance,0.0008072687779815433,available,"Predictive importance, not causal evidence",categorical__mnth_1
+random_forest_reference,feature_importance,0.0021729735408897513,available,"Predictive importance, not causal evidence",categorical__mnth_2
+random_forest_reference,feature_importance,0.0036165385976035655,available,"Predictive importance, not causal evidence",categorical__mnth_3
+random_forest_reference,feature_importance,0.0012727316214958297,available,"Predictive importance, not causal evidence",categorical__mnth_4
+random_forest_reference,feature_importance,0.0008316033436431,available,"Predictive importance, not causal evidence",categorical__mnth_5
+random_forest_reference,feature_importance,0.0005359284346759572,available,"Predictive importance, not causal evidence",categorical__mnth_6
+random_forest_reference,feature_importance,0.0002507247007603719,available,"Predictive importance, not causal evidence",categorical__mnth_7
+random_forest_reference,feature_importance,0.0008744267766269149,available,"Predictive importance, not causal evidence",categorical__mnth_8
+random_forest_reference,feature_importance,0.00039271436112680094,available,"Predictive importance, not causal evidence",categorical__mnth_9
+random_forest_reference,feature_importance,0.0005260028533238436,available,"Predictive importance, not causal evidence",categorical__mnth_10
+random_forest_reference,feature_importance,0.0012475489091301865,available,"Predictive importance, not causal evidence",categorical__mnth_11
+random_forest_reference,feature_importance,0.0012616352379147032,available,"Predictive importance, not causal evidence",categorical__mnth_12
+random_forest_reference,feature_importance,0.00010656295427611813,available,"Predictive importance, not causal evidence",categorical__hr_0
+random_forest_reference,feature_importance,1.7000266023307915e-05,available,"Predictive importance, not causal evidence",categorical__hr_1
+random_forest_reference,feature_importance,1.3623876158028235e-06,available,"Predictive importance, not causal evidence",categorical__hr_2
+random_forest_reference,feature_importance,6.105583959380665e-07,available,"Predictive importance, not causal evidence",categorical__hr_3
+random_forest_reference,feature_importance,7.514020113854061e-07,available,"Predictive importance, not causal evidence",categorical__hr_4
+random_forest_reference,feature_importance,5.455292746948487e-07,available,"Predictive importance, not causal evidence",categorical__hr_5
+random_forest_reference,feature_importance,0.00029940506432296556,available,"Predictive importance, not causal evidence",categorical__hr_6
+random_forest_reference,feature_importance,0.00145279961146632,available,"Predictive importance, not causal evidence",categorical__hr_7
+random_forest_reference,feature_importance,0.0004754811844350073,available,"Predictive importance, not causal evidence",categorical__hr_8
+random_forest_reference,feature_importance,0.000514099249876002,available,"Predictive importance, not causal evidence",categorical__hr_9
+random_forest_reference,feature_importance,0.0006583257543795009,available,"Predictive importance, not causal evidence",categorical__hr_10
+random_forest_reference,feature_importance,0.0004407150048889402,available,"Predictive importance, not causal evidence",categorical__hr_11
+random_forest_reference,feature_importance,0.00015514960524066907,available,"Predictive importance, not causal evidence",categorical__hr_12
+random_forest_reference,feature_importance,0.0002726569984143583,available,"Predictive importance, not causal evidence",categorical__hr_13
+random_forest_reference,feature_importance,0.0002953766502245162,available,"Predictive importance, not causal evidence",categorical__hr_14
+random_forest_reference,feature_importance,0.00025105426096948887,available,"Predictive importance, not causal evidence",categorical__hr_15
+random_forest_reference,feature_importance,0.0009536246351916829,available,"Predictive importance, not causal evidence",categorical__hr_16
+random_forest_reference,feature_importance,0.0002237434122654347,available,"Predictive importance, not causal evidence",categorical__hr_17
+random_forest_reference,feature_importance,0.00016276998176827193,available,"Predictive importance, not causal evidence",categorical__hr_18
+random_forest_reference,feature_importance,0.004547622870108925,available,"Predictive importance, not causal evidence",categorical__hr_19
+random_forest_reference,feature_importance,0.0003990499525247094,available,"Predictive importance, not causal evidence",categorical__hr_20
+random_forest_reference,feature_importance,0.00020769775962856818,available,"Predictive importance, not causal evidence",categorical__hr_21
+random_forest_reference,feature_importance,0.00045019971964106845,available,"Predictive importance, not causal evidence",categorical__hr_22
+random_forest_reference,feature_importance,0.0007358297948380768,available,"Predictive importance, not causal evidence",categorical__hr_23
+random_forest_reference,feature_importance,0.001525456866721701,available,"Predictive importance, not causal evidence",categorical__weekday_0
+random_forest_reference,feature_importance,0.0022332811830298505,available,"Predictive importance, not causal evidence",categorical__weekday_1
+random_forest_reference,feature_importance,0.001608890826575126,available,"Predictive importance, not causal evidence",categorical__weekday_2
+random_forest_reference,feature_importance,0.0017995778224869012,available,"Predictive importance, not causal evidence",categorical__weekday_3
+random_forest_reference,feature_importance,0.002391927443773698,available,"Predictive importance, not causal evidence",categorical__weekday_4
+random_forest_reference,feature_importance,0.006581560531072063,available,"Predictive importance, not causal evidence",categorical__weekday_5
+random_forest_reference,feature_importance,0.0012290112494419611,available,"Predictive importance, not causal evidence",categorical__weekday_6
+random_forest_reference,feature_importance,0.00331697798094472,available,"Predictive importance, not causal evidence",categorical__weathersit_1
+random_forest_reference,feature_importance,0.0021370462698161886,available,"Predictive importance, not causal evidence",categorical__weathersit_2
+random_forest_reference,feature_importance,0.016977103688876543,available,"Predictive importance, not causal evidence",categorical__weathersit_3
+random_forest_reference,feature_importance,7.159627601043941e-07,available,"Predictive importance, not causal evidence",categorical__weathersit_4
+random_forest_reference,feature_importance,0.023416709107701855,available,"Predictive importance, not causal evidence",categorical__day_period_afternoon
+random_forest_reference,feature_importance,0.00039109981396483233,available,"Predictive importance, not causal evidence",categorical__day_period_evening
+random_forest_reference,feature_importance,0.0004349786053252188,available,"Predictive importance, not causal evidence",categorical__day_period_morning
+random_forest_reference,feature_importance,0.27891911051152335,available,"Predictive importance, not causal evidence",categorical__day_period_night
+random_forest_reference,feature_importance,0.0020126216394254133,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h00_w0
+random_forest_reference,feature_importance,0.0001034545887370495,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h00_w1
+random_forest_reference,feature_importance,0.0010424050373603838,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h01_w0
+random_forest_reference,feature_importance,1.984090745991e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h01_w1
+random_forest_reference,feature_importance,0.000610400125268825,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h02_w0
+random_forest_reference,feature_importance,2.0910493975829716e-06,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h02_w1
+random_forest_reference,feature_importance,0.00012580030161871318,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h03_w0
+random_forest_reference,feature_importance,7.076104710200796e-07,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h03_w1
+random_forest_reference,feature_importance,6.142118533650262e-07,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h04_w0
+random_forest_reference,feature_importance,1.0759398555818098e-06,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h04_w1
+random_forest_reference,feature_importance,5.358835424616435e-07,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h05_w0
+random_forest_reference,feature_importance,0.00013514171481087295,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h05_w1
+random_forest_reference,feature_importance,0.001760231578966844,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h06_w0
+random_forest_reference,feature_importance,0.00024121532082785143,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h06_w1
+random_forest_reference,feature_importance,0.0037895809393065517,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h07_w0
+random_forest_reference,feature_importance,0.010729759092296584,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h07_w1
+random_forest_reference,feature_importance,0.00036492368316507276,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h08_w0
+random_forest_reference,feature_importance,0.07136052196517308,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h08_w1
+random_forest_reference,feature_importance,0.00026319559392876644,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h09_w0
+random_forest_reference,feature_importance,0.002922856677264719,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h09_w1
+random_forest_reference,feature_importance,0.0012801354152064336,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h10_w0
+random_forest_reference,feature_importance,0.001873966434922655,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h10_w1
+random_forest_reference,feature_importance,0.003620259462332978,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h11_w0
+random_forest_reference,feature_importance,0.001071773400232589,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h11_w1
+random_forest_reference,feature_importance,0.000740730945841107,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h12_w0
+random_forest_reference,feature_importance,6.969437018543963e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h12_w1
+random_forest_reference,feature_importance,0.0006804832201708556,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h13_w0
+random_forest_reference,feature_importance,0.00011602279116998213,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h13_w1
+random_forest_reference,feature_importance,0.0003666335041960562,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h14_w0
+random_forest_reference,feature_importance,0.00016593668378279592,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h14_w1
+random_forest_reference,feature_importance,0.0002848210365515459,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h15_w0
+random_forest_reference,feature_importance,0.0002622234713908242,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h15_w1
+random_forest_reference,feature_importance,0.00016233058210152245,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h16_w0
+random_forest_reference,feature_importance,0.0013611076066044761,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h16_w1
+random_forest_reference,feature_importance,0.00015727535894083703,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h17_w0
+random_forest_reference,feature_importance,0.0026902564658814257,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h17_w1
+random_forest_reference,feature_importance,3.938294120185701e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h18_w0
+random_forest_reference,feature_importance,0.002005377260433242,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h18_w1
+random_forest_reference,feature_importance,0.0002994942851890702,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h19_w0
+random_forest_reference,feature_importance,0.004043550470226849,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h19_w1
+random_forest_reference,feature_importance,6.760439878326005e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h20_w0
+random_forest_reference,feature_importance,0.0021664609857553903,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h20_w1
+random_forest_reference,feature_importance,0.00012874632030284938,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h21_w0
+random_forest_reference,feature_importance,0.0003467936449373648,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h21_w1
+random_forest_reference,feature_importance,4.232852841153848e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h22_w0
+random_forest_reference,feature_importance,0.00014304554706960618,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h22_w1
+random_forest_reference,feature_importance,4.1749330107426226e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h23_w0
+random_forest_reference,feature_importance,0.0003647261943802067,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h23_w1
+random_forest_reference,feature_importance,0.09272542369408253,available,"Predictive importance, not causal evidence",numerical__temp
+random_forest_reference,feature_importance,0.0913242208711698,available,"Predictive importance, not causal evidence",numerical__atemp
+random_forest_reference,feature_importance,0.047248786347738186,available,"Predictive importance, not causal evidence",numerical__hum
+random_forest_reference,feature_importance,0.017477382449774162,available,"Predictive importance, not causal evidence",numerical__windspeed
+random_forest_reference,feature_importance,0.15026316889210437,available,"Predictive importance, not causal evidence",numerical__hour_sin
+random_forest_reference,feature_importance,0.03514261981260046,available,"Predictive importance, not causal evidence",numerical__hour_cos
+random_forest_reference,feature_importance,0.008310009618000932,available,"Predictive importance, not causal evidence",numerical__month_sin
+random_forest_reference,feature_importance,0.005557266472222005,available,"Predictive importance, not causal evidence",numerical__month_cos
+random_forest_reference,feature_importance,0.0010000262163547251,available,"Predictive importance, not causal evidence",binary__holiday
+random_forest_reference,feature_importance,0.04660458998888629,available,"Predictive importance, not causal evidence",binary__workingday
+random_forest_reference,feature_importance,0.006268599619393118,available,"Predictive importance, not causal evidence",binary__is_weekend
+random_forest_tuned,estimator_count,100,available,,
+random_forest_tuned,tree_depth_mean,33.42,available,,
+random_forest_tuned,tree_depth_min,29,available,,
+random_forest_tuned,tree_depth_max,40,available,,
+random_forest_tuned,node_count_mean,12616.28,available,,
+random_forest_tuned,leaf_count_mean,6308.64,available,,
+random_forest_tuned,feature_importance_sum,1.0,available,,
+random_forest_tuned,feature_importance,0.004269998919341652,available,"Predictive importance, not causal evidence",categorical__season_1
+random_forest_tuned,feature_importance,0.0018065774670067277,available,"Predictive importance, not causal evidence",categorical__season_2
+random_forest_tuned,feature_importance,0.0007315516170988009,available,"Predictive importance, not causal evidence",categorical__season_3
+random_forest_tuned,feature_importance,0.003531524622372473,available,"Predictive importance, not causal evidence",categorical__season_4
+random_forest_tuned,feature_importance,0.0015719474529989658,available,"Predictive importance, not causal evidence",categorical__mnth_1
+random_forest_tuned,feature_importance,0.0018911939073732922,available,"Predictive importance, not causal evidence",categorical__mnth_2
+random_forest_tuned,feature_importance,0.003325520720997398,available,"Predictive importance, not causal evidence",categorical__mnth_3
+random_forest_tuned,feature_importance,0.0014348977118206732,available,"Predictive importance, not causal evidence",categorical__mnth_4
+random_forest_tuned,feature_importance,0.0008862812156787231,available,"Predictive importance, not causal evidence",categorical__mnth_5
+random_forest_tuned,feature_importance,0.0005396825409127608,available,"Predictive importance, not causal evidence",categorical__mnth_6
+random_forest_tuned,feature_importance,0.00039322617166994914,available,"Predictive importance, not causal evidence",categorical__mnth_7
+random_forest_tuned,feature_importance,0.0007710409114149529,available,"Predictive importance, not causal evidence",categorical__mnth_8
+random_forest_tuned,feature_importance,0.0005074871685560779,available,"Predictive importance, not causal evidence",categorical__mnth_9
+random_forest_tuned,feature_importance,0.0008298788855258159,available,"Predictive importance, not causal evidence",categorical__mnth_10
+random_forest_tuned,feature_importance,0.0011479053182019022,available,"Predictive importance, not causal evidence",categorical__mnth_11
+random_forest_tuned,feature_importance,0.0014153819555671001,available,"Predictive importance, not causal evidence",categorical__mnth_12
+random_forest_tuned,feature_importance,0.0001896132188960801,available,"Predictive importance, not causal evidence",categorical__hr_0
+random_forest_tuned,feature_importance,2.9828597873765866e-05,available,"Predictive importance, not causal evidence",categorical__hr_1
+random_forest_tuned,feature_importance,3.325295754226622e-05,available,"Predictive importance, not causal evidence",categorical__hr_2
+random_forest_tuned,feature_importance,1.1990450681778506e-05,available,"Predictive importance, not causal evidence",categorical__hr_3
+random_forest_tuned,feature_importance,1.5054968326187002e-05,available,"Predictive importance, not causal evidence",categorical__hr_4
+random_forest_tuned,feature_importance,1.306029724598234e-05,available,"Predictive importance, not causal evidence",categorical__hr_5
+random_forest_tuned,feature_importance,0.004104483701875833,available,"Predictive importance, not causal evidence",categorical__hr_6
+random_forest_tuned,feature_importance,0.002082534767568768,available,"Predictive importance, not causal evidence",categorical__hr_7
+random_forest_tuned,feature_importance,0.0048713174917853035,available,"Predictive importance, not causal evidence",categorical__hr_8
+random_forest_tuned,feature_importance,0.0013690449018622045,available,"Predictive importance, not causal evidence",categorical__hr_9
+random_forest_tuned,feature_importance,0.00094398514810363,available,"Predictive importance, not causal evidence",categorical__hr_10
+random_forest_tuned,feature_importance,0.0006274571084369983,available,"Predictive importance, not causal evidence",categorical__hr_11
+random_forest_tuned,feature_importance,0.00020911337448028963,available,"Predictive importance, not causal evidence",categorical__hr_12
+random_forest_tuned,feature_importance,0.00024179704319987822,available,"Predictive importance, not causal evidence",categorical__hr_13
+random_forest_tuned,feature_importance,0.0003445025146775224,available,"Predictive importance, not causal evidence",categorical__hr_14
+random_forest_tuned,feature_importance,0.0002818971487712726,available,"Predictive importance, not causal evidence",categorical__hr_15
+random_forest_tuned,feature_importance,0.0013417526641405395,available,"Predictive importance, not causal evidence",categorical__hr_16
+random_forest_tuned,feature_importance,0.008169096922829949,available,"Predictive importance, not causal evidence",categorical__hr_17
+random_forest_tuned,feature_importance,0.004414343361954096,available,"Predictive importance, not causal evidence",categorical__hr_18
+random_forest_tuned,feature_importance,0.004193867031952352,available,"Predictive importance, not causal evidence",categorical__hr_19
+random_forest_tuned,feature_importance,0.001355044890185618,available,"Predictive importance, not causal evidence",categorical__hr_20
+random_forest_tuned,feature_importance,0.0009133773951056574,available,"Predictive importance, not causal evidence",categorical__hr_21
+random_forest_tuned,feature_importance,0.0005268672252825196,available,"Predictive importance, not causal evidence",categorical__hr_22
+random_forest_tuned,feature_importance,0.0014680541538057027,available,"Predictive importance, not causal evidence",categorical__hr_23
+random_forest_tuned,feature_importance,0.0023174091931879547,available,"Predictive importance, not causal evidence",categorical__weekday_0
+random_forest_tuned,feature_importance,0.002330076257959813,available,"Predictive importance, not causal evidence",categorical__weekday_1
+random_forest_tuned,feature_importance,0.0018527918544998234,available,"Predictive importance, not causal evidence",categorical__weekday_2
+random_forest_tuned,feature_importance,0.002052634114010197,available,"Predictive importance, not causal evidence",categorical__weekday_3
+random_forest_tuned,feature_importance,0.002297241955004697,available,"Predictive importance, not causal evidence",categorical__weekday_4
+random_forest_tuned,feature_importance,0.006081299349148489,available,"Predictive importance, not causal evidence",categorical__weekday_5
+random_forest_tuned,feature_importance,0.0020911369802432108,available,"Predictive importance, not causal evidence",categorical__weekday_6
+random_forest_tuned,feature_importance,0.005531430301904601,available,"Predictive importance, not causal evidence",categorical__weathersit_1
+random_forest_tuned,feature_importance,0.00282608601220228,available,"Predictive importance, not causal evidence",categorical__weathersit_2
+random_forest_tuned,feature_importance,0.016296081885594522,available,"Predictive importance, not causal evidence",categorical__weathersit_3
+random_forest_tuned,feature_importance,2.2389725579126432e-06,available,"Predictive importance, not causal evidence",categorical__weathersit_4
+random_forest_tuned,feature_importance,0.013770612795532915,available,"Predictive importance, not causal evidence",categorical__day_period_afternoon
+random_forest_tuned,feature_importance,0.012408139362820108,available,"Predictive importance, not causal evidence",categorical__day_period_evening
+random_forest_tuned,feature_importance,0.0031931447736614806,available,"Predictive importance, not causal evidence",categorical__day_period_morning
+random_forest_tuned,feature_importance,0.14285406497911513,available,"Predictive importance, not causal evidence",categorical__day_period_night
+random_forest_tuned,feature_importance,0.0010893628064432353,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h00_w0
+random_forest_tuned,feature_importance,0.0001552657360890663,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h00_w1
+random_forest_tuned,feature_importance,0.0005335592424986208,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h01_w0
+random_forest_tuned,feature_importance,6.945447216453581e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h01_w1
+random_forest_tuned,feature_importance,0.00033262907874267284,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h02_w0
+random_forest_tuned,feature_importance,5.556874534321333e-06,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h02_w1
+random_forest_tuned,feature_importance,6.777912634473115e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h03_w0
+random_forest_tuned,feature_importance,5.2217018558135455e-06,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h03_w1
+random_forest_tuned,feature_importance,9.356463795098372e-07,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h04_w0
+random_forest_tuned,feature_importance,2.0523466633844663e-06,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h04_w1
+random_forest_tuned,feature_importance,9.617624359523527e-06,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h05_w0
+random_forest_tuned,feature_importance,9.618420590672499e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h05_w1
+random_forest_tuned,feature_importance,0.0012340391340409011,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h06_w0
+random_forest_tuned,feature_importance,0.0008454758596087452,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h06_w1
+random_forest_tuned,feature_importance,0.00434698968069508,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h07_w0
+random_forest_tuned,feature_importance,0.0075351937634496,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h07_w1
+random_forest_tuned,feature_importance,0.00236514576633851,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h08_w0
+random_forest_tuned,feature_importance,0.05724551328783798,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h08_w1
+random_forest_tuned,feature_importance,0.0005947063425403658,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h09_w0
+random_forest_tuned,feature_importance,0.0033593588546128633,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h09_w1
+random_forest_tuned,feature_importance,0.001377589845358754,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h10_w0
+random_forest_tuned,feature_importance,0.0010466219065019878,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h10_w1
+random_forest_tuned,feature_importance,0.002678554500595438,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h11_w0
+random_forest_tuned,feature_importance,0.00034682939232928846,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h11_w1
+random_forest_tuned,feature_importance,0.0009513481326203857,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h12_w0
+random_forest_tuned,feature_importance,9.200227369597678e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h12_w1
+random_forest_tuned,feature_importance,0.0008994891188190126,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h13_w0
+random_forest_tuned,feature_importance,9.784721174980333e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h13_w1
+random_forest_tuned,feature_importance,0.0006106486011053927,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h14_w0
+random_forest_tuned,feature_importance,0.00022808785172697156,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h14_w1
+random_forest_tuned,feature_importance,0.00035868803219827683,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h15_w0
+random_forest_tuned,feature_importance,0.00020810087833570591,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h15_w1
+random_forest_tuned,feature_importance,0.0006758044274218439,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h16_w0
+random_forest_tuned,feature_importance,0.0014493991570776379,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h16_w1
+random_forest_tuned,feature_importance,0.00037871685639324795,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h17_w0
+random_forest_tuned,feature_importance,0.020126915801497624,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h17_w1
+random_forest_tuned,feature_importance,0.0006763606908462136,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h18_w0
+random_forest_tuned,feature_importance,0.012229724194254612,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h18_w1
+random_forest_tuned,feature_importance,0.0003863884046985415,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h19_w0
+random_forest_tuned,feature_importance,0.005923908412397773,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h19_w1
+random_forest_tuned,feature_importance,0.0002911033210819731,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h20_w0
+random_forest_tuned,feature_importance,0.0013085258557631744,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h20_w1
+random_forest_tuned,feature_importance,0.00013465301493630608,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h21_w0
+random_forest_tuned,feature_importance,0.0008229721491846372,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h21_w1
+random_forest_tuned,feature_importance,6.370628033981655e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h22_w0
+random_forest_tuned,feature_importance,0.0001687419271519433,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h22_w1
+random_forest_tuned,feature_importance,3.83798714702016e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h23_w0
+random_forest_tuned,feature_importance,7.767742205784734e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h23_w1
+random_forest_tuned,feature_importance,0.08820137952429566,available,"Predictive importance, not causal evidence",numerical__temp
+random_forest_tuned,feature_importance,0.08754220953828931,available,"Predictive importance, not causal evidence",numerical__atemp
+random_forest_tuned,feature_importance,0.039709158481556824,available,"Predictive importance, not causal evidence",numerical__hum
+random_forest_tuned,feature_importance,0.01664476004504959,available,"Predictive importance, not causal evidence",numerical__windspeed
+random_forest_tuned,feature_importance,0.16108846279634462,available,"Predictive importance, not causal evidence",numerical__hour_sin
+random_forest_tuned,feature_importance,0.12833843233718864,available,"Predictive importance, not causal evidence",numerical__hour_cos
+random_forest_tuned,feature_importance,0.008349999184137745,available,"Predictive importance, not causal evidence",numerical__month_sin
+random_forest_tuned,feature_importance,0.013051017754913899,available,"Predictive importance, not causal evidence",numerical__month_cos
+random_forest_tuned,feature_importance,0.00169098139485991,available,"Predictive importance, not causal evidence",binary__holiday
+random_forest_tuned,feature_importance,0.02639595467145656,available,"Predictive importance, not causal evidence",binary__workingday
+random_forest_tuned,feature_importance,0.016734994478626027,available,"Predictive importance, not causal evidence",binary__is_weekend
+gradient_boosting_reference,estimator_count,100,available,,
+gradient_boosting_reference,tree_depth_mean,3.0,available,,
+gradient_boosting_reference,tree_depth_min,3,available,,
+gradient_boosting_reference,tree_depth_max,3,available,,
+gradient_boosting_reference,node_count_mean,14.96,available,,
+gradient_boosting_reference,leaf_count_mean,7.98,available,,
+gradient_boosting_reference,fitted_stage_count,100,available,,
+gradient_boosting_reference,internal_training_loss_final,2514.8366456705535,available,Estimator internal loss; not MAE/RMSE or validation loss,
+gradient_boosting_reference,feature_importance_sum,0.9999999999999999,available,,
+gradient_boosting_reference,feature_importance,0.000932060453865167,available,"Predictive importance, not causal evidence",categorical__season_1
+gradient_boosting_reference,feature_importance,1.8259957442191297e-05,available,"Predictive importance, not causal evidence",categorical__season_2
+gradient_boosting_reference,feature_importance,1.1977618175152213e-05,available,"Predictive importance, not causal evidence",categorical__season_3
+gradient_boosting_reference,feature_importance,0.002772317556748752,available,"Predictive importance, not causal evidence",categorical__season_4
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__mnth_1
+gradient_boosting_reference,feature_importance,1.7065144507632236e-05,available,"Predictive importance, not causal evidence",categorical__mnth_2
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__mnth_3
+gradient_boosting_reference,feature_importance,1.3558406398222711e-05,available,"Predictive importance, not causal evidence",categorical__mnth_4
+gradient_boosting_reference,feature_importance,0.0003202045921623672,available,"Predictive importance, not causal evidence",categorical__mnth_5
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__mnth_6
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__mnth_7
+gradient_boosting_reference,feature_importance,1.4656456526290289e-05,available,"Predictive importance, not causal evidence",categorical__mnth_8
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__mnth_9
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__mnth_10
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__mnth_11
+gradient_boosting_reference,feature_importance,0.0004814636805316748,available,"Predictive importance, not causal evidence",categorical__mnth_12
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_1
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_2
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_3
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_4
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_5
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_6
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_7
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_8
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_9
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_10
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_11
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_12
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_13
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_14
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_15
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_16
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_17
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_18
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_19
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_20
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_21
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_22
+gradient_boosting_reference,feature_importance,0.00031644217971614757,available,"Predictive importance, not causal evidence",categorical__hr_23
+gradient_boosting_reference,feature_importance,4.5860992277407456e-05,available,"Predictive importance, not causal evidence",categorical__weekday_0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__weekday_1
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__weekday_2
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__weekday_3
+gradient_boosting_reference,feature_importance,1.7464253901577423e-05,available,"Predictive importance, not causal evidence",categorical__weekday_4
+gradient_boosting_reference,feature_importance,0.0012257909096068222,available,"Predictive importance, not causal evidence",categorical__weekday_5
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__weekday_6
+gradient_boosting_reference,feature_importance,0.0022861125076314493,available,"Predictive importance, not causal evidence",categorical__weathersit_1
+gradient_boosting_reference,feature_importance,0.00020139129921409692,available,"Predictive importance, not causal evidence",categorical__weathersit_2
+gradient_boosting_reference,feature_importance,0.017612096931620785,available,"Predictive importance, not causal evidence",categorical__weathersit_3
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__weathersit_4
+gradient_boosting_reference,feature_importance,0.006273366567804586,available,"Predictive importance, not causal evidence",categorical__day_period_afternoon
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__day_period_evening
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__day_period_morning
+gradient_boosting_reference,feature_importance,0.22250645113808293,available,"Predictive importance, not causal evidence",categorical__day_period_night
+gradient_boosting_reference,feature_importance,0.0013752922026685017,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h00_w0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h00_w1
+gradient_boosting_reference,feature_importance,0.0006846014660597147,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h01_w0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h01_w1
+gradient_boosting_reference,feature_importance,0.00017971885728563093,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h02_w0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h02_w1
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h03_w0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h03_w1
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h04_w0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h04_w1
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h05_w0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h05_w1
+gradient_boosting_reference,feature_importance,0.003513423474096617,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h06_w0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h06_w1
+gradient_boosting_reference,feature_importance,0.009829112432559023,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h07_w0
+gradient_boosting_reference,feature_importance,0.010951235239593144,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h07_w1
+gradient_boosting_reference,feature_importance,0.0029334434135165947,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h08_w0
+gradient_boosting_reference,feature_importance,0.08240026329024677,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h08_w1
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h09_w0
+gradient_boosting_reference,feature_importance,0.003788033975646011,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h09_w1
+gradient_boosting_reference,feature_importance,0.0007698424225575291,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h10_w0
+gradient_boosting_reference,feature_importance,0.0034805613246064434,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h10_w1
+gradient_boosting_reference,feature_importance,0.005105406867640819,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h11_w0
+gradient_boosting_reference,feature_importance,0.0015837261133187655,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h11_w1
+gradient_boosting_reference,feature_importance,0.006942173898577044,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h12_w0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h12_w1
+gradient_boosting_reference,feature_importance,0.008241325159168589,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h13_w0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h13_w1
+gradient_boosting_reference,feature_importance,0.006912661500263677,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h14_w0
+gradient_boosting_reference,feature_importance,0.0008457339159271492,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h14_w1
+gradient_boosting_reference,feature_importance,0.005392589896480693,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h15_w0
+gradient_boosting_reference,feature_importance,0.0006309121893235856,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h15_w1
+gradient_boosting_reference,feature_importance,0.001545135307195313,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h16_w0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h16_w1
+gradient_boosting_reference,feature_importance,1.8715478555462957e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h17_w0
+gradient_boosting_reference,feature_importance,0.024784593114472526,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h17_w1
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h18_w0
+gradient_boosting_reference,feature_importance,0.0247858044380215,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h18_w1
+gradient_boosting_reference,feature_importance,0.00028095037317155054,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h19_w0
+gradient_boosting_reference,feature_importance,0.0007338574162880412,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h19_w1
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h20_w0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h20_w1
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h21_w0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h21_w1
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h22_w0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h22_w1
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h23_w0
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h23_w1
+gradient_boosting_reference,feature_importance,0.08647704162142605,available,"Predictive importance, not causal evidence",numerical__temp
+gradient_boosting_reference,feature_importance,0.10376054547112394,available,"Predictive importance, not causal evidence",numerical__atemp
+gradient_boosting_reference,feature_importance,0.025326764743928608,available,"Predictive importance, not causal evidence",numerical__hum
+gradient_boosting_reference,feature_importance,0.0017779851906116766,available,"Predictive importance, not causal evidence",numerical__windspeed
+gradient_boosting_reference,feature_importance,0.1975511170873031,available,"Predictive importance, not causal evidence",numerical__hour_sin
+gradient_boosting_reference,feature_importance,0.10494674101868562,available,"Predictive importance, not causal evidence",numerical__hour_cos
+gradient_boosting_reference,feature_importance,0.0006930895528236157,available,"Predictive importance, not causal evidence",numerical__month_sin
+gradient_boosting_reference,feature_importance,0.0014295628435406177,available,"Predictive importance, not causal evidence",numerical__month_cos
+gradient_boosting_reference,feature_importance,0.0,available,"Predictive importance, not causal evidence",binary__holiday
+gradient_boosting_reference,feature_importance,0.011183979348515928,available,"Predictive importance, not causal evidence",binary__workingday
+gradient_boosting_reference,feature_importance,0.004077518708586835,available,"Predictive importance, not causal evidence",binary__is_weekend
+gradient_boosting_tuned,estimator_count,300,available,,
+gradient_boosting_tuned,tree_depth_mean,4.0,available,,
+gradient_boosting_tuned,tree_depth_min,4,available,,
+gradient_boosting_tuned,tree_depth_max,4,available,,
+gradient_boosting_tuned,node_count_mean,29.92,available,,
+gradient_boosting_tuned,leaf_count_mean,15.46,available,,
+gradient_boosting_tuned,fitted_stage_count,300,available,,
+gradient_boosting_tuned,internal_training_loss_final,1221.461658707679,available,Estimator internal loss; not MAE/RMSE or validation loss,
+gradient_boosting_tuned,oob_improvement_final,33.249671663726986,available,Estimator-provided OOB improvement,
+gradient_boosting_tuned,feature_importance_sum,1.0,available,,
+gradient_boosting_tuned,feature_importance,0.0021231893793250494,available,"Predictive importance, not causal evidence",categorical__season_1
+gradient_boosting_tuned,feature_importance,0.0009035909717936321,available,"Predictive importance, not causal evidence",categorical__season_2
+gradient_boosting_tuned,feature_importance,0.00012483533937761193,available,"Predictive importance, not causal evidence",categorical__season_3
+gradient_boosting_tuned,feature_importance,0.003537325832392757,available,"Predictive importance, not causal evidence",categorical__season_4
+gradient_boosting_tuned,feature_importance,0.00031087111123159186,available,"Predictive importance, not causal evidence",categorical__mnth_1
+gradient_boosting_tuned,feature_importance,0.0009954915284926902,available,"Predictive importance, not causal evidence",categorical__mnth_2
+gradient_boosting_tuned,feature_importance,0.0016414816888524653,available,"Predictive importance, not causal evidence",categorical__mnth_3
+gradient_boosting_tuned,feature_importance,0.000343473123113852,available,"Predictive importance, not causal evidence",categorical__mnth_4
+gradient_boosting_tuned,feature_importance,0.001094930644751806,available,"Predictive importance, not causal evidence",categorical__mnth_5
+gradient_boosting_tuned,feature_importance,8.447093868941638e-05,available,"Predictive importance, not causal evidence",categorical__mnth_6
+gradient_boosting_tuned,feature_importance,0.00011693362232379861,available,"Predictive importance, not causal evidence",categorical__mnth_7
+gradient_boosting_tuned,feature_importance,0.0005172275972087635,available,"Predictive importance, not causal evidence",categorical__mnth_8
+gradient_boosting_tuned,feature_importance,0.00021014695905927766,available,"Predictive importance, not causal evidence",categorical__mnth_9
+gradient_boosting_tuned,feature_importance,0.00019361254296621042,available,"Predictive importance, not causal evidence",categorical__mnth_10
+gradient_boosting_tuned,feature_importance,0.0004945510644605361,available,"Predictive importance, not causal evidence",categorical__mnth_11
+gradient_boosting_tuned,feature_importance,0.00143330560270423,available,"Predictive importance, not causal evidence",categorical__mnth_12
+gradient_boosting_tuned,feature_importance,1.686719470141555e-05,available,"Predictive importance, not causal evidence",categorical__hr_0
+gradient_boosting_tuned,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_1
+gradient_boosting_tuned,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_2
+gradient_boosting_tuned,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_3
+gradient_boosting_tuned,feature_importance,9.164474484529848e-05,available,"Predictive importance, not causal evidence",categorical__hr_4
+gradient_boosting_tuned,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_5
+gradient_boosting_tuned,feature_importance,0.006074799503822099,available,"Predictive importance, not causal evidence",categorical__hr_6
+gradient_boosting_tuned,feature_importance,0.0002626545340131619,available,"Predictive importance, not causal evidence",categorical__hr_7
+gradient_boosting_tuned,feature_importance,2.988282347173828e-05,available,"Predictive importance, not causal evidence",categorical__hr_8
+gradient_boosting_tuned,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_9
+gradient_boosting_tuned,feature_importance,2.3082159838072008e-05,available,"Predictive importance, not causal evidence",categorical__hr_10
+gradient_boosting_tuned,feature_importance,5.530233580826943e-05,available,"Predictive importance, not causal evidence",categorical__hr_11
+gradient_boosting_tuned,feature_importance,4.419254223368849e-06,available,"Predictive importance, not causal evidence",categorical__hr_12
+gradient_boosting_tuned,feature_importance,2.526402114532597e-06,available,"Predictive importance, not causal evidence",categorical__hr_13
+gradient_boosting_tuned,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_14
+gradient_boosting_tuned,feature_importance,1.552248746415809e-05,available,"Predictive importance, not causal evidence",categorical__hr_15
+gradient_boosting_tuned,feature_importance,0.0004643330454672314,available,"Predictive importance, not causal evidence",categorical__hr_16
+gradient_boosting_tuned,feature_importance,0.0010876039845959275,available,"Predictive importance, not causal evidence",categorical__hr_17
+gradient_boosting_tuned,feature_importance,9.012628110478337e-05,available,"Predictive importance, not causal evidence",categorical__hr_18
+gradient_boosting_tuned,feature_importance,0.00011283035627188167,available,"Predictive importance, not causal evidence",categorical__hr_19
+gradient_boosting_tuned,feature_importance,1.873704545168382e-05,available,"Predictive importance, not causal evidence",categorical__hr_20
+gradient_boosting_tuned,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hr_21
+gradient_boosting_tuned,feature_importance,0.00029789372752750046,available,"Predictive importance, not causal evidence",categorical__hr_22
+gradient_boosting_tuned,feature_importance,0.00045319389698434505,available,"Predictive importance, not causal evidence",categorical__hr_23
+gradient_boosting_tuned,feature_importance,0.00042567915302398925,available,"Predictive importance, not causal evidence",categorical__weekday_0
+gradient_boosting_tuned,feature_importance,0.0008633526250305355,available,"Predictive importance, not causal evidence",categorical__weekday_1
+gradient_boosting_tuned,feature_importance,0.0007105575884521537,available,"Predictive importance, not causal evidence",categorical__weekday_2
+gradient_boosting_tuned,feature_importance,0.00043350874429477136,available,"Predictive importance, not causal evidence",categorical__weekday_3
+gradient_boosting_tuned,feature_importance,0.0013461091337612465,available,"Predictive importance, not causal evidence",categorical__weekday_4
+gradient_boosting_tuned,feature_importance,0.005290948101115568,available,"Predictive importance, not causal evidence",categorical__weekday_5
+gradient_boosting_tuned,feature_importance,0.0007226905289468624,available,"Predictive importance, not causal evidence",categorical__weekday_6
+gradient_boosting_tuned,feature_importance,0.0037274305876675564,available,"Predictive importance, not causal evidence",categorical__weathersit_1
+gradient_boosting_tuned,feature_importance,0.0007461436034346241,available,"Predictive importance, not causal evidence",categorical__weathersit_2
+gradient_boosting_tuned,feature_importance,0.018703869709359496,available,"Predictive importance, not causal evidence",categorical__weathersit_3
+gradient_boosting_tuned,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__weathersit_4
+gradient_boosting_tuned,feature_importance,0.007790797093186658,available,"Predictive importance, not causal evidence",categorical__day_period_afternoon
+gradient_boosting_tuned,feature_importance,5.2530308264537256e-05,available,"Predictive importance, not causal evidence",categorical__day_period_evening
+gradient_boosting_tuned,feature_importance,3.5242328663811606e-05,available,"Predictive importance, not causal evidence",categorical__day_period_morning
+gradient_boosting_tuned,feature_importance,0.22079799131645486,available,"Predictive importance, not causal evidence",categorical__day_period_night
+gradient_boosting_tuned,feature_importance,0.001566247321340947,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h00_w0
+gradient_boosting_tuned,feature_importance,7.175034745989284e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h00_w1
+gradient_boosting_tuned,feature_importance,0.0009156440548049748,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h01_w0
+gradient_boosting_tuned,feature_importance,1.3531626438716607e-08,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h01_w1
+gradient_boosting_tuned,feature_importance,0.0006151350897387577,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h02_w0
+gradient_boosting_tuned,feature_importance,2.105454371469809e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h02_w1
+gradient_boosting_tuned,feature_importance,2.9672779037051275e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h03_w0
+gradient_boosting_tuned,feature_importance,8.531729921040371e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h03_w1
+gradient_boosting_tuned,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h04_w0
+gradient_boosting_tuned,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h04_w1
+gradient_boosting_tuned,feature_importance,3.6326335750041285e-06,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h05_w0
+gradient_boosting_tuned,feature_importance,0.00010395780797388948,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h05_w1
+gradient_boosting_tuned,feature_importance,0.0029484032719309023,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h06_w0
+gradient_boosting_tuned,feature_importance,6.073565036095215e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h06_w1
+gradient_boosting_tuned,feature_importance,0.009580187092671976,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h07_w0
+gradient_boosting_tuned,feature_importance,0.01372566614549521,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h07_w1
+gradient_boosting_tuned,feature_importance,0.003632553209326444,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h08_w0
+gradient_boosting_tuned,feature_importance,0.07865136832189903,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h08_w1
+gradient_boosting_tuned,feature_importance,0.0002973093837776228,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h09_w0
+gradient_boosting_tuned,feature_importance,0.005328137700325709,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h09_w1
+gradient_boosting_tuned,feature_importance,0.0013805045793122165,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h10_w0
+gradient_boosting_tuned,feature_importance,0.0019735073926324077,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h10_w1
+gradient_boosting_tuned,feature_importance,0.00539083959191027,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h11_w0
+gradient_boosting_tuned,feature_importance,0.0007265558990887982,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h11_w1
+gradient_boosting_tuned,feature_importance,0.006910274732698556,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h12_w0
+gradient_boosting_tuned,feature_importance,4.532479941008629e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h12_w1
+gradient_boosting_tuned,feature_importance,0.006183662377179643,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h13_w0
+gradient_boosting_tuned,feature_importance,2.8924073937156632e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h13_w1
+gradient_boosting_tuned,feature_importance,0.005473041050262389,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h14_w0
+gradient_boosting_tuned,feature_importance,0.0007688172951763748,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h14_w1
+gradient_boosting_tuned,feature_importance,0.00443647534311523,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h15_w0
+gradient_boosting_tuned,feature_importance,0.0006712487269123656,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h15_w1
+gradient_boosting_tuned,feature_importance,0.0010963010178922233,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h16_w0
+gradient_boosting_tuned,feature_importance,0.0015602358946654666,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h16_w1
+gradient_boosting_tuned,feature_importance,0.00021520258435328107,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h17_w0
+gradient_boosting_tuned,feature_importance,0.016125314955985643,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h17_w1
+gradient_boosting_tuned,feature_importance,0.0006177725530132766,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h18_w0
+gradient_boosting_tuned,feature_importance,0.012019140483130583,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h18_w1
+gradient_boosting_tuned,feature_importance,0.00010657594539612525,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h19_w0
+gradient_boosting_tuned,feature_importance,0.00045709745330755876,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h19_w1
+gradient_boosting_tuned,feature_importance,0.00027291817748786385,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h20_w0
+gradient_boosting_tuned,feature_importance,0.00021926150740042688,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h20_w1
+gradient_boosting_tuned,feature_importance,0.00010773754160161,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h21_w0
+gradient_boosting_tuned,feature_importance,0.0005775072792801413,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h21_w1
+gradient_boosting_tuned,feature_importance,1.5169351032631292e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h22_w0
+gradient_boosting_tuned,feature_importance,0.0001919975401975912,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h22_w1
+gradient_boosting_tuned,feature_importance,2.7898762943720837e-05,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h23_w0
+gradient_boosting_tuned,feature_importance,0.0,available,"Predictive importance, not causal evidence",categorical__hour_workingday_h23_w1
+gradient_boosting_tuned,feature_importance,0.06512244302828823,available,"Predictive importance, not causal evidence",numerical__temp
+gradient_boosting_tuned,feature_importance,0.12652979377838217,available,"Predictive importance, not causal evidence",numerical__atemp
+gradient_boosting_tuned,feature_importance,0.03147775241002016,available,"Predictive importance, not causal evidence",numerical__hum
+gradient_boosting_tuned,feature_importance,0.00851855369721994,available,"Predictive importance, not causal evidence",numerical__windspeed
+gradient_boosting_tuned,feature_importance,0.17546027738943035,available,"Predictive importance, not causal evidence",numerical__hour_sin
+gradient_boosting_tuned,feature_importance,0.08639295340816888,available,"Predictive importance, not causal evidence",numerical__hour_cos
+gradient_boosting_tuned,feature_importance,0.002695419394690008,available,"Predictive importance, not causal evidence",numerical__month_sin
+gradient_boosting_tuned,feature_importance,0.0035925862681447486,available,"Predictive importance, not causal evidence",numerical__month_cos
+gradient_boosting_tuned,feature_importance,0.0006615030373104356,available,"Predictive importance, not causal evidence",binary__holiday
+gradient_boosting_tuned,feature_importance,0.021948996445254765,available,"Predictive importance, not causal evidence",binary__workingday
+gradient_boosting_tuned,feature_importance,0.007489919503391004,available,"Predictive importance, not causal evidence",binary__is_weekend

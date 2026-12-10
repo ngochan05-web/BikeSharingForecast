@@ -1,0 +1,52 @@
+{
+  "step": "8F",
+  "technical_acceptance": "PASS",
+  "acceptance_check_counts": {
+    "PASS": 31,
+    "FAIL": 0,
+    "PENDING": 3
+  },
+  "blocking_failure_count": 0,
+  "blocking_pending_count": 0,
+  "dataset_opened": false,
+  "model_deserialized": false,
+  "research_fit": 0,
+  "research_predict": 0,
+  "notebook_rerun": false,
+  "data_files_hashed": false,
+  "test_inventory": {
+    "before_count": 897,
+    "after_count": 928,
+    "preserved_old_count": 897,
+    "added_test_item_count": 31,
+    "removed_node_ids": [],
+    "inventory_status": "PASS"
+  },
+  "full_pytest": {
+    "pytest_collected": 928,
+    "pytest_passed": 928,
+    "pytest_failed": 0,
+    "pytest_skipped": 0,
+    "pytest_exit_code": 0,
+    "full_suite_summary": "============================ 928 passed in 27.98s ============================"
+  },
+  "pip_check": {
+    "step": "8F",
+    "command": ".venv/Scripts/python.exe -m pip check",
+    "status": "PASS",
+    "exit_code": 0,
+    "output": "No broken requirements found."
+  },
+  "protected_sha256": {
+    "baseline_file_count": 1723,
+    "unchanged_count": 1720,
+    "allowed_changed_count": 3,
+    "unexpected_changed_count": 0,
+    "missing_count": 0,
+    "new_path_count": 22,
+    "data_opened_or_hashed": false,
+    "status": "PASS"
+  },
+  "baseline_sha_snapshot": "outputs/verification/error_analysis_8f_protected_sha256_before.json",
+  "objective_reconciliation": "outputs/error_analysis/acceptance/error_analysis_objective_reconciliation.csv"
+}

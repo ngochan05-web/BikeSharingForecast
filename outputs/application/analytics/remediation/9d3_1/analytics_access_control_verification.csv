@@ -1,0 +1,19 @@
+﻿check_id,check,status,evidence
+ACC-01,Unknown source denied before content I/O,PASS,Synthetic spies: hash and CSV parser are not called
+ACC-02,Restricted daily artifact identifier denied before content I/O,PASS,Synthetic ID only; actual daily file not opened
+ACC-03,Unauthorized schema probe/preview/hash/cache/alternate operation denied,PASS,Six operation cases; zero source hash calls
+ACC-04,Wrong access scope denied,PASS,Synthetic untrusted scope
+ACC-05,Registry path mismatch denied before hash,PASS,Synthetic traversal path
+ACC-06,Workspace/symlink escape denied,PASS,Synthetic external resolved path
+ACC-07,Authorized summary authorization precedes hash and parse,PASS,Spy observes ALLOW before both operations
+ACC-08,Authorized figure access audited,PASS,Allowlisted figure bytes only
+ACC-09,Current analytics load uses explicit registry; excludes daily ID,PASS,36 approved reads; 38 events including two fixed policy metadata reads
+ACC-10,No unapproved fallback/model prediction path in Analytics,PASS,Static source regression assertion
+ACC-11,Analytics AppTest preserved,PASS,"6 tabs, 7 charts, 12 gallery entries"
+ACC-12,Historical incident and original FAIL preserved,PASS,Original 9D.3 artifacts protected by before/after inventory
+ACC-13,Exact original initiating command/callsite identified,PENDING,Not present in preserved incident logs
+ACC-14,Figure 02 dependence on the two probed rows independently assessed,PENDING,Saved provenance names daily and monthly tables; no reopening allowed
+ACC-15,Pre-patch analytics_service SHA baseline exists,PENDING,Before snapshot timing follows initial patch; limitation disclosed
+ACC-16,Incident closure authorized,PENDING,Requires group review; not authorized by technical remediation
+ACC-17,Browser screenshot/navigation/viewport matrix,PENDING,Browser host unavailable; AppTest does not replace visual QA
+ACC-18,Pandas runtime matches requirements pin,PENDING,Runtime 3.1.1 vs pin 3.0.6; no dependency changes

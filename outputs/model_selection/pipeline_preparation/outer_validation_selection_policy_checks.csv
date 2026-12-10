@@ -1,0 +1,2 @@
+﻿status,scope,tie_result,success_example,zero_reference_example
+PASS,synthetic-only,synthetic_a,"{'status': 'defined', 'improvement_pct': 20.0, 'threshold_mae': 8.0, 'achieved': True, 'reason': None}","{'status': 'undefined', 'improvement_pct': None, 'threshold_mae': None, 'achieved': None, 'reason': 'Hourly Mean reference MAE is zero'}"

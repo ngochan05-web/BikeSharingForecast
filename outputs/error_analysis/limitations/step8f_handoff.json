@@ -1,0 +1,37 @@
+{
+  "step": "8F handoff",
+  "source_step": "8E",
+  "residual_analysis_complete": true,
+  "grouped_error_analysis_complete": true,
+  "feature_importance_analysis_complete": true,
+  "model_interpretation_complete": true,
+  "canonical_final_test_metrics_preserved": true,
+  "limitations_and_practical_applications_complete": true,
+  "research_evidence_verified": true,
+  "research_limitations_documented": true,
+  "practical_application_requirements_documented": true,
+  "future_research_roadmap_complete": true,
+  "ready_for_error_analysis_final_acceptance": true,
+  "step8_technical_acceptance": false,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "research_dataset_access_authorized": false,
+  "metadata_only_access_authorized": false,
+  "research_model_deserialization_authorized": false,
+  "model_selection_reopened": false,
+  "test_evaluation_reopened": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "blocking_failures": [],
+  "pending_provenance": [
+    "Two historical Step 7 before-digest records remain unavailable.",
+    "Gradient Boosting temporary-log provenance remains PENDING.",
+    "Dataset was not reopened or rehashed after prior authorized metadata access and was not accessed in 8D/8E."
+  ],
+  "inherited_nonblocking_provenance_limitations": [
+    "Two historical Step 7 before-digest records remain unavailable.",
+    "Gradient Boosting temporary-log provenance remains PENDING.",
+    "Dataset was not reopened or rehashed after prior authorized metadata access and was not accessed in 8D/8E."
+  ],
+  "handoff_scope": "Opens technical acceptance review only; not academic acceptance or operational deployment."
+}

@@ -1,0 +1,8 @@
+service,api,module,scope
+Contract loader,load_canonical_contract(root),bikeflow_app.contracts.contract_loader,strict saved contract; no inference
+Input validator,validate_single_input / validate_batch_input / build_ordered_input_dataframe,bikeflow_app.services.input_validator,11 raw columns; no impute/clip
+Artifact service,read_json / read_csv / verify_registered_bytes,bikeflow_app.services.artifact_service,trusted registry; dataset paths denied
+Authorization,is_authorized / require,bikeflow_app.services.authorization,model load and demo prediction independent
+Model service,status / load_verified_model / predict_raw,bikeflow_app.services.model_service,lazy; guard + verifier before deserializer
+Prediction service,predict / validate_request_shape,bikeflow_app.services.prediction_service,fake predictor in tests; clips only output
+CSV export,to_csv_bytes,bikeflow_app.services.export_service,app-only; bytes only; no overwrite

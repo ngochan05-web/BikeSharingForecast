@@ -1,0 +1,18 @@
+﻿check_id,status,evidence
+handoff_7f5,PASS,handoff flags verified
+configuration_lock,PASS,selected RF Reference configuration and fingerprint verified
+feature_schema,PASS,confirmed 18-feature CV schema verified; not final academic selection
+tree_preprocessing_factory,PASS,unfitted existing factory inspected; preprocessing fingerprint derived and scope documented
+split_metadata,PASS,endpoints/counts/calendar arithmetic verified without parsing targets
+eda_split_boundaries,PASS,counts and boundaries compared with eda_scope.json metadata
+processed_dataset_fingerprint,PASS,SHA-256 over bytes only
+historical_7f3_sha_reconciliation,PASS,count discrepancy explained by separately inventoried runner
+gb_tmp_disposition,PASS,kept as incomplete historical log; not accepted as result
+authorization_boundary,PASS,refit and Test authorization remain false
+baseline_contract,PASS,baseline profiles fit only on Development; pair → hourly → global fallback
+execution_budget,PASS,proposal only; no retry authorization
+metric_contract,PASS,"MAE primary, RMSE/R² supplementary, clipping preserved"
+test_threshold_provenance,PASS,threshold formula recorded but not computed
+test_target_isolation,PASS,no data file was parsed; test split checked only through existing metadata and endpoints
+group_confirmation,PENDING,proposed method/budget/policies require group confirmation
+academic_acceptance,PENDING,must be completed by student group

@@ -1,0 +1,6 @@
+﻿check_id,status,evidence
+actual_model_loading_authorized,PASS,false in current handoffs; no loader imported or called
+actual_demo_prediction_authorized,PASS,false in current handoffs; no actual prediction
+prediction_ui_locked,PASS,disabled Streamlit button in AppTest
+export_ui_locked_without_result,PASS,disabled Streamlit button in AppTest
+backend_guard_denies_without_scoped_grant,PASS,synthetic real AuthorizationGuard test; predictor call count 0

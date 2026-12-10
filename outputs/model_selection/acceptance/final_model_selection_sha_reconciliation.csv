@@ -1,0 +1,2 @@
+reported_protected_count,unique_source_sha_records,unchanged_count,allowed_changed_count,unexpected_changed_count,missing_count,separate_runner_sha_matches,metadata_count_discrepancy,status
+1047,1048,1042,6,0,0,True,True,PASS

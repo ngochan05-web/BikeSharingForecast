@@ -1,0 +1,29 @@
+{
+  "modes": [
+    {
+      "mode": "single_hour",
+      "status": "PROPOSED",
+      "enabled_in_9a": false
+    },
+    {
+      "mode": "24_hour_fixed_origin",
+      "status": "PROPOSED",
+      "enabled_in_9a": false
+    }
+  ],
+  "retrospective_contract": {
+    "forecast_origin": "00:00 daily",
+    "horizon_hours": 24,
+    "gap_hours": 0,
+    "basis": "confirmed temporal CV contract; gap depends on label-availability assumption"
+  },
+  "future_prediction": {
+    "requires_authorization": true,
+    "future_target_forbidden": true,
+    "weather": "forecast or scenario only; no historical observed future weather presented as known"
+  },
+  "no_refit": true,
+  "no_tuning": true,
+  "postprocess": "max(0, raw_prediction)",
+  "scenario_forecast_accuracy_validated": false
+}

@@ -1,0 +1,16 @@
+﻿decision_id,topic,verified_evidence,proposed_decision,student_decision,student_reviewer,student_rationale,review_status
+D01,Candidate eligibility,See preparation report and referenced CV artifacts,As specified in final_model_selection_policy_proposal.json,PENDING,PENDING,PENDING,PENDING
+D02,Baseline eligibility,See preparation report and referenced CV artifacts,As specified in final_model_selection_policy_proposal.json,PENDING,PENDING,PENDING,PENDING
+D03,Confirmed CV schema 18,See preparation report and referenced CV artifacts,As specified in final_model_selection_policy_proposal.json,PENDING,PENDING,PENDING,PENDING
+D04,Primary metric,See preparation report and referenced CV artifacts,As specified in final_model_selection_policy_proposal.json,PENDING,PENDING,PENDING,PENDING
+D05,Tie-breaking policy,See preparation report and referenced CV artifacts,As specified in final_model_selection_policy_proposal.json,PENDING,PENDING,PENDING,PENDING
+D06,Numerical tolerance,See preparation report and referenced CV artifacts,As specified in final_model_selection_policy_proposal.json,PENDING,PENDING,PENDING,PENDING
+D07,Clipping policy,See preparation report and referenced CV artifacts,As specified in final_model_selection_policy_proposal.json,PENDING,PENDING,PENDING,PENDING
+D08,Success criterion,See preparation report and referenced CV artifacts,As specified in final_model_selection_policy_proposal.json,PENDING,PENDING,PENDING,PENDING
+D09,Training budget,See preparation report and referenced CV artifacts,As specified in final_model_selection_policy_proposal.json,PENDING,PENDING,PENDING,PENDING
+D10,Outer validation limitations,See preparation report and referenced CV artifacts,As specified in final_model_selection_policy_proposal.json,PENDING,PENDING,PENDING,PENDING
+D11,Observed weather limitation,See preparation report and referenced CV artifacts,As specified in final_model_selection_policy_proposal.json,PENDING,PENDING,PENDING,PENDING
+D12,Gap assumption,See preparation report and referenced CV artifacts,As specified in final_model_selection_policy_proposal.json,PENDING,PENDING,PENDING,PENDING
+D13,Test protection,See preparation report and referenced CV artifacts,As specified in final_model_selection_policy_proposal.json,PENDING,PENDING,PENDING,PENDING
+D14,Final model refit protocol,See preparation report and referenced CV artifacts,As specified in final_model_selection_policy_proposal.json,PENDING,PENDING,PENDING,PENDING
+D15,Academic acceptance,See preparation report and referenced CV artifacts,As specified in final_model_selection_policy_proposal.json,PENDING,PENDING,PENDING,PENDING

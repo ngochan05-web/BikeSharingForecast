@@ -1,0 +1,33 @@
+check_id,fixture_id,status,actual,expected,scope
+fold_a_pipeline_unfitted,fold_a,PASS,False,False,synthetic_only
+fold_a_clone,fold_a,PASS,unfitted=True; regressor parameters match=True,unfitted clone with matching estimator parameters,synthetic_only
+fold_a_input_immutability,fold_a,PASS,unchanged,unchanged,synthetic_only
+fold_a_tree_numeric_passthrough,fold_a,PASS,FunctionTransformer,passthrough; no StandardScaler,synthetic_only
+fold_a_unknown_category_handling,fold_a,PASS,87,87,synthetic_only
+fold_a_sparse_or_dense_finite,fold_a,PASS,csr_matrix,finite transformed matrix,synthetic_only
+fold_a_feature_name_alignment,fold_a,PASS,87,87,synthetic_only
+fold_a_prediction_index,fold_a,PASS,"[100, 101, 102, 103, 104, 105]","[100, 101, 102, 103, 104, 105]",synthetic_only
+fold_a_clip_policy,fold_a,PASS,"max(raw,0)","max(raw,0)",synthetic_only
+fold_a_predict_no_refit,fold_a,PASS,tree state unchanged,tree state unchanged,synthetic_only
+fold_a_metric_finite,fold_a,PASS,"{'n_samples': 6, 'mae': 12.67741935483871, 'rmse': 12.950295866296921, 'r2': -3.4367767995933107, 'r2_status': 'defined'}",finite MAE/RMSE; R2 defined or null,synthetic_only
+same_fixture_seed_reproducibility,fold_a,PASS,0.0,max absolute difference <= 1e-12,synthetic_only
+fold_b_pipeline_unfitted,fold_b,PASS,False,False,synthetic_only
+fold_b_clone,fold_b,PASS,unfitted=True; regressor parameters match=True,unfitted clone with matching estimator parameters,synthetic_only
+fold_b_input_immutability,fold_b,PASS,unchanged,unchanged,synthetic_only
+fold_b_tree_numeric_passthrough,fold_b,PASS,FunctionTransformer,passthrough; no StandardScaler,synthetic_only
+fold_b_unknown_category_handling,fold_b,PASS,79,79,synthetic_only
+fold_b_sparse_or_dense_finite,fold_b,PASS,csr_matrix,finite transformed matrix,synthetic_only
+fold_b_feature_name_alignment,fold_b,PASS,79,79,synthetic_only
+fold_b_prediction_index,fold_b,PASS,"[300, 301, 302, 303, 304]","[300, 301, 302, 303, 304]",synthetic_only
+fold_b_clip_policy,fold_b,PASS,"max(raw,0)","max(raw,0)",synthetic_only
+fold_b_predict_no_refit,fold_b,PASS,tree state unchanged,tree state unchanged,synthetic_only
+fold_b_metric_finite,fold_b,PASS,"{'n_samples': 5, 'mae': 10.737777777777781, 'rmse': 10.960219877041084, 'r2': -2.7539506172839525, 'r2_status': 'defined'}",finite MAE/RMSE; R2 defined or null,synthetic_only
+independent_fold_states,both,PASS,2,2,synthetic_only
+synthetic_fit_call_count,both,PASS,3,3,synthetic_only
+synthetic_predict_call_count,both,PASS,3,3,synthetic_only
+clipped_scorer_sign,synthetic_scorer,PASS,greater_is_better=False; score is negative clipped MAE,negative score for sklearn maximization,synthetic_only
+search_cardinality,configuration,PASS,324,324,proposal_only
+candidate_uniqueness,configuration,PASS,20 unique candidates,20 unique and reproducible candidates,proposal_only
+candidate_search_space_membership,configuration,PASS,True,every candidate value is declared in the finite grid,proposal_only
+candidate_reference_exclusion,configuration,PASS,reference omitted,reference CV remains separate,proposal_only
+confirmed_membership_positional_adapter,metadata_only,PASS,"[[5186, 1040], [6226, 1055], [7281, 1055], [8336, 1050], [9386, 1051]]","[[5186, 1040], [6226, 1055], [7281, 1055], [8336, 1050], [9386, 1051]]",metadata_only_no_target

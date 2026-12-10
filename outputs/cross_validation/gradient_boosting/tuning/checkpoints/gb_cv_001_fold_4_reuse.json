@@ -1,0 +1,19 @@
+{
+  "record_type": "reference_checkpoint_reuse",
+  "candidate_id": "gb_cv_001",
+  "original_candidate_id": "gb_reference",
+  "fold_id": "fold_4",
+  "configuration_fingerprint": "b8e85aeb4ed7a2196d705aa691ebe13c1ab9bd42b3998e786042d4d5249c2cf1",
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "contract_fingerprint": "68b2101fd52d5be16d08714342f80048660da3e73bf9ba9c2ffaf702882ca827",
+  "proposal_fingerprint": "1a38b2bacb91048603be396228ec5ce200558180914f9b2501c822cf845b6ac3",
+  "source_checkpoint": "outputs/cross_validation/gradient_boosting/reference/checkpoints/fold_4.json",
+  "source_checkpoint_sha256": "2700449c1d25178a9e9b5619eafe7ab40bdb2a1918306b70cfe3a3211e07ddf4",
+  "source_attempt_id": "gb-reference-20261207T152356",
+  "row_count": 1050,
+  "rows_sha256": "27ae73ec0b0da1eca2a15ea6ebd7d76085be8fdc91107741f99568a977109aab",
+  "reuse_basis": "exact config/dataset/contract/proposal/fold/row/time/actual/prediction/metric/runtime and diagnostics provenance",
+  "new_fit_calls": 0,
+  "new_predict_calls": 0,
+  "status": "complete"
+}

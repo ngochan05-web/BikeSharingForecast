@@ -1,0 +1,2 @@
+﻿check,status,details,browser,screenshots,responsive_matrix
+AppTest render,PASS,"{""exceptions"": 0, ""tabs"": 8, ""selectors"": 8, ""charts"": 7, ""images"": 5, ""tables"": 13, ""metrics"": 7, ""status"": ""PASS""}",PENDING,PENDING,PENDING

@@ -1,0 +1,34 @@
+{
+  "record_id": "ui_design_decisions_confirmed_9c",
+  "step": "9C",
+  "confirmed_on": "2026-12-08",
+  "source": "explicit group response in the 9C task conversation",
+  "confirmed_decisions": {
+    "DEC01": {
+      "decision": "Application name is BikeFlow AI",
+      "confirmed": true
+    },
+    "DEC02": {
+      "decision": "Primary UI language is Vietnamese",
+      "confirmed": true
+    },
+    "DEC03": {
+      "decision": "Use seven-page navigation",
+      "confirmed": true
+    },
+    "DEC16": {
+      "decision": "Use app.py with the existing bikeflow_app package",
+      "confirmed": true
+    }
+  },
+  "implementation_scope": "Streamlit research-demo shell and navigation only",
+  "actual_model_loading_authorized": false,
+  "actual_demo_prediction_authorized": false,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "research_refit_authorized": false,
+  "dataset_access_authorized": false,
+  "external_api_calls_authorized": false,
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

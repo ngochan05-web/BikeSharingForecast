@@ -1,0 +1,39 @@
+{
+  "step": "7F.4 handoff",
+  "outer_validation_evaluation_complete": true,
+  "outer_validation_evaluated": true,
+  "selection_policy_approved": true,
+  "candidate_eligibility_approved": true,
+  "ready_for_final_model_selection": true,
+  "research_authorization_scope": "7F.3 execution only; does not authorize refit or test",
+  "final_model_selected": false,
+  "final_model_refitted": false,
+  "test_evaluated": false,
+  "ready_for_test_execution": false,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "methods_evaluated": [
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean",
+    "linear_regression_cv",
+    "random_forest_reference",
+    "random_forest_tuned",
+    "gradient_boosting_reference",
+    "gradient_boosting_tuned"
+  ],
+  "completed_logical_evaluations": 8,
+  "research_fit_calls": 9,
+  "research_predict_calls": 9,
+  "authorized_fit_call_budget": 9,
+  "authorized_predict_call_budget": 9,
+  "authorized_retry_method_id": "linear_regression_cv",
+  "authorized_retry_count": 1,
+  "checkpoint_inventory": "outer_validation_checkpoint_inventory.csv",
+  "evaluation_report": "outer_validation_evaluation_report.json",
+  "pending_group_work": [
+    "Review outer-validation evidence and write academic interpretation.",
+    "Apply the confirmed selection protocol only in Step 7F.4.",
+    "Keep the outer test protected until its separately authorized step."
+  ]
+}

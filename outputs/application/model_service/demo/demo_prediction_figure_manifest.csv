@@ -1,0 +1,2 @@
+figure_id,path,size_bytes,sha256,width_px,height_px,dpi,format,mode,visual_qa_status,visual_qa_method
+daily_scenario_demo_predictions,outputs/application/model_service/demo/figures/daily_scenario_demo_predictions.png,197501,a0e91e154b3146e7c561bbc7a534092a3da8c00787af827cd00ab63ed60e28d3,3034,1715,"[299.9994, 299.9994]",PNG,RGBA,PASS,"Opened and inspected rendered PNG; title, both axis labels, 24 hourly points and synthetic-assumption note legible."

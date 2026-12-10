@@ -1,0 +1,19 @@
+﻿source_feature_name,fold_count,mean_importance,population_sd_importance,min_importance,max_importance,mean_transformed_columns,provenance,tuned_importance_available
+day_period,5,0.292542669106547,0.013888913213533,0.26734838641357,0.305612764051586,4,RF Reference CV grouped impurity importance; fold-level artifact,False
+hour_sin,5,0.162704086011033,0.00431064460782881,0.155630367696699,0.167863977478107,1,RF Reference CV grouped impurity importance; fold-level artifact,False
+atemp,5,0.114210579442188,0.0172972658180014,0.0985105238488715,0.143469077306881,1,RF Reference CV grouped impurity importance; fold-level artifact,False
+hour_workingday,5,0.111145369450118,0.00418724829057328,0.104721171916692,0.116265943247692,48,RF Reference CV grouped impurity importance; fold-level artifact,False
+temp,5,0.10951162198836,0.0217948846349846,0.0858745122913404,0.142349997688987,1,RF Reference CV grouped impurity importance; fold-level artifact,False
+workingday,5,0.0506518869281359,0.00202950808565273,0.0480984935587142,0.053492351751458,1,RF Reference CV grouped impurity importance; fold-level artifact,False
+hum,5,0.0357242271485123,0.00765670707069034,0.0211973152627578,0.04265427636929,1,RF Reference CV grouped impurity importance; fold-level artifact,False
+hour_cos,5,0.0267573844633684,0.00308795126445618,0.0231164808594752,0.031002242622654,1,RF Reference CV grouped impurity importance; fold-level artifact,False
+weathersit,5,0.0142438259687308,0.00461969037604122,0.00857541526371732,0.0207914384838382,4,RF Reference CV grouped impurity importance; fold-level artifact,False
+hr,5,0.0140745207370412,0.000440584392129123,0.0133390869763523,0.0144975182544356,24,RF Reference CV grouped impurity importance; fold-level artifact,False
+weekday,5,0.0139292080492914,0.0012276716319242,0.0123103415417154,0.0159461934419801,7,RF Reference CV grouped impurity importance; fold-level artifact,False
+windspeed,5,0.0117204993870683,0.0014219704360528,0.00941822581269725,0.013899697026997,1,RF Reference CV grouped impurity importance; fold-level artifact,False
+month_cos,5,0.01118242216909,0.00273591075841087,0.00879544234973368,0.0159098742520433,1,RF Reference CV grouped impurity importance; fold-level artifact,False
+season,5,0.00919760354947571,0.00559313882657134,0.00261704660793527,0.0166124116250635,3.6,RF Reference CV grouped impurity importance; fold-level artifact,False
+month_sin,5,0.00912296840083128,0.00559579601040642,0.00339279104535494,0.0186376401714163,1,RF Reference CV grouped impurity importance; fold-level artifact,False
+mnth,5,0.00777510268924675,0.00201052465522468,0.00570683217841076,0.0114072574004941,10.4,RF Reference CV grouped impurity importance; fold-level artifact,False
+is_weekend,5,0.00452309203129355,0.00172767438660565,0.00239557901888401,0.00648802523843081,1,RF Reference CV grouped impurity importance; fold-level artifact,False
+holiday,5,0.00098293247966814,0.000131297611080745,0.000826213350196581,0.00115354931589344,1,RF Reference CV grouped impurity importance; fold-level artifact,False

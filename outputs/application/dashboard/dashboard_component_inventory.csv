@@ -1,0 +1,12 @@
+﻿component_id,content,source,status
+header_scope,"BikeFlow AI, UCI, Washington D.C., 2011?2012",Accepted handoff/design scope,PASS
+six_research_kpis,"Rows, Test rows, MAE, RMSE, R?, MAE improvement",Final Test/quality summaries,PASS
+test_method_comparison,Four accepted Final Test methods,Final Test clipped metrics,PASS
+research_goal,"20% target, stored target MAE, stored improvement/status",Final Test success assessment,PASS
+dataset_overview,"columns, missing values, duplicate rows, missing hours",Quality and cleaning summaries,PASS
+temporal_split,"counts, percentages, date ranges, donut",Confirmed split summary,PASS
+locked_model,"model id, fingerprint, trees, schema sizes, seed",Lock/refit metadata,PASS
+mdi_summary,"three feature families, top three parent features",Accepted Step 8D CSVs,PASS
+saved_demo,single hour and daily aggregate,"Saved 9B.3 outputs, hypothetical",PASS
+limitations,four top accepted limitations,Step 8E register,PASS
+provenance_expander,"artifact IDs, relative path, digest prefix, scope",Dashboard source registry,PASS

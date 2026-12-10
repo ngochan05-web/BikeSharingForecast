@@ -1,0 +1,51 @@
+{
+  "step": "9D.1",
+  "dashboard_full_integration_complete": true,
+  "dashboard_artifact_sources_verified": true,
+  "dashboard_kpi_cards_verified": true,
+  "dashboard_charts_verified": true,
+  "dashboard_research_limitations_verified": true,
+  "dashboard_runtime_rendering_verified": true,
+  "dashboard_technical_acceptance": true,
+  "ready_for_dataset_page_integration": true,
+  "dataset_full_integration_complete": false,
+  "data_analytics_full_integration_complete": false,
+  "model_evaluation_full_integration_complete": false,
+  "interactive_prediction_implemented": false,
+  "actual_model_loading_authorized": false,
+  "actual_demo_prediction_authorized": false,
+  "research_dataset_access_authorized": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "dependency_consistency": {
+    "pandas_runtime": "3.1.1",
+    "pandas_pin": "3.0.6",
+    "status": "PENDING_NONBLOCKING"
+  },
+  "visual_qa": {
+    "status": "PASS_WITH_NONBLOCKING_PENDING",
+    "exact_viewport_matrix_verified": false,
+    "runtime_screenshot_persisted": false
+  },
+  "inherited_provenance_pending_preserved": true,
+  "acceptance_checks": {
+    "pass": 23,
+    "fail": 0,
+    "pending": 4,
+    "blocking_pending": 0
+  },
+  "source_report": "outputs/application/dashboard/dashboard_report.json",
+  "next_step": "9D.2 only after its own authorization; not executed here",
+  "sha256_verification": {
+    "status": "PASS",
+    "baseline_paths": 1933,
+    "unchanged": 1929,
+    "allowed_modifications": 4,
+    "unexpected_modifications": 0,
+    "missing": 0,
+    "newly_created_paths": 18,
+    "dataset_files_opened_or_hashed": 0,
+    "after_snapshot": "outputs/verification/dashboard_9d1_protected_sha256_after.json",
+    "manifest_self_reference_excluded": true
+  }
+}

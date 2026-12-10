@@ -1,0 +1,5 @@
+﻿source_id,summary_rows,fold_count,std_is_confidence_interval,status
+baseline_cv_summary,3,5,False,PASS
+rf_cv_summary,2,5,False,PASS
+gb_reference_summary,2,5,False,PASS
+gb_cv_method_comparison,8,aggregate method comparison,False,PASS

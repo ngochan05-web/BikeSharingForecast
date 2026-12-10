@@ -1,0 +1,7 @@
+{
+  "command": ".venv/Scripts/python.exe -m pip check",
+  "returncode": 0,
+  "stdout": "No broken requirements found.",
+  "stderr": "",
+  "status": "PASS"
+}

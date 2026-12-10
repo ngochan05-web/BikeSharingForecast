@@ -1,0 +1,3 @@
+split,n_samples,negative_prediction_count,negative_prediction_pct,raw_prediction_min,raw_prediction_max,raw_prediction_mean,clipped_prediction_min,clipped_prediction_max,clipped_prediction_mean,changed_prediction_count
+train,10437,0,0.0,1.11,744.48,145.44849383603207,1.11,744.48,145.44849383603207,0
+validation,3478,0,0.0,2.18,666.17,178.72014582135327,2.18,666.17,178.72014582135327,0

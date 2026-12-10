@@ -1,0 +1,23 @@
+{
+  "step": "9D.2",
+  "mode": "read-only summary integration and UI verification",
+  "summary_artifact_identities": 17,
+  "source_reads_per_verified_service_load": 17,
+  "browser_page_views": {
+    "dashboard_initial": 1,
+    "dataset": 1,
+    "dashboard_after_navigation": 1
+  },
+  "browser_navigation_transitions": 2,
+  "AppTest_page_render_in_final_suite": 1,
+  "screenshot_files_saved": 0,
+  "actual_model_deserializations": 0,
+  "actual_demo_predictions": 0,
+  "research_fit": 0,
+  "research_predict": 0,
+  "research_refit": 0,
+  "standalone_research_transform": 0,
+  "raw_or_processed_dataset_reads": 0,
+  "dataset_hashes": 0,
+  "external_api_calls": 0
+}

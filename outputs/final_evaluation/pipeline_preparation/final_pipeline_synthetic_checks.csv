@@ -1,0 +1,11 @@
+﻿check_id,status,evidence
+synthetic_method_coverage,PASS,4 methods
+research_execution_guard,PASS,0 research fit/predict calls; no research loader exists
+all_test_predictions_before_target,PASS,4 verified prediction checkpoints before synthetic target accessor
+prediction_identity_alignment,PASS,288 unique method/row identities
+unknown_category_handling,PASS,"{'scope': 'synthetic', 'method_id': 'random_forest_reference', 'matrix_type': 'csr_matrix', 'matrix_shape': [72, 99], 'dtype': 'float64', 'feature_count': 99, 'finite_values': True, 'unknown_test_weather_category': True, 'encoder_handle_unknown': 'ignore', 'feature_names_match_transformed_columns': True, 'encoder_categories_unchanged_during_test_transform': True}"
+model_persistence_prediction_round_trip,PASS,"[{'scope': 'synthetic', 'method_id': 'global_mean', 'pre_and_post_persistence_predictions_match': True, 'maximum_absolute_prediction_difference': 0.0, 'status': 'PASS'}, {'scope': 'synthetic', 'method_id': 'hourly_mean', 'pre_and_post_persistence_predictions_match': True, 'maximum_absolute_prediction_difference': 0.0, 'status': 'PASS'}, {'scope': 'synthetic', 'method_id': 'hour_workingday_mean', 'pre_and_post_persistence_predictions_match': True, 'maximum_absolute_prediction_difference': 0.0, 'status': 'PASS'}, {'scope': 'synthetic', 'method_id': 'random_forest_reference', 'pre_and_post_persistence_predictions_match': True, 'maximum_absolute_prediction_difference': 5.684341886080802e-14, 'status': 'PASS'}]"
+target_leakage_columns_rejected,PASS,synthetic regression test
+strict_json_and_no_nonfinite,PASS,all reports serialized with allow_nan=False
+academic_acceptance_locked_false,PASS,academic_acceptance=false
+checkpoint_resume_read_only,PASS,all four synthetic models and prediction checkpoints re-verified without fit/predict

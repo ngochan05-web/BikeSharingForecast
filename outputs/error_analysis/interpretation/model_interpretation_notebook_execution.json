@@ -1,0 +1,17 @@
+{
+  "step": "8D",
+  "notebook": "notebooks/08_error_analysis.ipynb",
+  "total_cells": 41,
+  "code_cells": 20,
+  "code_cells_succeeded": 20,
+  "code_cells_failed": 0,
+  "prior_8b_8c_cell_count": 27,
+  "prior_8b_8c_source_prefix_preserved": true,
+  "step8d_appended_cell_count": 14,
+  "notebook_reads_saved_interpretation_artifacts_only": true,
+  "research_fit_count": 0,
+  "research_predict_count": 0,
+  "model_deserialization_count": 0,
+  "dataset_access_count": 0,
+  "academic_acceptance": false
+}

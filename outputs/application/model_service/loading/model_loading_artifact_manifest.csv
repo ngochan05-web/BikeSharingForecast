@@ -1,0 +1,14 @@
+relative_path,artifact_type,size_bytes,sha256,scope
+outputs/application/model_service/loading/model_artifact_verification.json,json,964,58f73fce76a164cf3a10227b337e80badec3aab139676cf988c94dc2a918cb0e,9B.2 single authorized load and metadata inspection; no model copy
+outputs/application/model_service/loading/model_environment_compatibility.json,json,769,2fd010aea0a5eb0a547ea7f6864689d2b1963fe2c450ba1e2a77de8d3fb9e7fe,9B.2 single authorized load and metadata inspection; no model copy
+outputs/application/model_service/loading/model_loading_acceptance_checks.csv,csv,1943,d5f34b73c426052a7d2bf500324414ccd26cc55d9298f64e89013e64afcce856,9B.2 single authorized load and metadata inspection; no model copy
+outputs/application/model_service/loading/model_loading_attempt_ledger.json,json,370,eaeeba0f09ea1c82f5868fd654b37f89f3adf012c83667d989980fd6c08f0c3e,9B.2 single authorized load and metadata inspection; no model copy
+outputs/application/model_service/loading/model_loading_authorization_confirmation.json,json,1513,07dd13a8fa456dea3646fc6e98b865b912cfe67e0b360c232b7a8950ccecf63b,9B.2 single authorized load and metadata inspection; no model copy
+outputs/application/model_service/loading/model_loading_dependency_check.json,json,164,bbe6723be3d263f73d8e4104e63eda222de6ec0f2ed52cf949d9488b56eec2e6,9B.2 single authorized load and metadata inspection; no model copy
+outputs/application/model_service/loading/model_loading_execution_log.json,json,977,ef6f27f883d617a8e18835a2dff13ec84e480b94c814848bc9c8e36763f4cbbd,9B.2 single authorized load and metadata inspection; no model copy
+outputs/application/model_service/loading/model_loading_report.json,json,25341,04584cb5c71f70c8a22d28aaa6f5fe73f0e8a1810683ac45310f335afa94c479,9B.2 single authorized load and metadata inspection; no model copy
+outputs/application/model_service/loading/model_runtime_configuration_comparison.csv,csv,332,49ff2cd4a4e6329701869f6f8c5a8999b07cb9ff01d77a7ff17fd29f61f548e4,9B.2 single authorized load and metadata inspection; no model copy
+outputs/application/model_service/loading/model_runtime_diagnostics_comparison.csv,csv,969,d0f9cc24d95e4a4101eba33aa8b482ed1d671dad127f3133889c60ee13603d78,9B.2 single authorized load and metadata inspection; no model copy
+outputs/application/model_service/loading/model_runtime_inspection.json,json,10149,afd933128c9dfe14961b2f8b94027a33103cde3b6086abf0442ff604ef30f875,9B.2 single authorized load and metadata inspection; no model copy
+outputs/application/model_service/loading/model_runtime_schema_comparison.csv,csv,148,818d62937e21d996897d459b226cf020707d49792460a2277ff11cbdddf1b437,9B.2 single authorized load and metadata inspection; no model copy
+outputs/application/model_service/loading/step9b3_handoff.json,json,1434,52b3314d5cf7e5ce9f9c8534103c3d023d1efe67c963fa33e2813900d989fcea,9B.2 single authorized load and metadata inspection; no model copy

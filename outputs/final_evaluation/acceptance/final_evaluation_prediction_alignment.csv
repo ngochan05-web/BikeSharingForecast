@@ -1,0 +1,5 @@
+﻿method_id,rows,unique_identities,actual_aligned,timestamp_aligned,forecast_origin_aligned,hour_index_aligned,finite,clipping_valid,residual_convention,status
+global_mean,3464,3464,True,True,True,True,True,True,actual - clipped_prediction,PASS
+hourly_mean,3464,3464,True,True,True,True,True,True,actual - clipped_prediction,PASS
+hour_workingday_mean,3464,3464,True,True,True,True,True,True,actual - clipped_prediction,PASS
+random_forest_reference,3464,3464,True,True,True,True,True,True,actual - clipped_prediction,PASS

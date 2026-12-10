@@ -1,0 +1,27 @@
+{
+  "schema": [
+    "method_id",
+    "row_identifier",
+    "timestamp",
+    "forecast_origin",
+    "forecast_hour_index",
+    "actual",
+    "raw_prediction",
+    "clipped_prediction",
+    "residual",
+    "absolute_error",
+    "squared_error"
+  ],
+  "identity_join": "join by stable row_identifier and timestamp; never row order alone",
+  "timestamp_source": "typed temporal metadata, never integer row positions",
+  "prediction_policy": "clipped_prediction = max(0, raw_prediction)",
+  "preserve_raw": true,
+  "round_before_metrics": false,
+  "metrics": [
+    "MAE",
+    "RMSE",
+    "R2"
+  ],
+  "undefined_r2": "null plus reason",
+  "same_rows_for_all_methods": true
+}

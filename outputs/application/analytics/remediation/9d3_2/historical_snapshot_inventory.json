@@ -1,0 +1,153 @@
+{
+  "step": "9D.3.2",
+  "snapshots": [
+    {
+      "snapshot_id": "A_9d3_reference",
+      "path": "outputs/verification/application_9d3_protected_sha256_after.json",
+      "step": "9D.3",
+      "capture_stage": "historical record; stage field absent",
+      "digest_entry_count": 1973,
+      "path_only_created_count": 22,
+      "duplicate_paths": 0,
+      "invalid_sha256": 0,
+      "snapshot_missing_count": 0,
+      "excluded_paths": [
+        "data/raw/**",
+        "data/processed/**"
+      ]
+    },
+    {
+      "snapshot_id": "B_9d3_1_late_before",
+      "path": "outputs/verification/application_9d3_1_protected_sha256_before.json",
+      "step": "9D.3.1",
+      "capture_stage": "before_remaining_remediation_changes",
+      "digest_entry_count": 1992,
+      "path_only_created_count": 0,
+      "duplicate_paths": 0,
+      "invalid_sha256": 0,
+      "snapshot_missing_count": 0,
+      "excluded_paths": [
+        "outputs/eda/tables/daily_demand.csv",
+        "data/raw/**",
+        "data/processed/**"
+      ]
+    },
+    {
+      "snapshot_id": "C_9d3_1_after",
+      "path": "outputs/verification/application_9d3_1_protected_sha256_after.json",
+      "step": "9D.3.1",
+      "capture_stage": "after_remediation_and_full_verification",
+      "digest_entry_count": 1992,
+      "path_only_created_count": 17,
+      "duplicate_paths": 0,
+      "invalid_sha256": 0,
+      "snapshot_missing_count": 0,
+      "excluded_paths": [
+        "data/processed/**",
+        "data/raw/**",
+        "outputs/eda/tables/daily_demand.csv"
+      ]
+    },
+    {
+      "snapshot_id": "D_9d3_2_before",
+      "path": "outputs/verification/application_9d3_2_protected_sha256_before.json",
+      "step": "9D.3.2",
+      "capture_stage": "before_any_9D3_2_source_test_document_or_artifact_edits",
+      "digest_entry_count": 2011,
+      "path_only_created_count": 0,
+      "duplicate_paths": 0,
+      "invalid_sha256": 0,
+      "snapshot_missing_count": 0,
+      "excluded_paths": [
+        "data/processed/**",
+        "data/raw/**",
+        "outputs/eda/tables/daily_demand.csv"
+      ]
+    }
+  ],
+  "historical_9D3_before_after": {
+    "before": "outputs/verification/application_9d3_protected_sha256_before.json",
+    "after": "outputs/verification/application_9d3_protected_sha256_after.json",
+    "before_count": 1973,
+    "after_count": 1973,
+    "changed_common_paths": [
+      "README.md",
+      "bikeflow_app/pages/data_analytics.py",
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md"
+    ],
+    "declared_allowed_modifications": [
+      "README.md",
+      "bikeflow_app/pages/data_analytics.py",
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md"
+    ],
+    "changed_paths_match_declared": true,
+    "missing_after": [],
+    "newly_created_path_only": [
+      "bikeflow_app/services/analytics_service.py",
+      "bikeflow_app/ui/analytics_view.py",
+      "docs/application_data_analytics.md",
+      "outputs/application/analytics/analytics_acceptance_checks.csv",
+      "outputs/application/analytics/analytics_artifact_manifest.csv",
+      "outputs/application/analytics/analytics_artifact_source_registry.csv",
+      "outputs/application/analytics/analytics_chart_verification.csv",
+      "outputs/application/analytics/analytics_component_inventory.csv",
+      "outputs/application/analytics/analytics_data_contract.json",
+      "outputs/application/analytics/analytics_data_validation_report.json",
+      "outputs/application/analytics/analytics_dependency_consistency_report.json",
+      "outputs/application/analytics/analytics_execution_log.json",
+      "outputs/application/analytics/analytics_feature_evidence_verification.csv",
+      "outputs/application/analytics/analytics_figure_inventory.csv",
+      "outputs/application/analytics/analytics_report.json",
+      "outputs/application/analytics/analytics_scope_verification.json",
+      "outputs/application/analytics/analytics_visual_qa.csv",
+      "outputs/application/analytics/step9d4_handoff.json",
+      "outputs/verification/application_9d3_protected_sha256_after.json",
+      "outputs/verification/application_9d3_protected_sha256_before.json",
+      "outputs/verification/application_9d3_test_inventory.json",
+      "tests/test_application_analytics_9d3.py"
+    ],
+    "daily_historical_digest_before": "17532d14afc84aabf76d18fce51bce267993d994ee094b0bd13b50fde0f0c2d9",
+    "daily_historical_digest_after": "17532d14afc84aabf76d18fce51bce267993d994ee094b0bd13b50fde0f0c2d9",
+    "daily_saved_digest_same": true
+  },
+  "snapshot_file_cross_integrity_against_D": [
+    {
+      "path": "outputs/verification/application_9d3_protected_sha256_before.json",
+      "digest_saved_in_D": "ff299f5d95294cbc768c7d3462151df9f54838482fdb5681ca29a1f69f178b4b",
+      "current_digest": "ff299f5d95294cbc768c7d3462151df9f54838482fdb5681ca29a1f69f178b4b",
+      "status": "PASS_MATCH"
+    },
+    {
+      "path": "outputs/verification/application_9d3_protected_sha256_after.json",
+      "digest_saved_in_D": "e7d3cefec6e91453add801c5a3ed1bdbf84b20e57a20437ddbe99257886012b6",
+      "current_digest": "e7d3cefec6e91453add801c5a3ed1bdbf84b20e57a20437ddbe99257886012b6",
+      "status": "PASS_MATCH"
+    },
+    {
+      "path": "outputs/verification/application_9d3_1_protected_sha256_before.json",
+      "digest_saved_in_D": "55c94e02855b4e740053283055a1d4c7ba327c37f391a4c87d5f639e752bf6d1",
+      "current_digest": "55c94e02855b4e740053283055a1d4c7ba327c37f391a4c87d5f639e752bf6d1",
+      "status": "PASS_MATCH"
+    },
+    {
+      "path": "outputs/verification/application_9d3_1_protected_sha256_after.json",
+      "digest_saved_in_D": "6215666b11388d5c320ffb270dc42474b06eede27318db366ce4dddfc79f8b61",
+      "current_digest": "6215666b11388d5c320ffb270dc42474b06eede27318db366ce4dddfc79f8b61",
+      "status": "PASS_MATCH"
+    },
+    {
+      "path": "outputs/verification/application_9d3_1_test_inventory.json",
+      "digest_saved_in_D": "d77edd7c1d2d75261b37820a89da739c72512bf8b2d2b0dd926e817750e20adb",
+      "current_digest": "d77edd7c1d2d75261b37820a89da739c72512bf8b2d2b0dd926e817750e20adb",
+      "status": "PASS_MATCH"
+    }
+  ],
+  "restricted_paths_not_reopened_or_rehashed": [
+    "data/processed/**",
+    "data/raw/**",
+    "outputs/eda/tables/daily_demand.csv"
+  ],
+  "historical_snapshot_authenticity_limit": "No signature infrastructure was found; saved snapshots are mutually cross-referenced by digest where D records their hashes. A digest verifies bytes against the recorded digest, not who created the record."
+}

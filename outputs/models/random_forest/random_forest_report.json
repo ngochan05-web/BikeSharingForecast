@@ -1,0 +1,695 @@
+{
+  "project": "BikeSharingForecast",
+  "model": "RandomForestRegressor",
+  "initial_experiment": true,
+  "source_training_report": "outputs/models/random_forest/random_forest_training_report.json",
+  "dataset_fingerprint": {
+    "algorithm": "SHA-256",
+    "path": "data/processed/hour_cleaned.csv",
+    "sha256": "E9214426E557B2696F76A13D94DA75D1E30284C0A52A364B68E1DC96B1B835C1"
+  },
+  "temporal_split": {
+    "train": {
+      "row_count": 10437,
+      "start_timestamp": "2011-01-01 00:00:00",
+      "end_timestamp": "2012-03-15 23:00:00"
+    },
+    "validation": {
+      "row_count": 3478,
+      "start_timestamp": "2012-03-16 00:00:00",
+      "end_timestamp": "2012-08-07 23:00:00"
+    },
+    "test": {
+      "row_count": 3464,
+      "start_timestamp": "2012-08-08 00:00:00",
+      "end_timestamp": "2012-12-31 23:00:00"
+    }
+  },
+  "feature_schema": {
+    "raw_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "engineered_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "is_rush_hour",
+      "is_nonworking_peak",
+      "day_period",
+      "hour_workingday"
+    ],
+    "transformed_feature_count": 116
+  },
+  "model_configuration": {
+    "n_estimators": 100,
+    "criterion": "squared_error",
+    "max_depth": null,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 1.0,
+    "bootstrap": true,
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "training_metrics": [
+    {
+      "split": "train",
+      "prediction_type": "raw",
+      "n_samples": 10437,
+      "mae": 9.671086694771805,
+      "rmse": 15.715990946795568,
+      "r2": 0.9864229396210195,
+      "r2_status": "defined",
+      "primary_for_initial_experiment": false,
+      "fit_scope": "train",
+      "evaluation_scope": "train"
+    },
+    {
+      "split": "train",
+      "prediction_type": "clipped",
+      "n_samples": 10437,
+      "mae": 9.671086694771805,
+      "rmse": 15.715990946795568,
+      "r2": 0.9864229396210195,
+      "r2_status": "defined",
+      "primary_for_initial_experiment": true,
+      "fit_scope": "train",
+      "evaluation_scope": "train"
+    },
+    {
+      "split": "validation",
+      "prediction_type": "raw",
+      "n_samples": 3478,
+      "mae": 90.0988948150278,
+      "rmse": 123.33556735604701,
+      "r2": 0.6729442739054752,
+      "r2_status": "defined",
+      "primary_for_initial_experiment": false,
+      "fit_scope": "train",
+      "evaluation_scope": "validation"
+    },
+    {
+      "split": "validation",
+      "prediction_type": "clipped",
+      "n_samples": 3478,
+      "mae": 90.0988948150278,
+      "rmse": 123.33556735604701,
+      "r2": 0.6729442739054752,
+      "r2_status": "defined",
+      "primary_for_initial_experiment": true,
+      "fit_scope": "train",
+      "evaluation_scope": "validation"
+    }
+  ],
+  "validation_metrics_recalculated": {
+    "raw": {
+      "mae": 90.0988948150278,
+      "rmse": 123.33556735604701,
+      "r2": 0.6729442739054752
+    },
+    "clipped": {
+      "mae": 90.0988948150278,
+      "rmse": 123.33556735604701,
+      "r2": 0.6729442739054752
+    }
+  },
+  "baseline_comparison": [
+    {
+      "split": "train",
+      "reference_baseline": "Global Mean",
+      "baseline_prediction_column": "global_mean_prediction",
+      "prediction_type": "clipped",
+      "reference_mae": 107.08842496388701,
+      "random_forest_mae": 9.671086694771805,
+      "mae_difference_rf_minus_baseline": -97.4173382691152,
+      "improvement_pct": 90.9690643988525,
+      "improvement_status": "defined"
+    },
+    {
+      "split": "train",
+      "reference_baseline": "Hourly Mean",
+      "baseline_prediction_column": "hourly_mean_prediction",
+      "prediction_type": "clipped",
+      "reference_mae": 65.56836219737791,
+      "random_forest_mae": 9.671086694771805,
+      "mae_difference_rf_minus_baseline": -55.89727550260611,
+      "improvement_pct": 85.25037629328105,
+      "improvement_status": "defined"
+    },
+    {
+      "split": "train",
+      "reference_baseline": "Hour × Workingday Mean",
+      "baseline_prediction_column": "hour_workingday_prediction",
+      "prediction_type": "clipped",
+      "reference_mae": 53.050316620645944,
+      "random_forest_mae": 9.671086694771805,
+      "mae_difference_rf_minus_baseline": -43.37922992587414,
+      "improvement_pct": 81.76997365740878,
+      "improvement_status": "defined"
+    },
+    {
+      "split": "validation",
+      "reference_baseline": "Global Mean",
+      "baseline_prediction_column": "global_mean_prediction",
+      "prediction_type": "clipped",
+      "reference_mae": 187.74684218016552,
+      "random_forest_mae": 90.0988948150278,
+      "mae_difference_rf_minus_baseline": -97.64794736513771,
+      "improvement_pct": 52.010433960552504,
+      "improvement_status": "defined"
+    },
+    {
+      "split": "validation",
+      "reference_baseline": "Hourly Mean",
+      "baseline_prediction_column": "hourly_mean_prediction",
+      "prediction_type": "clipped",
+      "reference_mae": 134.10333654150375,
+      "random_forest_mae": 90.0988948150278,
+      "mae_difference_rf_minus_baseline": -44.004441726475946,
+      "improvement_pct": 32.81383063340633,
+      "improvement_status": "defined"
+    },
+    {
+      "split": "validation",
+      "reference_baseline": "Hour × Workingday Mean",
+      "baseline_prediction_column": "hour_workingday_prediction",
+      "prediction_type": "clipped",
+      "reference_mae": 125.8426423551082,
+      "random_forest_mae": 90.0988948150278,
+      "mae_difference_rf_minus_baseline": -35.74374754008039,
+      "improvement_pct": 28.403525920265675,
+      "improvement_status": "defined"
+    }
+  ],
+  "linear_regression_comparison": [
+    {
+      "split": "train",
+      "n_samples": 10437,
+      "linear_mae": 41.33700526178824,
+      "random_forest_mae": 9.671086694771805,
+      "mae_difference_rf_minus_linear": -31.665918567016437,
+      "mae_improvement_pct_vs_linear": 76.60428801379156,
+      "linear_rmse": 58.49457331799899,
+      "random_forest_rmse": 15.715990946795568,
+      "rmse_difference_rf_minus_linear": -42.77858237120343,
+      "linear_r2": 0.8119153452413772,
+      "random_forest_r2": 0.9864229396210195,
+      "r2_difference_rf_minus_linear": 0.17450759437964225,
+      "difference_convention": "RF metric minus Linear Regression metric"
+    },
+    {
+      "split": "validation",
+      "n_samples": 3478,
+      "linear_mae": 103.49065022977514,
+      "random_forest_mae": 90.0988948150278,
+      "mae_difference_rf_minus_linear": -13.391755414747337,
+      "mae_improvement_pct_vs_linear": 12.940063073344584,
+      "linear_rmse": 142.39452400857797,
+      "random_forest_rmse": 123.33556735604701,
+      "rmse_difference_rf_minus_linear": -19.058956652530966,
+      "linear_r2": 0.5640550394774899,
+      "random_forest_r2": 0.6729442739054752,
+      "r2_difference_rf_minus_linear": 0.10888923442798526,
+      "difference_convention": "RF metric minus Linear Regression metric"
+    }
+  ],
+  "generalization_comparison": [
+    {
+      "model_name": "Linear Regression",
+      "train_mae": 41.33700526178824,
+      "validation_mae": 103.49065022977514,
+      "mae_gap": 62.1536449679869,
+      "validation_train_mae_ratio": 2.5035836431392737,
+      "train_rmse": 58.49457331799899,
+      "validation_rmse": 142.39452400857797,
+      "rmse_gap": 83.89995069057898,
+      "train_r2": 0.8119153452413772,
+      "validation_r2": 0.5640550394774899,
+      "r2_gap": 0.2478603057638873
+    },
+    {
+      "model_name": "Random Forest",
+      "train_mae": 9.671086694771805,
+      "validation_mae": 90.0988948150278,
+      "mae_gap": 80.427808120256,
+      "validation_train_mae_ratio": 9.316315493659603,
+      "train_rmse": 15.715990946795568,
+      "validation_rmse": 123.33556735604701,
+      "rmse_gap": 107.61957640925144,
+      "train_r2": 0.9864229396210195,
+      "validation_r2": 0.6729442739054752,
+      "r2_gap": 0.3134786657155443
+    }
+  ],
+  "reconstruction_verification": {
+    "reason": "Không lưu estimator ở 6C.2; cần fitted estimator để trích impurity importance và tree structure.",
+    "fit_count": 1,
+    "fit_scope": "train only",
+    "reconstruction_fit_time_seconds": 45.14476289999948,
+    "original_fit_time_seconds_preserved": 49.82306740000058,
+    "validation_raw_predictions_match": true,
+    "validation_clipped_predictions_match": true,
+    "train_validation_metrics_match_original_csv": true,
+    "max_abs_validation_raw_prediction_difference": 0.0,
+    "comparison_tolerance": {
+      "rtol": 1e-10,
+      "atol": 1e-10
+    }
+  },
+  "feature_importance": {
+    "method": "RandomForestRegressor impurity-based feature_importances_",
+    "count": 116,
+    "sum": 1.0,
+    "top10_transformed": [
+      {
+        "transformed_feature_index": 114,
+        "transformed_feature_name": "binary__is_rush_hour",
+        "engineered_feature_name": "is_rush_hour",
+        "feature_group": "binary",
+        "importance": 0.2963792788369871,
+        "importance_pct": 29.637927883698712,
+        "rank": 1,
+        "cumulative_importance_pct": 29.637927883698712
+      },
+      {
+        "transformed_feature_index": 54,
+        "transformed_feature_name": "categorical__day_period_night",
+        "engineered_feature_name": "day_period",
+        "feature_group": "categorical",
+        "importance": 0.15342307488950768,
+        "importance_pct": 15.342307488950768,
+        "rank": 2,
+        "cumulative_importance_pct": 44.98023537264948
+      },
+      {
+        "transformed_feature_index": 104,
+        "transformed_feature_name": "numerical__atemp",
+        "engineered_feature_name": "atemp",
+        "feature_group": "numerical",
+        "importance": 0.09696803617528528,
+        "importance_pct": 9.696803617528529,
+        "rank": 3,
+        "cumulative_importance_pct": 54.677038990178005
+      },
+      {
+        "transformed_feature_index": 103,
+        "transformed_feature_name": "numerical__temp",
+        "engineered_feature_name": "temp",
+        "feature_group": "numerical",
+        "importance": 0.07555812356665396,
+        "importance_pct": 7.555812356665396,
+        "rank": 4,
+        "cumulative_importance_pct": 62.2328513468434
+      },
+      {
+        "transformed_feature_index": 115,
+        "transformed_feature_name": "binary__is_nonworking_peak",
+        "engineered_feature_name": "is_nonworking_peak",
+        "feature_group": "binary",
+        "importance": 0.07311017666189573,
+        "importance_pct": 7.311017666189573,
+        "rank": 5,
+        "cumulative_importance_pct": 69.54386901303297
+      },
+      {
+        "transformed_feature_index": 107,
+        "transformed_feature_name": "numerical__hour_sin",
+        "engineered_feature_name": "hour_sin",
+        "feature_group": "numerical",
+        "importance": 0.06918737328004668,
+        "importance_pct": 6.918737328004668,
+        "rank": 6,
+        "cumulative_importance_pct": 76.46260634103764
+      },
+      {
+        "transformed_feature_index": 105,
+        "transformed_feature_name": "numerical__hum",
+        "engineered_feature_name": "hum",
+        "feature_group": "numerical",
+        "importance": 0.045924907800388944,
+        "importance_pct": 4.5924907800388945,
+        "rank": 7,
+        "cumulative_importance_pct": 81.05509712107654
+      },
+      {
+        "transformed_feature_index": 106,
+        "transformed_feature_name": "numerical__windspeed",
+        "engineered_feature_name": "windspeed",
+        "feature_group": "numerical",
+        "importance": 0.01858751918521116,
+        "importance_pct": 1.8587519185211159,
+        "rank": 8,
+        "cumulative_importance_pct": 82.91384903959765
+      },
+      {
+        "transformed_feature_index": 49,
+        "transformed_feature_name": "categorical__weathersit_3",
+        "engineered_feature_name": "weathersit",
+        "feature_group": "categorical",
+        "importance": 0.017557064305235286,
+        "importance_pct": 1.7557064305235286,
+        "rank": 9,
+        "cumulative_importance_pct": 84.66955547012118
+      },
+      {
+        "transformed_feature_index": 108,
+        "transformed_feature_name": "numerical__hour_cos",
+        "engineered_feature_name": "hour_cos",
+        "feature_group": "numerical",
+        "importance": 0.0168075555920258,
+        "importance_pct": 1.6807555592025802,
+        "rank": 10,
+        "cumulative_importance_pct": 86.35031102932376
+      }
+    ],
+    "limitations": [
+      "Impurity importance may favor features with many possible split points.",
+      "Correlated features may share or mask importance.",
+      "Aggregating One-Hot outputs does not remove those biases.",
+      "Importance is not causal evidence and low importance alone does not make a feature useless.",
+      "Permutation importance and feature selection were not performed."
+    ]
+  },
+  "grouped_feature_importance": {
+    "candidate_count": 20,
+    "sum": 1.0,
+    "top10": [
+      {
+        "engineered_feature_name": "is_rush_hour",
+        "transformed_column_count": 1,
+        "total_importance": 0.2963792788369871,
+        "feature_group": "binary",
+        "feature_origin": "engineered",
+        "feature_type": "binary",
+        "importance_pct": 29.637927883698712,
+        "rank": 1
+      },
+      {
+        "engineered_feature_name": "day_period",
+        "transformed_column_count": 4,
+        "total_importance": 0.1558773051468704,
+        "feature_group": "categorical",
+        "feature_origin": "engineered",
+        "feature_type": "categorical",
+        "importance_pct": 15.58773051468704,
+        "rank": 2
+      },
+      {
+        "engineered_feature_name": "atemp",
+        "transformed_column_count": 1,
+        "total_importance": 0.09696803617528528,
+        "feature_group": "numerical",
+        "feature_origin": "original",
+        "feature_type": "numerical",
+        "importance_pct": 9.696803617528529,
+        "rank": 3
+      },
+      {
+        "engineered_feature_name": "temp",
+        "transformed_column_count": 1,
+        "total_importance": 0.07555812356665396,
+        "feature_group": "numerical",
+        "feature_origin": "original",
+        "feature_type": "numerical",
+        "importance_pct": 7.555812356665396,
+        "rank": 4
+      },
+      {
+        "engineered_feature_name": "is_nonworking_peak",
+        "transformed_column_count": 1,
+        "total_importance": 0.07311017666189573,
+        "feature_group": "binary",
+        "feature_origin": "engineered",
+        "feature_type": "binary",
+        "importance_pct": 7.311017666189573,
+        "rank": 5
+      },
+      {
+        "engineered_feature_name": "hour_sin",
+        "transformed_column_count": 1,
+        "total_importance": 0.06918737328004668,
+        "feature_group": "numerical",
+        "feature_origin": "engineered",
+        "feature_type": "numerical",
+        "importance_pct": 6.918737328004668,
+        "rank": 6
+      },
+      {
+        "engineered_feature_name": "hour_workingday",
+        "transformed_column_count": 48,
+        "total_importance": 0.046310573181110225,
+        "feature_group": "categorical",
+        "feature_origin": "engineered",
+        "feature_type": "categorical",
+        "importance_pct": 4.631057318111022,
+        "rank": 7
+      },
+      {
+        "engineered_feature_name": "hum",
+        "transformed_column_count": 1,
+        "total_importance": 0.045924907800388944,
+        "feature_group": "numerical",
+        "feature_origin": "original",
+        "feature_type": "numerical",
+        "importance_pct": 4.5924907800388945,
+        "rank": 8
+      },
+      {
+        "engineered_feature_name": "hr",
+        "transformed_column_count": 24,
+        "total_importance": 0.02782393158100867,
+        "feature_group": "categorical",
+        "feature_origin": "original",
+        "feature_type": "categorical",
+        "importance_pct": 2.782393158100867,
+        "rank": 9
+      },
+      {
+        "engineered_feature_name": "weathersit",
+        "transformed_column_count": 4,
+        "total_importance": 0.02217089902628697,
+        "feature_group": "categorical",
+        "feature_origin": "original",
+        "feature_type": "categorical",
+        "importance_pct": 2.217089902628697,
+        "rank": 10
+      }
+    ],
+    "interpretation_scope": "sum of transformed outputs to each of the 20 candidate features only"
+  },
+  "tree_statistics": {
+    "tree_count": 100,
+    "max_depth_min": 31,
+    "max_depth_mean": 34.82,
+    "max_depth_max": 42,
+    "node_count_min": 12233,
+    "node_count_mean": 12423.78,
+    "node_count_max": 12631,
+    "leaf_count_min": 6117,
+    "leaf_count_mean": 6212.39,
+    "leaf_count_max": 6316
+  },
+  "prediction_diagnostics": [
+    {
+      "split": "train",
+      "n_samples": 10437,
+      "negative_prediction_count": 0,
+      "negative_prediction_pct": 0.0,
+      "raw_prediction_min": 1.11,
+      "raw_prediction_max": 744.48,
+      "raw_prediction_mean": 145.44849383603207,
+      "clipped_prediction_min": 1.11,
+      "clipped_prediction_max": 744.48,
+      "clipped_prediction_mean": 145.44849383603207,
+      "changed_prediction_count": 0
+    },
+    {
+      "split": "validation",
+      "n_samples": 3478,
+      "negative_prediction_count": 0,
+      "negative_prediction_pct": 0.0,
+      "raw_prediction_min": 2.18,
+      "raw_prediction_max": 666.17,
+      "raw_prediction_mean": 178.72014582135327,
+      "clipped_prediction_min": 2.18,
+      "clipped_prediction_max": 666.17,
+      "clipped_prediction_mean": 178.72014582135327,
+      "changed_prediction_count": 0
+    }
+  ],
+  "figures": [
+    "outputs/models/random_forest/figures/01_validation_mae_comparison.png",
+    "outputs/models/random_forest/figures/02_train_validation_metrics.png",
+    "outputs/models/random_forest/figures/03_actual_vs_predicted.png",
+    "outputs/models/random_forest/figures/04_validation_first_week_predictions.png",
+    "outputs/models/random_forest/figures/05_top20_feature_importances.png",
+    "outputs/models/random_forest/figures/06_grouped_feature_importances.png",
+    "outputs/models/random_forest/figures/07_validation_residual_distribution.png",
+    "outputs/models/random_forest/figures/08_tree_depth_distribution.png",
+    "outputs/models/random_forest/figures/09_tree_complexity.png",
+    "outputs/models/random_forest/figures/10_raw_vs_clipped_metrics.png"
+  ],
+  "known_limitations": [
+    "Initial experiment only; no final model choice.",
+    "No test evaluation, cross-validation, tuning, or feature selection.",
+    "Six evidence-changed decisions still need group review; old numeric evidence snapshots are unavailable.",
+    "Peak-hour rules were chosen from the full training target before future temporal CV; fold-level selection bias is possible.",
+    "Impurity importance is biased/conditional and not causal; no permutation importance was run.",
+    "Historical weather observations may not be available at a future forecast origin without external weather forecasts.",
+    "The dataset covers Washington D.C. in 2011–2012; it does not establish transportability to other cities or current years."
+  ],
+  "student_review": {
+    "academic_acceptance": false,
+    "initial_rf_schema_confirmation": "confirmed by group for comparability with initial Linear Regression; this does not approve a final feature set",
+    "feature_register_modified": false,
+    "student_interpretations": "group to complete"
+  },
+  "test_evaluated": false,
+  "tuning_completed": false,
+  "cross_validation_completed": false,
+  "model_exported": false,
+  "figure_checks": [
+    {
+      "path": "outputs/models/random_forest/figures/01_validation_mae_comparison.png",
+      "width_px": 2985,
+      "height_px": 1679,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "path": "outputs/models/random_forest/figures/02_train_validation_metrics.png",
+      "width_px": 3876,
+      "height_px": 1583,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "path": "outputs/models/random_forest/figures/03_actual_vs_predicted.png",
+      "width_px": 1858,
+      "height_px": 1793,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "path": "outputs/models/random_forest/figures/04_validation_first_week_predictions.png",
+      "width_px": 3579,
+      "height_px": 1678,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "path": "outputs/models/random_forest/figures/05_top20_feature_importances.png",
+      "width_px": 2985,
+      "height_px": 2306,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "path": "outputs/models/random_forest/figures/06_grouped_feature_importances.png",
+      "width_px": 2985,
+      "height_px": 2307,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "path": "outputs/models/random_forest/figures/07_validation_residual_distribution.png",
+      "width_px": 2688,
+      "height_px": 1678,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "path": "outputs/models/random_forest/figures/08_tree_depth_distribution.png",
+      "width_px": 2391,
+      "height_px": 1592,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "path": "outputs/models/random_forest/figures/09_tree_complexity.png",
+      "width_px": 2269,
+      "height_px": 1679,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "path": "outputs/models/random_forest/figures/10_raw_vs_clipped_metrics.png",
+      "width_px": 3579,
+      "height_px": 1583,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    }
+  ],
+  "artifacts": [
+    "outputs/models/random_forest/random_forest_feature_importances.csv",
+    "outputs/models/random_forest/random_forest_grouped_feature_importances.csv",
+    "outputs/models/random_forest/random_forest_tree_statistics.csv",
+    "outputs/models/random_forest/random_forest_generalization_comparison.csv",
+    "outputs/models/random_forest/random_forest_observations.csv",
+    "outputs/models/random_forest/random_forest_report.json",
+    "outputs/models/random_forest/figures/01_validation_mae_comparison.png",
+    "outputs/models/random_forest/figures/02_train_validation_metrics.png",
+    "outputs/models/random_forest/figures/03_actual_vs_predicted.png",
+    "outputs/models/random_forest/figures/04_validation_first_week_predictions.png",
+    "outputs/models/random_forest/figures/05_top20_feature_importances.png",
+    "outputs/models/random_forest/figures/06_grouped_feature_importances.png",
+    "outputs/models/random_forest/figures/07_validation_residual_distribution.png",
+    "outputs/models/random_forest/figures/08_tree_depth_distribution.png",
+    "outputs/models/random_forest/figures/09_tree_complexity.png",
+    "outputs/models/random_forest/figures/10_raw_vs_clipped_metrics.png"
+  ],
+  "pending_student_decisions": [
+    "Complete the group review of the 20 candidate features, including the six evidence-changed items whose earlier numeric snapshots are unavailable.",
+    "Write and review the 15 research observations; student_observation fields remain blank until the group supplies them.",
+    "Interpret impurity-based importance with its documented bias and correlation limitations; do not treat it as causal evidence or automatic feature selection.",
+    "Complete academic review; this initial experiment does not select a final model or feature schema."
+  ],
+  "academic_review_status": {
+    "academic_acceptance": false,
+    "student_interpretations_complete": false,
+    "feature_decision_register_modified": false
+  }
+}

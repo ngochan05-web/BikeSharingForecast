@@ -1,0 +1,319 @@
+{
+  "step": "9D.1",
+  "title": "Dashboard Implementation & Research Artifact Integration",
+  "technical_acceptance": true,
+  "acceptance_checks": {
+    "pass": 23,
+    "fail": 0,
+    "pending": 4,
+    "blocking_pending": 0
+  },
+  "input_handoff": {
+    "source": "outputs/application/ui_design/step9d_handoff.json",
+    "shell_technical_acceptance": true,
+    "ready_for_dashboard_and_data_analytics_preparation": true,
+    "model_loading_authorized": false,
+    "demo_prediction_authorized": false,
+    "research_dataset_access_authorized": false
+  },
+  "data_contract": "outputs/application/dashboard/dashboard_data_contract.json",
+  "allowlist_count": 15,
+  "dashboard_summary_artifact_reads_in_controlled_validation": 15,
+  "dataset": {
+    "name": "UCI Bike Sharing hourly data",
+    "source": "UCI Bike Sharing",
+    "geography": "Washington D.C., Hoa Kỳ",
+    "period": "2011–2012",
+    "rows": 17379,
+    "raw_columns": 17,
+    "cleaned_columns": 18,
+    "missing_values": 0,
+    "duplicates": 0,
+    "missing_hours": 165,
+    "source_scope": "Accepted data understanding/cleaning summaries; no dataset read."
+  },
+  "splits": [
+    {
+      "name": "train",
+      "rows": 10437,
+      "percentage": 60.05523908165027,
+      "start": "2011-01-01 00:00:00",
+      "end": "2012-03-15 23:00:00"
+    },
+    {
+      "name": "validation",
+      "rows": 3478,
+      "percentage": 20.01265895621152,
+      "start": "2012-03-16 00:00:00",
+      "end": "2012-08-07 23:00:00"
+    },
+    {
+      "name": "test",
+      "rows": 3464,
+      "percentage": 19.932101962138212,
+      "start": "2012-08-08 00:00:00",
+      "end": "2012-12-31 23:00:00"
+    }
+  ],
+  "final_test_metrics": [
+    {
+      "method_id": "global_mean",
+      "method": "Global Mean",
+      "mae": 174.72225691450654,
+      "rmse": 232.14297767635645,
+      "r2": -0.1108654249861476,
+      "n_samples": 3464,
+      "scope": "observed_test_rows"
+    },
+    {
+      "method_id": "hourly_mean",
+      "method": "Hourly Mean",
+      "mae": 113.45093701671273,
+      "rmse": 166.9904176394208,
+      "r2": 0.42517790923842724,
+      "n_samples": 3464,
+      "scope": "observed_test_rows"
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "method": "Hour × Workingday",
+      "mae": 101.18190972166344,
+      "rmse": 144.51637084369344,
+      "r2": 0.5694888123250357,
+      "n_samples": 3464,
+      "scope": "observed_test_rows"
+    },
+    {
+      "method_id": "random_forest_reference",
+      "method": "Random Forest Reference",
+      "mae": 86.25909276366437,
+      "rmse": 123.08346027901418,
+      "r2": 0.6877159934807124,
+      "n_samples": 3464,
+      "scope": "observed_test_rows"
+    }
+  ],
+  "research_goal": {
+    "threshold_mae": 90.7607496133702,
+    "improvement_pct": 23.967932718830397,
+    "criterion_met": true,
+    "target_pct": 20.0
+  },
+  "model": {
+    "method_id": "random_forest_reference",
+    "family": "random_forest",
+    "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+    "configuration": {
+      "bootstrap": true,
+      "criterion": "squared_error",
+      "estimator": "RandomForestRegressor",
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "n_estimators": 100,
+      "n_jobs": 2,
+      "random_state": 42
+    },
+    "raw_feature_count": 11,
+    "parent_feature_count": 18,
+    "transformed_feature_count": 114,
+    "trees": 100,
+    "random_state": 42,
+    "final_refit_complete": true,
+    "model_artifact_available": true,
+    "historically_verified": true,
+    "current_runtime_loaded": false,
+    "prediction_authorized": false,
+    "selection_criterion": "Outer validation clipped MAE theo selection protocol đã khóa; Final Test chỉ dùng đánh giá cuối."
+  },
+  "feature_families": [
+    {
+      "feature_family": "Temporal",
+      "parent_feature_count": 8,
+      "transformed_column_count": 48,
+      "grouped_importance": 0.527170146600682,
+      "importance_percent": 52.717014660068195,
+      "cumulative_importance": 0.527170146600682
+    },
+    {
+      "feature_family": "Calendar and day type",
+      "parent_feature_count": 5,
+      "transformed_column_count": 58,
+      "grouped_importance": 0.17793572450094253,
+      "importance_percent": 17.793572450094253,
+      "cumulative_importance": 0.7051058711016245
+    },
+    {
+      "feature_family": "Environmental",
+      "parent_feature_count": 5,
+      "transformed_column_count": 8,
+      "grouped_importance": 0.29489412889837574,
+      "importance_percent": 29.489412889837574,
+      "cumulative_importance": 1.0000000000000002
+    }
+  ],
+  "top_parent_features": [
+    {
+      "rank": 1,
+      "parent_feature": "day_period",
+      "transformed_column_count": 4,
+      "grouped_importance": 0.28983100053765243,
+      "importance_percent": 28.98310005376524,
+      "cumulative_importance": 0.28983100053765243,
+      "feature_type": "categorical",
+      "source_feature_group": "day_period",
+      "feature_family": "Temporal",
+      "feature_origin": "engineered"
+    },
+    {
+      "rank": 2,
+      "parent_feature": "hour_sin",
+      "transformed_column_count": 1,
+      "grouped_importance": 0.15140055917983086,
+      "importance_percent": 15.140055917983087,
+      "cumulative_importance": 0.4412315597174833,
+      "feature_type": "numerical",
+      "source_feature_group": "hour_sin",
+      "feature_family": "Temporal",
+      "feature_origin": "engineered"
+    },
+    {
+      "rank": 3,
+      "parent_feature": "atemp",
+      "transformed_column_count": 1,
+      "grouped_importance": 0.12625299853814767,
+      "importance_percent": 12.625299853814766,
+      "cumulative_importance": 0.5674845582556309,
+      "feature_type": "numerical",
+      "source_feature_group": "atemp",
+      "feature_family": "Environmental",
+      "feature_origin": "original"
+    }
+  ],
+  "saved_demo": {
+    "single_timestamp": "2026-06-15T08:00:00",
+    "single_prediction": 606.51,
+    "daily": {
+      "scenario_id": "fixed_origin_24_hour",
+      "scenario_label": "synthetic_hypothetical_june_weekday",
+      "assumption_label": "Synthetic technical assumption only; not observed weather, a weather forecast, or ground-truth demand. Season code is supplied explicitly; no date-to-season inference is made.",
+      "model_id": "random_forest_reference",
+      "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+      "prediction_rows": 24,
+      "predicted_total_rentals_24h": 5749.43,
+      "mean_hourly_prediction": 239.55958333333334,
+      "minimum_hourly_prediction": 6.31,
+      "maximum_hourly_prediction": 691.99,
+      "peak_predicted_hour": 17,
+      "lowest_predicted_hour": 3,
+      "top_three_predicted_hours": [
+        17,
+        18,
+        8
+      ],
+      "tie_policy": "For equal values, choose smaller forecast_hour_index first.",
+      "ground_truth_available": false,
+      "accuracy_metrics_computed": false,
+      "units": "predicted system-wide rentals over 24 hours; not bikes to dispatch"
+    },
+    "assumption_label": "Synthetic technical assumption only; not observed weather, a weather forecast, or ground-truth demand. Season code is supplied explicitly; no date-to-season inference is made.",
+    "ground_truth_available": false,
+    "accuracy_metrics_computed": false
+  },
+  "limitation_count_displayed": 4,
+  "provenance": {
+    "source_registry": "outputs/application/dashboard/dashboard_artifact_source_registry.csv",
+    "checksum_anchor": "outputs/verification/application_9c_protected_sha256_after.json",
+    "canonical_artifacts_modified": false
+  },
+  "visual_qa": {
+    "live_render": "PASS",
+    "browser_viewport_px": [
+      1536,
+      816
+    ],
+    "browser_zoom_percent": 75,
+    "dashboard_render_checks": 2,
+    "navigation_round_trip": "PASS",
+    "screenshots_persisted": 0,
+    "requested_viewport_matrix": "PENDING"
+  },
+  "dependency_consistency": {
+    "step": "9D.1",
+    "runtime": {
+      "python": "3.13.7",
+      "pandas": "3.1.1",
+      "streamlit": "1.67.0",
+      "plotly": "7.2.0"
+    },
+    "requirements_pandas_pin": "3.0.6",
+    "pandas_pin_consistent": false,
+    "pip_check_status": "PASS",
+    "pip_check_output": "No broken requirements found.",
+    "assessment": "Non-blocking dependency consistency PENDING; pip check only reports dependency conflicts and does not prove equality with the requirements pin. No environment or requirements changes made."
+  },
+  "testing": {
+    "new_test_file": "tests/test_application_dashboard_9d1.py",
+    "new_test_count": 10,
+    "new_tests": "PASS",
+    "full_pytest_passed": 1017,
+    "full_pytest_failed": 0,
+    "full_pytest_skipped": 0,
+    "before_node_ids": 1007,
+    "after_node_ids": 1017,
+    "old_node_ids_preserved": true,
+    "added_node_ids": 10,
+    "removed_node_ids": 0,
+    "inventory": "outputs/verification/application_9d1_test_inventory.json"
+  },
+  "sha256_protection": {
+    "baseline": "outputs/verification/application_9c_protected_sha256_after.json",
+    "before_snapshot": "outputs/verification/dashboard_9d1_protected_sha256_before.json",
+    "after_snapshot": "outputs/verification/dashboard_9d1_protected_sha256_after.json",
+    "baseline_paths": 1933,
+    "unchanged": 1929,
+    "allowed_modifications": [
+      "README.md",
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md",
+      "bikeflow_app/pages/dashboard.py"
+    ],
+    "unexpected_modifications": 0,
+    "unexpected_paths": [],
+    "missing": 0,
+    "missing_paths": [],
+    "newly_created_paths": 18,
+    "new_paths_missing": [],
+    "dataset_files_opened_or_hashed": 0,
+    "not_reverified_due_to_access_scope": [
+      "raw dataset files",
+      "processed dataset files"
+    ],
+    "manifest_self_reference_excluded": true
+  },
+  "execution_accounting": {
+    "model_deserialization": 0,
+    "actual_demo_prediction": 0,
+    "research_fit": 0,
+    "research_predict": 0,
+    "research_refit": 0,
+    "research_dataset_access": 0,
+    "external_api_calls": 0,
+    "summary_artifact_reads_per_dashboard_render": 15,
+    "formal_controlled_summary_load_reads": 15,
+    "app_test_dashboard_render_calls_in_final_full_suite": 1,
+    "browser_dashboard_renders_observed": 2,
+    "browser_navigation_checks": 2
+  },
+  "limitations": [
+    "Pandas runtime/version pin mismatch remains unresolved by design.",
+    "Exact viewport matrix not exercised.",
+    "Runtime screenshots inspected but not saved.",
+    "Four inherited provenance PENDING remain carried forward."
+  ],
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "final_model_selected": true,
+  "interactive_prediction_implemented": false
+}

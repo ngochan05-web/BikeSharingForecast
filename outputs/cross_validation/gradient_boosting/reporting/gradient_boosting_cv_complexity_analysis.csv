@@ -1,0 +1,6 @@
+﻿candidate_id,fold_id,tree_count,depth_min,depth_mean,depth_max,node_count_mean,leaf_count_mean,internal_training_loss_mean,oob_score_available,complexity_source
+gb_cv_023,fold_1,300,4,4.0,4,28.253333333333334,14.626666666666667,1192.6842943414417,True,saved candidate-fold checkpoint diagnostics; no estimator reconstruction
+gb_cv_023,fold_2,300,4,4.0,4,29.246666666666666,15.123333333333333,1396.4159931806782,True,saved candidate-fold checkpoint diagnostics; no estimator reconstruction
+gb_cv_023,fold_3,300,4,4.0,4,29.14666666666667,15.073333333333334,1505.2525077688438,True,saved candidate-fold checkpoint diagnostics; no estimator reconstruction
+gb_cv_023,fold_4,300,4,4.0,4,28.953333333333333,14.976666666666667,1568.9932843385118,True,saved candidate-fold checkpoint diagnostics; no estimator reconstruction
+gb_cv_023,fold_5,300,4,4.0,4,29.366666666666667,15.183333333333334,1814.071663036625,True,saved candidate-fold checkpoint diagnostics; no estimator reconstruction

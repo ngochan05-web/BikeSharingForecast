@@ -1,0 +1,14 @@
+{
+  "incident_id": "ANALYTICS-9D3-ACCESS-001",
+  "requested_review": "Review the preserved historical access violation, current preventive controls, and remaining impact uncertainties.",
+  "historical_execution_compliance": "FAIL",
+  "current_remediation_status": "REMEDIATED_PENDING_REVIEW",
+  "incident_closed": false,
+  "incident_closure_authorized": false,
+  "review_questions": [
+    "Does the group accept the documented workflow cause and residual unknowns?",
+    "How should the saved Figure 02 provenance involving daily and monthly aggregates be handled in the academic report without reopening the restricted table?",
+    "Does the group accept the current access controls and the disclosed SHA baseline timing limitation?"
+  ],
+  "no_historical_record_rewritten": true
+}

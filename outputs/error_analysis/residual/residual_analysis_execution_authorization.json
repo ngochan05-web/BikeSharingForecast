@@ -1,0 +1,46 @@
+{
+  "record_type": "scoped Step 8B execution authorization",
+  "authorized": true,
+  "authorization_source": "outputs/error_analysis/residual/error_analysis_protocol_confirmation.json",
+  "confirmation_fingerprint": "692d81026c4eaa1f858ffa3aa3a906bb4fdd6d04eaf2766c7bc5b1e280e943cb",
+  "authorized_scope": "read canonical saved actual targets, frozen predictions, their evaluation metadata; derive residual/error statistics and reporting; create Step 8B figures, notebook, synthetic tests and handoff",
+  "authorized_inputs": [
+    "outputs/final_evaluation/test/final_test_predictions_frozen.csv",
+    "outputs/final_evaluation/test/final_test_actual_targets.csv",
+    "outputs/final_evaluation/test/final_test_metrics.csv",
+    "outputs/final_evaluation/acceptance/final_evaluation_recomputed_metrics.csv",
+    "outputs/final_evaluation/test/final_test_evaluation_report.json",
+    "outputs/final_evaluation/test/checkpoints/"
+  ],
+  "research_dataset_access_authorized": false,
+  "saved_evaluation_artifact_access_authorized": true,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "refit_authorized": false,
+  "tuning_authorized": false,
+  "model_selection_reopened": false,
+  "test_evaluation_reopened": false,
+  "model_configuration_changes_authorized": false,
+  "test_membership_changes_authorized": false,
+  "canonical_metric_changes_authorized": false,
+  "preflight_checks": {
+    "handoff_technical": true,
+    "protocol_review_ready": true,
+    "final_model_locked_rf_reference": true,
+    "config_fingerprint_agrees": true,
+    "dataset_fingerprint_agrees": true,
+    "saved_artifact_hashes_match_8a": true,
+    "test_membership_expected": true,
+    "no_existing_confirmation_overwritten": true
+  },
+  "source_artifact_sha256": {
+    "outputs/final_evaluation/test/final_test_predictions_frozen.csv": "070ea4474eda45ad4396b43a32eecdcbe5be7cae95cebb8e4ff06be4e661b527",
+    "outputs/final_evaluation/test/final_test_actual_targets.csv": "2b100ffd1f4b72b9995ba1d72b2a194fe6b8a44ed4cee13e421e706f247b6075",
+    "outputs/final_evaluation/test/final_test_metrics.csv": "c8b11a801c49bef5e8178b2ea5e9e430c2e2c9fef7c300456d8ef2f112557bed",
+    "outputs/final_evaluation/acceptance/final_evaluation_recomputed_metrics.csv": "0b3efc4023c2bb1d96a9316bf5df123cbe0e020638bdacefdaacb6d6458369d5",
+    "outputs/final_evaluation/test/final_test_evaluation_report.json": "1a6c18fa3c3f4050dee1fc53dc84541ff993c613957db635980abf14a25a694b"
+  },
+  "test_membership_fingerprint": "2eb813b7d972967a0aa01bb94f16bb1f95873f930f3c39d25daef9e07967eb83",
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

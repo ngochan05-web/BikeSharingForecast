@@ -1,0 +1,58 @@
+{
+  "step": "9D.3.2",
+  "incident_id": "ANALYTICS-9D3-ACCESS-001",
+  "first_patch_event": "The 9D.3.1 before snapshot states it was captured after the first Analytics Service patch; contemporaneous task record identifies bikeflow_app/services/analytics_service.py as that patch target.",
+  "A_to_B_comparison": {
+    "A": "9D.3 final protected snapshot (new paths listed by path only)",
+    "B": "9D.3.1 late before snapshot, after first patch",
+    "common_digest_paths": 1972,
+    "changed_common_digest_paths": [],
+    "A_created_paths_without_digest": [
+      "bikeflow_app/services/analytics_service.py",
+      "bikeflow_app/ui/analytics_view.py",
+      "docs/application_data_analytics.md",
+      "outputs/application/analytics/analytics_acceptance_checks.csv",
+      "outputs/application/analytics/analytics_artifact_manifest.csv",
+      "outputs/application/analytics/analytics_artifact_source_registry.csv",
+      "outputs/application/analytics/analytics_chart_verification.csv",
+      "outputs/application/analytics/analytics_component_inventory.csv",
+      "outputs/application/analytics/analytics_data_contract.json",
+      "outputs/application/analytics/analytics_data_validation_report.json",
+      "outputs/application/analytics/analytics_dependency_consistency_report.json",
+      "outputs/application/analytics/analytics_execution_log.json",
+      "outputs/application/analytics/analytics_feature_evidence_verification.csv",
+      "outputs/application/analytics/analytics_figure_inventory.csv",
+      "outputs/application/analytics/analytics_report.json",
+      "outputs/application/analytics/analytics_scope_verification.json",
+      "outputs/application/analytics/analytics_visual_qa.csv",
+      "outputs/application/analytics/step9d4_handoff.json",
+      "outputs/verification/application_9d3_protected_sha256_after.json",
+      "outputs/verification/application_9d3_protected_sha256_before.json",
+      "outputs/verification/application_9d3_test_inventory.json",
+      "tests/test_application_analytics_9d3.py"
+    ],
+    "restricted_daily_path_missing_in_B": true
+  },
+  "exact_first_patch_byte_scope": "UNVERIFIABLE: the 9D.3 snapshot listed Analytics Service as newly created but stored no digest for that path; B contains only the post-first-patch digest. No pre-patch source backup or exact patch log was found.",
+  "git_evidence": "UNAVAILABLE: git rev-parse reports the workspace is not a Git repository.",
+  "B_to_C_changes": [
+    "bikeflow_app/services/analytics_service.py",
+    "docs/AI_USAGE.md",
+    "docs/project_progress.md"
+  ],
+  "B_to_C_declared_allowed_modifications": [
+    "bikeflow_app/services/analytics_service.py",
+    "docs/AI_USAGE.md",
+    "docs/project_progress.md"
+  ],
+  "B_to_C_unexpected_changes": [],
+  "C_to_D_changed_common_paths": [],
+  "current_D_state": "No source or documentation edits were made during the evidence investigation before the D-to-current comparison.",
+  "conclusion": "No changed digest was found among paths with A/B digests in common. The known B-to-C changes match the remediation allowlist. Since A lacks a digest for the newly created Analytics Service, the exact first patch content/scope cannot be independently reconstructed; do not invent a diff or downgrade this limitation.",
+  "backup_search": {
+    "analytics_service_backup_or_patch_found": false,
+    "unrelated_backup_filename": "outputs/verification/application_9b1_protected_sha256_after_pre_9b2_repair_backup.bin",
+    "unrelated_backup_content_opened": false,
+    "assessment": "This is a 9B.2 protected-snapshot repair backup by filename; it is not a source backup for analytics_service.py."
+  }
+}

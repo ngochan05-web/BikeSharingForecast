@@ -1,0 +1,15 @@
+{
+  "step": "8C",
+  "notebook": "notebooks/08_error_analysis.ipynb",
+  "total_cells": 27,
+  "code_cells": 13,
+  "code_cells_succeeded": 13,
+  "code_cells_failed": 0,
+  "8B_source_cells_preserved": true,
+  "previous_step8b_cell_count": 15,
+  "step8c_appended_cell_count": 12,
+  "source_dataset_read_by_8C_cells": false,
+  "research_fit_count": 0,
+  "research_predict_count": 0,
+  "academic_acceptance": false
+}

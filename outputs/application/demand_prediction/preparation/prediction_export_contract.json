@@ -1,0 +1,21 @@
+{
+  "source": "outputs/application/preparation/application_output_contract.json",
+  "service": "bikeflow_app.services.export_service.CsvExportService",
+  "scope": "app-only CSV bytes; no file writes by service",
+  "columns": [
+    "timestamp",
+    "forecast_origin",
+    "forecast_hour_index",
+    "method_id",
+    "configuration_fingerprint",
+    "raw_prediction",
+    "clipped_prediction",
+    "weather_source_or_scenario",
+    "assumption_label"
+  ],
+  "precision": "%.17g; no rounding",
+  "formula_injection": "text fields beginning =,+,-,@,tab,CR are prefixed with apostrophe",
+  "ui_export_enabled": false,
+  "reason": "no actual prediction result exists in 9F.1",
+  "synthetic_round_trip_test": "PASS"
+}

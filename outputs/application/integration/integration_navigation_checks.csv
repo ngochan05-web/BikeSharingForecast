@@ -1,0 +1,15 @@
+route_or_flow,path,status,evidence
+dashboard,/,PASS,AppTest rendered all seven pages; route labels and page titles verified.
+dataset,/dataset,PASS,AppTest rendered all seven pages; route labels and page titles verified.
+data-analytics,/data-analytics,PASS,AppTest rendered all seven pages; route labels and page titles verified.
+model-evaluation,/model-evaluation,PASS,AppTest rendered all seven pages; route labels and page titles verified.
+demand-prediction,/demand-prediction,PASS,AppTest rendered all seven pages; route labels and page titles verified.
+future-scenarios,/future-scenarios,PASS,AppTest rendered all seven pages; route labels and page titles verified.
+bike-operations,/bike-operations,PASS,AppTest rendered all seven pages; route labels and page titles verified.
+flow_1,dashboard > dataset > data-analytics > dashboard,PASS,Verified by test_integrated_navigation_sequences_keep_all_pages_reachable.
+flow_2,dataset > dashboard > data-analytics > dataset,PASS,Verified by test_integrated_navigation_sequences_keep_all_pages_reachable.
+flow_3,data-analytics > model-evaluation > dashboard,PASS,Verified by test_integrated_navigation_sequences_keep_all_pages_reachable.
+flow_4,demand-prediction > dashboard,PASS,Verified by test_integrated_navigation_sequences_keep_all_pages_reachable.
+flow_5,future-scenarios > dataset,PASS,Verified by test_integrated_navigation_sequences_keep_all_pages_reachable.
+flow_6,bike-operations > data-analytics,PASS,Verified by test_integrated_navigation_sequences_keep_all_pages_reachable.
+browser_navigation,localhost browser routes,PENDING,Browser access host unavailable; AppTest is not counted as browser navigation.

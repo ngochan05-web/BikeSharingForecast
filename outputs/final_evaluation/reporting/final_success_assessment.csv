@@ -1,0 +1,2 @@
+﻿reference_method,hourly_mean_test_mae,target_mae_threshold,selected_method,selected_test_mae,absolute_mae_reduction,improvement_pct,distance_below_threshold,percentage_points_over_20pct_target,improvement_vs_global_mean_pct,improvement_vs_hour_workingday_pct,research_success_criterion_achieved,scope
+Hourly Mean,113.45093701671273,90.7607496133702,Random Forest Reference,86.25909276366437,27.19184425304836,23.967932718830397,4.5016568497058245,3.967932718830397,50.63073572482991,14.748502967624894,True,Final Test observed rows; descriptive criterion only

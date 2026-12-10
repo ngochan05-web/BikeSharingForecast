@@ -1,0 +1,39 @@
+{
+  "step": "9B.3",
+  "trusted_model_artifact_verified": true,
+  "model_environment_compatibility_verified": true,
+  "authorized_model_loading_complete": true,
+  "runtime_model_inspection_complete": true,
+  "runtime_model_configuration_verified": true,
+  "runtime_feature_schema_verified": true,
+  "runtime_preprocessing_verified": true,
+  "model_loading_technical_acceptance": true,
+  "ready_for_demo_prediction_authorization_review": true,
+  "demo_prediction_authorized": false,
+  "actual_demo_prediction_complete": false,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "research_dataset_access_authorized": false,
+  "model_selection_reopened": false,
+  "test_evaluation_reopened": false,
+  "future_forecast_validated": false,
+  "geographic_transfer_validated": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "historical_model_loading_succeeded_in_step9b2": true,
+  "current_process_model_loaded": false,
+  "step9b2_authorization_consumed": true,
+  "new_model_loading_authorization_required_for_later_steps": true,
+  "inherited_provenance_pending": [
+    "historical_step7_digest_gap",
+    "gradient_boosting_temporary_log_provenance",
+    "dataset_fresh_sha_not_reverified"
+  ],
+  "scipy_saved_version_pending": true,
+  "acceptance_check_summary": {
+    "PASS": 22,
+    "FAIL": 0,
+    "PENDING": 1,
+    "blocking_failures": []
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "historical_unauthorized_read",
+    "status": "HISTORICAL_FAIL_PRESERVED",
+    "detail": "Two rows were read in the preliminary schema probe; no content reopened in 9D.3.3."
+  },
+  {
+    "id": "exact_pre_patch_snapshot",
+    "status": "ACCEPTED_EXCEPTION",
+    "detail": "Exact immediate pre-patch digest unavailable."
+  },
+  {
+    "id": "first_patch_byte_scope",
+    "status": "ACCEPTED_EXCEPTION",
+    "detail": "No exact pre-patch source or patch record."
+  },
+  {
+    "id": "schema_probe_callsite",
+    "status": "UNKNOWN",
+    "detail": "Exact original command/callsite unavailable."
+  },
+  {
+    "id": "figure_02_impact",
+    "status": "QUALIFIED_CONCLUSION",
+    "detail": "Unchanged digest and no regeneration observed; unlogged copies/disclosure cannot be ruled out."
+  },
+  {
+    "id": "metadata_count",
+    "status": "PENDING",
+    "detail": "Historical 17,379/17,389 discrepancy remains unresolved."
+  },
+  {
+    "id": "pandas_pin",
+    "status": "PENDING",
+    "detail": "Runtime 3.1.1 differs from requirements pin 3.0.6; no environment or requirements changes."
+  },
+  {
+    "id": "browser_visual_evidence",
+    "status": "PENDING",
+    "detail": "Browser navigation, screenshots, and viewport evidence limitations remain from prior reports."
+  },
+  {
+    "id": "inherited_provenance",
+    "status": "PENDING",
+    "detail": "Four Step 7 provenance limitations remain preserved."
+  }
+]

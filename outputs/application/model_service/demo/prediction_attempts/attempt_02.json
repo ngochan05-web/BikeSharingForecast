@@ -1,0 +1,10 @@
+{
+  "step": "9B.3",
+  "status": "succeeded",
+  "attempt_number": 2,
+  "row_count": 24,
+  "scenario_id": "fixed_origin_24_hour",
+  "automatic_retry": false,
+  "prediction_call_authorized": true,
+  "error": null
+}

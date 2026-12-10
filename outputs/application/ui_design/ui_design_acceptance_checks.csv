@@ -1,0 +1,23 @@
+check_id,category,status,mandatory,blocking,evidence
+9c_handoff,Preflight,PASS,True,True,outputs/application/model_service/demo/step9c_handoff.json: model-service acceptance and UI preparation readiness true; research/model/data authorizations remain false.
+group_decisions,Decisions,PASS,True,True,"Explicit group confirmation for DEC01 BikeFlow AI, DEC02 Vietnamese, DEC03 seven pages, DEC16 app.py + bikeflow_app."
+streamlit_entrypoint,Application,PASS,True,True,"app.py starts the shell using Streamlit native navigation; import does not invoke model, data, or API calls."
+design_system,UI,PASS,True,True,"Local light theme, brand SVG, responsive CSS and high-contrast sidebar buttons."
+seven_page_shells,UI,PASS,True,True,Seven unique registered page modules render via AppTest.
+navigation_routes,Navigation,PASS,True,True,Seven registered routes; AppTest clicked through all routes and live browser showed the seven-page route set.
+reusable_components,UI,PASS,True,True,"Shared layout, section/card/status/error/loading/limitation/grid components are implemented and used by page shells."
+session_state,UI,PASS,True,True,Synthetic test verifies safe defaults and removal of runtime capability/model objects.
+local_startup,Runtime,PASS,True,True,"Streamlit started successfully twice on 127.0.0.1:8501; live local UI inspected, then agent-started server stopped."
+prediction_controls_disabled,Safety,PASS,True,True,Single-hour and 24-hour input controls and execution buttons remained disabled in AppTest and browser inspection.
+no_research_execution,Scope,PASS,True,True,"Step 9C execution counters: model deserialization=0, prediction=0, research fit/predict/refit=0, dataset access=0, external API=0."
+local_only_assets,Security,PASS,True,True,CSS and SVG are local; Streamlit binds to loopback; no remote font or asset dependency.
+documentation_and_ai_usage,Documentation,PASS,True,True,"README, project_progress, AI_USAGE and dedicated UI design doc updated."
+new_regression_tests,Tests,PASS,True,True,16 new Step 9C tests passed.
+full_pytest,Tests,PASS,True,True,"Full suite: 1007 passed, 0 failed, 0 skipped."
+old_node_ids,Tests,PASS,True,True,991 of 991 previous node IDs preserved; 16 added; none removed.
+pip_check,Dependencies,PASS,True,True,python -m pip check: No broken requirements found.
+protected_sha,Integrity,PASS,True,True,"1896 pre-change protected paths: 1893 unchanged, 3 allowed documentation updates, 0 unexpected changes, 0 missing."
+viewport_matrix,Visual QA,PENDING,False,False,Live browser inspected at approx. 615x810; exact desktop/laptop/tablet/mobile viewport matrix not separately exercised.
+screenshot_persistence,Visual QA,PENDING,False,False,Screens were visually inspected live but browser-control interface did not persist screenshot files into workspace.
+pandas_pin_match,Environment,PENDING,False,False,Runtime Pandas 3.1.1; requirements.txt pins 3.0.6. No environment or requirements changes; shell does not use dataset integration.
+inherited_provenance,Inherited limitations,PENDING,False,False,Four nonblocking Step 9B.3 provenance limitations retained without reclassification.

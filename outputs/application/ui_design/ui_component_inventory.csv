@@ -1,0 +1,12 @@
+component_id,module,purpose,dynamic_html
+page_header,bikeflow_app.ui.layout,"Page title, section eyebrow, description",Escaped text only
+research_scope_notice,bikeflow_app.ui.layout,Research scope and transfer limitations,None
+section_header,bikeflow_app.ui.components,Section heading and optional description,None
+metric_card,bikeflow_app.ui.components,Native Streamlit metric container for later integration,None
+information_card,bikeflow_app.ui.components,Bordered information panel,Streamlit native text
+status_badge,bikeflow_app.ui.components,"Available, pending, warning, or blocked status",None
+empty_state,bikeflow_app.ui.components,Explain sections not yet integrated,Streamlit native text
+error_state,bikeflow_app.ui.components,"Show a safe, concise error state",Streamlit native text
+loading_state,bikeflow_app.ui.components,Informational placeholder only; starts no work,Streamlit native text
+limitation_notice,bikeflow_app.ui.components,Show model/application boundaries,Streamlit native text
+responsive_grid,bikeflow_app.ui.components,Validated 1-4 column layout helper,Streamlit native columns

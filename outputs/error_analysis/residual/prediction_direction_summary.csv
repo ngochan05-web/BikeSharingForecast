@@ -1,0 +1,5 @@
+﻿method_id,n_samples,underprediction_count,overprediction_count,near_exact_count,underprediction_rate,overprediction_rate,near_exact_rate,absolute_tolerance,relative_tolerance,near_exact_is_accuracy,count_reconciliation
+global_mean,3464,1887,1577,0,0.54474595842956119,0.45525404157043881,0,1e-10,0,False,PASS
+hourly_mean,3464,2344,1120,0,0.67667436489607391,0.32332563510392609,0,1e-10,0,False,PASS
+hour_workingday_mean,3464,2709,755,0,0.78204387990762125,0.21795612009237875,0,1e-10,0,False,PASS
+random_forest_reference,3464,2924,540,0,0.84411085450346424,0.15588914549653579,0,1e-10,0,False,PASS

@@ -1,0 +1,75 @@
+{
+  "record_type": "user protocol confirmation",
+  "step": "8B",
+  "source": "explicit user message in this conversation",
+  "confirmation_status": "CONFIRMED",
+  "confirmed_decisions": {
+    "methods": [
+      "random_forest_reference",
+      "global_mean",
+      "hourly_mean",
+      "hour_workingday_mean"
+    ],
+    "residual": "actual - clipped_prediction",
+    "metrics": [
+      "MAE",
+      "RMSE",
+      "R2",
+      "Bias",
+      "MedianAE",
+      "WAPE",
+      "residual statistics",
+      "error quantiles"
+    ],
+    "quantile_interpolation": "linear",
+    "residual_std_ddof": 0,
+    "direction_tolerance": {
+      "absolute": 1e-10,
+      "relative": 0.0
+    },
+    "top_case_count": 20,
+    "top_case_tie_break": [
+      "timestamp ascending",
+      "row_identity ascending"
+    ],
+    "small_group_warning_n_below": 30,
+    "peak_windows": "retain outer-train EDA windows; grouped analysis deferred to 8C",
+    "error_coverage_thresholds": [
+      25,
+      50,
+      100,
+      150,
+      200,
+      300
+    ],
+    "error_concentration": {
+      "groups": [
+        "top20",
+        "top1pct",
+        "top5pct",
+        "top10pct"
+      ],
+      "fraction_count": "ceil(n*p)",
+      "p": [
+        0.01,
+        0.05,
+        0.1
+      ],
+      "ranking": "absolute_error descending, timestamp ascending, row_identifier ascending"
+    },
+    "data_sources": "saved canonical evaluation artifacts only",
+    "raw_or_processed_dataset_access": false,
+    "not_authorized": [
+      "research fit",
+      "research predict",
+      "refit",
+      "tuning",
+      "model/configuration/schema/Test membership/metric changes",
+      "reopen model selection"
+    ]
+  },
+  "historical_8a_handoff_preserved": true,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "confirmation_fingerprint": "692d81026c4eaa1f858ffa3aa3a906bb4fdd6d04eaf2766c7bc5b1e280e943cb"
+}

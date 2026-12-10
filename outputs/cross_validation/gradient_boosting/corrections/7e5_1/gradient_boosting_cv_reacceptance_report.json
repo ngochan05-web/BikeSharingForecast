@@ -1,0 +1,162 @@
+{
+  "step": "7E.5.1",
+  "technical_acceptance": true,
+  "academic_acceptance": false,
+  "root_cause": {
+    "file": "src/gradient_boosting_cv_reporting.py",
+    "function": "build_report",
+    "old_expression": "len(s[\"fold\"])",
+    "old_value": 300,
+    "corrected_expression": "number of validated unique candidate_id/fold_id pairs",
+    "corrected_value": 150,
+    "details": "The 300 fold-metric records are two variants per candidate-fold identity (150 raw + 150 clipped); report and CSV now keep those counts separate."
+  },
+  "validated_accounting": {
+    "reported_logical_evaluations": 150,
+    "execution_logical_evaluations": 150,
+    "logical_evaluations": 150,
+    "raw_metric_rows": 150,
+    "clipped_metric_rows": 150,
+    "total_metric_rows": 300,
+    "new_research_fits": 145,
+    "new_research_predicts": 145,
+    "reference_reuse_count": 5,
+    "checkpoint_resume_reuse_count": 145,
+    "new_fit_predict_calls_in_metadata_refresh": 0,
+    "consistent": true,
+    "correction": "7E.5.1 corrected the report field from metric-row count to validated unique candidate/fold pairs; raw/clipped metric rows remain 300."
+  },
+  "execution_provenance": {
+    "candidates": 30,
+    "folds": 5,
+    "candidate_fold_evaluations": 150,
+    "candidate_checkpoints": 145,
+    "reference_reuse_records": 5,
+    "reference_checkpoints": 5,
+    "historical_research_fits": 145,
+    "historical_research_predicts": 145,
+    "fit_predict_calls_during_7e5_1": 0,
+    "research_oof_rows": 157530,
+    "research_predictions_changed": false,
+    "candidate_ranking_changed": false
+  },
+  "temporary_file_investigation": {
+    "path": "outputs/cross_validation/gradient_boosting/tuning/.gradient_boosting_tuning_execution_log.json.tmp",
+    "size_bytes": 36548,
+    "sha256": "ca416cf27fae7c0b3b4d5121c6c748bcd0288bc8e7904f8beda8292e3d2b34a6",
+    "strict_json_valid": true,
+    "step": "7E.3",
+    "status": "RUNNING",
+    "attempt_id": "gb-tuning-20261207T160535",
+    "accounting": null,
+    "completed_evaluations_count": 91,
+    "referenced_by": [
+      "src/gradient_boosting_cv_acceptance.py (7E.5.1 audit only)",
+      "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_artifact_manifest.csv",
+      "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_final_report.json"
+    ],
+    "relationship_to_permission_error": "The finalized execution log records the Windows replace retry and checkpoint resume. This uniquely named stale .tmp has RUNNING status and is not referenced by source execution code; no evidence connects this exact file to the PermissionError event.",
+    "classification": "PENDING_NONBLOCKING_SUPERSEDED_PARTIAL_ATTEMPT_LOG",
+    "reason": "The .tmp remains an incomplete historical attempt with 91 completed entries and is retained. The final COMPLETE log and full verified checkpoint/reuse inventory supersede it and cover all 150 candidate-fold pairs; exact causal linkage to the PermissionError is not asserted.",
+    "expected_logical_evaluations": 150,
+    "completed_pairs_present_in_final_execution_log": 91,
+    "all_tmp_pairs_represented_by_final_complete_execution_log": true,
+    "all_tmp_pairs_finally_complete": true,
+    "tmp_reference_reuses": 91,
+    "tmp_source_metadata": "The stale log records 91/150 complete checkpoint reuses; all 91 identities are present as COMPLETE in the later final execution log. Final log records a Windows PermissionError during checkpoint-only resume after 90 prior reuses and a retry strategy, but it does not contain the temporary file path or attempt ID.",
+    "reference_audit": {
+      "source_execution_log": "The finalized execution log does not name or load this temporary path; it independently records the 150 completed candidate/fold pairs and the replace-retry deviation.",
+      "checkpoint_records": "No checkpoint references this temporary-log path. The log contents list 91 candidate/fold identities; all 91 identities are COMPLETE in the finalized execution log.",
+      "source_group_manifest": "The 7E.5 acceptance manifest inventories the file as a physical .tmp and marks it PENDING; the final acceptance report also lists it under uncommitted temporary files.",
+      "current_module_reference": "src/gradient_boosting_cv_acceptance.py reads the path only for this 7E.5.1 integrity audit (strict JSON, status, pair-subset and SHA verification). The reporting/tuning execution path does not use it as a completed result.",
+      "tuning_writer_reference": "src/gradient_boosting_cv_tuning.py writes attempt-specific temporary names; no code path was found that resumes research from this fixed stale filename."
+    },
+    "integrity_impact": "Non-blocking for completed tuning results: the file is retained, incomplete, and not accepted as a checkpoint/evaluation source; its 91 candidate-fold identities are all covered by the final COMPLETE execution log and the full checkpoint/reuse verification."
+  },
+  "acceptance_summary": {
+    "PASS": 56,
+    "PENDING": 1
+  },
+  "technical_blockers": [],
+  "correction_history": {
+    "prior_step": "7E.5",
+    "prior_result": {
+      "pass": 53,
+      "fail": 1,
+      "blocker": "logical_evaluations was derived from 300 raw/clipped metric rows instead of 150 unique candidate-fold pairs"
+    },
+    "correction_step": "7E.5.1",
+    "original_acceptance_preserved": "outputs/cross_validation/gradient_boosting/corrections/7e5_1/backups/",
+    "research_artifacts_modified": false,
+    "research_fit_predict_calls": 0
+  },
+  "artifacts": {
+    "root_cause": "outputs/cross_validation/gradient_boosting/corrections/7e5_1/gradient_boosting_reporting_root_cause.json",
+    "affected_artifacts": "outputs/cross_validation/gradient_boosting/corrections/7e5_1/gradient_boosting_reporting_affected_artifacts.csv",
+    "correction_manifest": "outputs/cross_validation/gradient_boosting/corrections/7e5_1/gradient_boosting_reporting_correction_manifest.csv",
+    "reacceptance_report": "outputs/cross_validation/gradient_boosting/corrections/7e5_1/gradient_boosting_cv_reacceptance_report.json",
+    "backups_directory": "outputs/cross_validation/gradient_boosting/corrections/7e5_1/backups/"
+  },
+  "tests": {
+    "before": 585,
+    "after": 595,
+    "added_items": 10,
+    "added_test_functions": 6,
+    "old_node_ids_preserved": 585,
+    "removed_node_ids": 0,
+    "passed": 595,
+    "failed": 0,
+    "skipped": 0,
+    "inventory": "outputs/verification/gradient_boosting_cv_7e5_1_test_inventory.json",
+    "execution": "outputs/verification/gradient_boosting_cv_7e5_1_test_results.json",
+    "new_pytest_items": 10
+  },
+  "pip_check": {
+    "command": "python -m pip check",
+    "returncode": 0,
+    "stdout": "No broken requirements found.",
+    "stderr": "",
+    "clean": true,
+    "python_executable": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\.venv\\Scripts\\python.exe"
+  },
+  "protected_sha256": {
+    "before_count": 1002,
+    "after_count": 1002,
+    "unchanged": 984,
+    "in_scope_changed": 18,
+    "out_of_scope_changed": 0,
+    "missing": 0,
+    "status": "PASS",
+    "before": "outputs/verification/gradient_boosting_cv_7e5_1_protected_sha256_before.json",
+    "after": "outputs/verification/gradient_boosting_cv_7e5_1_protected_sha256_after.json"
+  },
+  "figures": {
+    "count": 18,
+    "regenerated": false,
+    "sha256_unchanged": true
+  },
+  "notebook": {
+    "modified": false,
+    "reexecuted": false
+  },
+  "handoff_7f_metadata": {
+    "technical_acceptance": true,
+    "ready_for_final_model_comparison_preparation": true,
+    "ready_for_outer_validation_execution": false,
+    "ready_for_final_model_selection": false,
+    "final_model_selected": false,
+    "final_model_refitted": false,
+    "operational_readiness": false,
+    "academic_acceptance": false,
+    "step7f_executed": false
+  },
+  "scope": "Reporting correction and saved-artifact re-acceptance only. No research fit/predict, CV, tuning, outer validation/test evaluation, refit, final model selection, or Step 7F activity.",
+  "metric_verification": {
+    "maximum_absolute_recomputation_difference": 0.0,
+    "reference_maximum_absolute_difference": 0.0,
+    "best_searched_candidate": "gb_cv_023",
+    "best_candidate_mean_fold_clipped_mae": 47.47656404095655,
+    "best_candidate_pooled_oof_mae": 47.49467184753703,
+    "candidate_ranking_changed": false
+  }
+}

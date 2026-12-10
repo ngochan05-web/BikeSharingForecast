@@ -1,0 +1,4 @@
+﻿chart_id,status,source,rows,axis_contract,detail
+final_test_mae_comparison,PASS,"final_test_metrics.csv; observed_test_rows, clipped",4,"MAE (l??t thu?/gi?), zero origin",Four methods only; selected Random Forest Reference uses primary color.
+temporal_split_share,PASS,preprocessing/split_summary.csv,3,Donut shows row shares; dates and exact percentages in table,Split counts sum to observed dataset rows.
+mdi_feature_family,PASS,error_analysis/interpretation/feature_family_importance.csv,3,Importance share (%),"Saved values rendered as descriptive MDI, not causal effects."

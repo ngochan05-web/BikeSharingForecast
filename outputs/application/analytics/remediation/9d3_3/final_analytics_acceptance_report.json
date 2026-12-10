@@ -1,0 +1,78 @@
+{
+  "step": "9D.3.3",
+  "status": "TECHNICALLY_ACCEPTED_WITH_DOCUMENTED_EXCEPTION",
+  "incident_id": "ANALYTICS-9D3-ACCESS-001",
+  "acceptance_counts": {
+    "PASS": 21,
+    "FAIL": 0,
+    "PENDING": 4,
+    "blocking_pending": 0
+  },
+  "historical_execution_compliance_passed": false,
+  "historical_blocking_fail_preserved": true,
+  "exception_status": "ACCEPTED_EXCEPTION",
+  "exception_record": "outputs/application/analytics/remediation/9d3_3/exception_approval_record.json",
+  "incident_closed": true,
+  "incident_closure_status": "CLOSED_WITH_DOCUMENTED_EXCEPTION",
+  "incident_closure_report": "outputs/application/analytics/remediation/9d3_3/incident_closure_report.json",
+  "full_pytest": {
+    "passed": 1069,
+    "failed": 0,
+    "skipped": 0,
+    "all_previous_node_ids_preserved": true,
+    "source": "outputs/verification/application_9d3_3_pytest_full.log"
+  },
+  "targeted_pytest_passed": 78,
+  "pip_check": "PASS",
+  "current_state_integrity": {
+    "status": "PASS",
+    "baseline_safe_paths": 2057,
+    "unchanged": 2046,
+    "allowed_modifications": [
+      "docs/AI_USAGE.md",
+      "docs/application_analytics_final_acceptance.md",
+      "docs/project_progress.md",
+      "outputs/application/analytics/remediation/9d3_3/closure_artifact_manifest.csv",
+      "outputs/application/analytics/remediation/9d3_3/closure_execution_log.json",
+      "outputs/application/analytics/remediation/9d3_3/exception_review_summary.json",
+      "outputs/application/analytics/remediation/9d3_3/final_analytics_acceptance_checks.csv",
+      "outputs/application/analytics/remediation/9d3_3/final_analytics_acceptance_report.json",
+      "outputs/application/analytics/remediation/9d3_3/group_decision_confirmation.json",
+      "outputs/application/analytics/remediation/9d3_3/remaining_limitations_register.json",
+      "outputs/application/analytics/remediation/9d3_3/step9d4_final_handoff.json"
+    ],
+    "unexpected_modifications": 0,
+    "missing": 0,
+    "restricted_paths_excluded": [
+      "outputs/eda/tables/daily_demand.csv",
+      "data/raw/**",
+      "data/processed/**"
+    ],
+    "after_snapshot": "outputs/verification/application_9d3_3_closure_protected_sha256_after.json"
+  },
+  "nonblocking_pending": [
+    "Metadata count discrepancy 17,379/17,389.",
+    "Pandas runtime 3.1.1 vs requirements pin 3.0.6.",
+    "Browser navigation/screenshots/viewport limitation.",
+    "Four inherited Step 7 provenance limitations."
+  ],
+  "execution_counters": {
+    "daily_demand_reads": 0,
+    "daily_demand_hashes": 0,
+    "restricted_artifact_reads": 0,
+    "raw_processed_dataset_access": 0,
+    "raw_processed_dataset_hashing": 0,
+    "model_deserialization": 0,
+    "prediction": 0,
+    "research_fit": 0,
+    "research_predict": 0,
+    "research_refit": 0,
+    "preprocessing_transform": 0,
+    "research_eda": 0,
+    "figure_02_regeneration": 0,
+    "research_statistics_recomputation": 0,
+    "external_api_calls": 0
+  },
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

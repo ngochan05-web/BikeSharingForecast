@@ -1,0 +1,9 @@
+{
+  "command": ".venv\\Scripts\\python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+  "collected": 585,
+  "passed": 585,
+  "failed": 0,
+  "skipped": 0,
+  "full_suite_exit_code": 0,
+  "scope": "All tests; no research CV/tuning tests run."
+}

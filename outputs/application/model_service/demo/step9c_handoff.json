@@ -1,0 +1,60 @@
+{
+  "step": "9C",
+  "application_input_contract_reconciled": true,
+  "input_validator_verified": true,
+  "artifact_service_verified": true,
+  "authorization_guard_verified": true,
+  "trusted_model_loading_verified": true,
+  "runtime_model_inspection_verified": true,
+  "actual_single_hour_demo_prediction_complete": true,
+  "actual_24_hour_demo_prediction_complete": true,
+  "demo_prediction_output_verified": true,
+  "csv_export_verified": true,
+  "model_service_technical_acceptance": true,
+  "ready_for_ui_design_and_navigation_preparation": true,
+  "streamlit_ui_implemented": false,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "research_dataset_access_authorized": false,
+  "model_selection_reopened": false,
+  "test_evaluation_reopened": false,
+  "future_forecast_validated": false,
+  "geographic_transfer_validated": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "actual_model_loaded_in_current_process": false,
+  "step9b3_load_authorization_consumed": true,
+  "step9b3_prediction_authorization_consumed": true,
+  "new_authorization_required_for_any_later_model_load_or_prediction": true,
+  "csv_export_app_only": true,
+  "acceptance_summary": {
+    "PASS": 11,
+    "FAIL": 0,
+    "PENDING": 4,
+    "blocking_failures": [],
+    "technical_acceptance": true
+  },
+  "known_pending_limitations": [
+    {
+      "id": "historical_step7_digest_gap",
+      "status": "PENDING",
+      "blocking": false
+    },
+    {
+      "id": "gradient_boosting_temporary_log_provenance",
+      "status": "PENDING",
+      "blocking": false
+    },
+    {
+      "id": "dataset_fresh_sha_not_reverified",
+      "status": "PENDING",
+      "blocking": false
+    },
+    {
+      "id": "historical_scipy_version_not_recorded_in_sidecar",
+      "status": "PENDING",
+      "blocking": false,
+      "detail": "Installed SciPy 1.18.1 matches requirements.txt; no direct saved-sidecar comparison is possible."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+method,metric_consistency_status,core_technical_checks_status,reporting_status,visual_qa_status,test_history_status,academic_acceptance_status,overall_handoff_status,eligible_for_descriptive_comparison,pending_items,limitations
+Global Mean,PASS,PASS,PASS,NOT_APPLICABLE,PASS,PENDING,baseline reference,True,Student interpretation; academic acceptance.,Simple global average; historical data.
+Hourly Mean,PASS,PASS,PASS,NOT_APPLICABLE,PASS,PENDING,baseline reference,True,Student interpretation; academic acceptance.,Hourly averages fitted from train only.
+Hour × Workingday Mean,PASS,PASS,PASS,NOT_APPLICABLE,PASS,PENDING,baseline reference,True,Student interpretation; academic acceptance.,Grouped hourly averages fitted from train only.
+Linear Regression,PASS,PASS,PASS,PASS per prior 6B.4 evidence,PASS per prior 6B.4 evidence,PENDING,technical handoff exists; group review remains,True,Student interpretations; final feature decisions; academic acceptance.,Initial fixed configuration; test not evaluated.
+Random Forest,PASS,PENDING,PASS,PASS per 6C.3 record,PENDING: historical test inventory limitation,PENDING,PENDING,True,Historical test inventory; group interpretation; academic acceptance.,Full technical handoff remains PENDING.
+Gradient Boosting,PASS,PENDING,PASS,PENDING per 6D.4,PASS per 6D.4 inventory,PENDING,PENDING,True,Visual QA; group interpretation; feature decisions; academic acceptance.,Full technical handoff remains PENDING.

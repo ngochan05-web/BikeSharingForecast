@@ -1,0 +1,18 @@
+{
+  "historical_incident": "ANA-47 FAIL preserved; incident closed with documented exception EXC-ANALYTICS-9D3-001",
+  "sha_exception": "exact pre-patch digest and exact first-patch byte-scope remain unavailable; exception is incident-specific",
+  "source_row_count": "17,379 / 17,389 discrepancy retained",
+  "pandas": {
+    "runtime": "3.1.1",
+    "pin": "3.0.6",
+    "status": "PENDING"
+  },
+  "initial_step6_model_summary": "available for descriptive comparison; academic acceptance remains PENDING",
+  "browser": "PENDING; not browser-verified",
+  "screenshots": "PENDING; no screenshot created",
+  "responsive_matrix": "PENDING; AppTest does not verify viewport behavior",
+  "inherited_provenance": "four inherited limitations preserved",
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "initial_model_handoff": "Step 6 readiness records still leave RF/GB handoff decisions PENDING"
+}

@@ -1,0 +1,11 @@
+{
+  "python": "3.13.7",
+  "pandas_runtime": "3.1.1",
+  "pandas_requirement": "pandas==3.0.6",
+  "pandas_pin_consistent": false,
+  "streamlit": "1.67.0",
+  "plotly": "7.2.0",
+  "pip_check": "PASS",
+  "pip_check_output": "No broken requirements found.",
+  "assessment": "Nonblocking PENDING: pip check does not prove pinned version equality; no environment or requirements changes."
+}

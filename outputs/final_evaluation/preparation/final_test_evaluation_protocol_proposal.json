@@ -1,0 +1,43 @@
+{
+  "protocol_only": true,
+  "scope": "observed Test rows only, 3464",
+  "forecast": {
+    "mode": "retrospective_fixed_origin",
+    "origin": "00:00 daily",
+    "horizon_hours": 24,
+    "forecast_hour_index": "0..23",
+    "model_updates_during_test": false,
+    "observed_weather_is_forecast_weather": false,
+    "gap_hours": 0,
+    "gap_basis": "previously confirmed label-availability assumption"
+  },
+  "target_access": {
+    "not_accessed_in_7g1": true,
+    "prediction_artifacts_must_be_finalized_before_joining_actuals": true,
+    "requires_separate_explicit_authorization": true,
+    "no_test_eda_before_evaluation": true
+  },
+  "methods": [
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean",
+    "random_forest_reference"
+  ],
+  "evaluation_outputs": [
+    "raw/clipped metrics",
+    "baseline comparison",
+    "success criterion",
+    "prediction diagnostics",
+    "actual versus predicted",
+    "residual distribution",
+    "hourly error",
+    "demand-level error",
+    "largest errors",
+    "paired absolute error",
+    "runtime and complexity",
+    "feature importance only with valid provenance",
+    "integrity checks"
+  ],
+  "authorization_required": true,
+  "post_test_model_or_policy_changes_forbidden": true
+}

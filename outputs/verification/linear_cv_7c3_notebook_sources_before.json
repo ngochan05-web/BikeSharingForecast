@@ -1,0 +1,149 @@
+{
+  "cell_count": 24,
+  "cells": [
+    {
+      "index": 0,
+      "cell_type": "markdown",
+      "source_sha256": "050f4459ee15c8bcb18c3a63b74ccd355ea1f5a150f9caebcfa5bd4c936798be",
+      "source": "# B??c 7A ? Thi?t k? Temporal Cross Validation\n\nNotebook n?y ??c h? s? thi?t k? ?? t?o. N? kh?ng n?p target, kh?ng fit/predict m? h?nh v? kh?ng ch?y CV/tuning. C?c quy?t ??nh gap v? schema v?n ch? nh?m x?c nh?n."
+    },
+    {
+      "index": 1,
+      "cell_type": "markdown",
+      "source_sha256": "ef79cf047393a256a5e4a12f827ee28e15edbdba998066542bf500122b288d54",
+      "source": "## M?c ti?u v? nguy?n t?c\n\nTemporal folds gi? th? t? th?i gian. M?i fold d?ng expanding window v? ng?y l?ch nguy?n v?n. Khi CV th?c s? ???c tri?n khai, preprocessing ph?i fit m?i trong t?ng fold."
+    },
+    {
+      "index": 2,
+      "cell_type": "code",
+      "source_sha256": "9a7819c630186e94f518ef11deea720f9aadbcf463d081ac7c3718cf3a69d8e0",
+      "source": "from pathlib import Path\nimport json\nimport pandas as pd\nfrom IPython.display import display, Image\nROOT = Path('..').resolve()\nOUT = ROOT / 'outputs' / 'cross_validation'\nrequired = ['temporal_cv_contract.json', 'temporal_cv_fold_summary.csv', 'temporal_cv_membership.csv', 'temporal_cv_checks.csv', 'feature_leakage_audit.csv', 'cv_feature_schema_proposal.json', 'temporal_cv_design_report.json', 'step7b_handoff.json']\nmissing = [name for name in required if not (OUT / name).is_file()]\nassert not missing, missing\nprint('Design artifacts verified:', len(required))"
+    },
+    {
+      "index": 3,
+      "cell_type": "markdown",
+      "source_sha256": "67624b265ea1930c9b03024504b6614c807f13118021abf94f7e9b0d7b8b47a0",
+      "source": "## ?? xu?t schema v? leakage audit\n\nHai c? peak t?m lo?i kh?i proposal do ng??ng c? c?n c? t? target EDA tr?n to?n outer-train. ??y l? quy?t ??nh thi?t k? c?n nh?m r? so?t, ch?a ph?i feature selection."
+    },
+    {
+      "index": 4,
+      "cell_type": "code",
+      "source_sha256": "41abef05a219172c34054d3e1433b67ae944c0efcff38f373d757181cf846b26",
+      "source": "schema = json.loads((OUT / 'cv_feature_schema_proposal.json').read_text(encoding='utf-8'))\naud = pd.read_csv(OUT / 'feature_leakage_audit.csv')\nprint('Proposal:', schema['proposed_cv_feature_schema']['feature_count'], 'features; approval:', schema['student_approval'])\ndisplay(aud[['feature_name','target_dependency','cv_leakage_risk','proposed_cv_action','review_status']])"
+    },
+    {
+      "index": 5,
+      "cell_type": "markdown",
+      "source_sha256": "f076610fdfc122d99c5667256d297afe1ea43b3c5e1c0b5fb7da6619df57d67c",
+      "source": "## Fold summary v? checks\n\nCounts reflect observed timestamps. Missing hours are reported; the notebook does not insert or interpolate rows."
+    },
+    {
+      "index": 6,
+      "cell_type": "code",
+      "source_sha256": "c37ae44e32fe08e2bde7da790315de732362b254c9999c2ef563e12b911096a5",
+      "source": "folds = pd.read_csv(OUT / 'temporal_cv_fold_summary.csv')\nchecks = pd.read_csv(OUT / 'temporal_cv_checks.csv')\ndisplay(folds)\nprint(checks.status.value_counts().to_dict())\ndisplay(checks)"
+    },
+    {
+      "index": 7,
+      "cell_type": "markdown",
+      "source_sha256": "d4014857f9f7509a60e2aba53cf4f989563a5c0011918d69a8bdc118e052ea94",
+      "source": "## Temporal CV figures\n\nC?c h?nh m? t? ph?m vi th?i gian/s? m?u, kh?ng ch?a target."
+    },
+    {
+      "index": 8,
+      "cell_type": "code",
+      "source_sha256": "7474223730efcd7e9b10f5e8b4dc8c7831bbe3411b2bde3e49e92ff645eec041",
+      "source": "for name in ['01_temporal_cv_folds.png','02_temporal_cv_sample_counts.png','03_temporal_cv_data_coverage.png']:\n    display(Image(filename=str(OUT / 'figures' / name)))"
+    },
+    {
+      "index": 9,
+      "cell_type": "markdown",
+      "source_sha256": "917999e4d59a8ccbb85cfbe9f1f32aeaed581c8e93693d562202ce8a6e48a823",
+      "source": "## Gap, metric v? preprocessing contracts\n\nGap 0 ch? l? ?? xu?t t?m. T?i li?u x?c nh?n ch?n tr?i 24 gi? nh?ng ch?a ??nh ngh?a chi ti?t label availability/rolling origin; c?n nh?m quy?t ??nh tr??c CV th?c t?."
+    },
+    {
+      "index": 10,
+      "cell_type": "code",
+      "source_sha256": "902eb559e2819931ad51f09161c70bd92e9010e3e069f67701e2281dfa7c36ed",
+      "source": "contract = json.loads((OUT / 'temporal_cv_contract.json').read_text(encoding='utf-8'))\nhandoff = json.loads((OUT / 'step7b_handoff.json').read_text(encoding='utf-8'))\nprint('proposed gap:', contract['proposed_gap_hours'], contract['gap_status'])\nprint('baseline contract:', contract['baseline_contract'])\nprint('preprocessing contract:', contract['preprocessing_contract'])\nprint('ready for actual CV:', handoff['ready_for_actual_cv'])\nprint('CV executed:', contract['cv_execution_completed'], '| academic acceptance:', contract['academic_acceptance'])"
+    },
+    {
+      "index": 11,
+      "cell_type": "markdown",
+      "source_sha256": "6ba4ff5fec2af27a1fca07e36d10a87563b53dced4808dbfce72953fa0d608de",
+      "source": "## C?u h?i nh?m t? ho?n thi?n\n\n1. V? sao th? t? th?i gian c?n ???c gi?? 2. D? li?u n?o ?? s?n c? t?i th?i ?i?m t?o d? b?o 24 gi?? 3. Gap n?o ph? h?p v?i label availability v? rolling origin? 4. Hai peak-window features c? n?n t?m lo?i kh?i CV? 5. V? sao preprocessing v? baseline ph?i fit b?n trong t?ng fold? 6. Mean fold MAE v? pooled OOF MAE kh?c nhau th? n?o?\n\nNh?m t? vi?t nh?n ??nh v? x?c nh?n c?c quy?t ??nh; notebook kh?ng t? nghi?m thu h?c thu?t."
+    },
+    {
+      "index": 12,
+      "cell_type": "markdown",
+      "source_sha256": "51042fad33123b484d913188016fb3e30e96b50763d1b2cbf138cd193fc2185a",
+      "source": "# B??C 7B ? TEMPORAL CROSS VALIDATION CHO BA BASELINE\n\nPh?n n?y ??c c?c artifact ?? t?o b?i `src.baseline_cv --run-cv`. Ch?y to?n b? notebook kh?ng fit Baseline, kh?ng t?o prediction m?i, kh?ng ??c target outer validation/test v? kh?ng ch?y ML CV. ?i?m s? l? retrospective scoring tr?n c?c gi? c? actual quan s?t; c?c gi? thi?u kh?ng ???c n?i suy. M?i Baseline ???c fit m?t l?n tr?n train c?a fold v? gi? nguy?n trong validation fold.\n"
+    },
+    {
+      "index": 13,
+      "cell_type": "markdown",
+      "source_sha256": "d952f2887df9f8de04a38568dbd892ef579271c63b5a48b5e7f8964f170aa7b3",
+      "source": "## Contract v? ph?m vi\n\n- 5 expanding-window folds, gap 0 theo gi? ??nh label availability ?? x?c nh?n cho nghi?n c?u.\n- Forecast origin l? 00:00 m?i ng?y, horizon 24 gi?; b?o c?o ch? ch?m c?c gi? th?c s? quan s?t ???c.\n- Mean fold MAE kh?ng tr?ng s? l? ti?u ch? ch?nh; SD l? population SD (`ddof=0`). Pooled OOF metrics ???c b?o ri?ng.\n- Clipping kh?ng ?p d?ng cho Baseline: prediction l? mean kh?ng ?m v? ???c ki?m tra tr?c ti?p.\n- CV n?y ch? d?ng outer-train. Outer validation v? test kh?ng tham gia.\n\n??nh ch?nh audit 7A: `is_rush_hour` v? `is_nonworking_peak` ???c t?nh t? l?ch/gi?, kh?ng c?n weather forecast. R?i ro li?n quan ??n vi?c ch?n c?a s? b?ng target EDA tr?n to?n outer-train; hai feature v?n b? lo?i kh?i schema CV. Audit g?c ???c gi? nguy?n.\n"
+    },
+    {
+      "index": 14,
+      "cell_type": "code",
+      "source_sha256": "691cc66c52cfa36d92e6e99737335d118bda36e757a20a2861093d52a00cabc8",
+      "source": "from pathlib import Path\nimport json\nimport pandas as pd\nfrom IPython.display import display, Image, Markdown\n\nROOT = Path('..').resolve()\nOUT = ROOT / 'outputs' / 'cross_validation' / 'baselines'\nreport = json.loads((OUT / 'baseline_cv_report.json').read_text(encoding='utf-8'))\ncontract = json.loads((ROOT / 'outputs' / 'cross_validation' / 'temporal_cv_contract_confirmed.json').read_text(encoding='utf-8'))\nassert report['baseline_cv_completed'] is True\nassert report['ml_cv_completed'] is False\nassert report['test_evaluated'] is False\nassert report['academic_acceptance'] is False\nprint('Retrospective baseline CV artifacts loaded; this notebook does not fit models.')\nprint('Outer-train-only:', report['outer_train_only'], '| folds:', len(report['fold_boundaries']))\n"
+    },
+    {
+      "index": 15,
+      "cell_type": "markdown",
+      "source_sha256": "a0e913282b29fc6d9b63a8979dfa666e6a24553daa5a8156424c80948d0af4da",
+      "source": "## Metric theo fold v? t?ng h?p OOF\n\nB?ng fold ch? ch?a validation metrics trong t?ng fold. Summary t?ch mean fold kh?i pooled OOF ?? kh?ng nh?m c?ch g?p m?u. R? ?m ???c gi? nguy?n n?u xu?t hi?n.\n"
+    },
+    {
+      "index": 16,
+      "cell_type": "code",
+      "source_sha256": "963a48d78cfa0e67b29f6ec0e7570b5cfccdc11da62506006cfc0db6662e29ee",
+      "source": "fold_metrics = pd.read_csv(OUT / 'baseline_cv_fold_metrics.csv')\nsummary_metrics = pd.read_csv(OUT / 'baseline_cv_summary_metrics.csv')\ndisplay(fold_metrics)\ndisplay(summary_metrics)\n"
+    },
+    {
+      "index": 17,
+      "cell_type": "markdown",
+      "source_sha256": "95aecbb3191a1d9bce5a0137a795a48b485a42dcd39b3f15b96b605a88bbdbb5",
+      "source": "## C?i thi?n, fallback v? ng??ng tham chi?u\n\nFallback ???c th?ng k? t? d? li?u validation t?ng fold. Global Mean theo ??nh ngh?a kh?ng ???c t?nh l? fallback. Ng??ng gi?m 20% ???c suy ra ri?ng t? Hourly Mean CV, kh?ng d?ng ng??ng outer validation c?a B??c 6.\n"
+    },
+    {
+      "index": 18,
+      "cell_type": "code",
+      "source_sha256": "080313b071971609495c6d83f5849e0bafd7562d91e6f479272e12bf9d1459cd",
+      "source": "improvements = pd.read_csv(OUT / 'baseline_cv_improvements.csv')\nfallback = pd.read_csv(OUT / 'baseline_cv_fallback_diagnostics.csv')\nreference_targets = pd.read_csv(OUT / 'baseline_cv_reference_targets.csv')\ndisplay(improvements)\ndisplay(fallback)\ndisplay(reference_targets)\n"
+    },
+    {
+      "index": 19,
+      "cell_type": "markdown",
+      "source_sha256": "ceca73f3e4d12afd04c495469c14ab5eee85fc1c2541990f03da074b34d98ba4",
+      "source": "## OOF predictions v? profile ?? h?c theo fold\n\nOOF file ? d?ng long; m?i timestamp quan s?t c? m?t prediction t? m?i Baseline. C?c profile ch? ???c fit tr?n train fold t??ng ?ng.\n"
+    },
+    {
+      "index": 20,
+      "cell_type": "code",
+      "source_sha256": "80bbe59265e4b266c4c50e52a956d8879b67f9ab43cd0be385d7ce84238a2106",
+      "source": "oof = pd.read_csv(OUT / 'baseline_cv_oof_predictions.csv', parse_dates=['timestamp', 'forecast_origin'])\nglobal_profile = pd.read_csv(OUT / 'baseline_cv_global_mean_profile.csv')\nhourly_profile = pd.read_csv(OUT / 'baseline_cv_hourly_mean_profile.csv')\ninteraction_profile = pd.read_csv(OUT / 'baseline_cv_hour_workingday_profile.csv')\ndisplay(oof.head(12))\ndisplay(global_profile)\ndisplay(hourly_profile.head(12))\ndisplay(interaction_profile.head(12))\nprint('OOF rows:', len(oof), '| observed timestamps:', oof['timestamp'].nunique())\n"
+    },
+    {
+      "index": 21,
+      "cell_type": "markdown",
+      "source_sha256": "91d1fd6325fda8a48f3734a768bf2f0b61b073116378e18426c5566f14f9c940",
+      "source": "## Bi?u ?? 7B\n\nC?c h?nh ???c ??c t? artifact PNG; notebook kh?ng t?i t?nh ho?c ghi ?? bi?u ??.\n"
+    },
+    {
+      "index": 22,
+      "cell_type": "code",
+      "source_sha256": "a2459dceaab7d962497283285e54313abaaccfa43e6047c9e004a2bc081dbecb",
+      "source": "figure_names = [\n    '01_baseline_cv_fold_mae.png', '02_baseline_cv_mean_mae.png',\n    '03_baseline_cv_rmse_r2.png', '04_baseline_cv_mean_vs_pooled_mae.png',\n    '05_baseline_cv_hourly_profiles.png', '06_baseline_cv_oof_first_week.png',\n    '07_baseline_cv_improvements.png', '08_baseline_cv_reference_targets.png',\n]\nfor name in figure_names:\n    display(Markdown(f'### {name}'))\n    display(Image(filename=str(OUT / 'figures' / name)))\n"
+    },
+    {
+      "index": 23,
+      "cell_type": "markdown",
+      "source_sha256": "d45a922bfd08404bba8c917808ba73a1440189718f0a1ec4719da2f6adb99b85",
+      "source": "## C?u h?i ?? nh?m t? ho?n thi?n\n\n1. V? sao Hour ? Workingday c? th? kh?c Hourly Mean qua c?c giai ?o?n?\n2. Mean fold MAE v? pooled OOF MAE tr? l?i nh?ng c?u h?i t?ng h?p kh?c nhau th? n?o?\n3. C?c fold kh?c nhau v? ph?n ph?i th?i gian v? s? gi? quan s?t ra sao?\n4. Fallback n?o ?? x?y ra trong d? li?u th?t v? fallback n?o m?i ch? ???c ki?m tra b?ng fixture?\n5. C?c gi?i h?n c?a h?i c?u v?i observed weather v? d? b?o v?n h?nh 24 gi? l? g??\n\nKh?ng c? nh?n ??nh h?c thu?t do notebook t? ?i?n. Th?c nghi?m ch?a ch?y ML CV, tuning, test evaluation ho?c ch?n m? h?nh cu?i; nghi?m thu h?c thu?t v?n thu?c nh?m.\n"
+    }
+  ]
+}

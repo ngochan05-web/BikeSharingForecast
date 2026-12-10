@@ -1,0 +1,43 @@
+{
+  "step": "7D.1",
+  "test_results": {
+    "collected_before": 484,
+    "collected_after": 495,
+    "added_items": 11,
+    "removed_items": 0,
+    "old_node_ids_preserved": true,
+    "targeted_new_module_items": 11,
+    "targeted_new_module_passed": 11,
+    "full_suite_passed": 495,
+    "full_suite_failed": 0,
+    "full_suite_skipped": 0,
+    "full_suite_duration_seconds": 54.86,
+    "python_version": "3.13.7",
+    "pytest_version": "9.2.0"
+  },
+  "synthetic_checks": 32,
+  "synthetic_fixture_fit_predict": {
+    "fit_calls": 3,
+    "predict_calls": 3
+  },
+  "tuning_proposal": {
+    "space": 324,
+    "candidate_budget": 20,
+    "proposed_fit_count": 100,
+    "exhaustive_fit_count": 1620,
+    "executed": false
+  },
+  "pip_check": "No broken requirements found.",
+  "checksum_verification": {
+    "protected_count_before": 438,
+    "protected_count_after_checked": 438,
+    "matched_count": 438,
+    "missing_paths": [],
+    "changed_paths": [],
+    "status": "PASS",
+    "sha256_case_insensitive": true
+  },
+  "research_fit": false,
+  "research_predict": false,
+  "academic_acceptance": false
+}

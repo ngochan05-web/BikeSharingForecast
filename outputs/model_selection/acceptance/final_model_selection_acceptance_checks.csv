@@ -1,0 +1,21 @@
+check_id,status,blocking,evidence
+input_handoff,PASS,True,7F.4 selection lock and safety flags verified
+confirmed_cv_contract,PASS,True,"18-feature proposal scope, fingerprint and 5-fold temporal contract verified"
+research_execution_accounting,PASS,True,"{""logical_evaluations"": 8, ""research_fit_calls"": 9, ""research_predict_calls"": 9, ""fit_budget"": 9, ""predict_budget"": 9, ""failed_linear_regression_attempts"": 1, ""completed_checkpoints"": 8, ""authorized_linear_regression_retry"": true, ""status"": ""PASS""}"
+checkpoint_and_prediction_alignment,PASS,True,27824 prediction identities aligned to 8 embedded-hash validated checkpoints
+independent_metric_recomputation,PASS,True,16 metric rows; max absolute difference=0
+success_and_baseline_improvements,PASS,True,Hourly MAE=134.103336542; threshold=107.282669233; methods meeting=5
+independent_selection_policy,PASS,True,8 complete methods; winner random_forest_reference; policy fingerprint 05f70c0920d770bb65e34f45b79fc2c025e71c021b8ee935e5acc09d6b5eaa14
+configuration_lock,PASS,True,Locked configuration random_forest_reference; registry/checkpoint/fingerprints agree
+cv_provenance,PASS,True,8 saved method metrics independently matched source tables; RF recovered OOF and corrected GB results used
+test_isolation_and_scope,PASS,True,Verified saved split and flags only; no test data/target loaded
+saved_artifact_manifest,PASS,True,583 unique physical source files inventoried across evidence roots
+historical_7f3_sha_reconciliation,PASS,True,"{""reported_protected_count"": 1047, ""unique_source_sha_records"": 1048, ""unchanged_count"": 1042, ""allowed_changed_count"": 6, ""unexpected_changed_count"": 0, ""missing_count"": 0, ""separate_runner_sha_matches"": true, ""metadata_count_discrepancy"": true, ""status"": ""PASS""}"
+figure_integrity_and_visual_qa,PASS,True,20 PNG checksums match 7F.4 report; prior contact-sheet/full-size review evidence reused
+notebook_evidence,PASS,True,"Notebook unchanged; 62 cells, 34/34 executed successfully; no rerun"
+academic_acceptance,PENDING,False,Technical acceptance only; student interpretation and academic review remain open
+known_gb_tmp_provenance,PENDING,False,Superseded partial .tmp retained; provenance remains unresolved and non-blocking per 7E.5.1
+test_inventory_preservation,PASS,True,663 old IDs preserved; 25 added; 0 removed
+full_test_suite,PASS,True,"============================ 688 passed in 24.81s =============================, 0 failed, 0 skipped"
+pip_check,PASS,True,No broken requirements found.
+protected_sha256,PASS,True,"1122 unchanged, 4 allowed changes, 0 unexpected, 0 missing; 25 new allowed files"

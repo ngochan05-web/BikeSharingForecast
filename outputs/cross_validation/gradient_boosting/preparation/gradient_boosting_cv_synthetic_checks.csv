@@ -1,0 +1,15 @@
+check_id,category,status,evidence
+schema_1,schema,PASS,11 raw; 18 engineered
+clone_1,cloneability,PASS,clone created: Pipeline; clone is unfitted
+unknown_category_1,unknown_category,PASS,OneHotEncoder(handle_unknown='ignore') transformed synthetic unseen weather category
+matrix_1,sparse_compatibility,PASS,"csr_matrix, shape=(8, 44), dtype=float64"
+tree_passthrough_1,preprocessing,FAIL,numeric passthrough=False; no scaler
+prediction_1,prediction,PASS,8 finite outputs; index preserved
+metric_1,metrics,PASS,synthetic MAE=6.965785
+schema_2,schema,PASS,11 raw; 18 engineered
+clone_2,cloneability,PASS,clone created: Pipeline; clone is unfitted
+unknown_category_2,unknown_category,PASS,OneHotEncoder(handle_unknown='ignore') transformed synthetic unseen weather category
+matrix_2,sparse_compatibility,PASS,"csr_matrix, shape=(8, 47), dtype=float64"
+tree_passthrough_2,preprocessing,FAIL,numeric passthrough=False; no scaler
+prediction_2,prediction,PASS,8 finite outputs; index preserved
+metric_2,metrics,PASS,synthetic MAE=19.504199

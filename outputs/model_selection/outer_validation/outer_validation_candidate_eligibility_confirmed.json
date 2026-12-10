@@ -1,0 +1,22 @@
+{
+  "status": "confirmed_for_step_7f3_only",
+  "source": "Current user request: BƯỚC 7F.3, section 3; authorization is limited to this step's eight method evaluations.",
+  "eligible_method_ids": [
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean",
+    "linear_regression_cv",
+    "random_forest_reference",
+    "random_forest_tuned",
+    "gradient_boosting_reference",
+    "gradient_boosting_tuned"
+  ],
+  "eligible_method_count": 8,
+  "all_eight_may_be_considered_in_7f4": true,
+  "baselines_may_be_final_alternatives": true,
+  "candidate_registry_sha256": "ff5f39e65f7e57169c784b56d7435e9d9faa39956cb7dfbd23dccdd9353f98d0",
+  "selection_in_7f3": false,
+  "final_model_selected": false,
+  "academic_acceptance": false,
+  "fingerprint": "033104569b41fd1b1baacecb217124bcf4434944b0f67435503050e3cee83c89"
+}

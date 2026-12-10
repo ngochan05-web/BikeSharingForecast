@@ -1,0 +1,131 @@
+{
+  "experiment": "Random Forest reference temporal CV",
+  "attempts": [
+    {
+      "attempt_id": "e53dc953-997c-4728-ac8b-3094c9f0d275",
+      "started_at_utc": "2026-12-07T04:00:14.110563+00:00",
+      "status": "completed",
+      "preflight": {
+        "status": "PASS",
+        "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+        "outer_train_rows": 10437,
+        "fold_count": 5,
+        "feature_count": 18,
+        "synthetic_check_count": 32,
+        "reference_configuration": {
+          "n_estimators": 100,
+          "criterion": "squared_error",
+          "max_depth": null,
+          "min_samples_split": 2,
+          "min_samples_leaf": 1,
+          "max_features": 1.0,
+          "bootstrap": true,
+          "random_state": 42,
+          "n_jobs": 2
+        },
+        "outer_validation_or_test_loaded": false,
+        "tuning_authorized": false,
+        "academic_acceptance": false
+      },
+      "folds": [
+        "fold_1",
+        "fold_2",
+        "fold_3",
+        "fold_4",
+        "fold_5"
+      ],
+      "fit_calls": 5,
+      "predict_calls": 5,
+      "fit_events": [
+        {
+          "fold_id": "fold_1",
+          "rows": 5186,
+          "fit_started_at": "2026-12-07T04:00:14.512798+00:00",
+          "fit_completed_at": "2026-12-07T04:00:38.455081+00:00",
+          "fit_seconds": 23.942244699999947,
+          "status": "completed"
+        },
+        {
+          "fold_id": "fold_2",
+          "rows": 6226,
+          "fit_started_at": "2026-12-07T04:00:39.177643+00:00",
+          "fit_completed_at": "2026-12-07T04:01:08.658850+00:00",
+          "fit_seconds": 29.481120500000088,
+          "status": "completed"
+        },
+        {
+          "fold_id": "fold_3",
+          "rows": 7281,
+          "fit_started_at": "2026-12-07T04:01:09.265354+00:00",
+          "fit_completed_at": "2026-12-07T04:01:39.112427+00:00",
+          "fit_seconds": 29.84703730000001,
+          "status": "completed"
+        },
+        {
+          "fold_id": "fold_4",
+          "rows": 8336,
+          "fit_started_at": "2026-12-07T04:01:39.863042+00:00",
+          "fit_completed_at": "2026-12-07T04:02:25.693358+00:00",
+          "fit_seconds": 45.83022039999992,
+          "status": "completed"
+        },
+        {
+          "fold_id": "fold_5",
+          "rows": 9386,
+          "fit_started_at": "2026-12-07T04:02:26.576721+00:00",
+          "fit_completed_at": "2026-12-07T04:03:26.281087+00:00",
+          "fit_seconds": 59.70253209999987,
+          "status": "completed"
+        }
+      ],
+      "predict_events": [
+        {
+          "fold_id": "fold_1",
+          "rows": 1040,
+          "predict_started_at": "2026-12-07T04:00:38.602500+00:00",
+          "predict_completed_at": "2026-12-07T04:00:38.763436+00:00",
+          "predict_seconds": 0.16081609999991997,
+          "status": "completed"
+        },
+        {
+          "fold_id": "fold_2",
+          "rows": 1055,
+          "predict_started_at": "2026-12-07T04:01:08.767943+00:00",
+          "predict_completed_at": "2026-12-07T04:01:08.877713+00:00",
+          "predict_seconds": 0.10972799999990457,
+          "status": "completed"
+        },
+        {
+          "fold_id": "fold_3",
+          "rows": 1055,
+          "predict_started_at": "2026-12-07T04:01:39.258789+00:00",
+          "predict_completed_at": "2026-12-07T04:01:39.389275+00:00",
+          "predict_seconds": 0.1304010000001199,
+          "status": "completed"
+        },
+        {
+          "fold_id": "fold_4",
+          "rows": 1050,
+          "predict_started_at": "2026-12-07T04:02:25.877834+00:00",
+          "predict_completed_at": "2026-12-07T04:02:26.037402+00:00",
+          "predict_seconds": 0.1595346999999947,
+          "status": "completed"
+        },
+        {
+          "fold_id": "fold_5",
+          "rows": 1051,
+          "predict_started_at": "2026-12-07T04:03:26.383731+00:00",
+          "predict_completed_at": "2026-12-07T04:03:26.491089+00:00",
+          "predict_seconds": 0.10733090000007905,
+          "status": "completed"
+        }
+      ],
+      "failure": null,
+      "contract_fingerprint_sha256": "4c116b78bc6532ea4895d52dac28a84ef757709cd5bac52b7b0ab7f58468604f",
+      "configuration_fingerprint_sha256": "2e6943d63785ebe3b2bd92c172d6eef3d2147e1ef846b016f4d2c0a7a939f346",
+      "research_authorization_source": "explicit user request for Step 7D.2 in current task",
+      "completed_at_utc": "2026-12-07T04:03:27.361127+00:00",
+      "duration_seconds": 192.41876279999997
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+split,reference_baseline,baseline_prediction_column,prediction_type,reference_mae,random_forest_mae,mae_difference_rf_minus_baseline,improvement_pct,improvement_status
+train,Global Mean,global_mean_prediction,clipped,107.08842496388701,9.671086694771805,-97.4173382691152,90.9690643988525,defined
+train,Hourly Mean,hourly_mean_prediction,clipped,65.56836219737791,9.671086694771805,-55.89727550260611,85.25037629328105,defined
+train,Hour × Workingday Mean,hour_workingday_prediction,clipped,53.050316620645944,9.671086694771805,-43.37922992587414,81.76997365740878,defined
+validation,Global Mean,global_mean_prediction,clipped,187.74684218016552,90.0988948150278,-97.64794736513771,52.010433960552504,defined
+validation,Hourly Mean,hourly_mean_prediction,clipped,134.10333654150375,90.0988948150278,-44.004441726475946,32.81383063340633,defined
+validation,Hour × Workingday Mean,hour_workingday_prediction,clipped,125.8426423551082,90.0988948150278,-35.74374754008039,28.403525920265675,defined

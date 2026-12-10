@@ -1,0 +1,68 @@
+{
+  "step": "9D.3.3",
+  "record_type": "user_confirmation_evidence",
+  "status": "CONFIRMED_ALL_FIVE",
+  "decisions": [
+    {
+      "id": "DEC-01",
+      "request": "Accept the limitation that an exact immediate pre-patch SHA-256 baseline is unavailable.",
+      "decision": null
+    },
+    {
+      "id": "DEC-02",
+      "request": "Accept the Figure 02 conclusion at the stated evidence scope, including its residual uncertainty.",
+      "decision": null
+    },
+    {
+      "id": "DEC-03",
+      "request": "Preserve the historical unauthorized read event and ANA-47 FAIL as historical facts.",
+      "decision": null
+    },
+    {
+      "id": "DEC-04",
+      "request": "Accept the current access-control verification and remediation evidence if the recorded checks are verified as passing.",
+      "decision": null
+    },
+    {
+      "id": "DEC-05",
+      "request": "Authorize incident closure with a documented exception and supplemental Data Analytics acceptance only if all mandatory current checks pass.",
+      "decision": null
+    }
+  ],
+  "confirmation_evidence": {
+    "opening_statement": "Nh?m ?? xem x?t h? s? Exception Review c?a B??c 9D.3.3 v? x?c nh?n ??ng ? c? n?m quy?t ??nh DEC-01?DEC-05.",
+    "decisions": [
+      {
+        "id": "DEC-01",
+        "decision": "ACCEPTED",
+        "evidence": "Ch?p nh?n h?n ch? b?ng ch?ng SHA-256 l?ch s? v? vi?c kh?ng th? x?c minh ch?nh x?c byte-scope c?a patch ??u ti?n."
+      },
+      {
+        "id": "DEC-02",
+        "decision": "ACCEPTED",
+        "evidence": "Ch?p nh?n k?t lu?n Figure 02 kh?ng c? thay ??i ???c quan s?t t?i c?c m?c ?? ki?m ch?ng, ??ng th?i gi? nguy?n c?c uncertainty c?n l?i."
+      },
+      {
+        "id": "DEC-03",
+        "decision": "ACCEPTED",
+        "evidence": "??ng ? b?o to?n historical unauthorized read v? ANA-47 FAIL."
+      },
+      {
+        "id": "DEC-04",
+        "decision": "ACCEPTED",
+        "evidence": "Ch?p nh?n k?t qu? ki?m ch?ng access-control, remediation, regression tests v? current-state integrity ?? ???c b?o c?o."
+      },
+      {
+        "id": "DEC-05",
+        "decision": "ACCEPTED",
+        "evidence": "Cho ph?p ??ng incident v?i documented exception v? nghi?m thu b? sung Data Analytics n?u to?n b? mandatory current checks ??t."
+      }
+    ]
+  },
+  "approver_identity": "Not supplied; no individual names or signatures recorded.",
+  "approval_timestamp": null,
+  "note": "This record captures the user-reported group decision. It does not claim named-member signatures; scope is limited to the five stated decisions.",
+  "confirmation_source": "User message in this conversation, explicitly reporting the group decision.",
+  "approval_timestamp_utc": "2026-12-08T20:55:24+00:00",
+  "approval_scope": "DEC-01 through DEC-05 for incident ANALYTICS-9D3-ACCESS-001 and the 9D.3.3 closure decision only."
+}

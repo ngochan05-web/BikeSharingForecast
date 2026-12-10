@@ -1,0 +1,6 @@
+diagnostic,n_trees,minimum,median,mean,maximum,source_artifact
+depth,100.0,30.0,34.5,34.79,44.0,final_refit_tree_statistics.csv
+node_count,100.0,16531.0,16717.0,16726.28,16925.0,final_refit_tree_statistics.csv
+leaf_count,100.0,8266.0,8359.0,8363.64,8463.0,final_refit_tree_statistics.csv
+fit_duration_seconds,,,,41.403699399998004,,final_refit_fit_summary.csv
+model_artifact_size_bytes,,,,120468067.0,,final_refit_fit_summary.csv

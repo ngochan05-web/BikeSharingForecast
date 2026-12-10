@@ -1,0 +1,5 @@
+﻿split,start,end,observed_rows,calendar_days,expected_naive_hourly_slots,missing_hourly_slots,source
+outer_train,2011-01-01 00:00,2012-03-15 23:00,10437,440,10560,123,locked prior split metadata; computed from endpoints
+outer_validation,2012-03-16 00:00,2012-08-07 23:00,3478,145,3480,2,locked prior split metadata; computed from endpoints
+development,2011-01-01 00:00,2012-08-07 23:00,13915,585,14040,125,locked prior split metadata; computed from endpoints
+test,2012-08-08 00:00,2012-12-31 23:00,3464,146,3504,40,locked prior split metadata; computed from endpoints

@@ -1,0 +1,29 @@
+{
+  "method_id": "global_mean",
+  "configuration": {
+    "estimator": "global_mean",
+    "fit_scope": "development_only"
+  },
+  "configuration_fingerprint": "795c1ac5b8c2f927910fa1f0afb23488543b7e3734d4947fcde351e52b4eb11c",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "preprocessing_fingerprint": "not_applicable",
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "development_membership_fingerprint": "02a0ed7de002510673a1750f0c880fcc69dca7c23a3ec79dcc7333a2ef0fa534",
+  "authorization_fingerprint": "60bfafe8adf40155f3a50af66d7c6fcc1b7dccfdd1ff93f0cdfba41bea699879",
+  "fit_attempt_id": "7g3-global_mean-972061d8a6464a108ad575fc905a6938",
+  "artifact_scope": "research",
+  "fit_runtime_seconds": 0.0004093000025022775,
+  "python_version": "3.13.7",
+  "scikit_learn_version": "1.9.1",
+  "numpy_version": "2.5.5",
+  "pandas_version": "3.1.1",
+  "joblib_version": "1.6.0",
+  "random_seed": null,
+  "fitted_state": {
+    "global_mean": 174.84549047790154,
+    "n_features_in": 11
+  },
+  "model_sha256": "8d9c6d0a7c6a29942c5446402974e9502c40768d61c25ad5700498b0f7a62c6f",
+  "model_file": "global_mean.joblib",
+  "complete": true
+}

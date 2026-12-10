@@ -1,0 +1,65 @@
+{
+  "step": "8A",
+  "scope": "protocol preparation only",
+  "final_model": "random_forest_reference",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "test_scope": {
+    "rows": 3464,
+    "start": "2012-08-08 00:00",
+    "end": "2012-12-31 23:00",
+    "calendar_days": 146,
+    "expected_hours": 3504,
+    "observed_hours": 3464,
+    "missing_hours": 40,
+    "membership_fingerprint": "2eb813b7d972967a0aa01bb94f16bb1f95873f930f3c39d25daef9e07967eb83",
+    "imputation": false
+  },
+  "comparison_methods": [
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean",
+    "random_forest_reference"
+  ],
+  "saved_final_test_metrics": {
+    "mae": 86.25909276366437,
+    "rmse": 123.08346027901418,
+    "r2": 0.6877159934807124
+  },
+  "saved_method_metric_metadata": {
+    "global_mean": {
+      "mae": 174.72225691450654,
+      "rmse": 232.14297767635645,
+      "r2": -0.1108654249861476
+    },
+    "hourly_mean": {
+      "mae": 113.45093701671273,
+      "rmse": 166.9904176394208,
+      "r2": 0.42517790923842724
+    },
+    "hour_workingday_mean": {
+      "mae": 101.18190972166344,
+      "rmse": 144.51637084369344,
+      "r2": 0.5694888123250357
+    },
+    "random_forest_reference": {
+      "mae": 86.25909276366437,
+      "rmse": 123.08346027901418,
+      "r2": 0.6877159934807124
+    }
+  },
+  "post_hoc_only": true,
+  "prohibited_uses": [
+    "model reselection",
+    "tuning",
+    "feature changes",
+    "test membership changes",
+    "dropping high-error rows",
+    "re-running Test to improve metrics"
+  ],
+  "research_fit_count": 0,
+  "research_predict_count": 0,
+  "dataset_row_access_count": 0,
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

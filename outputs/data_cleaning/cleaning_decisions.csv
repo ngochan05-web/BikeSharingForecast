@@ -1,0 +1,7 @@
+﻿decision_id,issue,affected_column,detection_method,detected_count,proposed_action,applied_action,reason,affected_rows,status
+D001,Không có null trong bản ghi,all,isna,0,Giữ nguyên,Không fillna/dropna,Không có giá trị cần xử lý,0,applied
+D002,Giờ không xuất hiện trên lưới naive,timestamp,date_range difference,165,Giữ nguyên quan sát,Không thêm/nội suy,Vắng bản ghi không đồng nghĩa cnt=0; tránh dùng tương lai,0,applied
+D003,Không có duplicate,all,duplicated,0,Giữ nguyên,Không xóa,Không có bằng chứng trùng,0,applied
+D004,Ngày đang là chuỗi trong CSV,"dteday,timestamp",dtype/timestamp validation,17379,Chuẩn hóa kiểu,Chuyển datetime và thêm timestamp,Quản lý thời gian nhất quán; CSV cần parse_dates khi đọc lại,17379,applied
+D005,Ứng viên ngoại lai IQR,"cnt,temp,atemp,hum,windspeed",IQR 1.5,869,Giữ lại nếu hợp lệ,Không xóa/cắt/biến đổi,Ngoại lai thống kê không tự động là lỗi dữ liệu,0,applied
+D006,Leakage,"casual,registered,cnt,instant",quan hệ/ý nghĩa cột,4,Giữ để đối chiếu,Không tạo X ở Bước 3,Sẽ loại khỏi tập đặc trưng phù hợp ở Bước 5,0,documented

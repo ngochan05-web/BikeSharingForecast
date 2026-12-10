@@ -1,0 +1,14 @@
+﻿source_id,aggregate_rows,row_identity_column_present,scope,status
+residual_metrics,4,False,accepted Step 8 aggregate,PASS
+residual_statistics,4,False,accepted Step 8 aggregate,PASS
+prediction_direction,4,False,accepted Step 8 aggregate,PASS
+error_concentration,4,False,accepted Step 8 aggregate,PASS
+group_hourly,96,False,accepted Step 8 aggregate,PASS
+group_weekday,28,False,accepted Step 8 aggregate,PASS
+group_workingday,8,False,accepted Step 8 aggregate,PASS
+group_holiday,8,False,accepted Step 8 aggregate,PASS
+group_day_period,16,False,accepted Step 8 aggregate,PASS
+group_peak_hour,20,False,accepted Step 8 aggregate,PASS
+group_month,20,False,accepted Step 8 aggregate,PASS
+group_season,12,False,accepted Step 8 aggregate,PASS
+group_weather,12,False,accepted Step 8 aggregate,PASS

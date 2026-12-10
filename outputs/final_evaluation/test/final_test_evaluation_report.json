@@ -1,0 +1,571 @@
+{
+  "step": "7G.4",
+  "technical_evaluation_complete": true,
+  "evaluation_scope": "observed Test rows only",
+  "input_handoff": {
+    "refit_report": "outputs/final_evaluation/refit/final_refit_report.json",
+    "refit_handoff": "outputs/final_evaluation/refit/step7g4_handoff.json",
+    "selection_acceptance": "outputs/model_selection/acceptance/step7g_handoff.json"
+  },
+  "sha_coverage_reconciliation": {
+    "classification": "COVERAGE_SCOPE_RECONCILED",
+    "inherited_7g3_paths": 1177,
+    "new_7g2_paths_verified_from_historical_sha": 174,
+    "refit_manifest_rows_verified": 32,
+    "unique_pre_step_files": 1383,
+    "duplicates_deduplicated": true,
+    "missing_count": 0,
+    "unexpected_mismatch_count": 0,
+    "source_snapshots_modified": false,
+    "additional_preexisting_snapshot_coverage_gap_count": 2,
+    "additional_preexisting_snapshot_coverage_gaps": [
+      {
+        "path": "outputs/verification/final_model_selection_7f4_protected_sha256_after.json",
+        "current_sha256": "ac0f99d9efa6a7c1deccf6e5ceb976c9ec059a336bd301502de9e7bf73e0a0e5",
+        "size_bytes": 98123,
+        "last_modified_utc": "2026-12-07T16:48:56.845429+00:00",
+        "note": "Predates 7G.4 before-snapshot timestamp but is absent from that snapshot; preserved read-only; no before digest available in the 7G.4 baseline."
+      },
+      {
+        "path": "outputs/verification/final_model_selection_7f5_protected_sha256_after.json",
+        "current_sha256": "45d8fa848c5f3fcd527c11758119854112f55ed459932768c3f408566950cdf0",
+        "size_bytes": 93766,
+        "last_modified_utc": "2026-12-07T17:29:43.374653+00:00",
+        "note": "Predates 7G.4 before-snapshot timestamp but is absent from that snapshot; preserved read-only; no before digest available in the 7G.4 baseline."
+      }
+    ],
+    "assessment": "The 1,391 entries present in the 7G.4 before snapshot were checked; no missing entries or unapproved changes among those entries. Two older 7F verification summaries were discovered outside that baseline and are not claimed checksum-verified against a 7G.4 before digest. They were not modified."
+  },
+  "selection_state": {
+    "classification": "RESEARCH_SELECTED_SYNTHETIC_SCOPE_LOCAL_FALSE",
+    "research_model_selected": true,
+    "selected_method_id": "random_forest_reference",
+    "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+    "synthetic_7g2_false_selection_is_scope_local": true,
+    "source_acceptance": "outputs/model_selection/acceptance/step7g_handoff.json",
+    "source_lock": "outputs/model_selection/final_selection/final_model_configuration_lock.json"
+  },
+  "authorization_fingerprint": "15c69786ad7430c5586a21cea1f6732635c217cc2c45f26c0388dcfd1de51fa1",
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "test_membership": {
+    "rows": 3464,
+    "start": "2012-08-08 00:00",
+    "end": "2012-12-31 23:00",
+    "calendar_days": 146,
+    "expected_hours": 3504,
+    "observed_hours": 3464,
+    "missing_hours": 40,
+    "membership_fingerprint": "2eb813b7d972967a0aa01bb94f16bb1f95873f930f3c39d25daef9e07967eb83"
+  },
+  "test_feature_access_audit": {
+    "scope": "test_features_only",
+    "dataset_path": "data/processed/hour_cleaned.csv",
+    "dataset_fingerprint_verified_before_parse": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+    "columns_materialized": [
+      "instant",
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "timestamp"
+    ],
+    "usecols": [
+      "instant",
+      "timestamp",
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "skiprows": {
+      "start": 1,
+      "stop_exclusive": 13916
+    },
+    "nrows": 3464,
+    "rows_materialized": 3464,
+    "test_features_accessed": true,
+    "test_target_column_requested": false,
+    "test_target_values_materialized": false,
+    "test_target_accessed": false,
+    "full_dataset_bytes_hashed_for_identity": true,
+    "test_membership_fingerprint": "2eb813b7d972967a0aa01bb94f16bb1f95873f930f3c39d25daef9e07967eb83",
+    "forecast_origin_policy": "daily 00:00; indices 0..23; score observed hours only"
+  },
+  "test_target_access_audit": {
+    "event": "test_target_access_after_prediction_freeze",
+    "authorized": true,
+    "freeze_event_fingerprint": "a501b863aeafeaf6691c7322dab635437283f3e8cb89e21a878343991ed9aaa1",
+    "target_usecols": [
+      "instant",
+      "timestamp",
+      "cnt"
+    ],
+    "skiprows": {
+      "start": 1,
+      "stop_exclusive": 13916
+    },
+    "nrows": 3464,
+    "rows_materialized": 3464,
+    "columns_materialized": [
+      "instant",
+      "cnt",
+      "timestamp"
+    ],
+    "test_target_accessed": true,
+    "casual_or_registered_loaded": false,
+    "dataset_fingerprint_verified_before_parse": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+    "target_values_finite_nonnegative": true,
+    "timestamp_row_identity_alignment": "PASS",
+    "accessed_at_local": "2026-12-08T03:12:21.397002+07:00"
+  },
+  "prediction_freeze": {
+    "step": "7G.4 prediction freeze",
+    "status": "FROZEN",
+    "frozen_at_local": "2026-12-08T03:12:21.286808+07:00",
+    "authorization_fingerprint": "15c69786ad7430c5586a21cea1f6732635c217cc2c45f26c0388dcfd1de51fa1",
+    "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+    "test_membership_fingerprint": "2eb813b7d972967a0aa01bb94f16bb1f95873f930f3c39d25daef9e07967eb83",
+    "prediction_identity_count": 13856,
+    "method_count": 4,
+    "method_checkpoints": [
+      {
+        "method_id": "global_mean",
+        "path": "outputs/final_evaluation/test/checkpoints/global_mean_test_predictions.csv",
+        "sha256": "58d6ddb3bb00a5eed2d69945a097a64723b2541269ca2c7c3a65b41e18d2b26f",
+        "payload_digest": "923447a50a5d51d756ab35d35564441f35dadff5c9ffe9c351663431aa436c68",
+        "row_count": 3464
+      },
+      {
+        "method_id": "hourly_mean",
+        "path": "outputs/final_evaluation/test/checkpoints/hourly_mean_test_predictions.csv",
+        "sha256": "90caa89eb4614dd343b0be64988e861db48bf1e79f32ca816c8d564e656146d8",
+        "payload_digest": "9056436db634dc33bb0a33e6dd1d2ca6446bee3f8398d1a25dcb99e2769252ce",
+        "row_count": 3464
+      },
+      {
+        "method_id": "hour_workingday_mean",
+        "path": "outputs/final_evaluation/test/checkpoints/hour_workingday_mean_test_predictions.csv",
+        "sha256": "e45b46637546e5c9308440cb3c8dc6f20017465441d18b02636fcaff594a5e7c",
+        "payload_digest": "d9f772108889c8a5ea0bdee8b1dde24d61cbd1b59d0c0040d10d48cb4bd541af",
+        "row_count": 3464
+      },
+      {
+        "method_id": "random_forest_reference",
+        "path": "outputs/final_evaluation/test/checkpoints/random_forest_reference_test_predictions.csv",
+        "sha256": "68958333f088f4a2016414dc81f52c05725f3b793407ca72507e72be7ab4c4cc",
+        "payload_digest": "bd0ac867ca852fb13f5e744ec83b3345d0678d3f37305169f9dcfad4ae68abc8",
+        "row_count": 3464
+      }
+    ],
+    "aggregate_prediction_path": "outputs/final_evaluation/test/final_test_predictions_frozen.csv",
+    "aggregate_sha256": "070ea4474eda45ad4396b43a32eecdcbe5be7cae95cebb8e4ff06be4e661b527",
+    "contains_actual": false,
+    "target_access_permitted_after_freeze": true,
+    "freeze_event_fingerprint": "a501b863aeafeaf6691c7322dab635437283f3e8cb89e21a878343991ed9aaa1"
+  },
+  "execution_accounting": {
+    "research_fit_calls": 0,
+    "research_predict_calls": 4,
+    "logical_prediction_operations": 4,
+    "logical_evaluation_operations": 4,
+    "failed_attempts": 0,
+    "completed_prediction_checkpoints": 4,
+    "prediction_identities": 13856,
+    "test_target_accessed_after_freeze": true,
+    "resume_reuse_predictions": 0
+  },
+  "metrics": [
+    {
+      "method_id": "global_mean",
+      "prediction_type": "raw",
+      "evaluation_scope": "observed_test_rows",
+      "primary_metric": "MAE",
+      "n_samples": 3464,
+      "mae": 174.72225691450654,
+      "rmse": 232.14297767635645,
+      "r2": -0.1108654249861476,
+      "r2_status": "defined"
+    },
+    {
+      "method_id": "global_mean",
+      "prediction_type": "clipped",
+      "evaluation_scope": "observed_test_rows",
+      "primary_metric": "MAE",
+      "n_samples": 3464,
+      "mae": 174.72225691450654,
+      "rmse": 232.14297767635645,
+      "r2": -0.1108654249861476,
+      "r2_status": "defined"
+    },
+    {
+      "method_id": "hourly_mean",
+      "prediction_type": "raw",
+      "evaluation_scope": "observed_test_rows",
+      "primary_metric": "MAE",
+      "n_samples": 3464,
+      "mae": 113.45093701671273,
+      "rmse": 166.9904176394208,
+      "r2": 0.42517790923842724,
+      "r2_status": "defined"
+    },
+    {
+      "method_id": "hourly_mean",
+      "prediction_type": "clipped",
+      "evaluation_scope": "observed_test_rows",
+      "primary_metric": "MAE",
+      "n_samples": 3464,
+      "mae": 113.45093701671273,
+      "rmse": 166.9904176394208,
+      "r2": 0.42517790923842724,
+      "r2_status": "defined"
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "prediction_type": "raw",
+      "evaluation_scope": "observed_test_rows",
+      "primary_metric": "MAE",
+      "n_samples": 3464,
+      "mae": 101.18190972166344,
+      "rmse": 144.51637084369344,
+      "r2": 0.5694888123250357,
+      "r2_status": "defined"
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "prediction_type": "clipped",
+      "evaluation_scope": "observed_test_rows",
+      "primary_metric": "MAE",
+      "n_samples": 3464,
+      "mae": 101.18190972166344,
+      "rmse": 144.51637084369344,
+      "r2": 0.5694888123250357,
+      "r2_status": "defined"
+    },
+    {
+      "method_id": "random_forest_reference",
+      "prediction_type": "raw",
+      "evaluation_scope": "observed_test_rows",
+      "primary_metric": "MAE",
+      "n_samples": 3464,
+      "mae": 86.25909276366437,
+      "rmse": 123.08346027901418,
+      "r2": 0.6877159934807124,
+      "r2_status": "defined"
+    },
+    {
+      "method_id": "random_forest_reference",
+      "prediction_type": "clipped",
+      "evaluation_scope": "observed_test_rows",
+      "primary_metric": "MAE",
+      "n_samples": 3464,
+      "mae": 86.25909276366437,
+      "rmse": 123.08346027901418,
+      "r2": 0.6877159934807124,
+      "r2_status": "defined"
+    }
+  ],
+  "baseline_comparison": [
+    {
+      "candidate_method": "global_mean",
+      "reference_method": "hourly_mean",
+      "reference_clipped_mae": 113.45093701671273,
+      "candidate_clipped_mae": 174.72225691450654,
+      "mae_difference_candidate_minus_reference": 61.271319897793816,
+      "mae_improvement_pct": -54.00688747838882,
+      "improvement_status": "defined",
+      "candidate_rmse": 232.14297767635645,
+      "candidate_r2": -0.1108654249861476
+    },
+    {
+      "candidate_method": "hourly_mean",
+      "reference_method": "hourly_mean",
+      "reference_clipped_mae": 113.45093701671273,
+      "candidate_clipped_mae": 113.45093701671273,
+      "mae_difference_candidate_minus_reference": 0.0,
+      "mae_improvement_pct": 0.0,
+      "improvement_status": "defined",
+      "candidate_rmse": 166.9904176394208,
+      "candidate_r2": 0.42517790923842724
+    },
+    {
+      "candidate_method": "hour_workingday_mean",
+      "reference_method": "hourly_mean",
+      "reference_clipped_mae": 113.45093701671273,
+      "candidate_clipped_mae": 101.18190972166344,
+      "mae_difference_candidate_minus_reference": -12.269027295049284,
+      "mae_improvement_pct": 10.814390447248492,
+      "improvement_status": "defined",
+      "candidate_rmse": 144.51637084369344,
+      "candidate_r2": 0.5694888123250357
+    },
+    {
+      "candidate_method": "random_forest_reference",
+      "reference_method": "hourly_mean",
+      "reference_clipped_mae": 113.45093701671273,
+      "candidate_clipped_mae": 86.25909276366437,
+      "mae_difference_candidate_minus_reference": -27.19184425304836,
+      "mae_improvement_pct": 23.967932718830397,
+      "improvement_status": "defined",
+      "candidate_rmse": 123.08346027901418,
+      "candidate_r2": 0.6877159934807124
+    }
+  ],
+  "success_assessment": [
+    {
+      "method_id": "global_mean",
+      "reference_mae": 113.45093701671273,
+      "target_mae": 90.7607496133702,
+      "improvement_pct": -54.00688747838882,
+      "criterion_met": false,
+      "status": "defined",
+      "is_selected_model": false,
+      "research_success_criterion": null
+    },
+    {
+      "method_id": "hourly_mean",
+      "reference_mae": 113.45093701671273,
+      "target_mae": 90.7607496133702,
+      "improvement_pct": 0.0,
+      "criterion_met": false,
+      "status": "defined",
+      "is_selected_model": false,
+      "research_success_criterion": null
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "reference_mae": 113.45093701671273,
+      "target_mae": 90.7607496133702,
+      "improvement_pct": 10.814390447248492,
+      "criterion_met": false,
+      "status": "defined",
+      "is_selected_model": false,
+      "research_success_criterion": null
+    },
+    {
+      "method_id": "random_forest_reference",
+      "reference_mae": 113.45093701671273,
+      "target_mae": 90.7607496133702,
+      "improvement_pct": 23.967932718830397,
+      "criterion_met": true,
+      "status": "defined",
+      "is_selected_model": true,
+      "research_success_criterion": true
+    }
+  ],
+  "selected_model_test_result": {
+    "method_id": "random_forest_reference",
+    "reference_mae": 113.45093701671273,
+    "target_mae": 90.7607496133702,
+    "improvement_pct": 23.967932718830397,
+    "criterion_met": true,
+    "status": "defined",
+    "is_selected_model": true,
+    "research_success_criterion": true
+  },
+  "metric_verification": {
+    "status": "PASS",
+    "recomputed_rows": 8,
+    "maximum_absolute_difference": 0.0,
+    "tolerance": {
+      "rtol": 1e-10,
+      "atol": 1e-10
+    },
+    "records": [
+      {
+        "method_id": "global_mean",
+        "prediction_type": "raw",
+        "maximum_absolute_difference": 0.0,
+        "status": "PASS"
+      },
+      {
+        "method_id": "global_mean",
+        "prediction_type": "clipped",
+        "maximum_absolute_difference": 0.0,
+        "status": "PASS"
+      },
+      {
+        "method_id": "hourly_mean",
+        "prediction_type": "raw",
+        "maximum_absolute_difference": 0.0,
+        "status": "PASS"
+      },
+      {
+        "method_id": "hourly_mean",
+        "prediction_type": "clipped",
+        "maximum_absolute_difference": 0.0,
+        "status": "PASS"
+      },
+      {
+        "method_id": "hour_workingday_mean",
+        "prediction_type": "raw",
+        "maximum_absolute_difference": 0.0,
+        "status": "PASS"
+      },
+      {
+        "method_id": "hour_workingday_mean",
+        "prediction_type": "clipped",
+        "maximum_absolute_difference": 0.0,
+        "status": "PASS"
+      },
+      {
+        "method_id": "random_forest_reference",
+        "prediction_type": "raw",
+        "maximum_absolute_difference": 0.0,
+        "status": "PASS"
+      },
+      {
+        "method_id": "random_forest_reference",
+        "prediction_type": "clipped",
+        "maximum_absolute_difference": 0.0,
+        "status": "PASS"
+      }
+    ],
+    "prediction_freeze_unchanged": true
+  },
+  "model_state_fingerprints_before_prediction": {
+    "global_mean": "7c7815764f418929b81c7a34dbe42ca0e8a4b743e695098ba000a9d38ad5bf99",
+    "hourly_mean": "9aedf7a830b660e5c6295629fec9530c83add2dd52df99fc68a0424a24576de8",
+    "hour_workingday_mean": "e42bef9d8353e0fc9a0c0ba3f88096341ba2924251b6c9efe225b60540de77f4",
+    "random_forest_reference": "74be6f71f1a54a974c14fa6aa036738c584cb2653b1ba4a58b083b164a2d1561"
+  },
+  "fitted_model_inventory": [
+    {
+      "method_id": "global_mean",
+      "model_path": "outputs\\final_evaluation\\refit\\models\\global_mean.joblib",
+      "model_sha256": "8d9c6d0a7c6a29942c5446402974e9502c40768d61c25ad5700498b0f7a62c6f",
+      "configuration_fingerprint": "795c1ac5b8c2f927910fa1f0afb23488543b7e3734d4947fcde351e52b4eb11c",
+      "metadata_path": "outputs\\final_evaluation\\refit\\models\\global_mean.json",
+      "metadata_sha256": "4e9c1a3f48260dce71857bd047ddd203c5158d1f0a9fb6cc7313981322563b36",
+      "fitted_state_verified": true
+    },
+    {
+      "method_id": "hourly_mean",
+      "model_path": "outputs\\final_evaluation\\refit\\models\\hourly_mean.joblib",
+      "model_sha256": "74506436795facc4889a114788c297ca4cb930cd19df89cacf0ba09cbe650b15",
+      "configuration_fingerprint": "1035490fbc89f2d429d656560f50679dc530a6e976faa9ee5dbb1f51511e3c8e",
+      "metadata_path": "outputs\\final_evaluation\\refit\\models\\hourly_mean.json",
+      "metadata_sha256": "14d0bbb2ad47922b909a7b789d3acfc630069bcfcab1f70adbb22c95e17a1c0a",
+      "fitted_state_verified": true
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "model_path": "outputs\\final_evaluation\\refit\\models\\hour_workingday_mean.joblib",
+      "model_sha256": "298cac3353d98c10f61cf6cffc9f2306a56b0da362f855619d11328d22f5f826",
+      "configuration_fingerprint": "b6e4cd46ba40718ef54685808abad910038682995465361c55d9c6cda124aef6",
+      "metadata_path": "outputs\\final_evaluation\\refit\\models\\hour_workingday_mean.json",
+      "metadata_sha256": "0ab59ed6094d4c029290bdd1fee3954a4d4d1b334d4744d9db94d3c3d1b235f8",
+      "fitted_state_verified": true
+    },
+    {
+      "method_id": "random_forest_reference",
+      "model_path": "outputs\\final_evaluation\\refit\\models\\random_forest_reference.joblib",
+      "model_sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+      "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+      "metadata_path": "outputs\\final_evaluation\\refit\\models\\random_forest_reference.json",
+      "metadata_sha256": "b924c745bf3b1d8808829e199d43821cf4f7de5e0484e0d510f463d22187a26c",
+      "fitted_state_verified": true
+    }
+  ],
+  "prediction_checkpoint_inventory": [
+    {
+      "method_id": "global_mean",
+      "path": "outputs/final_evaluation/test/checkpoints/global_mean_test_predictions.csv",
+      "metadata_path": "outputs/final_evaluation/test/checkpoints/global_mean_test_predictions.csv.json",
+      "sha256": "58d6ddb3bb00a5eed2d69945a097a64723b2541269ca2c7c3a65b41e18d2b26f",
+      "payload_digest": "923447a50a5d51d756ab35d35564441f35dadff5c9ffe9c351663431aa436c68",
+      "row_count": 3464,
+      "attempt_id": "7g4-global_mean-ad5f0b03be54432b83b323e64db96f2e",
+      "reused": false
+    },
+    {
+      "method_id": "hourly_mean",
+      "path": "outputs/final_evaluation/test/checkpoints/hourly_mean_test_predictions.csv",
+      "metadata_path": "outputs/final_evaluation/test/checkpoints/hourly_mean_test_predictions.csv.json",
+      "sha256": "90caa89eb4614dd343b0be64988e861db48bf1e79f32ca816c8d564e656146d8",
+      "payload_digest": "9056436db634dc33bb0a33e6dd1d2ca6446bee3f8398d1a25dcb99e2769252ce",
+      "row_count": 3464,
+      "attempt_id": "7g4-hourly_mean-2ff39aa4759b452cb954f2fa435daa43",
+      "reused": false
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "path": "outputs/final_evaluation/test/checkpoints/hour_workingday_mean_test_predictions.csv",
+      "metadata_path": "outputs/final_evaluation/test/checkpoints/hour_workingday_mean_test_predictions.csv.json",
+      "sha256": "e45b46637546e5c9308440cb3c8dc6f20017465441d18b02636fcaff594a5e7c",
+      "payload_digest": "d9f772108889c8a5ea0bdee8b1dde24d61cbd1b59d0c0040d10d48cb4bd541af",
+      "row_count": 3464,
+      "attempt_id": "7g4-hour_workingday_mean-4f4544af5aa54108babf3e5044dbfc12",
+      "reused": false
+    },
+    {
+      "method_id": "random_forest_reference",
+      "path": "outputs/final_evaluation/test/checkpoints/random_forest_reference_test_predictions.csv",
+      "metadata_path": "outputs/final_evaluation/test/checkpoints/random_forest_reference_test_predictions.csv.json",
+      "sha256": "68958333f088f4a2016414dc81f52c05725f3b793407ca72507e72be7ab4c4cc",
+      "payload_digest": "bd0ac867ca852fb13f5e744ec83b3345d0678d3f37305169f9dcfad4ae68abc8",
+      "row_count": 3464,
+      "attempt_id": "7g4-random_forest_reference-0b31ac92a6bb41cebc01a5281f93ad92",
+      "reused": false
+    }
+  ],
+  "preprocessing_diagnostics": {
+    "method_id": "random_forest_reference",
+    "scope": "test_features_transform_only_no_fit_no_predict",
+    "input_rows": 3464,
+    "raw_feature_count": 11,
+    "engineered_feature_count": 18,
+    "transformed_feature_count": 114,
+    "matrix_type": "csr_matrix",
+    "matrix_dtype": "float64",
+    "matrix_finite": true,
+    "unknown_category_counts": {
+      "season": 0,
+      "mnth": 0,
+      "hr": 0,
+      "weekday": 0,
+      "weathersit": 0,
+      "day_period": 0,
+      "hour_workingday": 0
+    },
+    "feature_names_count": 114,
+    "feature_name_alignment": true
+  },
+  "known_limitations": [
+    "Capital Bikeshare Washington, D.C., 2011–2012 only.",
+    "Outer validation was used during Step 6 and is not untouched.",
+    "Temporal CV tuning has selection bias.",
+    "Historical observed weather is not forecast weather available at origin.",
+    "Gap=0 depends on the confirmed label-availability assumption.",
+    "Only observed Test hours are scored; 40 missing hourly slots were not imputed.",
+    "Full-dataset descriptive quality summaries were viewed in earlier project steps.",
+    "This retrospective result does not establish Vietnam, 2026–2028, station-level, or operational forecasting readiness.",
+    "Two historical 7F.4/7F.5 SHA summary files were not included in the 7G.4 before inventory; they predate its timestamp and were preserved, but their 7G.4 before digests are unavailable."
+  ],
+  "test_selection_or_tuning_after_access": false,
+  "model_changed_after_test": false,
+  "test_evaluated": true,
+  "final_model_selected": true,
+  "final_model_refitted": true,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "pending_items": [
+    "Student group must review and explain the evaluation and write its own academic interpretation.",
+    "Step 7G.5 reporting/visualization remains unperformed.",
+    "Gradient Boosting stale .tmp provenance remains a historical non-blocking PENDING item.",
+    "SHA coverage limitation: two pre-existing historical 7F verification summaries were omitted from the 7G.4 before snapshot; no changes were made to them, but byte-for-byte continuity cannot be asserted from this step?s baseline."
+  ]
+}

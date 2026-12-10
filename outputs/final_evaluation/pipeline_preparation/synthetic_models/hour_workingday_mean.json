@@ -1,0 +1,20 @@
+{
+  "scope": "synthetic",
+  "complete": true,
+  "fit_scope": "synthetic_development_only",
+  "configuration_fingerprint": "b6e4cd46ba40718ef54685808abad910038682995465361c55d9c6cda124aef6",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "dataset_fingerprint": "702febbb538ea85bdc57746018dcc5e647a3384566e48872c97dca96981a96f0",
+  "membership_fingerprint": "c94da7a9d493d7a6d54f448b9b9ee8a6552c5dc032062d52a4bbbc4ae297d7cb",
+  "environment": {
+    "python": "3.13.7",
+    "scikit_learn": "1.9.1"
+  },
+  "development_row_count": 168,
+  "fit_attempt_id": "synthetic-fit-003",
+  "random_seed": 42,
+  "method_id": "hour_workingday_mean",
+  "model_sha256": "49ecaf0a60fb7a91c7038cb9d7bfe59f842d92bdde61a17e01d072c3be16ffbc",
+  "model_file": "hour_workingday_mean.joblib"
+}

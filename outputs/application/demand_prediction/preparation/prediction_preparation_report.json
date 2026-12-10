@@ -1,0 +1,100 @@
+{
+  "step": "9F.1",
+  "created_at_utc": "2026-12-09T03:49:48+00:00",
+  "status": "TECHNICAL_PREPARATION_COMPLETE_WITH_NONBLOCKING_PENDING",
+  "acceptance_counts": {
+    "PASS": 18,
+    "FAIL": 0,
+    "PENDING": 3,
+    "blocking_pending": 0
+  },
+  "input_handoff": {
+    "source": "outputs/application/model_evaluation/step9f_handoff.json",
+    "verified": true,
+    "ready_for_demand_prediction_page_preparation": true,
+    "incident_status": "CLOSED_WITH_DOCUMENTED_EXCEPTION",
+    "historical_ANA_47_FAIL_preserved": true
+  },
+  "canonical_contract": {
+    "verified": true,
+    "model_id": "random_forest_reference",
+    "raw_feature_count": 11,
+    "parent_feature_count": 18,
+    "transformed_feature_count": 114,
+    "date_to_season_inference": false
+  },
+  "implementation": {
+    "page": "bikeflow_app/pages/demand_prediction.py",
+    "view": "bikeflow_app/ui/demand_prediction_view.py",
+    "adapter": "bikeflow_app/services/prediction_request_service.py",
+    "new_synthetic_tests": 9,
+    "synthetic_tests_passed": 9
+  },
+  "tests": {
+    "old_node_ids": 1086,
+    "collected_node_ids": 1095,
+    "preserved_node_ids": 1086,
+    "missing_node_ids": [],
+    "new_node_ids": [
+      "tests/test_application_demand_prediction_9f1.py::test_denied_prediction_does_not_call_synthetic_predictor",
+      "tests/test_application_demand_prediction_9f1.py::test_fixed_origin_adapter_requires_all_24_weather_rows_and_orders_hours",
+      "tests/test_application_demand_prediction_9f1.py::test_prediction_page_renders_request_modes_and_keeps_execution_locked",
+      "tests/test_application_demand_prediction_9f1.py::test_real_authorization_guard_fails_closed_without_9f1_grant",
+      "tests/test_application_demand_prediction_9f1.py::test_request_adapter_rejects_invalid_domain_missing_weather_and_empty_labels",
+      "tests/test_application_demand_prediction_9f1.py::test_single_hour_calendar_adapter_keeps_metadata_out_of_raw_features",
+      "tests/test_application_demand_prediction_9f1.py::test_synthetic_csv_export_preserves_full_precision_and_utf8",
+      "tests/test_application_demand_prediction_9f1.py::test_synthetic_prediction_service_uses_fake_predictor_and_output_contract[fixed_origin_24_hour-_daily_request-24-expected_shape1]",
+      "tests/test_application_demand_prediction_9f1.py::test_synthetic_prediction_service_uses_fake_predictor_and_output_contract[single_hour-_single_request-1-expected_shape0]"
+    ],
+    "pytest_passed": 1095,
+    "pytest_failed": 0,
+    "pytest_skipped": 0,
+    "full_suite_log": "outputs/verification/application_9f1_pytest_full.txt",
+    "pip_check": "PASS"
+  },
+  "execution_counters": {
+    "actual_model_deserialization": 0,
+    "actual_prediction": 0,
+    "research_fit_predict_refit": 0,
+    "fitted_preprocessing_transform": 0,
+    "dataset_access_or_hash": 0,
+    "restricted_artifact_access_or_hash": 0,
+    "external_api_calls": 0,
+    "synthetic_fake_predictor_calls": 2
+  },
+  "limitations": [
+    "Historical unauthorized daily aggregate read and ANA-47 FAIL remain preserved under CLOSED_WITH_DOCUMENTED_EXCEPTION; no 9F.1 access expands that exception.",
+    "Exact immediate pre-patch snapshot is unavailable; exact first-patch byte-scope and exact schema-probe callsite remain unverified.",
+    "Figure 02 had the same accepted PNG digest at verified checkpoints; possible unlogged copying/disclosure cannot be excluded.",
+    "Historical source metadata discrepancy 17,379 versus 17,389 remains unresolved.",
+    "Three 9E saved digest comparisons differed from the current bytes at the 9F.1 pre-change review; cause and timing remain unknown and 9E records were not changed.",
+    "Pandas runtime is 3.1.1 while requirements pin 3.0.6; neither environment nor requirements were modified.",
+    "Browser navigation screenshot and responsive viewport matrix are not verified; AppTest is not browser visual QA.",
+    "Four inherited provenance limitations remain pending as recorded in prior accepted handoffs.",
+    "Model research scope is Washington D.C. 2011?2012; transfer to Ho Chi Minh City and operational forecasts for 2026?2028 are unvalidated.",
+    "Academic acceptance=false; operational readiness=false.",
+    "Initial Step 6 model summary remains descriptive only; academic acceptance is pending.",
+    "Historical RF/GB Step 6 handoff decisions remain pending as recorded in the accepted 9E limitations register."
+  ],
+  "authorization": {
+    "actual_model_loading_authorized": false,
+    "actual_demo_prediction_authorized": false,
+    "research_dataset_access_authorized": false,
+    "academic_acceptance": false,
+    "operational_readiness": false
+  },
+  "sha256_verification": {
+    "before": "outputs/verification/application_9f1_protected_sha256_before.json",
+    "after": "outputs/verification/application_9f1_protected_sha256_after.json",
+    "status": "PASS",
+    "counts": {
+      "baseline_paths": 2069,
+      "unchanged": 2066,
+      "allowed_modifications": 3,
+      "unexpected_modifications": 0,
+      "missing": 0,
+      "newly_created_paths": 28
+    },
+    "restricted_paths_opened_or_hashed": 0
+  }
+}

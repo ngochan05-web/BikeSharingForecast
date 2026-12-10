@@ -1,0 +1,183 @@
+{
+  "step": "9D.2",
+  "status": "TECHNICAL_ACCEPTANCE",
+  "input_handoff": {
+    "verified": true,
+    "dashboard_technical_acceptance": true,
+    "ready_for_dataset_page_integration": true
+  },
+  "data_sources": {
+    "accepted_summary_artifacts": 17,
+    "service_reads_per_complete_load": 17,
+    "sha256_schema_verification": "PASS",
+    "rows": 17379,
+    "raw_columns": 17,
+    "cleaned_columns": 18,
+    "dictionary_rows": 18,
+    "missing_values_in_observed_rows": 0,
+    "missing_hour_timestamps": 165,
+    "expected_naive_hours": 17544,
+    "row_level_target_or_membership_read": false
+  },
+  "cleaning_summary": {
+    "shape_before": [
+      17379,
+      17
+    ],
+    "shape_after": [
+      17379,
+      18
+    ],
+    "rows_added": 0,
+    "rows_removed": 0,
+    "values_modified": 0,
+    "missing_before": 0,
+    "missing_after": 0
+  },
+  "feature_schema": {
+    "raw": 11,
+    "parent": 18,
+    "transformed": 114,
+    "historical_step5_parent": 20
+  },
+  "temporal_split": {
+    "splits": [
+      {
+        "split_name": "train",
+        "row_count": 10437,
+        "row_percentage": 60.05523908165027,
+        "start_timestamp": "2011-01-01 00:00:00",
+        "end_timestamp": "2012-03-15 23:00:00",
+        "calendar_days": 440,
+        "expected_hours": 10560,
+        "observed_hours": 10437,
+        "missing_hours": 123,
+        "coverage_percentage": 98.83522727272728,
+        "feature_count": 11,
+        "target_column": "cnt"
+      },
+      {
+        "split_name": "validation",
+        "row_count": 3478,
+        "row_percentage": 20.01265895621152,
+        "start_timestamp": "2012-03-16 00:00:00",
+        "end_timestamp": "2012-08-07 23:00:00",
+        "calendar_days": 145,
+        "expected_hours": 3480,
+        "observed_hours": 3478,
+        "missing_hours": 2,
+        "coverage_percentage": 99.94252873563218,
+        "feature_count": 11,
+        "target_column": "cnt"
+      },
+      {
+        "split_name": "test",
+        "row_count": 3464,
+        "row_percentage": 19.932101962138212,
+        "start_timestamp": "2012-08-08 00:00:00",
+        "end_timestamp": "2012-12-31 23:00:00",
+        "calendar_days": 146,
+        "expected_hours": 3504,
+        "observed_hours": 3464,
+        "missing_hours": 40,
+        "coverage_percentage": 98.85844748858447,
+        "feature_count": 11,
+        "target_column": "cnt"
+      }
+    ],
+    "row_sum": 17379,
+    "consistent": true
+  },
+  "runtime_qa": {
+    "startup": "PASS",
+    "dataset_render": "PASS",
+    "dataset_to_dashboard_navigation": "PASS",
+    "observed_browser_viewport": "768x817",
+    "kpi_layout": "PASS after 3+2 layout adjustment",
+    "screenshot_saved": false,
+    "full_viewport_matrix": "PENDING"
+  },
+  "tests": {
+    "new_tests": 15,
+    "passed": 1032,
+    "failed": 0,
+    "skipped": 0,
+    "before_node_ids": 1017,
+    "after_node_ids": 1032,
+    "old_node_ids_preserved": true,
+    "added_node_ids": 15,
+    "removed_node_ids": 0
+  },
+  "dependency": {
+    "python_runtime": "3.13.7",
+    "pandas_runtime": "3.1.1",
+    "pandas_requirement": "pandas==3.0.6",
+    "pandas_consistency": "PENDING_NONBLOCKING",
+    "pip_check": "PASS",
+    "note": "pip check does not prove pinned runtime consistency",
+    "streamlit_runtime": "1.67.0",
+    "plotly_runtime": "7.2.0",
+    "numpy_runtime": "2.5.5",
+    "scikit-learn_runtime": "1.9.1"
+  },
+  "acceptance_checks": {
+    "pass": 21,
+    "fail": 0,
+    "pending": 5,
+    "blocking_pending": 0
+  },
+  "sha256": {
+    "status": "PASS",
+    "baseline_paths": 1951,
+    "unchanged": 1947,
+    "allowed_modifications": 4,
+    "allowed_modified_paths": [
+      "README.md",
+      "bikeflow_app/pages/dataset.py",
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md"
+    ],
+    "unexpected_modifications": [],
+    "missing": [],
+    "newly_created_paths": 22,
+    "manifest_self_reference_excluded": true,
+    "after_snapshot_self_reference_excluded": true,
+    "dataset_files_opened_or_hashed": 0,
+    "not_reverified_due_to_access_scope": [
+      "data/raw dataset files",
+      "data/processed dataset files"
+    ]
+  },
+  "execution_counters": {
+    "step": "9D.2",
+    "mode": "read-only summary integration and UI verification",
+    "summary_artifact_identities": 17,
+    "source_reads_per_verified_service_load": 17,
+    "browser_page_views": {
+      "dashboard_initial": 1,
+      "dataset": 1,
+      "dashboard_after_navigation": 1
+    },
+    "browser_navigation_transitions": 2,
+    "AppTest_page_render_in_final_suite": 1,
+    "screenshot_files_saved": 0,
+    "actual_model_deserializations": 0,
+    "actual_demo_predictions": 0,
+    "research_fit": 0,
+    "research_predict": 0,
+    "research_refit": 0,
+    "standalone_research_transform": 0,
+    "raw_or_processed_dataset_reads": 0,
+    "dataset_hashes": 0,
+    "external_api_calls": 0
+  },
+  "known_limitations": [
+    "Saved documentation preserves the 17379/17389 source count discrepancy; source was not reloaded.",
+    "Pandas runtime and requirements pin differ; environment and requirements were not modified.",
+    "Full responsive viewport matrix and persisted screenshot are pending.",
+    "Four inherited 9D.1 nonblocking provenance pending items remain preserved."
+  ],
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "next_step": "9D.3 only; not executed"
+}

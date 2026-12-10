@@ -1,0 +1,53 @@
+{
+  "authorization_type": "7G.4 final Test evaluation",
+  "authorized": true,
+  "authorization_source": "explicit group confirmation and conditional authorization in user's current 7G.4 request",
+  "authorization_provenance": "conversation instruction; no names or signatures inferred",
+  "protocol_fingerprint": "96bf544b5c387730bd2bff56707d0f875b8ffdf8ec1c4c607561b4049644e4d9",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "test_membership_contract_fingerprint": "7b8a5f241408f376da4e34abcf77a9bdfa7a4900b97f1506823c1cad6fd688e1",
+  "model_artifact_sha256": {
+    "global_mean": "8d9c6d0a7c6a29942c5446402974e9502c40768d61c25ad5700498b0f7a62c6f",
+    "hourly_mean": "74506436795facc4889a114788c297ca4cb930cd19df89cacf0ba09cbe650b15",
+    "hour_workingday_mean": "298cac3353d98c10f61cf6cffc9f2306a56b0da362f855619d11328d22f5f826",
+    "random_forest_reference": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a"
+  },
+  "model_configuration_fingerprints": {
+    "global_mean": "795c1ac5b8c2f927910fa1f0afb23488543b7e3734d4947fcde351e52b4eb11c",
+    "hourly_mean": "1035490fbc89f2d429d656560f50679dc530a6e976faa9ee5dbb1f51511e3c8e",
+    "hour_workingday_mean": "b6e4cd46ba40718ef54685808abad910038682995465361c55d9c6cda124aef6",
+    "random_forest_reference": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210"
+  },
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "refit_authorization_fingerprint": "60bfafe8adf40155f3a50af66d7c6fcc1b7dccfdd1ff93f0cdfba41bea699879",
+  "metric_policy": {
+    "primary": "MAE",
+    "secondary": [
+      "RMSE",
+      "R2"
+    ],
+    "clipping": "maximum(raw_prediction, 0)",
+    "round_before_metrics": false,
+    "rtol": 1e-10,
+    "atol": 1e-10
+  },
+  "metric_policy_fingerprint": "a1b623af96517ecdafc1994cf48827058f97629a8ee7d6e9d809d5582db5054b",
+  "methods": [
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean",
+    "random_forest_reference"
+  ],
+  "max_research_fit_calls": 0,
+  "max_research_predict_calls": 4,
+  "max_logical_prediction_operations": 4,
+  "retry_authorized": false,
+  "test_feature_access_after_preflight": true,
+  "test_target_access_only_after_prediction_freeze": true,
+  "test_evaluation_authorized": true,
+  "final_model_change_authorized": false,
+  "academic_acceptance": false,
+  "authorization_fingerprint": "15c69786ad7430c5586a21cea1f6732635c217cc2c45f26c0388dcfd1de51fa1"
+}

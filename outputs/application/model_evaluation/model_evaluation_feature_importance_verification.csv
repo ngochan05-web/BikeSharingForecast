@@ -1,0 +1,4 @@
+﻿level,rows,scope,causal_interpretation,status
+family,3,accepted saved MDI summary,False,PASS
+parent,18,accepted saved MDI summary,False,PASS
+transformed,114,accepted saved MDI summary,False,PASS

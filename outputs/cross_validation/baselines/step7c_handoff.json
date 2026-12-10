@@ -1,0 +1,127 @@
+{
+  "step7c_handoff": true,
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "confirmed_cv_contract": "outputs/cross_validation/temporal_cv_contract_confirmed.json",
+  "fold_membership": "outputs/cross_validation/temporal_cv_membership.csv",
+  "baseline_cv_summary": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+  "hourly_mean_reference": {
+    "n_folds": 5,
+    "total_oof_samples": 5251,
+    "mean_fold_mae": 63.06759493880717,
+    "std_fold_mae": 5.533182530718018,
+    "min_fold_mae": 56.3998927740447,
+    "max_fold_mae": 72.30115523503653,
+    "mean_fold_rmse": 92.25063912813926,
+    "std_fold_rmse": 8.673455985147847,
+    "mean_fold_r2": 0.5316224312324141,
+    "std_fold_r2": 0.05001975104108827,
+    "defined_r2_folds": 5,
+    "undefined_r2_folds": 0,
+    "pooled_oof_mae": 63.043438122272235,
+    "pooled_oof_rmse": 92.62601668452807,
+    "pooled_oof_r2": 0.5525735468842152,
+    "pooled_oof_r2_status": "defined",
+    "mean_mae_rank": 2,
+    "evaluation_scope": "outer-train temporal folds; observed validation targets only"
+  },
+  "reference_targets": "outputs/cross_validation/baselines/baseline_cv_reference_targets.csv",
+  "feature_schema_reference": "outputs/cross_validation/cv_feature_schema_confirmed.json",
+  "preprocessing_fit_per_fold_requirement": "Fresh model Pipeline/preprocessor per fold; fit only on fold-train; transform validation only.",
+  "weather_limitation": "Historical weather observations are not forecast/scenario weather; operational model CV readiness remains false.",
+  "baseline_cv_completed": true,
+  "ml_cv_completed": false,
+  "ready_for_baseline_cv": false,
+  "ready_for_ml_cv": false,
+  "tuning_completed": false,
+  "test_evaluated": false,
+  "final_model_selected": false,
+  "academic_acceptance": false,
+  "confirmed_feature_policy": {
+    "schema_reference": "outputs/cross_validation/cv_feature_schema_confirmed.json",
+    "raw_input_count": 11,
+    "derived_feature_count": 7,
+    "candidate_feature_count": 18,
+    "excluded_features": [
+      "is_rush_hour",
+      "is_nonworking_peak"
+    ],
+    "feature_selection_completed": false,
+    "scope": "confirmed for CV experiments; not final feature selection"
+  },
+  "forecast_policy": {
+    "mode": "fixed_origin_daily",
+    "origin_local_time": "00:00",
+    "horizon_hours": 24,
+    "scoring": "observed validation timestamps only; retrospective; no imputation",
+    "baseline_frozen_within_validation_window": true
+  },
+  "gap_hours": 0,
+  "label_availability_assumption": "Completed-hour labels are assumed available at forecast origin; operational provider publication delay is unverified.",
+  "metric_contract": {
+    "primary": "MAE",
+    "secondary": [
+      "RMSE",
+      "R2"
+    ],
+    "tuning_primary": "unweighted mean fold MAE",
+    "standard_deviation": "population; ddof=0",
+    "pooled_oof": "reported separately",
+    "prediction_policy": "unclipped baseline means, checked nonnegative"
+  },
+  "fold_validation_rows": [
+    {
+      "fold_id": "fold_1",
+      "validation_start": "2011-08-09 00:00:00",
+      "validation_end": "2011-09-21 23:00:00",
+      "validation_rows": 1040
+    },
+    {
+      "fold_id": "fold_2",
+      "validation_start": "2011-09-22 00:00:00",
+      "validation_end": "2011-11-04 23:00:00",
+      "validation_rows": 1055
+    },
+    {
+      "fold_id": "fold_3",
+      "validation_start": "2011-11-05 00:00:00",
+      "validation_end": "2011-12-18 23:00:00",
+      "validation_rows": 1055
+    },
+    {
+      "fold_id": "fold_4",
+      "validation_start": "2011-12-19 00:00:00",
+      "validation_end": "2012-01-31 23:00:00",
+      "validation_rows": 1050
+    },
+    {
+      "fold_id": "fold_5",
+      "validation_start": "2012-02-01 00:00:00",
+      "validation_end": "2012-03-15 23:00:00",
+      "validation_rows": 1051
+    }
+  ],
+  "hourly_mean_reference_targets": [
+    {
+      "reference_method": "hourly_mean",
+      "aggregation_scope": "mean_fold_mae",
+      "reference_mae": 63.06759493880717,
+      "target_reduction_pct": 20.0,
+      "target_mae": 50.45407595104574,
+      "evaluation_scope": "outer-train temporal CV; future ML CV only"
+    },
+    {
+      "reference_method": "hourly_mean",
+      "aggregation_scope": "pooled_oof_mae",
+      "reference_mae": 63.043438122272235,
+      "target_reduction_pct": 20.0,
+      "target_mae": 50.43475049781779,
+      "evaluation_scope": "outer-train temporal CV; future ML CV only"
+    }
+  ],
+  "ready_for_ml_cv_reasons": [
+    "Gradient Boosting and Random Forest handoffs remain PENDING and require separate technical readiness review.",
+    "Operational availability of forecast weather has not been verified; retrospective observed-weather scoring is not operational forecast evidence.",
+    "Baseline CV does not implement or validate ML preprocessing/model fitting per fold."
+  ],
+  "baseline_cv_readiness": "completed for the confirmed outer-train folds; this handoff is for later model-CV planning only."
+}

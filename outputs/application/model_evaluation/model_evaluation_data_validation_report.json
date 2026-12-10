@@ -1,0 +1,18 @@
+{
+  "step": "9E",
+  "created_at_utc": "2026-12-08T22:34:30.865832+00:00",
+  "allowlist_sha256": "0f213ea69cd0ae5bf51a2b18d1c46f0e5fc11fc86b167618e740a959967665a5",
+  "allowlisted_sources": 58,
+  "authorized_source_reads": 58,
+  "checksum_verified_reads": 58,
+  "unavailable_sources": {},
+  "status": "PASS",
+  "schema_stages": {
+    "raw": 11,
+    "engineered": 7,
+    "parent": 18,
+    "transformed": 114,
+    "historical_candidate": 20
+  },
+  "numeric_policy": "infinity rejected; undefined R? remains unavailable"
+}

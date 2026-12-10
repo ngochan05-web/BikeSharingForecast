@@ -1,0 +1,347 @@
+{
+  "step": "8E",
+  "technical_preparation_status": "COMPLETE",
+  "source_scope": "Saved canonical artifacts only; no source dataset or fitted model opened.",
+  "upstream_completion_flags": {
+    "residual_analysis_complete": true,
+    "grouped_error_analysis_complete": true,
+    "feature_importance_analysis_complete": true,
+    "model_interpretation_complete": true,
+    "canonical_final_test_metrics_preserved": true
+  },
+  "dataset_scope": {
+    "name": "UCI Bike Sharing Dataset / hour.csv",
+    "system": "Capital Bikeshare",
+    "geography": "Washington, D.C., USA",
+    "period": "2011–2012",
+    "observations": 17379,
+    "source_columns": 17,
+    "missing_calendar_hours": 165,
+    "target": "cnt",
+    "source": "Saved data understanding metadata; not reverified from dataset."
+  },
+  "dataset_fingerprint_inherited": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "outer_split": {
+    "train": {
+      "start": "2011-01-01 00:00:00",
+      "end": "2012-03-15 23:00:00",
+      "start_date": "2011-01-01",
+      "end_date": "2012-03-15",
+      "row_count": 10437,
+      "actual_ratio": 0.6005523908165027
+    },
+    "validation": {
+      "start": "2012-03-16 00:00:00",
+      "end": "2012-08-07 23:00:00",
+      "start_date": "2012-03-16",
+      "end_date": "2012-08-07",
+      "row_count": 3478,
+      "actual_ratio": 0.2001265895621152
+    },
+    "test": {
+      "rows": 3464,
+      "start": "2012-08-08 00:00",
+      "end": "2012-12-31 23:00",
+      "calendar_days": 146,
+      "expected_hours": 3504,
+      "observed_hours": 3464,
+      "missing_hours": 40,
+      "membership_fingerprint": "2eb813b7d972967a0aa01bb94f16bb1f95873f930f3c39d25daef9e07967eb83"
+    },
+    "test_observed_rows": 3464,
+    "test_natural_missing_hours": 40,
+    "basis": "Saved split and final evaluation reports; no source data read in 8E."
+  },
+  "model": {
+    "method_id": "random_forest_reference",
+    "configuration": {
+      "bootstrap": true,
+      "criterion": "squared_error",
+      "estimator": "RandomForestRegressor",
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "n_estimators": 100,
+      "n_jobs": 2,
+      "random_state": 42
+    },
+    "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+    "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+    "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+    "parent_features": 18,
+    "transformed_features": 114,
+    "source": "outputs/error_analysis/interpretation/model_interpretation_report.json"
+  },
+  "final_test_metrics": {
+    "rows": {
+      "global_mean": {
+        "n_samples": 3464,
+        "mae": 174.72225691450654,
+        "rmse": 232.14297767635645,
+        "r2": -0.1108654249861476,
+        "r2_status": "defined"
+      },
+      "hourly_mean": {
+        "n_samples": 3464,
+        "mae": 113.45093701671273,
+        "rmse": 166.9904176394208,
+        "r2": 0.42517790923842724,
+        "r2_status": "defined"
+      },
+      "hour_workingday_mean": {
+        "n_samples": 3464,
+        "mae": 101.18190972166344,
+        "rmse": 144.51637084369344,
+        "r2": 0.5694888123250357,
+        "r2_status": "defined"
+      },
+      "random_forest_reference": {
+        "n_samples": 3464,
+        "mae": 86.25909276366437,
+        "rmse": 123.08346027901418,
+        "r2": 0.6877159934807124,
+        "r2_status": "defined"
+      }
+    },
+    "selected_method": "random_forest_reference",
+    "hourly_mean_mae": 113.45093701671273,
+    "selected_mae_improvement_pct": 23.967932718830397,
+    "criterion_met": true,
+    "metric_max_difference": 0.0,
+    "metrics_source": "outputs/final_evaluation/test/final_test_evaluation_report.json"
+  },
+  "residual_context": {
+    "bias": 78.85051260585065,
+    "underprediction_count": 2924,
+    "underprediction_rate": 0.8441108545034642,
+    "overprediction_count": 540,
+    "median_absolute_error": 61.495000000000005,
+    "wape": 0.3475632279637333,
+    "source": "outputs/error_analysis/residual/residual_analysis_report.json",
+    "interpretation": "Descriptive only; no cause, recalibration, or corrected predictions."
+  },
+  "grouped_analysis_source": "outputs/error_analysis/grouped/grouped_error_analysis_report.json",
+  "feature_importance_source": "outputs/error_analysis/interpretation/model_interpretation_report.json",
+  "interpretation_summary": {
+    "feature_family_importance": [
+      {
+        "feature_family": "Temporal",
+        "parent_feature_count": 8,
+        "transformed_column_count": 48,
+        "grouped_importance": 0.527170146600682,
+        "importance_percent": 52.717014660068195,
+        "cumulative_importance": 0.527170146600682
+      },
+      {
+        "feature_family": "Calendar and day type",
+        "parent_feature_count": 5,
+        "transformed_column_count": 58,
+        "grouped_importance": 0.17793572450094253,
+        "importance_percent": 17.793572450094253,
+        "cumulative_importance": 0.7051058711016245
+      },
+      {
+        "feature_family": "Environmental",
+        "parent_feature_count": 5,
+        "transformed_column_count": 8,
+        "grouped_importance": 0.29489412889837574,
+        "importance_percent": 29.489412889837574,
+        "cumulative_importance": 1.0000000000000002
+      }
+    ],
+    "top_transformed_features": [
+      {
+        "rank": 1,
+        "transformed_feature_index": 54,
+        "transformed_feature_name": "categorical__day_period_night",
+        "parent_feature": "day_period",
+        "importance": 0.26807778857078873,
+        "importance_percent": 26.807778857078873,
+        "cumulative_importance": 0.26807778857078873
+      },
+      {
+        "rank": 2,
+        "transformed_feature_index": 107,
+        "transformed_feature_name": "numerical__hour_sin",
+        "parent_feature": "hour_sin",
+        "importance": 0.15140055917983086,
+        "importance_percent": 15.140055917983087,
+        "cumulative_importance": 0.4194783477506196
+      },
+      {
+        "rank": 3,
+        "transformed_feature_index": 104,
+        "transformed_feature_name": "numerical__atemp",
+        "parent_feature": "atemp",
+        "importance": 0.12625299853814767,
+        "importance_percent": 12.625299853814766,
+        "cumulative_importance": 0.5457313462887673
+      }
+    ],
+    "tree_complexity": [
+      {
+        "diagnostic": "depth",
+        "n_trees": 100,
+        "minimum": 30,
+        "median": 34.5,
+        "mean": 34.79,
+        "maximum": 44,
+        "source_artifact": "final_refit_tree_statistics.csv"
+      },
+      {
+        "diagnostic": "node_count",
+        "n_trees": 100,
+        "minimum": 16531,
+        "median": 16717.0,
+        "mean": 16726.28,
+        "maximum": 16925,
+        "source_artifact": "final_refit_tree_statistics.csv"
+      },
+      {
+        "diagnostic": "leaf_count",
+        "n_trees": 100,
+        "minimum": 8266,
+        "median": 8359.0,
+        "mean": 8363.64,
+        "maximum": 8463,
+        "source_artifact": "final_refit_tree_statistics.csv"
+      },
+      {
+        "diagnostic": "fit_duration_seconds",
+        "n_trees": null,
+        "minimum": null,
+        "median": null,
+        "mean": 41.403699399998004,
+        "maximum": null,
+        "source_artifact": "final_refit_fit_summary.csv"
+      },
+      {
+        "diagnostic": "model_artifact_size_bytes",
+        "n_trees": null,
+        "minimum": null,
+        "median": null,
+        "mean": 120468067,
+        "maximum": null,
+        "source_artifact": "final_refit_fit_summary.csv"
+      }
+    ],
+    "scope": "Saved final-refit diagnostics only; MDI is not causal or local explanation."
+  },
+  "objective_status_counts": {
+    "ACHIEVED": 3,
+    "NOT_EVALUATED": 2,
+    "PARTIALLY_ACHIEVED": 3
+  },
+  "limitation_count": 20,
+  "claims_count": 8,
+  "applications_count": 5,
+  "future_experiments_count": 8,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "research_fit_count": 0,
+  "research_predict_count": 0,
+  "model_deserialization_count": 0,
+  "dataset_access_count": 0,
+  "inherited_provenance_limitations": [
+    "Two historical Step 7 before-digest records remain unavailable.",
+    "Gradient Boosting temporary-log provenance remains PENDING.",
+    "Dataset was not reopened or rehashed after prior authorized metadata access and was not accessed in 8D/8E."
+  ],
+  "pending_student_work": [
+    "Students write and review academic interpretation.",
+    "Operational feasibility is not a deployment approval.",
+    "Historical provenance limitations remain unresolved."
+  ],
+  "flags": {
+    "limitations_and_practical_applications_complete": true,
+    "research_fit": false,
+    "research_predict": false,
+    "model_loaded": false,
+    "dataset_opened": false,
+    "step8f_acceptance_complete": false
+  },
+  "preparation_checks_complete": true,
+  "acceptance_check_counts": {
+    "PASS": 44,
+    "FAIL": 0,
+    "PENDING": 3
+  },
+  "blocking_failures": [],
+  "pytest": {
+    "collected": 897,
+    "passed": 897,
+    "failed": 0,
+    "skipped": 0,
+    "preserved_old_node_ids": 881,
+    "added_node_ids": 16
+  },
+  "pip_check": {
+    "status": "PASS",
+    "output": "No broken requirements found."
+  },
+  "notebook_execution": {
+    "cells": 58,
+    "code_cells": 26,
+    "succeeded": 26,
+    "failed": 0,
+    "old_41_cell_source_prefix_preserved": true,
+    "execution_environment": ".venv/Scripts/python.exe",
+    "execution_notes": [
+      {
+        "attempt": 1,
+        "status": "FAILED_BEFORE_NOTEBOOK_COMPLETION",
+        "cause": "Notebook first ran from repository root; an existing ../outputs relative path did not resolve.",
+        "resolution": "Ran from notebooks/ using the project .venv and corrected 8E section root handling.",
+        "research_fit": 0,
+        "research_predict": 0,
+        "dataset_access": 0
+      },
+      {
+        "attempt": 2,
+        "status": "COMPLETED",
+        "code_cells_succeeded": 26,
+        "code_cells_failed": 0,
+        "post_run_note": "A wrapper initially compared nbformat list/string source representations; it was a representation mismatch. Source prefix had been checked intact before execution; execution completed with no cell errors.",
+        "research_fit": 0,
+        "research_predict": 0,
+        "dataset_access": 0
+      }
+    ]
+  },
+  "execution_notes": [
+    {
+      "attempt": 1,
+      "status": "FAILED_BEFORE_NOTEBOOK_COMPLETION",
+      "cause": "Notebook first ran from repository root; an existing ../outputs relative path did not resolve.",
+      "resolution": "Ran from notebooks/ using the project .venv and corrected 8E section root handling.",
+      "research_fit": 0,
+      "research_predict": 0,
+      "dataset_access": 0
+    },
+    {
+      "attempt": 2,
+      "status": "COMPLETED",
+      "code_cells_succeeded": 26,
+      "code_cells_failed": 0,
+      "post_run_note": "A wrapper initially compared nbformat list/string source representations; it was a representation mismatch. Source prefix had been checked intact before execution; execution completed with no cell errors.",
+      "research_fit": 0,
+      "research_predict": 0,
+      "dataset_access": 0
+    }
+  ],
+  "protected_sha256": {
+    "baseline_file_count": 1723,
+    "unchanged_count": 1719,
+    "allowed_changed_count": 4,
+    "unexpected_changed_count": 0,
+    "missing_count": 0,
+    "new_path_count": 22,
+    "status": "PASS"
+  },
+  "artifact_counts": {
+    "csv": 11,
+    "json": 5,
+    "png_created": 0
+  }
+}

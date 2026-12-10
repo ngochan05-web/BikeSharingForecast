@@ -1,0 +1,8 @@
+﻿metric,before_cleaning,after_cleaning,difference,explanation
+row_count,17379,17379,0,Không xóa hoặc thêm bản ghi
+column_count,17,18,1,Bổ sung timestamp
+missing_values,0,0,0,Không điền thiếu
+full_duplicates,0,0,0,Không xóa duplicate
+invalid_timestamps,0,0,0,Timestamp hợp lệ
+missing_calendar_hours,165,165,0,Không thêm 165 giờ
+target_identity_mismatches,0,0,0,Bảo toàn cnt = casual + registered

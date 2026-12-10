@@ -1,0 +1,369 @@
+{
+  "step": "7G.1",
+  "preparation_complete": true,
+  "technical_blockers": [],
+  "checks": [
+    {
+      "check_id": "handoff_7f5",
+      "status": "PASS",
+      "evidence": "handoff flags verified"
+    },
+    {
+      "check_id": "configuration_lock",
+      "status": "PASS",
+      "evidence": "selected RF Reference configuration and fingerprint verified"
+    },
+    {
+      "check_id": "feature_schema",
+      "status": "PASS",
+      "evidence": "confirmed 18-feature CV schema verified; not final academic selection"
+    },
+    {
+      "check_id": "tree_preprocessing_factory",
+      "status": "PASS",
+      "evidence": "unfitted existing factory inspected; preprocessing fingerprint derived and scope documented"
+    },
+    {
+      "check_id": "split_metadata",
+      "status": "PASS",
+      "evidence": "endpoints/counts/calendar arithmetic verified without parsing targets"
+    },
+    {
+      "check_id": "eda_split_boundaries",
+      "status": "PASS",
+      "evidence": "counts and boundaries compared with eda_scope.json metadata"
+    },
+    {
+      "check_id": "processed_dataset_fingerprint",
+      "status": "PASS",
+      "evidence": "SHA-256 over bytes only"
+    },
+    {
+      "check_id": "historical_7f3_sha_reconciliation",
+      "status": "PASS",
+      "evidence": "count discrepancy explained by separately inventoried runner"
+    },
+    {
+      "check_id": "gb_tmp_disposition",
+      "status": "PASS",
+      "evidence": "kept as incomplete historical log; not accepted as result"
+    },
+    {
+      "check_id": "authorization_boundary",
+      "status": "PASS",
+      "evidence": "refit and Test authorization remain false"
+    },
+    {
+      "check_id": "baseline_contract",
+      "status": "PASS",
+      "evidence": "baseline profiles fit only on Development; pair → hourly → global fallback"
+    },
+    {
+      "check_id": "execution_budget",
+      "status": "PASS",
+      "evidence": "proposal only; no retry authorization"
+    },
+    {
+      "check_id": "metric_contract",
+      "status": "PASS",
+      "evidence": "MAE primary, RMSE/R² supplementary, clipping preserved"
+    },
+    {
+      "check_id": "test_threshold_provenance",
+      "status": "PASS",
+      "evidence": "threshold formula recorded but not computed"
+    },
+    {
+      "check_id": "test_target_isolation",
+      "status": "PASS",
+      "evidence": "no data file was parsed; test split checked only through existing metadata and endpoints"
+    },
+    {
+      "check_id": "group_confirmation",
+      "status": "PENDING",
+      "evidence": "proposed method/budget/policies require group confirmation"
+    },
+    {
+      "check_id": "academic_acceptance",
+      "status": "PENDING",
+      "evidence": "must be completed by student group"
+    }
+  ],
+  "check_counts": {
+    "pass": 15,
+    "fail": 0,
+    "pending": 2
+  },
+  "technical_check_counts": {
+    "pass": 15,
+    "fail": 0,
+    "pending": 0
+  },
+  "input_handoff": {
+    "step": "7G preparation handoff",
+    "technical_acceptance": true,
+    "ready_for_final_refit_preparation": true,
+    "ready_for_test_evaluation_preparation": true,
+    "research_execution_authorized": false,
+    "final_model_refitted": false,
+    "test_evaluated": false,
+    "ready_for_test_execution": false,
+    "final_model_selected": true,
+    "locked_method_id": "random_forest_reference",
+    "operational_readiness": false,
+    "academic_acceptance": false,
+    "pending_items": [
+      "academic acceptance",
+      "GB stale .tmp provenance"
+    ],
+    "source_report": "final_model_selection_acceptance_report.json",
+    "acceptance_report": "final_model_selection_acceptance_report.json",
+    "protected_sha256_status": "PASS",
+    "test_inventory_status": "PASS"
+  },
+  "locked_method_id": "random_forest_reference",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "preprocessing_fingerprint": {
+    "contract": {
+      "factory": "src.cv_preprocessing_pipeline.create_cv_tree_preprocessing_pipeline",
+      "feature_engineering_step": "CVFeatureEngineer",
+      "categorical_features": [
+        "season",
+        "mnth",
+        "hr",
+        "weekday",
+        "weathersit",
+        "day_period",
+        "hour_workingday"
+      ],
+      "encoder": {
+        "handle_unknown": "ignore",
+        "drop": null,
+        "sparse_output": true,
+        "dtype": "<class 'float'>"
+      },
+      "numerical_features": [
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "hour_sin",
+        "hour_cos",
+        "month_sin",
+        "month_cos"
+      ],
+      "numerical_transformer": "passthrough",
+      "binary_features": [
+        "holiday",
+        "workingday",
+        "is_weekend"
+      ],
+      "binary_transformer": "passthrough",
+      "remainder": "drop",
+      "sparse_threshold": 1.0,
+      "fit_scope": "fresh pipeline fit only on the future permitted training split"
+    },
+    "fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+    "source_file": "src/cv_preprocessing_pipeline.py",
+    "fingerprint_scope": "computed from actual unfitted factory configuration in 7G.1; not present as a separate field in the 7F.5 model lock"
+  },
+  "environment_provenance": {
+    "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "scikit_learn": "1.9.1"
+  },
+  "split_metadata": [
+    {
+      "split": "outer_train",
+      "start": "2011-01-01 00:00",
+      "end": "2012-03-15 23:00",
+      "observed_rows": 10437,
+      "calendar_days": 440,
+      "expected_naive_hourly_slots": 10560,
+      "missing_hourly_slots": 123,
+      "source": "locked prior split metadata; computed from endpoints"
+    },
+    {
+      "split": "outer_validation",
+      "start": "2012-03-16 00:00",
+      "end": "2012-08-07 23:00",
+      "observed_rows": 3478,
+      "calendar_days": 145,
+      "expected_naive_hourly_slots": 3480,
+      "missing_hourly_slots": 2,
+      "source": "locked prior split metadata; computed from endpoints"
+    },
+    {
+      "split": "development",
+      "start": "2011-01-01 00:00",
+      "end": "2012-08-07 23:00",
+      "observed_rows": 13915,
+      "calendar_days": 585,
+      "expected_naive_hourly_slots": 14040,
+      "missing_hourly_slots": 125,
+      "source": "locked prior split metadata; computed from endpoints"
+    },
+    {
+      "split": "test",
+      "start": "2012-08-08 00:00",
+      "end": "2012-12-31 23:00",
+      "observed_rows": 3464,
+      "calendar_days": 146,
+      "expected_naive_hourly_slots": 3504,
+      "missing_hourly_slots": 40,
+      "source": "locked prior split metadata; computed from endpoints"
+    }
+  ],
+  "historical_7f3_sha_count_reconciliation": {
+    "classification": "reporting_metadata_count_error",
+    "historical_before_snapshot_protected_count": 1047,
+    "historical_before_snapshot_file_record_count": 1048,
+    "unique_path_count": 1048,
+    "duplicate_path_count": 0,
+    "additional_7f3_runner_path": "src/outer_validation_research.py",
+    "additional_runner_sha256_matches_separate_preexecution_record": true,
+    "historical_after_unchanged_count": 1042,
+    "historical_after_allowed_modified_count": 6,
+    "historical_after_unexpected_modified_count": 0,
+    "historical_after_missing_count": 0,
+    "after_group_sum": 1048,
+    "historical_source_files_currently_match_snapshots": true,
+    "source_snapshots_modified": false,
+    "explanation": "The 7F.3 before snapshot carries forward 1,047 protected paths but includes the separately inventoried 7F.3 runner as a 1,048th SHA record. The after groups contain 1,042 unchanged + 6 allowed changes = 1,048 unique paths. No path is duplicated or missing; the runner has a separate matching pre-execution digest. This is a count-field/reporting discrepancy, not an artifact-content mismatch."
+  },
+  "gb_tmp_investigation": {
+    "classification": "PENDING_NONBLOCKING_SUPERSEDED_PARTIAL_ATTEMPT_LOG",
+    "status": "non-blocking pending provenance; retained and excluded from results"
+  },
+  "dataset_sha256_bytes_only": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "registry_count": 4,
+  "execution_budget": {
+    "method_count": 4,
+    "refit_fits": 4,
+    "test_predict_calls": 4,
+    "prediction_identities": 13856,
+    "raw_clipped_metric_rows": 8,
+    "retry_authorized": false,
+    "requires_explicit_group_confirmation": true
+  },
+  "research_fit_calls": 0,
+  "research_predict_calls": 0,
+  "test_target_accessed": false,
+  "fitted_model_exported": false,
+  "pending_group_decisions": [
+    {
+      "decision_id": "methods",
+      "proposal": "Confirm four-method evaluation registry",
+      "evidence": "technical protocol proposal; no student sign-off recorded",
+      "student_decision": "PENDING",
+      "review_status": "PENDING"
+    },
+    {
+      "decision_id": "development",
+      "proposal": "Confirm outer-train + outer-validation as Development Set",
+      "evidence": "technical protocol proposal; no student sign-off recorded",
+      "student_decision": "PENDING",
+      "review_status": "PENDING"
+    },
+    {
+      "decision_id": "locked_model",
+      "proposal": "Confirm retaining locked RF Reference",
+      "evidence": "technical protocol proposal; no student sign-off recorded",
+      "student_decision": "PENDING",
+      "review_status": "PENDING"
+    },
+    {
+      "decision_id": "metrics",
+      "proposal": "Confirm raw/clipped MAE, RMSE, R² and clipping policy",
+      "evidence": "technical protocol proposal; no student sign-off recorded",
+      "student_decision": "PENDING",
+      "review_status": "PENDING"
+    },
+    {
+      "decision_id": "success",
+      "proposal": "Confirm 20% improvement against Test Hourly Mean",
+      "evidence": "technical protocol proposal; no student sign-off recorded",
+      "student_decision": "PENDING",
+      "review_status": "PENDING"
+    },
+    {
+      "decision_id": "budget",
+      "proposal": "Confirm 4 fit / 4 predict budget and no implicit retry",
+      "evidence": "technical protocol proposal; no student sign-off recorded",
+      "student_decision": "PENDING",
+      "review_status": "PENDING"
+    },
+    {
+      "decision_id": "checkpoint",
+      "proposal": "Confirm checkpoint/resume policy",
+      "evidence": "technical protocol proposal; no student sign-off recorded",
+      "student_decision": "PENDING",
+      "review_status": "PENDING"
+    },
+    {
+      "decision_id": "authorization",
+      "proposal": "Issue separate explicit refit and Test-evaluation authorizations",
+      "evidence": "technical protocol proposal; no student sign-off recorded",
+      "student_decision": "PENDING",
+      "review_status": "PENDING"
+    },
+    {
+      "decision_id": "weather",
+      "proposal": "Acknowledge observed-weather retrospective limitation",
+      "evidence": "technical protocol proposal; no student sign-off recorded",
+      "student_decision": "PENDING",
+      "review_status": "PENDING"
+    },
+    {
+      "decision_id": "academic",
+      "proposal": "Complete student academic review",
+      "evidence": "technical protocol proposal; no student sign-off recorded",
+      "student_decision": "PENDING",
+      "review_status": "PENDING"
+    }
+  ],
+  "academic_acceptance": false,
+  "known_limitations": [
+    "outer validation was used in Step 6",
+    "CV tuning ranking has selection bias",
+    "full dataset descriptive quality statistics were reviewed earlier",
+    "observed weather is retrospective rather than a forecast",
+    "gap=0 depends on label availability assumption",
+    "missing timestamps are not imputed",
+    "dataset covers Capital Bikeshare, Washington DC, 2011–2012",
+    "not validated for Ho Chi Minh City, 2026–2028, or station-level dispatch",
+    "GB temporary partial-attempt file provenance remains non-blocking PENDING",
+    "academic acceptance remains false"
+  ],
+  "verification": {
+    "pytest": {
+      "before_count": 688,
+      "after_count": 726,
+      "added_count": 38,
+      "removed_count": 0,
+      "old_node_ids_preserved": true,
+      "passed": 726,
+      "failed": 0,
+      "skipped": 0,
+      "new_test_file_items": 38,
+      "full_suite_summary": "============================ 726 passed in 29.14s ============================="
+    },
+    "pip_check": "No broken requirements found.",
+    "strict_json_files_checked": 11,
+    "csv_artifacts_created": 6,
+    "test_inventory_path": "outputs/verification/final_evaluation_7g1_test_inventory.json",
+    "protected_sha256_after_path": "outputs/verification/final_evaluation_7g1_protected_sha256_after.json",
+    "research_fit_calls_new": 0,
+    "research_predict_calls_new": 0,
+    "test_target_accessed": false,
+    "protected_sha256_summary": {
+      "inherited_protected_paths": 1151,
+      "unchanged": 1148,
+      "changed_within_allowed_scope": 3,
+      "changed_outside_scope": 0,
+      "missing": 0,
+      "new_allowed_files_created": 26,
+      "status": "PASS"
+    }
+  }
+}

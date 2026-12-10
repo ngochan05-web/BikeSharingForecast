@@ -1,0 +1,33 @@
+{
+  "step": "7F.3 handoff",
+  "outer_validation_pipeline_preparation_complete": true,
+  "ready_for_outer_validation_authorization_review": true,
+  "selection_policy_approved": false,
+  "candidate_eligibility_approved": false,
+  "research_execution_authorized": false,
+  "ready_for_outer_validation_execution": false,
+  "outer_validation_evaluated": false,
+  "test_evaluated": false,
+  "final_model_selected": false,
+  "final_model_refitted": false,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "research_execution_blockers": [
+    "Group must review and approve selection policy and candidate eligibility.",
+    "Explicit research execution authorization is false.",
+    "7F.3 is a separate step and was not executed."
+  ],
+  "required_group_confirmations_before_7f3": [
+    "All-candidate eligibility including baselines",
+    "Selection and tie-breaking policy",
+    "Outer validation evaluation plan and budget",
+    "Known outer-validation, weather, and gap limitations"
+  ],
+  "evidence": {
+    "synthetic_checks": "outputs/model_selection/pipeline_preparation/outer_validation_synthetic_checks.csv",
+    "synthetic_metrics": "outputs/model_selection/pipeline_preparation/outer_validation_synthetic_metrics.csv",
+    "synthetic_predictions": "outputs/model_selection/pipeline_preparation/outer_validation_synthetic_predictions.csv",
+    "execution_contract": "outputs/model_selection/pipeline_preparation/outer_validation_execution_contract.json",
+    "pipeline_report": "outputs/model_selection/pipeline_preparation/outer_validation_pipeline_preparation_report.json"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "application_name": {
+    "proposal": "BikeFlow AI",
+    "status": "PENDING_GROUP_CONFIRMATION"
+  },
+  "purpose": "Local research demonstration; not a production or operationally validated forecasting system.",
+  "layers": [
+    {
+      "name": "Presentation",
+      "components": [
+        "Streamlit shell",
+        "navigation",
+        "seven pages",
+        "reusable components",
+        "Plotly charts",
+        "theme"
+      ]
+    },
+    {
+      "name": "Application",
+      "components": [
+        "allowlisted artifact service",
+        "input validator",
+        "authorized prediction service",
+        "scenario service",
+        "CSV export service"
+      ]
+    },
+    {
+      "name": "Research contract",
+      "components": [
+        "confirmed feature engineering",
+        "locked fitted pipeline",
+        "saved evaluation artifacts"
+      ]
+    },
+    {
+      "name": "Storage",
+      "components": [
+        "pinned local model artifact",
+        "saved reports/CSVs/PNGs",
+        "application-only exports",
+        "local configuration"
+      ]
+    }
+  ],
+  "directory_proposal": [
+    "app.py",
+    "application/pages/",
+    "application/components/",
+    "application/services/",
+    "application/assets/",
+    "application/config/",
+    ".streamlit/config.toml",
+    "outputs/application/"
+  ],
+  "entrypoint": "streamlit run app.py",
+  "collision_resolution": "Use app.py with package folder application/; do not also create package app/.",
+  "page_registry": "outputs/application/preparation/application_page_registry.csv",
+  "network_policy": "Offline-first; no weather API or remote model download.",
+  "model_loading": "Lazy, after authorization review, allowlisted exact path, verified checksum and compatible environment.",
+  "training_or_refit_in_application": false,
+  "preprocessing_fit_in_application": false,
+  "status": "PROPOSAL_ONLY",
+  "implementation_started": false
+}

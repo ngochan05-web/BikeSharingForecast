@@ -1,0 +1,90 @@
+{
+  "step": "7D.3",
+  "search_method": "deterministic randomized candidate proposal; explicit sequential candidate-fold loop",
+  "search_space": {
+    "n_estimators": [
+      100,
+      200,
+      300
+    ],
+    "max_depth": [
+      10,
+      20,
+      30,
+      null
+    ],
+    "min_samples_split": [
+      2,
+      5,
+      10
+    ],
+    "min_samples_leaf": [
+      1,
+      2,
+      4
+    ],
+    "max_features": [
+      0.5,
+      0.75,
+      1.0
+    ]
+  },
+  "fixed_parameters": {
+    "criterion": "squared_error",
+    "bootstrap": true,
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "candidate_budget": 20,
+  "fold_count": 5,
+  "planned_evaluations": 100,
+  "candidate_generation_fingerprint": "275d613a9b7f4fa0b33c2345445c997c992b548d3db3e9d141f6d849d22fcb86",
+  "candidate_proposal_fingerprint_sha256": "76aef031c36105194af59927f11e3806a8dd5e48167067deca027666b5d53bbc",
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "contract_fingerprint_sha256": "4c116b78bc6532ea4895d52dac28a84ef757709cd5bac52b7b0ab7f58468604f",
+  "membership_fingerprint_sha256": "c90167b12861146374d3ff2b094849c81e26d817e6c05fcd4bd59d072c3c6945",
+  "feature_schema": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "day_period",
+    "hour_workingday"
+  ],
+  "prediction_policy": "clipped=max(0,raw); retain raw; no rounding before metrics",
+  "primary_selection_metric": "unweighted mean fold clipped MAE",
+  "mae_sd_ddof": 0,
+  "pooled_oof_mae_role": "supplementary",
+  "random_state": 42,
+  "estimator_n_jobs": 2,
+  "candidate_fold_execution": "sequential",
+  "outer_validation_or_test_loaded": false,
+  "reference_configuration": {
+    "n_estimators": 100,
+    "criterion": "squared_error",
+    "max_depth": null,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 1.0,
+    "bootstrap": true,
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "tie_breaking_policy": [
+    "lowest clipped mean-fold MAE; among candidates within 1e-10 of the minimum, lowest population SD MAE",
+    "among SD ties within 1e-10, lowest mean node count per tree",
+    "then fewer estimators, then frozen candidate_id order"
+  ]
+}

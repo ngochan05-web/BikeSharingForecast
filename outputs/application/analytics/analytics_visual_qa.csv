@@ -1,0 +1,8 @@
+﻿check,status,evidence
+Streamlit server startup,PASS,Local 127.0.0.1:8501 started and was stopped
+AppTest page render,PASS,"No exception; 6 tabs, 7 charts, 12 gallery options"
+KPI and table render,PASS,AppTest observed metrics and dataframes
+Original figure checks,PASS,"12 PNG verified by SHA, Pillow decode and report dimensions"
+Browser viewport screenshot,PENDING,CUA browser access host unavailable; screenshots saved=0
+Responsive viewport matrix,PENDING,No browser viewport evidence available
+Browser navigation round trip,PENDING,No browser session available; page registry source retains seven pages

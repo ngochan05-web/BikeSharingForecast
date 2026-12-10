@@ -1,0 +1,406 @@
+{
+  "scope": "synthetic_only",
+  "synthetic_fixture_seed": 42,
+  "development_rows": 168,
+  "synthetic_test_rows": 72,
+  "synthetic_test_target_loaded_after_all_prediction_checkpoints": true,
+  "logical_fit_operations": 4,
+  "physical_fit_calls": 4,
+  "logical_prediction_operations": 4,
+  "physical_test_prediction_calls": 4,
+  "diagnostic_prediction_calls": 4,
+  "evaluation_operations": 4,
+  "failed_attempts": 0,
+  "research_fit_calls": 0,
+  "research_predict_calls": 0,
+  "research_cv_executed": false,
+  "research_final_refit": false,
+  "research_test_evaluated": false,
+  "research_outer_validation_or_test_target_accessed": false,
+  "final_model_selected": false,
+  "academic_acceptance": false,
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "python_version": "3.13.7",
+  "sklearn_version": "1.9.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "elapsed_seconds": 0.6861115000065183,
+  "prediction_identities": 288,
+  "metric_rows": 8,
+  "methods": [
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean",
+    "random_forest_reference"
+  ],
+  "completed": true,
+  "preparation_checks_pass": 10,
+  "preparation_checks_fail": 0,
+  "preparation_checks_pending": 0,
+  "synthetic_checks": [
+    {
+      "check_id": "synthetic_method_coverage",
+      "status": "PASS",
+      "evidence": "4 methods"
+    },
+    {
+      "check_id": "research_execution_guard",
+      "status": "PASS",
+      "evidence": "0 research fit/predict calls; no research loader exists"
+    },
+    {
+      "check_id": "all_test_predictions_before_target",
+      "status": "PASS",
+      "evidence": "4 verified prediction checkpoints before synthetic target accessor"
+    },
+    {
+      "check_id": "prediction_identity_alignment",
+      "status": "PASS",
+      "evidence": "288 unique method/row identities"
+    },
+    {
+      "check_id": "unknown_category_handling",
+      "status": "PASS",
+      "evidence": {
+        "scope": "synthetic",
+        "method_id": "random_forest_reference",
+        "matrix_type": "csr_matrix",
+        "matrix_shape": [
+          72,
+          99
+        ],
+        "dtype": "float64",
+        "feature_count": 99,
+        "finite_values": true,
+        "unknown_test_weather_category": true,
+        "encoder_handle_unknown": "ignore",
+        "feature_names_match_transformed_columns": true,
+        "encoder_categories_unchanged_during_test_transform": true
+      }
+    },
+    {
+      "check_id": "model_persistence_prediction_round_trip",
+      "status": "PASS",
+      "evidence": [
+        {
+          "scope": "synthetic",
+          "method_id": "global_mean",
+          "pre_and_post_persistence_predictions_match": true,
+          "maximum_absolute_prediction_difference": 0.0,
+          "status": "PASS"
+        },
+        {
+          "scope": "synthetic",
+          "method_id": "hourly_mean",
+          "pre_and_post_persistence_predictions_match": true,
+          "maximum_absolute_prediction_difference": 0.0,
+          "status": "PASS"
+        },
+        {
+          "scope": "synthetic",
+          "method_id": "hour_workingday_mean",
+          "pre_and_post_persistence_predictions_match": true,
+          "maximum_absolute_prediction_difference": 0.0,
+          "status": "PASS"
+        },
+        {
+          "scope": "synthetic",
+          "method_id": "random_forest_reference",
+          "pre_and_post_persistence_predictions_match": true,
+          "maximum_absolute_prediction_difference": 5.684341886080802e-14,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "check_id": "target_leakage_columns_rejected",
+      "status": "PASS",
+      "evidence": "synthetic regression test"
+    },
+    {
+      "check_id": "strict_json_and_no_nonfinite",
+      "status": "PASS",
+      "evidence": "all reports serialized with allow_nan=False"
+    },
+    {
+      "check_id": "academic_acceptance_locked_false",
+      "status": "PASS",
+      "evidence": "academic_acceptance=false"
+    },
+    {
+      "check_id": "checkpoint_resume_read_only",
+      "status": "PASS",
+      "evidence": "all four synthetic models and prediction checkpoints re-verified without fit/predict"
+    }
+  ],
+  "synthetic_preprocessing_diagnostics": [
+    {
+      "scope": "synthetic",
+      "method_id": "random_forest_reference",
+      "matrix_type": "csr_matrix",
+      "matrix_shape": [
+        72,
+        99
+      ],
+      "dtype": "float64",
+      "feature_count": 99,
+      "finite_values": true,
+      "unknown_test_weather_category": true,
+      "encoder_handle_unknown": "ignore",
+      "feature_names_match_transformed_columns": true,
+      "encoder_categories_unchanged_during_test_transform": true
+    }
+  ],
+  "fit_diagnostics": [
+    {
+      "method_id": "global_mean",
+      "attempt_id": "synthetic-fit-001",
+      "fit_scope": "synthetic_development_only",
+      "n_samples": 168,
+      "fit_duration_seconds": 0.0006227999983821064,
+      "status": "COMPLETE",
+      "configuration_fingerprint": "795c1ac5b8c2f927910fa1f0afb23488543b7e3734d4947fcde351e52b4eb11c",
+      "physical_fit_call": 1
+    },
+    {
+      "method_id": "hourly_mean",
+      "attempt_id": "synthetic-fit-002",
+      "fit_scope": "synthetic_development_only",
+      "n_samples": 168,
+      "fit_duration_seconds": 0.004221399998641573,
+      "status": "COMPLETE",
+      "configuration_fingerprint": "1035490fbc89f2d429d656560f50679dc530a6e976faa9ee5dbb1f51511e3c8e",
+      "physical_fit_call": 1
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "attempt_id": "synthetic-fit-003",
+      "fit_scope": "synthetic_development_only",
+      "n_samples": 168,
+      "fit_duration_seconds": 0.0038812999991932884,
+      "status": "COMPLETE",
+      "configuration_fingerprint": "b6e4cd46ba40718ef54685808abad910038682995465361c55d9c6cda124aef6",
+      "physical_fit_call": 1
+    },
+    {
+      "method_id": "random_forest_reference",
+      "attempt_id": "synthetic-fit-004",
+      "fit_scope": "synthetic_development_only",
+      "n_samples": 168,
+      "fit_duration_seconds": 0.1720809999969788,
+      "status": "COMPLETE",
+      "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+      "physical_fit_call": 1
+    }
+  ],
+  "model_artifact_inventory": [
+    {
+      "method_id": "global_mean",
+      "model_path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_models\\global_mean.joblib",
+      "metadata_path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_models\\global_mean.json",
+      "model_sha256": "2da42a4d88acaa1a478a35064a47211e1142d3bfdef2bab4b44732df26f40a1a",
+      "metadata_sha256": "a95df87ad459157b3d7ee57ae81303f1ab72ad4b80324681f31d7d80303c8eee",
+      "scope": "synthetic",
+      "prediction_round_trip_verified": true,
+      "prediction_round_trip_max_abs_difference": 0.0
+    },
+    {
+      "method_id": "hourly_mean",
+      "model_path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_models\\hourly_mean.joblib",
+      "metadata_path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_models\\hourly_mean.json",
+      "model_sha256": "a4ab6926f2da253824292264d524f3751909172e85f90aa9286961b36d9854f8",
+      "metadata_sha256": "2181c1762017dee1b8da67b0a24e511e5e78a67c318bcc874432aded274d3e01",
+      "scope": "synthetic",
+      "prediction_round_trip_verified": true,
+      "prediction_round_trip_max_abs_difference": 0.0
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "model_path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_models\\hour_workingday_mean.joblib",
+      "metadata_path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_models\\hour_workingday_mean.json",
+      "model_sha256": "49ecaf0a60fb7a91c7038cb9d7bfe59f842d92bdde61a17e01d072c3be16ffbc",
+      "metadata_sha256": "5a2cb112ded8c22d939e4c12fc05c26c942215fd3b63479987088cff9eb455f7",
+      "scope": "synthetic",
+      "prediction_round_trip_verified": true,
+      "prediction_round_trip_max_abs_difference": 0.0
+    },
+    {
+      "method_id": "random_forest_reference",
+      "model_path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_models\\random_forest_reference.joblib",
+      "metadata_path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_models\\random_forest_reference.json",
+      "model_sha256": "6a4e956d4db414a9147903d299bd4da3b2f0541509c923b30d38e2e6210e3e63",
+      "metadata_sha256": "fb795eec894fcbaae5907af9504ae17e96ee42934ccc1a3fef33a7b61a1ad39a",
+      "scope": "synthetic",
+      "prediction_round_trip_verified": true,
+      "prediction_round_trip_max_abs_difference": 5.684341886080802e-14
+    }
+  ],
+  "checkpoint_inventory": [
+    {
+      "path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_checkpoints\\global_mean_predictions.csv",
+      "metadata_path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_checkpoints\\global_mean_predictions.csv.json",
+      "sha256": "a709a1b58c8eb8b5ab638eff3ce222310ac49bc4fc112cb92678ef670a2dc492",
+      "row_count": 72,
+      "method_id": "global_mean",
+      "verification": "PASS"
+    },
+    {
+      "path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_checkpoints\\hourly_mean_predictions.csv",
+      "metadata_path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_checkpoints\\hourly_mean_predictions.csv.json",
+      "sha256": "894cd55c308a7a285bd5878064ca330de9efa05e3fb2428a50872d22da48af21",
+      "row_count": 72,
+      "method_id": "hourly_mean",
+      "verification": "PASS"
+    },
+    {
+      "path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_checkpoints\\hour_workingday_mean_predictions.csv",
+      "metadata_path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_checkpoints\\hour_workingday_mean_predictions.csv.json",
+      "sha256": "290e85c0773b831da4ce27824f0a7292eadcf40f45b1add900fdadcb22215e7c",
+      "row_count": 72,
+      "method_id": "hour_workingday_mean",
+      "verification": "PASS"
+    },
+    {
+      "path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_checkpoints\\random_forest_reference_predictions.csv",
+      "metadata_path": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\final_evaluation\\pipeline_preparation\\synthetic_checkpoints\\random_forest_reference_predictions.csv.json",
+      "sha256": "202a143038c77b99ed3d564ce92c39a28f0cf3aaa0209733ef904ed4f54c082e",
+      "row_count": 72,
+      "method_id": "random_forest_reference",
+      "verification": "PASS"
+    }
+  ],
+  "handoff": {
+    "step": "7G.3 handoff",
+    "final_refit_pipeline_prepared": true,
+    "final_test_pipeline_prepared": true,
+    "synthetic_end_to_end_passed": true,
+    "synthetic_model_persistence_verified": true,
+    "synthetic_checkpoint_integrity_verified": true,
+    "synthetic_resume_verification": "PASS",
+    "authorization_guards_verified": true,
+    "test_target_isolation_verified": true,
+    "protocol_confirmation_pending": true,
+    "research_execution_authorized": false,
+    "final_refit_authorized": false,
+    "test_evaluation_authorized": false,
+    "ready_for_final_refit_execution": false,
+    "ready_for_test_execution": false,
+    "final_model_refitted": false,
+    "test_evaluated": false,
+    "final_model_selected": false,
+    "operational_readiness": false,
+    "academic_acceptance": false,
+    "synthetic_fit_calls": 4,
+    "synthetic_predict_calls": 8,
+    "research_fit_calls": 0,
+    "research_predict_calls": 0,
+    "pending_items": [
+      "group authorization and protocol confirmation before any research execution",
+      "academic acceptance",
+      "GB temporary partial-attempt provenance remains non-blocking PENDING"
+    ],
+    "resume_performed_new_fit_calls": 0,
+    "resume_performed_new_predict_calls": 0,
+    "checkpoint_resume_verified": true,
+    "ready_for_final_refit_authorization_review": true
+  },
+  "known_limitations": [
+    "Synthetic behavior does not establish research performance",
+    "No research or real Test target was read",
+    "Protocol confirmation and academic acceptance remain pending"
+  ],
+  "synthetic_resume_verification": {
+    "scope": "synthetic",
+    "verified": true,
+    "models": [
+      {
+        "method_id": "global_mean",
+        "scope": "synthetic",
+        "status": "PASS"
+      },
+      {
+        "method_id": "hourly_mean",
+        "scope": "synthetic",
+        "status": "PASS"
+      },
+      {
+        "method_id": "hour_workingday_mean",
+        "scope": "synthetic",
+        "status": "PASS"
+      },
+      {
+        "method_id": "random_forest_reference",
+        "scope": "synthetic",
+        "status": "PASS"
+      }
+    ],
+    "prediction_checkpoints": [
+      {
+        "method_id": "global_mean",
+        "rows": 72,
+        "status": "PASS",
+        "sha256": "a709a1b58c8eb8b5ab638eff3ce222310ac49bc4fc112cb92678ef670a2dc492"
+      },
+      {
+        "method_id": "hourly_mean",
+        "rows": 72,
+        "status": "PASS",
+        "sha256": "894cd55c308a7a285bd5878064ca330de9efa05e3fb2428a50872d22da48af21"
+      },
+      {
+        "method_id": "hour_workingday_mean",
+        "rows": 72,
+        "status": "PASS",
+        "sha256": "290e85c0773b831da4ce27824f0a7292eadcf40f45b1add900fdadcb22215e7c"
+      },
+      {
+        "method_id": "random_forest_reference",
+        "rows": 72,
+        "status": "PASS",
+        "sha256": "202a143038c77b99ed3d564ce92c39a28f0cf3aaa0209733ef904ed4f54c082e"
+      }
+    ],
+    "new_fit_calls": 0,
+    "new_predict_calls": 0,
+    "research_fit_calls": 0,
+    "research_predict_calls": 0
+  },
+  "verification_results": {
+    "pytest": {
+      "before_count": 726,
+      "after_count": 749,
+      "added_node_ids": 23,
+      "removed_node_ids": 0,
+      "old_node_ids_preserved": true,
+      "passed": 749,
+      "failed": 0,
+      "skipped": 0,
+      "new_pytest_items": 23
+    },
+    "pip_check": "No broken requirements found",
+    "test_inventory": "outputs/verification/final_evaluation_7g2_test_inventory.json",
+    "protected_sha256": {
+      "inherited_paths": 1177,
+      "unchanged": 1174,
+      "allowed_changes": 3,
+      "new_allowed_files": 174,
+      "missing": 0,
+      "unexpected_changes": 0,
+      "union_unique_paths": 1351,
+      "status": "PASS"
+    },
+    "historical_7f3_sha_reconciliation": "verified from 7G.1 evidence; no missing/unexpected modifications",
+    "gb_tmp_status": "PENDING_NONBLOCKING_SUPERSEDED_PARTIAL_ATTEMPT_LOG; preserved and not used as completed research evidence"
+  },
+  "research_execution_accounting": {
+    "research_fit_calls": 0,
+    "research_predict_calls": 0,
+    "research_dataset_parsed": false,
+    "real_development_target_accessed": false,
+    "real_outer_validation_target_accessed": false,
+    "real_test_target_accessed": false,
+    "real_test_evaluated": false,
+    "final_research_model_exported": false
+  }
+}

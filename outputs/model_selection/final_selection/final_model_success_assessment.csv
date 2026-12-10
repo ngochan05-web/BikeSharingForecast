@@ -1,0 +1,9 @@
+﻿method_id,display_name,hourly_mean_mae,target_mae_20pct_reduction,outer_validation_clipped_mae,improvement_pct,achieved_20pct_reduction,cv_success,final_test_success
+random_forest_reference,Random Forest Reference,134.10333654150375,107.28266923320301,90.40283668775157,32.58718312368557,True,True,not evaluated
+random_forest_tuned,Random Forest Tuned (rf_cv_017),134.10333654150375,107.28266923320301,90.45270342150661,32.54999781939629,True,True,not evaluated
+gradient_boosting_tuned,Gradient Boosting Tuned (gb_cv_023),134.10333654150375,107.28266923320301,92.5378567749752,30.99511230554985,True,True,not evaluated
+gradient_boosting_reference,Gradient Boosting Reference,134.10333654150375,107.28266923320301,97.60591952657504,27.21589033963603,True,True,not evaluated
+linear_regression_cv,Linear Regression CV,134.10333654150375,107.28266923320301,103.49048256634987,22.827809333199912,True,False,not evaluated
+hour_workingday_mean,Hour × Workingday Mean,134.10333654150375,107.28266923320301,125.8426423551082,6.159946798817303,False,True,not evaluated
+hourly_mean,Hourly Mean,134.10333654150375,107.28266923320301,134.10333654150375,0.0,False,False,not evaluated
+global_mean,Global Mean,134.10333654150375,107.28266923320301,187.74684218016552,-40.00161891725907,False,False,not evaluated

@@ -1,0 +1,49 @@
+{
+  "status": "PROPOSAL_ONLY",
+  "language": "Vietnamese (pending group confirmation)",
+  "tokens": {
+    "color": {
+      "primary": "#14532D",
+      "secondary": "#0F766E",
+      "accent": "#D97706",
+      "background": "#F8FAFC",
+      "surface": "#FFFFFF",
+      "text": "#17212B",
+      "warning": "#B45309",
+      "error": "#B91C1C"
+    },
+    "spacing_px": [
+      4,
+      8,
+      12,
+      16,
+      24,
+      32
+    ],
+    "radius_px": 8,
+    "font_stack": [
+      "Segoe UI",
+      "Arial",
+      "sans-serif"
+    ]
+  },
+  "navigation": "Seven-page sidebar proposal; show current page and research/demo status banner.",
+  "chart_rules": [
+    "Label units and evaluation split.",
+    "Keep actual, fitted retrospective results, scenario outputs visually distinct.",
+    "Show sample count and missing-hour coverage when relevant.",
+    "Use color plus text/shape, not color alone."
+  ],
+  "accessibility": [
+    "Keyboard-operable controls",
+    "Descriptive labels",
+    "Sufficient contrast",
+    "Do not communicate status by color only"
+  ],
+  "copy_guardrails": [
+    "R² is not accuracy",
+    "Scenario output is not validated forecast",
+    "No station dispatch claim",
+    "Observed weather is not forecast weather"
+  ]
+}

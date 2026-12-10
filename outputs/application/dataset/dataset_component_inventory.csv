@@ -1,0 +1,10 @@
+﻿component,source,status
+Dataset page,bikeflow_app/pages/dataset.py,Implemented
+Read-only summary loader,bikeflow_app/services/dataset_service.py,Implemented
+Source and structure,bikeflow_app/ui/dataset_view.py,Rendered
+Dictionary and saved statistics,bikeflow_app/ui/dataset_view.py,Rendered
+Quality and temporal coverage,bikeflow_app/ui/dataset_view.py,Rendered
+Cleaning and IQR summary,bikeflow_app/ui/dataset_view.py,Rendered
+Features and preprocessing schema,bikeflow_app/ui/dataset_view.py,Rendered
+Temporal split,bikeflow_app/ui/dataset_view.py,Rendered
+Navigation to Dashboard,app.py; bikeflow_app/pages/__init__.py,Verified

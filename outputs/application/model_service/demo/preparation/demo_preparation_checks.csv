@@ -1,0 +1,8 @@
+check_id,status,evidence,blocking
+confirmed_9b2_handoff,PASS,Runtime acceptance passed; current process does not retain loaded model.,
+fresh_model_loading_authorization,PENDING,DEC12 9B.2 one-time grant was consumed; no 9B.3 grant exists.,True
+demo_prediction_authorization,PENDING,DEC13 remains false; request exactly 2 actual predict calls.,True
+single_hour_fixture,PASS,One synthetic row validated against canonical 11 raw features and timestamp metadata.,
+24_hour_fixture,PASS,"24 synthetic rows validated, contiguous from 00:00, explicit scenario assumptions.",
+export_policy,PASS,DEC14 confirms app-only CSV; export service returns bytes and does not overwrite artifacts.,
+research_scope_protection,PASS,"Preparation did not load model, predict, access targets/datasets, or call external APIs.",

@@ -1,0 +1,2 @@
+﻿candidate_id,n,mean_residual,median_residual,residual_sd_population,mae,rmse,underprediction_count,overprediction_count,absolute_error_q50,absolute_error_q90,absolute_error_q95,absolute_error_q99
+gb_cv_023,5251,29.560880511487017,15.521407272105819,66.38610068874918,47.49467184753703,72.67021412704905,1504,3747,28.20857129796121,121.01656264389413,160.38510039841364,258.47835624291076

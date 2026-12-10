@@ -1,0 +1,389 @@
+{
+  "step": "9B.3",
+  "model_service_technical_acceptance": true,
+  "steps": {
+    "9B.1": {
+      "technical_preparation_complete": true,
+      "evidence": "outputs/application/model_service/preparation/model_service_preparation_report.json"
+    },
+    "9B.2": {
+      "technical_acceptance": true,
+      "actual_model_deserialization_attempts": 1,
+      "actual_successful_deserializations": 1,
+      "actual_demo_predictions": 0,
+      "evidence": "outputs/application/model_service/loading/model_loading_report.json"
+    },
+    "9B.3": {
+      "technical_acceptance": true,
+      "evidence": "outputs/application/model_service/demo/demo_prediction_report.json"
+    }
+  },
+  "model": {
+    "method_id": "random_forest_reference",
+    "scope": "7G.3 final refit artifact",
+    "sha256_before": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+    "sha256_after": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+    "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+    "raw_features": 11,
+    "parent_features": 18,
+    "transformed_features": 114,
+    "fitted_trees": 100
+  },
+  "authorization": {
+    "load_record": "outputs/application/model_service/demo/model_reload_authorization_confirmation.json",
+    "prediction_record": "outputs/application/model_service/demo/demo_prediction_authorization_confirmation.json",
+    "load_attempt_ledger": "outputs/application/model_service/demo/model_reload_attempt_ledger.json",
+    "prediction_attempts": [
+      "outputs/application/model_service/demo/prediction_attempts/attempt_01.json",
+      "outputs/application/model_service/demo/prediction_attempts/attempt_02.json"
+    ],
+    "csv_policy_source": "outputs/application/model_service/preparation/application_decision_confirmation_9b1.json",
+    "runtime_authorization_persistent": false
+  },
+  "prediction_results": {
+    "single_hour": {
+      "input_shape": [
+        1,
+        11
+      ],
+      "output_shape": [
+        1
+      ],
+      "raw_prediction": 606.51,
+      "clipped_prediction": 606.51,
+      "timestamp": "2026-06-15T08:00:00",
+      "row_identity": "synthetic_single_000"
+    },
+    "fixed_origin_24_hour": {
+      "input_shape": [
+        24,
+        11
+      ],
+      "output_shape": [
+        24
+      ],
+      "summary": {
+        "scenario_id": "fixed_origin_24_hour",
+        "scenario_label": "synthetic_hypothetical_june_weekday",
+        "assumption_label": "Synthetic technical assumption only; not observed weather, a weather forecast, or ground-truth demand. Season code is supplied explicitly; no date-to-season inference is made.",
+        "model_id": "random_forest_reference",
+        "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+        "prediction_rows": 24,
+        "predicted_total_rentals_24h": 5749.43,
+        "mean_hourly_prediction": 239.55958333333334,
+        "minimum_hourly_prediction": 6.31,
+        "maximum_hourly_prediction": 691.99,
+        "peak_predicted_hour": 17,
+        "lowest_predicted_hour": 3,
+        "top_three_predicted_hours": [
+          17,
+          18,
+          8
+        ],
+        "tie_policy": "For equal values, choose smaller forecast_hour_index first.",
+        "ground_truth_available": false,
+        "accuracy_metrics_computed": false,
+        "units": "predicted system-wide rentals over 24 hours; not bikes to dispatch"
+      }
+    },
+    "total_rows": 25,
+    "negative_raw_prediction_count": 0,
+    "clipping_changed_prediction_count": 0,
+    "ground_truth_available": false,
+    "accuracy_metrics_computed": false
+  },
+  "assumptions": {
+    "label": "synthetic_hypothetical_june_weekday",
+    "season_code": 2,
+    "season_inferred_from_date": false,
+    "holiday": 0,
+    "workingday": 1,
+    "weather_category": 1,
+    "temp": 0.6,
+    "atemp": 0.6,
+    "hum": 0.5,
+    "windspeed": 0.2,
+    "weather_values_are_synthetic_assumptions": true,
+    "ground_truth_available": false
+  },
+  "execution": {
+    "step": "9B.3",
+    "actual_model_deserialization_attempts": 1,
+    "actual_successful_model_deserializations": 1,
+    "actual_model_loading_failures": 0,
+    "actual_demo_predict_attempts": 2,
+    "actual_successful_demo_predict_calls": 2,
+    "actual_demo_prediction_failures": 0,
+    "single_hour_prediction_rows": 1,
+    "24_hour_prediction_rows": 24,
+    "total_prediction_rows": 25,
+    "automatic_retries": 0,
+    "research_fit_calls": 0,
+    "research_predict_calls": 0,
+    "research_refit_calls": 0,
+    "standalone_research_preprocessing_transform_calls": 0,
+    "dataset_access_calls": 0,
+    "external_api_calls": 0,
+    "pipeline_internal_preprocessing_during_predict": 2,
+    "model_sha256_before": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+    "model_sha256_after": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+    "model_artifact_unchanged": true,
+    "model_reference_released": true,
+    "model_loading_duration_seconds": 0.7271340999996028,
+    "model_reload_ledger": {
+      "step": "9B.3",
+      "status": "succeeded",
+      "model_id": "random_forest_reference",
+      "model_sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+      "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+      "max_deserialization_attempts": 1,
+      "attempt_number": 1,
+      "automatic_retry": false
+    },
+    "prediction_attempt_ledgers": [
+      {
+        "step": "9B.3",
+        "status": "succeeded",
+        "attempt_number": 1,
+        "row_count": 1,
+        "scenario_id": "single_hour",
+        "automatic_retry": false,
+        "prediction_call_authorized": true,
+        "error": null
+      },
+      {
+        "step": "9B.3",
+        "status": "succeeded",
+        "attempt_number": 2,
+        "row_count": 24,
+        "scenario_id": "fixed_origin_24_hour",
+        "automatic_retry": false,
+        "prediction_call_authorized": true,
+        "error": null
+      }
+    ],
+    "prediction_errors": []
+  },
+  "visual_qa": {
+    "figure_id": "daily_scenario_demo_predictions",
+    "path": "outputs/application/model_service/demo/figures/daily_scenario_demo_predictions.png",
+    "size_bytes": 197501,
+    "sha256": "a0e91e154b3146e7c561bbc7a534092a3da8c00787af827cd00ab63ed60e28d3",
+    "width_px": 3034,
+    "height_px": 1715,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "format": "PNG",
+    "mode": "RGBA",
+    "visual_qa_status": "PASS",
+    "visual_qa_method": "Opened and inspected rendered PNG; title, both axis labels, 24 hourly points and synthetic-assumption note legible."
+  },
+  "figure_manifest": "outputs/application/model_service/demo/demo_prediction_figure_manifest.csv",
+  "csv_files": [
+    "outputs/application/model_service/demo/single_hour_demo_predictions.csv",
+    "outputs/application/model_service/demo/daily_scenario_demo_predictions.csv"
+  ],
+  "acceptance_checks": [
+    {
+      "check_id": "9b.1_technical_acceptance",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "9B.1 saved report status"
+    },
+    {
+      "check_id": "9b.2_technical_acceptance",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "9B.2 saved report status"
+    },
+    {
+      "check_id": "9b.3_technical_acceptance",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "9B.3 saved report status"
+    },
+    {
+      "check_id": "demo_execution_scope",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Exactly one load, two predict calls, 25 rows, no retry."
+    },
+    {
+      "check_id": "demo_results_alignment_and_export",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Both CSV round-trips were validated by runner against row identity, timestamp and full-precision prediction arrays."
+    },
+    {
+      "check_id": "visual_qa",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Opened and inspected rendered PNG; title, both axis labels, 24 hourly points and synthetic-assumption note legible."
+    },
+    {
+      "check_id": "full_pytest_and_node_preservation",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "991 passed; old IDs preserved=988; added=3; removed=0"
+    },
+    {
+      "check_id": "pip_check",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "No broken requirements found."
+    },
+    {
+      "check_id": "protected_sha256",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "baseline=1868; unchanged=1862; allowed=6; unexpected=0; missing=0; no dataset paths hashed"
+    },
+    {
+      "check_id": "academic_and_operational_state",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Both remain false."
+    },
+    {
+      "check_id": "research_and_test_protection",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "No research fit/predict/refit, dataset/API access or reopened model selection/test."
+    }
+  ],
+  "acceptance_summary": {
+    "PASS": 11,
+    "FAIL": 0,
+    "PENDING": 4,
+    "blocking_failures": [],
+    "technical_acceptance": true
+  },
+  "known_pending_limitations": [
+    {
+      "id": "historical_step7_digest_gap",
+      "status": "PENDING",
+      "blocking": false
+    },
+    {
+      "id": "gradient_boosting_temporary_log_provenance",
+      "status": "PENDING",
+      "blocking": false
+    },
+    {
+      "id": "dataset_fresh_sha_not_reverified",
+      "status": "PENDING",
+      "blocking": false
+    },
+    {
+      "id": "historical_scipy_version_not_recorded_in_sidecar",
+      "status": "PENDING",
+      "blocking": false,
+      "detail": "Installed SciPy 1.18.1 matches requirements.txt; no direct saved-sidecar comparison is possible."
+    }
+  ],
+  "test_inventory": {
+    "passed": 991,
+    "failed": 0,
+    "skipped": 0,
+    "before_count": 988,
+    "after_count": 991,
+    "old_node_ids_preserved": true,
+    "added": 3,
+    "removed": 0
+  },
+  "pip_check": {
+    "command": ".venv/Scripts/python.exe -m pip check",
+    "returncode": 0,
+    "stdout": "No broken requirements found.",
+    "stderr": "",
+    "status": "PASS"
+  },
+  "protected_sha256": {
+    "baseline_count": 1868,
+    "unchanged": 1862,
+    "allowed_modifications": [
+      {
+        "path": "README.md",
+        "before_sha256": "cb0664391d2b80aad00e19b9512856946cb9b5f67295ecdd9fdf8aa298784a78",
+        "after_sha256": "34211d791e680ff3a6059ca59c042502137315062a8186d250be94e7e440fe6d",
+        "allowed": true
+      },
+      {
+        "path": "bikeflow_app/services/export_service.py",
+        "before_sha256": "8fd4a475b6198493cef83ad992c9d838ac2847c401b4691601f778e73484daf7",
+        "after_sha256": "9920c7069631d84a41491dd5c5c203e2cc03a41b15795eca5316c44ed9525a19",
+        "allowed": true
+      },
+      {
+        "path": "bikeflow_app/services/prediction_service.py",
+        "before_sha256": "2d4edc0587bf901ce88eb68e4da183c4307885cbcbd133215579c05afae6aa1f",
+        "after_sha256": "ade4eef5e6e70f2108f68e0547b88b224ff8775d4fee8f09164c4992f479fd45",
+        "allowed": true
+      },
+      {
+        "path": "docs/AI_USAGE.md",
+        "before_sha256": "cbe68bdcbfa381c5d37ce1e6d90602d74cb8d0ee880de47dc92f82a68a464437",
+        "after_sha256": "cf8fe9bc325cde6ad75e48a0636f1ebbad38034bbe6c26afc90f3fe41a7cf2df",
+        "allowed": true
+      },
+      {
+        "path": "docs/application_model_service.md",
+        "before_sha256": "7b576e063f829449413cd4ef21c20af0abf0c91c7875526e5dfed568fcef68ee",
+        "after_sha256": "9b7ac56c6a9712c4aa349d619d1ddd3483a626b19bbc3d9de5196d331d77cdc9",
+        "allowed": true
+      },
+      {
+        "path": "docs/project_progress.md",
+        "before_sha256": "0333357db6aa7955d160b8843533eefa5d833c41a357684f2285999083879342",
+        "after_sha256": "2f225cf535fa0ce52d93a544fe1677305d2bae60395a663f371debca2bcaed8f",
+        "allowed": true
+      }
+    ],
+    "unexpected_modifications": [],
+    "missing": [],
+    "status": "PASS",
+    "not_reverified_due_to_access_scope": [
+      {
+        "path": "data/raw/**",
+        "reason": "Not opened or hashed; raw dataset access is outside the authorized 9B.3 scope."
+      },
+      {
+        "path": "data/processed/**",
+        "reason": "Not opened or hashed; processed dataset access is outside the authorized 9B.3 scope."
+      }
+    ],
+    "dataset_access_calls": 0
+  },
+  "research_fit_calls": 0,
+  "research_predict_calls": 0,
+  "research_refit_calls": 0,
+  "dataset_access_calls": 0,
+  "external_api_calls": 0,
+  "model_selection_reopened": false,
+  "test_evaluation_reopened": false,
+  "future_forecast_validated": false,
+  "geographic_transfer_validated": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "limitations": [
+    "Predictions use hypothetical synthetic calendar/weather assumptions and have no ground truth.",
+    "No accuracy metrics can be computed from these demo inputs.",
+    "Observed historical weather is not forecast weather.",
+    "The result does not validate current Washington D.C., Vietnam, or 2026?2028 operational forecasting.",
+    "Output is system-wide rentals, not a station-level fleet dispatch recommendation."
+  ],
+  "application_artifacts": [
+    "outputs/application/model_service/demo/single_hour_demo_input.csv",
+    "outputs/application/model_service/demo/daily_scenario_demo_input.csv",
+    "outputs/application/model_service/demo/single_hour_demo_predictions.csv",
+    "outputs/application/model_service/demo/daily_scenario_demo_predictions.csv",
+    "outputs/application/model_service/demo/daily_scenario_summary.json",
+    "outputs/application/model_service/demo/demo_prediction_execution_log.json",
+    "outputs/application/model_service/demo/demo_prediction_acceptance_checks.csv",
+    "outputs/application/model_service/demo/demo_prediction_figure_manifest.csv",
+    "outputs/application/model_service/demo/demo_input_fixture_manifest.csv",
+    "outputs/application/model_service/demo/figures/daily_scenario_demo_predictions.png"
+  ]
+}

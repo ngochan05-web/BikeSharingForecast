@@ -1,0 +1,23 @@
+{
+  "step": "9D.4",
+  "baseline_inventory": "outputs/verification/application_9d4_test_inventory_before.txt",
+  "before_node_ids": 1069,
+  "after_node_ids": 1075,
+  "old_node_ids_preserved": true,
+  "preserved_old_node_ids": 1069,
+  "missing_old_node_ids": [],
+  "new_node_ids": [
+    "tests/test_application_integration_9d4.py::test_dashboard_dataset_split_counts_and_train_eda_scope_are_consistent",
+    "tests/test_application_integration_9d4.py::test_dashboard_final_test_metrics_match_saved_canonical_metric_artifact",
+    "tests/test_application_integration_9d4.py::test_final_and_historical_feature_schemas_remain_distinct_across_pages",
+    "tests/test_application_integration_9d4.py::test_historical_analytics_fail_and_documented_exception_are_both_preserved",
+    "tests/test_application_integration_9d4.py::test_integrated_navigation_sequences_keep_all_pages_reachable",
+    "tests/test_application_integration_9d4.py::test_integration_registry_matches_runtime_routes_and_accepted_handoffs"
+  ],
+  "collection_exit_code": 0,
+  "full_pytest_log": "outputs/verification/application_9d4_pytest_full.log",
+  "full_suite_passed": 1075,
+  "full_suite_failed": 0,
+  "full_suite_skipped": 0,
+  "full_suite_exit_code": 0
+}

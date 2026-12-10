@@ -1,0 +1,15 @@
+{
+  "scope": "synthetic",
+  "complete": true,
+  "fit_scope": "synthetic_development_only",
+  "configuration_fingerprint": "1035490fbc89f2d429d656560f50679dc530a6e976faa9ee5dbb1f51511e3c8e",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "dataset_fingerprint": "synthetic-fixture-sha256-not-research-data",
+  "development_row_count": 167,
+  "fit_attempt_id": "synthetic-fit-004",
+  "random_seed": 42,
+  "method_id": "hourly_mean",
+  "model_sha256": "2a177031b70ea8b3744b07fb99fe42b895c57bd94d53135be32597cd1e6c0bcb",
+  "model_file": "hourly_mean.joblib"
+}

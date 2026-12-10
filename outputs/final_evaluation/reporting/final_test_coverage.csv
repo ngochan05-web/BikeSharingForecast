@@ -1,0 +1,2 @@
+﻿rows,start,end,calendar_days,expected_hours,observed_hours,missing_hours,membership_fingerprint,observed_rows,coverage_pct,missing_hours_not_imputed,evaluation_scope
+3464,2012-08-08 00:00,2012-12-31 23:00,146,3504,3464,40,2eb813b7d972967a0aa01bb94f16bb1f95873f930f3c39d25daef9e07967eb83,3464,98.85844748858447,True,observed Test timestamps only

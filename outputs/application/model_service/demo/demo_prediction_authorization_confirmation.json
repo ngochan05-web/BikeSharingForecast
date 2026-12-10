@@ -1,0 +1,45 @@
+{
+  "record_type": "model_service_authorization",
+  "confirmation_source": "explicit_user_or_group_confirmation",
+  "confirmation_reference": "Explicit user confirmation in current conversation for Step 9B.3",
+  "confirmed_at_utc": "2026-12-08T16:32:26.856319+00:00",
+  "step_scope": "9B.3",
+  "scope": "one_reload_and_two_demo_predictions",
+  "model_id": "random_forest_reference",
+  "artifact_path": "outputs/final_evaluation/refit/models/random_forest_reference.joblib",
+  "artifact_sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "max_deserialization_attempts": 1,
+  "max_demo_predict_calls": 2,
+  "max_demo_prediction_rows": 25,
+  "automatic_retry_authorized": false,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "refit_authorized": false,
+  "dataset_access_authorized": false,
+  "other_model_loading_authorized": false,
+  "external_api_calls_authorized": false,
+  "model_selection_reopened": false,
+  "test_evaluation_reopened": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "record_id": "DEC13_STEP9B3_TWO_DEMO_PREDICTIONS_CONFIRMATION",
+  "grants": {
+    "model_loading": false,
+    "demo_prediction": true
+  },
+  "authorized_calls": [
+    {
+      "scenario_id": "single_hour",
+      "calls": 1,
+      "rows": 1
+    },
+    {
+      "scenario_id": "fixed_origin_24_hour",
+      "calls": 1,
+      "rows": 24
+    }
+  ]
+}

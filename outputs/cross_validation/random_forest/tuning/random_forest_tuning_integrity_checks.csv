@@ -1,0 +1,32 @@
+check_id,expected,actual,status,evidence
+authorization,True,True,PASS,authorization artifact from current explicit request
+dataset_fingerprint,sha256 verified,e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1,PASS,preflight and dataset bytes
+contract_fingerprint,sha256 recorded,4c116b78bc6532ea4895d52dac28a84ef757709cd5bac52b7b0ab7f58468604f,PASS,confirmed temporal contract
+candidate_proposal_fingerprint,sha256 recorded,76aef031c36105194af59927f11e3806a8dd5e48167067deca027666b5d53bbc,PASS,frozen candidate proposal
+candidate_count,20,20,PASS,proposal CSV
+candidate_id_uniqueness,20,20,PASS,proposal IDs
+configuration_uniqueness,20,20,PASS,canonical configuration fingerprints
+candidate_search_space,all values in frozen search space,True,PASS,validated candidate loader
+fixed_seed,42,[42],PASS,proposal configurations
+fold_count,5,5,PASS,frozen fold membership
+folds_per_candidate,5,"[5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]",PASS,candidate fold metrics
+completed_evaluations,100,100,PASS,fit result rows
+checkpoint_integrity,100,100,PASS,checkpoint manifest and validated hashes
+feature_schema,18,18,PASS,confirmed schema implementation
+leakage_feature_exclusion,no target/metadata features,[],PASS,CV feature schema
+fresh_pipeline_per_evaluation,factory called for every uncached candidate-fold,one new fit helper call per new checkpoint,PASS,explicit sequential loop
+validation_not_fit,fit helper receives fold train only,"fit_random_forest_cv(Xtr,ytr); validation passed only to predict",PASS,execution path
+outer_validation_test_isolation,False,False,PASS,scoped outer-train loader and fold membership
+prediction_finite,True,True,PASS,all OOF actual/raw/clipped values
+clipping_and_error_consistency,True,True,PASS,OOF row formulas recomputed
+oof_uniqueness,105020,105020,PASS,candidate_id + timestamp keys
+oof_row_count,105020,105020,PASS,sum of observed validation rows per completed fold
+actual_alignment,1,one actual per timestamp across candidate predictions,PASS,OOF timestamp group check
+fold_metric_recomputation,True,True,PASS,MAE/RMSE recomputed directly from checkpoint OOF
+summary_count,20,20,PASS,five-fold candidate aggregations
+ranking_count,20,20,PASS,complete candidates ranked only
+ranking_unique,20,20,PASS,candidate ranking
+runtime_finite,finite nonnegative seconds,True,PASS,fold timing diagnostics
+fit_count_matches_evaluations,100,100,PASS,new plus reused candidate-fold accounting
+no_final_refit,False,False,PASS,no code path refits selected candidate
+academic_acceptance_preserved,False,False,PASS,technical tuning does not set academic acceptance

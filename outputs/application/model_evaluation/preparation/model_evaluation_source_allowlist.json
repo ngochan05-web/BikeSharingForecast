@@ -1,0 +1,725 @@
+{
+  "contract_id": "bikeflow_model_evaluation_sources_9e",
+  "contract_version": "1.0",
+  "status": "ALLOWLIST_PREPARED",
+  "created_at_utc": "2026-12-08T21:46:44.380951+00:00",
+  "authorization_policy": "Only fixed source IDs from this allowlist may be hashed/parsed; each source SHA must match its accepted manifest.",
+  "manifest_sources": [
+    {
+      "path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+      "sha256": "1cda51ae051cff5630464d9d00b91124e864afcb5d79bbe94348000c19cbec6c",
+      "operation": "metadata read only"
+    },
+    {
+      "path": "outputs/model_selection/acceptance/final_model_selection_artifact_manifest.csv",
+      "sha256": "feb9f0dc058089ac66ae246e73e47f724bdabda7bddd1773306d36c4ae4089b6",
+      "operation": "metadata read only"
+    },
+    {
+      "path": "outputs/final_evaluation/acceptance/final_evaluation_acceptance_manifest.csv",
+      "sha256": "e1da89143a4c189f56ef35fb98e3186ddd7ed946451295ee28ea866f4d0488d4",
+      "operation": "metadata read only"
+    },
+    {
+      "path": "outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv",
+      "sha256": "28aed4526241fa2a305346898b4ff342695560e2ee53c7733c8b8ab4c72c5cc0",
+      "operation": "metadata read only"
+    },
+    {
+      "path": "outputs/final_evaluation/reporting/final_figure_manifest.csv",
+      "sha256": "885fc15ccc68b12505a914d0924877cbc58400637a30a793eac16f1135d6da09",
+      "operation": "metadata read only"
+    },
+    {
+      "path": "outputs/error_analysis/acceptance/error_analysis_acceptance_artifact_manifest.csv",
+      "sha256": "05cc4d592279a430b89a1b242ad2568af2f38ca05b1e64f0063347b9ed5af7e2",
+      "operation": "metadata read only"
+    },
+    {
+      "path": "outputs/error_analysis/residual/residual_analysis_artifact_manifest.csv",
+      "sha256": "c2fd42165cb2ae8a33bb983457f1e5b63f0387843185304dc7a6433c7e5a5c01",
+      "operation": "metadata read only"
+    },
+    {
+      "path": "outputs/error_analysis/residual/residual_analysis_figure_manifest.csv",
+      "sha256": "73b4e5f5a8674ea7bb4bc1a4f9a20b5daa53faff2e5cada9ba7c614b0df65d05",
+      "operation": "metadata read only"
+    },
+    {
+      "path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+      "sha256": "f4c615bf76a972a9314702aae1a009e531c45f9be6b28a3610921289286bb525",
+      "operation": "metadata read only"
+    },
+    {
+      "path": "outputs/error_analysis/grouped/grouped_error_analysis_figure_manifest.csv",
+      "sha256": "9e53629b8f01b0ffec475c0ae16d5e60d3034b87bf7c9fbaf4a5980a6e3a1438",
+      "operation": "metadata read only"
+    },
+    {
+      "path": "outputs/error_analysis/interpretation/model_interpretation_artifact_manifest.csv",
+      "sha256": "78279e7048b7f2c6f516841445f654dbc2732107d90d150a8999f371bcf316f8",
+      "operation": "metadata read only"
+    },
+    {
+      "path": "outputs/error_analysis/interpretation/model_interpretation_figure_manifest.csv",
+      "sha256": "3827cee6923f933734b9657b16026d13e6f973501283a3b0beacbca848413fc9",
+      "operation": "metadata read only"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "cv_random_forest_reference_fold_metrics",
+      "relative_path": "outputs/cross_validation/random_forest/reference/random_forest_reference_fold_metrics.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "cv",
+      "file_kind": "csv",
+      "expected_sha256": "1d2d1989cfad8a0a2cf4803985a91407f51a2b0d492e0187691803d2e57320c2",
+      "manifest_provenance": [
+        {
+          "path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "cv_random_forest_reference_summary_metrics",
+      "relative_path": "outputs/cross_validation/random_forest/reference/random_forest_reference_summary_metrics.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "cv",
+      "file_kind": "csv",
+      "expected_sha256": "eacc4c9adf4339c5694e327aa17e5b7e69e09188eb16dec9d80a33054dbaacd1",
+      "manifest_provenance": [
+        {
+          "path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "cv_random_forest_cv_fold_comparison",
+      "relative_path": "outputs/cross_validation/random_forest/reporting/random_forest_cv_fold_comparison.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "cv",
+      "file_kind": "csv",
+      "expected_sha256": "01743edcfe929f570421d39657f9dcd5e7286143a05ab539c28c1a8b91ebb9a2",
+      "manifest_provenance": [
+        {
+          "path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "tuning_random_forest_tuning_summary_metrics",
+      "relative_path": "outputs/cross_validation/random_forest/tuning/random_forest_tuning_summary_metrics.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "tuning",
+      "file_kind": "csv",
+      "expected_sha256": "2452442c3494396b787adf7d180c72084d67b169eff1994e1cdf6a3ba27e926f",
+      "manifest_provenance": [
+        {
+          "path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "tuning_random_forest_tuning_candidate_ranking",
+      "relative_path": "outputs/cross_validation/random_forest/tuning/random_forest_tuning_candidate_ranking.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "tuning",
+      "file_kind": "csv",
+      "expected_sha256": "658339a0350a274b7ab11065a83b62c104e077492457ea27454b4b04b83f3bf0",
+      "manifest_provenance": [
+        {
+          "path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "tuning_random_forest_cv_candidate_analysis",
+      "relative_path": "outputs/cross_validation/random_forest/reporting/random_forest_cv_candidate_analysis.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "tuning",
+      "file_kind": "csv",
+      "expected_sha256": "f3e873e000e1df37df8f41e63855c5b14fa65eeab40fbe66c8600acb3d55380c",
+      "manifest_provenance": [
+        {
+          "path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "tuning_random_forest_cv_hyperparameter_summary",
+      "relative_path": "outputs/cross_validation/random_forest/reporting/random_forest_cv_hyperparameter_summary.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "tuning",
+      "file_kind": "csv",
+      "expected_sha256": "0cb620aa94f96f227be852956cdecacce0589177d04beda03515be65970885e4",
+      "manifest_provenance": [
+        {
+          "path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "final_test_final_baseline_comparison",
+      "relative_path": "outputs/final_evaluation/reporting/final_baseline_comparison.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "final_test",
+      "file_kind": "csv",
+      "expected_sha256": "32d27d49a9bfdf72215d9e6370d31f9ece96e348e5e075f998659927a0ef36f6",
+      "manifest_provenance": [
+        {
+          "path": "outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "final_test_final_success_assessment",
+      "relative_path": "outputs/final_evaluation/reporting/final_success_assessment.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "final_test",
+      "file_kind": "csv",
+      "expected_sha256": "0490b9ab93c7bd28ed133a23451b447dd0b17135e7fc913be5e22b3c9041a29b",
+      "manifest_provenance": [
+        {
+          "path": "outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "final_test_01_final_test_mae_comparison",
+      "relative_path": "outputs/final_evaluation/reporting/figures/01_final_test_mae_comparison.png",
+      "classification": "accepted_aggregate_figure",
+      "operation": "read_after_sha256_verification",
+      "scope": "final_test",
+      "file_kind": "png",
+      "expected_sha256": "885029784640360ece4fb34c91c61204d869b79318c34bab0249d8cb606487c0",
+      "manifest_provenance": [
+        {
+          "path": "outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv",
+          "status": "PASS"
+        },
+        {
+          "path": "outputs/final_evaluation/reporting/final_figure_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "final_test_02_final_test_rmse_comparison",
+      "relative_path": "outputs/final_evaluation/reporting/figures/02_final_test_rmse_comparison.png",
+      "classification": "accepted_aggregate_figure",
+      "operation": "read_after_sha256_verification",
+      "scope": "final_test",
+      "file_kind": "png",
+      "expected_sha256": "00a570dd010f0c9f842e35490d517a9d609c6efd0c0780d4fff6f47045157d8e",
+      "manifest_provenance": [
+        {
+          "path": "outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv",
+          "status": "PASS"
+        },
+        {
+          "path": "outputs/final_evaluation/reporting/final_figure_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "final_test_03_final_test_r2_comparison",
+      "relative_path": "outputs/final_evaluation/reporting/figures/03_final_test_r2_comparison.png",
+      "classification": "accepted_aggregate_figure",
+      "operation": "read_after_sha256_verification",
+      "scope": "final_test",
+      "file_kind": "png",
+      "expected_sha256": "cd4253982aa0a3605c025b9aadfb6214dc3041e21dfc5484ae6d9d156d978944",
+      "manifest_provenance": [
+        {
+          "path": "outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv",
+          "status": "PASS"
+        },
+        {
+          "path": "outputs/final_evaluation/reporting/final_figure_manifest.csv",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "source_id": "error_hourly_error_metrics",
+      "relative_path": "outputs/error_analysis/grouped/hourly_error_metrics.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "b7d1e5a8eaebe8efe7a012f9e61b574f1569f7ae020d1faa0008993cb63fb5ce",
+      "manifest_provenance": [
+        {
+          "path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "error_weekday_error_metrics",
+      "relative_path": "outputs/error_analysis/grouped/weekday_error_metrics.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "f31c7f0f747f892ff34fc9540f737982a351e1608b1346cfc906451b6c6923b1",
+      "manifest_provenance": [
+        {
+          "path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "error_workingday_error_metrics",
+      "relative_path": "outputs/error_analysis/grouped/workingday_error_metrics.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "58b9348bae039320f88747fc3d19af1a1461ec78752195d6eb3b6950fb779d21",
+      "manifest_provenance": [
+        {
+          "path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "error_holiday_error_metrics",
+      "relative_path": "outputs/error_analysis/grouped/holiday_error_metrics.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "848fab15a8724fd542b2b90abc9b7ea7a8dc5403b8bfa66024acfd89922e565a",
+      "manifest_provenance": [
+        {
+          "path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "error_day_period_error_metrics",
+      "relative_path": "outputs/error_analysis/grouped/day_period_error_metrics.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "7f25ab5cc535eb19b7b533f8646ad057c9b20b75a07937c15c1c425c69c7d8c7",
+      "manifest_provenance": [
+        {
+          "path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "error_peak_hour_error_metrics",
+      "relative_path": "outputs/error_analysis/grouped/peak_hour_error_metrics.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "e2ac37880fbb7ce8882c843e572a7440796098ad8c18cd992fe884ee199f53ed",
+      "manifest_provenance": [
+        {
+          "path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "error_monthly_error_metrics",
+      "relative_path": "outputs/error_analysis/grouped/monthly_error_metrics.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "8d0992f5560fefa63061f48c97a4c30adef2392775d546c7f3451806bb0e730d",
+      "manifest_provenance": [
+        {
+          "path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "error_season_error_metrics",
+      "relative_path": "outputs/error_analysis/grouped/season_error_metrics.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "43e8d7f0001f59c707d08dd24a30e29366f1cc9e5dccd035ced09685093a1c45",
+      "manifest_provenance": [
+        {
+          "path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "error_weather_error_metrics",
+      "relative_path": "outputs/error_analysis/grouped/weather_error_metrics.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "error",
+      "file_kind": "csv",
+      "expected_sha256": "821badde12182c3f9791b7794cbdf34bab5827dd9ab0b3546dad0f163fb67bf7",
+      "manifest_provenance": [
+        {
+          "path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "error_01_hourly_mae",
+      "relative_path": "outputs/error_analysis/grouped/figures/01_hourly_mae.png",
+      "classification": "accepted_aggregate_figure",
+      "operation": "read_after_sha256_verification",
+      "scope": "error",
+      "file_kind": "png",
+      "expected_sha256": "ccd3e295bf86dcfa4f270f2e95bb0729748a5d42b7c104f495edaa61913b5c1e",
+      "manifest_provenance": [
+        {
+          "path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "source_id": "importance_feature_family_importance",
+      "relative_path": "outputs/error_analysis/interpretation/feature_family_importance.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "importance",
+      "file_kind": "csv",
+      "expected_sha256": "9fc531d4c2e3149d1c9457348c85e4c8b43bfe13734d1482867682b1f8fbf3fe",
+      "manifest_provenance": [
+        {
+          "path": "outputs/error_analysis/interpretation/model_interpretation_artifact_manifest.csv",
+          "status": "PRESENT"
+        }
+      ]
+    },
+    {
+      "source_id": "importance_grouped_feature_importance",
+      "relative_path": "outputs/error_analysis/interpretation/grouped_feature_importance.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "importance",
+      "file_kind": "csv",
+      "expected_sha256": "4d1933a5b31a9416ce6c127230cbf93c6c610438255f71ee16ad6e8fb909821e",
+      "manifest_provenance": [
+        {
+          "path": "outputs/error_analysis/interpretation/model_interpretation_artifact_manifest.csv",
+          "status": "PRESENT"
+        }
+      ]
+    },
+    {
+      "source_id": "importance_transformed_feature_importance",
+      "relative_path": "outputs/error_analysis/interpretation/transformed_feature_importance.csv",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "importance",
+      "file_kind": "csv",
+      "expected_sha256": "7c2088c763143b1bc6c43b68efb435bc26e11ef2e5f17bc26f3c5dd70c9cc797",
+      "manifest_provenance": [
+        {
+          "path": "outputs/error_analysis/interpretation/model_interpretation_artifact_manifest.csv",
+          "status": "PRESENT"
+        }
+      ]
+    },
+    {
+      "source_id": "importance_model_interpretation_report",
+      "relative_path": "outputs/error_analysis/interpretation/model_interpretation_report.json",
+      "classification": "approved_aggregate_summary",
+      "operation": "read_after_sha256_verification",
+      "scope": "importance",
+      "file_kind": "json",
+      "expected_sha256": "9e0cee4ff8b79df5546c787aca5f1ba419afd6018585634eb884f714bad1b4a1",
+      "manifest_provenance": [
+        {
+          "path": "outputs/error_analysis/interpretation/model_interpretation_artifact_manifest.csv",
+          "status": "PRESENT"
+        }
+      ]
+    },
+    {
+      "source_id": "importance_03_feature_family_importance",
+      "relative_path": "outputs/error_analysis/interpretation/figures/03_feature_family_importance.png",
+      "classification": "accepted_aggregate_figure",
+      "operation": "read_after_sha256_verification",
+      "scope": "importance",
+      "file_kind": "png",
+      "expected_sha256": "c7c88c3056f66f80108f25c495fcea7fc35388646d85ae52245ede7cf78036cb",
+      "manifest_provenance": [
+        {
+          "path": "outputs/error_analysis/interpretation/model_interpretation_artifact_manifest.csv",
+          "status": "PRESENT"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "section": "baseline_initial",
+      "path": "outputs/baselines/baseline_report.json",
+      "reason": "manifest does not mark artifact verified/accepted",
+      "manifest_evidence": [
+        {
+          "manifest": "outputs/verification/application_9e_protected_sha256_before.json",
+          "sha256": "04bdbe8fd919f7c76f7504a79ae3298c9eee9b98f44d0189021b64c63ad6b905",
+          "status": "protected; manifest not found for exact artifact",
+          "artifact_type": "json"
+        }
+      ]
+    },
+    {
+      "section": "baseline_initial",
+      "path": "outputs/baselines/baseline_metrics.csv",
+      "reason": "manifest does not mark artifact verified/accepted",
+      "manifest_evidence": [
+        {
+          "manifest": "outputs/verification/application_9e_protected_sha256_before.json",
+          "sha256": "03e04d5040065522fed73631004272d6cb55bc5c93677d8bf403cf58d4211ff8",
+          "status": "protected; manifest not found for exact artifact",
+          "artifact_type": "csv"
+        }
+      ]
+    },
+    {
+      "section": "baseline_initial",
+      "path": "outputs/baselines/baseline_improvement.csv",
+      "reason": "manifest does not mark artifact verified/accepted",
+      "manifest_evidence": [
+        {
+          "manifest": "outputs/verification/application_9e_protected_sha256_before.json",
+          "sha256": "edc4bbc5bc1f8f4cea9888738383d8d775ade1d9addc703caed558176bc501a3",
+          "status": "protected; manifest not found for exact artifact",
+          "artifact_type": "csv"
+        }
+      ]
+    },
+    {
+      "section": "cv",
+      "path": "outputs/cross_validation/random_forest/reporting/random_forest_cv_report.json",
+      "reason": "manifest does not mark artifact verified/accepted",
+      "manifest_evidence": [
+        {
+          "manifest": "outputs/verification/application_9e_protected_sha256_before.json",
+          "sha256": "7542ee51cc74e161ae4d5e6f9bf54f72365b22ae4d3af8f8213e674a2de8fcc5",
+          "status": "protected; manifest not found for exact artifact",
+          "artifact_type": "json"
+        }
+      ]
+    },
+    {
+      "section": "cv",
+      "path": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "reason": "manifest does not mark artifact verified/accepted",
+      "manifest_evidence": [
+        {
+          "manifest": "outputs/verification/application_9e_protected_sha256_before.json",
+          "sha256": "f8f37f9454ddc61af64bff29c423d84a6e889f43b32e7e1e7b332c63d3e88594",
+          "status": "protected; manifest not found for exact artifact",
+          "artifact_type": "csv"
+        }
+      ]
+    },
+    {
+      "section": "cv",
+      "path": "outputs/cross_validation/temporal_cv_fold_summary.csv",
+      "reason": "manifest does not mark artifact verified/accepted",
+      "manifest_evidence": [
+        {
+          "manifest": "outputs/verification/application_9e_protected_sha256_before.json",
+          "sha256": "2814e63d540df003d4cfb2a2f8cd60615c974afdda8bb02de51b56fa5169ff48",
+          "status": "protected; manifest not found for exact artifact",
+          "artifact_type": "csv"
+        }
+      ]
+    },
+    {
+      "section": "cv",
+      "path": "outputs/cross_validation/random_forest/acceptance/figures/01_random_forest_cv_mean_fold_mae.png",
+      "reason": "not listed in selected trusted manifest"
+    },
+    {
+      "section": "tuning",
+      "path": "outputs/cross_validation/random_forest/reporting/figures/01_candidate_ranking.png",
+      "reason": "not listed in selected trusted manifest"
+    },
+    {
+      "section": "selection",
+      "path": "outputs/model_selection/final_selection/final_model_selection_decision.json",
+      "reason": "manifest does not mark artifact verified/accepted",
+      "manifest_evidence": [
+        {
+          "manifest": "outputs/model_selection/acceptance/final_model_selection_artifact_manifest.csv",
+          "sha256": "",
+          "status": "PASS",
+          "artifact_type": ""
+        }
+      ]
+    },
+    {
+      "section": "selection",
+      "path": "outputs/model_selection/final_selection/final_model_configuration_lock.json",
+      "reason": "manifest does not mark artifact verified/accepted",
+      "manifest_evidence": [
+        {
+          "manifest": "outputs/model_selection/acceptance/final_model_selection_artifact_manifest.csv",
+          "sha256": "",
+          "status": "PASS",
+          "artifact_type": ""
+        }
+      ]
+    },
+    {
+      "section": "selection",
+      "path": "outputs/model_selection/final_selection/final_model_comparison.csv",
+      "reason": "manifest does not mark artifact verified/accepted",
+      "manifest_evidence": [
+        {
+          "manifest": "outputs/model_selection/acceptance/final_model_selection_artifact_manifest.csv",
+          "sha256": "",
+          "status": "PASS",
+          "artifact_type": ""
+        }
+      ]
+    },
+    {
+      "section": "selection",
+      "path": "outputs/model_selection/final_selection/final_model_selection_report.json",
+      "reason": "manifest does not mark artifact verified/accepted",
+      "manifest_evidence": [
+        {
+          "manifest": "outputs/model_selection/acceptance/final_model_selection_artifact_manifest.csv",
+          "sha256": "",
+          "status": "PASS",
+          "artifact_type": ""
+        }
+      ]
+    },
+    {
+      "section": "final_test",
+      "path": "outputs/final_evaluation/test/final_test_metrics.csv",
+      "reason": "not listed in selected trusted manifest"
+    },
+    {
+      "section": "error",
+      "path": "outputs/error_analysis/residual/extended_error_metrics.csv",
+      "reason": "manifest does not mark artifact verified/accepted",
+      "manifest_evidence": [
+        {
+          "manifest": "outputs/error_analysis/residual/residual_analysis_artifact_manifest.csv",
+          "sha256": "f712819aea6120bcef768fa441dc17b00f95ffee4ead2956a7e2a6a5a8de97f0",
+          "status": "verified; Step 8B",
+          "artifact_type": "csv"
+        }
+      ]
+    },
+    {
+      "section": "error",
+      "path": "outputs/error_analysis/residual/residual_statistics.csv",
+      "reason": "manifest does not mark artifact verified/accepted",
+      "manifest_evidence": [
+        {
+          "manifest": "outputs/error_analysis/residual/residual_analysis_artifact_manifest.csv",
+          "sha256": "85c53143423f264f12204d6e4a688f2d6990a2db08d7b7d7633939750021f5d8",
+          "status": "verified; Step 8B",
+          "artifact_type": "csv"
+        }
+      ]
+    },
+    {
+      "section": "error",
+      "path": "outputs/error_analysis/residual/prediction_direction_summary.csv",
+      "reason": "manifest does not mark artifact verified/accepted",
+      "manifest_evidence": [
+        {
+          "manifest": "outputs/error_analysis/residual/residual_analysis_artifact_manifest.csv",
+          "sha256": "125f306f26da5c01510e180f7c4d85d43fbd5e9b952335bfd20f34b796a61ad6",
+          "status": "verified; Step 8B",
+          "artifact_type": "csv"
+        }
+      ]
+    },
+    {
+      "section": "error",
+      "path": "outputs/error_analysis/residual/error_concentration_summary.csv",
+      "reason": "manifest does not mark artifact verified/accepted",
+      "manifest_evidence": [
+        {
+          "manifest": "outputs/error_analysis/residual/residual_analysis_artifact_manifest.csv",
+          "sha256": "439b9157b49b212eb84f06b8b75927680e8e7942d9198612ff7b4fc929d91ae0",
+          "status": "verified; Step 8B",
+          "artifact_type": "csv"
+        }
+      ]
+    },
+    {
+      "section": "error",
+      "path": "outputs/error_analysis/residual/figures/01_residual_histogram.png",
+      "reason": "manifest does not mark artifact verified/accepted",
+      "manifest_evidence": [
+        {
+          "manifest": "outputs/error_analysis/residual/residual_analysis_artifact_manifest.csv",
+          "sha256": "be09ecc5f5db9275085504690ecbf4be551616320dc1efeba913a82bb19bda5a",
+          "status": "verified; Step 8B",
+          "artifact_type": "png"
+        },
+        {
+          "manifest": "outputs/error_analysis/residual/residual_analysis_figure_manifest.csv",
+          "sha256": "be09ecc5f5db9275085504690ecbf4be551616320dc1efeba913a82bb19bda5a",
+          "status": "new",
+          "artifact_type": ""
+        }
+      ]
+    },
+    {
+      "section": "importance",
+      "path": "outputs/error_analysis/interpretation/figures/01_grouped_feature_importance.png",
+      "reason": "not listed in selected trusted manifest"
+    },
+    {
+      "section": "limitations",
+      "path": "outputs/error_analysis/limitations/research_limitations_report.json",
+      "reason": "not listed in selected trusted manifest"
+    }
+  ],
+  "restricted_classes": [
+    "dataset",
+    "OOF rows",
+    "Final Test rows",
+    "residual records",
+    "top-error records",
+    "serialized model"
+  ],
+  "research_execution_authorized": false
+}

@@ -1,0 +1,3 @@
+﻿family,candidate_count,logical_candidate_fold_evaluations,new_fit_calls,new_predict_calls,checkpoint_evaluations_reused,best_candidate,source,reference_evaluations_reused
+Random Forest,20,100,0,0,100,rf_cv_017,accepted RF tuning report/ranking,
+Gradient Boosting,30,150,145,145,,gb_cv_023,accepted GB tuning report/ranking,5

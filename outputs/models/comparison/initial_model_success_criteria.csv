@@ -1,0 +1,4 @@
+model,hourly_mean_validation_mae,target_improvement_pct,target_validation_mae,actual_validation_mae,actual_improvement_pct,improvement_margin_percentage_points,target_met,evaluation_scope
+Linear Regression,134.10333654150375,20.0,107.28266923320301,103.49065022977514,22.82768430765648,2.8276843076564795,True,initial validation only
+Random Forest,134.10333654150375,20.0,107.28266923320301,90.0988948150278,32.81383063340633,12.813830633406333,True,initial validation only
+Gradient Boosting,134.10333654150375,20.0,107.28266923320301,96.25152928218053,28.22585047882715,8.225850478827152,True,initial validation only

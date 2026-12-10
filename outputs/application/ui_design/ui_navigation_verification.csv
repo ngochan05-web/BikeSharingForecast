@@ -1,0 +1,8 @@
+page_id,label,route,default,route_test,notes
+dashboard,Tổng quan,/,True,PASS,Verified in Streamlit AppTest navigation and confirmed in live browser route set.
+dataset,Dữ liệu,/dataset,False,PASS,Verified in Streamlit AppTest navigation and confirmed in live browser route set.
+data-analytics,Phân tích dữ liệu,/data-analytics,False,PASS,Verified in Streamlit AppTest navigation and confirmed in live browser route set.
+model-evaluation,Đánh giá mô hình,/model-evaluation,False,PASS,Verified in Streamlit AppTest navigation and confirmed in live browser route set.
+demand-prediction,Dự đoán nhu cầu,/demand-prediction,False,PASS,Verified in Streamlit AppTest navigation and confirmed in live browser route set.
+future-scenarios,Kịch bản tương lai,/future-scenarios,False,PASS,Verified in Streamlit AppTest navigation and confirmed in live browser route set.
+bike-operations,Hỗ trợ vận hành,/bike-operations,False,PASS,Verified in Streamlit AppTest navigation and confirmed in live browser route set.

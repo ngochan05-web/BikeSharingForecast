@@ -1,0 +1,15 @@
+{
+  "step": "9B.1",
+  "scope": "synthetic-only service verification",
+  "synthetic_model_loader_calls": 0,
+  "synthetic_predictor_calls_in_demonstration": 2,
+  "actual_research_model_deserialization_calls": 0,
+  "actual_demo_prediction_calls": 0,
+  "research_fit_calls": 0,
+  "research_predict_calls": 0,
+  "dataset_access_calls": 0,
+  "external_api_calls": 0,
+  "model_bytes_checksum_verified": true,
+  "model_deserialized": false,
+  "csv_files_written_to_disk_by_export_service": 0
+}

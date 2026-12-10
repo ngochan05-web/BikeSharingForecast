@@ -1,0 +1,206 @@
+{
+  "step": "9B.3",
+  "snapshot": "after",
+  "source_snapshot": "outputs/verification/application_9b3_protected_sha256_before.json",
+  "scope": "9B.2 protected paths and newly generated 9B.2 paths plus 9B.3 authorization and synthetic preparation artifacts; dataset files are excluded without opening or hashing.",
+  "protected_file_count": 1868,
+  "hashed_file_count": 1868,
+  "unchanged_count": 1862,
+  "allowed_modification_count": 6,
+  "allowed_modifications": [
+    {
+      "path": "README.md",
+      "before_sha256": "cb0664391d2b80aad00e19b9512856946cb9b5f67295ecdd9fdf8aa298784a78",
+      "after_sha256": "34211d791e680ff3a6059ca59c042502137315062a8186d250be94e7e440fe6d",
+      "allowed": true
+    },
+    {
+      "path": "bikeflow_app/services/export_service.py",
+      "before_sha256": "8fd4a475b6198493cef83ad992c9d838ac2847c401b4691601f778e73484daf7",
+      "after_sha256": "9920c7069631d84a41491dd5c5c203e2cc03a41b15795eca5316c44ed9525a19",
+      "allowed": true
+    },
+    {
+      "path": "bikeflow_app/services/prediction_service.py",
+      "before_sha256": "2d4edc0587bf901ce88eb68e4da183c4307885cbcbd133215579c05afae6aa1f",
+      "after_sha256": "ade4eef5e6e70f2108f68e0547b88b224ff8775d4fee8f09164c4992f479fd45",
+      "allowed": true
+    },
+    {
+      "path": "docs/AI_USAGE.md",
+      "before_sha256": "cbe68bdcbfa381c5d37ce1e6d90602d74cb8d0ee880de47dc92f82a68a464437",
+      "after_sha256": "cf8fe9bc325cde6ad75e48a0636f1ebbad38034bbe6c26afc90f3fe41a7cf2df",
+      "allowed": true
+    },
+    {
+      "path": "docs/application_model_service.md",
+      "before_sha256": "7b576e063f829449413cd4ef21c20af0abf0c91c7875526e5dfed568fcef68ee",
+      "after_sha256": "9b7ac56c6a9712c4aa349d619d1ddd3483a626b19bbc3d9de5196d331d77cdc9",
+      "allowed": true
+    },
+    {
+      "path": "docs/project_progress.md",
+      "before_sha256": "0333357db6aa7955d160b8843533eefa5d833c41a357684f2285999083879342",
+      "after_sha256": "2f225cf535fa0ce52d93a544fe1677305d2bae60395a663f371debca2bcaed8f",
+      "allowed": true
+    }
+  ],
+  "unexpected_modification_count": 0,
+  "unexpected_modifications": [],
+  "missing_count": 0,
+  "missing_paths": [],
+  "newly_created_count": 27,
+  "newly_created_paths": [
+    {
+      "path": "bikeflow_app/demo_prediction_acceptance.py",
+      "size_bytes": 27703,
+      "sha256": "1f2ed5c45f6247f9e9fa04c86bdd91816f360049a421ec670fc8672f6b7560f0"
+    },
+    {
+      "path": "docs/application_demo_prediction.md",
+      "size_bytes": 3155,
+      "sha256": "27366269854eaae8043d21747449457e21035e1d4f4661be3abb3a7723287b43"
+    },
+    {
+      "path": "outputs/application/model_service/demo/daily_scenario_demo_input.csv",
+      "size_bytes": 8430,
+      "sha256": "8fe50236ebb117ed91ce774f400f57fd63ae6d6e83c0f5248c4d32d7a26f0cee"
+    },
+    {
+      "path": "outputs/application/model_service/demo/daily_scenario_demo_predictions.csv",
+      "size_bytes": 9687,
+      "sha256": "bfa4b6bd30a8ebd263e8fed013640669705111e45df03f38d3b1d2c75e61789c"
+    },
+    {
+      "path": "outputs/application/model_service/demo/daily_scenario_summary.json",
+      "size_bytes": 1010,
+      "sha256": "f33ad7e4aace4cb46c138d1b0074f757530227cc993616a4da86907a07226413"
+    },
+    {
+      "path": "outputs/application/model_service/demo/demo_dependency_check.json",
+      "size_bytes": 164,
+      "sha256": "bbe6723be3d263f73d8e4104e63eda222de6ec0f2ed52cf949d9488b56eec2e6"
+    },
+    {
+      "path": "outputs/application/model_service/demo/demo_input_fixture_manifest.csv",
+      "size_bytes": 1629,
+      "sha256": "e1b4c9ec301e7d4d8c15ecc48fec3f3d676eace7d37a479967ec00e51bc3c070"
+    },
+    {
+      "path": "outputs/application/model_service/demo/demo_prediction_acceptance_checks.csv",
+      "size_bytes": 2766,
+      "sha256": "3cde3c8180c5d224616d7630d169d163070ca3d62b091b98f3aec273b2aed130"
+    },
+    {
+      "path": "outputs/application/model_service/demo/demo_prediction_acceptance_checks.json",
+      "size_bytes": 4633,
+      "sha256": "64266a37a330cde6cd1338565fcca3b1ee2d80f7f7c8d5a5aad935ddccbe9472"
+    },
+    {
+      "path": "outputs/application/model_service/demo/demo_prediction_artifact_manifest.csv",
+      "size_bytes": 6654,
+      "sha256": "df884e3506b261f906c1c349bcc6253de97aaac904823b05118b2facecba13df"
+    },
+    {
+      "path": "outputs/application/model_service/demo/demo_prediction_execution_log.json",
+      "size_bytes": 1994,
+      "sha256": "3d06ad5fba6ac4955d265d0fb94cf10fa277e93f97a7e24a535b452498908869"
+    },
+    {
+      "path": "outputs/application/model_service/demo/demo_prediction_figure_manifest.csv",
+      "size_bytes": 456,
+      "sha256": "c450c01c11681a479a15ccce19e29ac82465ee30a32c063cf040a9878aedc005"
+    },
+    {
+      "path": "outputs/application/model_service/demo/demo_prediction_prechecks.json",
+      "size_bytes": 2286,
+      "sha256": "31b117ba308fb6bfacaf78186bfed58b1e225b5292f1cef3796a8fec085379a0"
+    },
+    {
+      "path": "outputs/application/model_service/demo/demo_prediction_report.json",
+      "size_bytes": 21720,
+      "sha256": "8d8aca08f35925fd2ac896f74cae59116f6fe3fcb3efe07fd9663af159ecd7d2"
+    },
+    {
+      "path": "outputs/application/model_service/demo/figures/daily_scenario_demo_predictions.png",
+      "size_bytes": 197501,
+      "sha256": "a0e91e154b3146e7c561bbc7a534092a3da8c00787af827cd00ab63ed60e28d3"
+    },
+    {
+      "path": "outputs/application/model_service/demo/model_reload_attempt_ledger.json",
+      "size_bytes": 370,
+      "sha256": "602291da84f18f4e028758aaefb985cd78d46b35e37b49037e6d9993a71b1cb7"
+    },
+    {
+      "path": "outputs/application/model_service/demo/model_service_final_acceptance_report.json",
+      "size_bytes": 14408,
+      "sha256": "5d2b773f0ba90150ab9562d9dbd516a38102bb91805fa0ea6e599398a5eee0ed"
+    },
+    {
+      "path": "outputs/application/model_service/demo/prediction_attempts/attempt_01.json",
+      "size_bytes": 212,
+      "sha256": "ce4b96e94d7e99e70a932456fe8808b084a812052a307913937d47f65df0207a"
+    },
+    {
+      "path": "outputs/application/model_service/demo/prediction_attempts/attempt_02.json",
+      "size_bytes": 222,
+      "sha256": "19e7523d9e87fa211733798e165fdb17def1d3dbaeac382a89303bf8da6a848e"
+    },
+    {
+      "path": "outputs/application/model_service/demo/single_hour_demo_input.csv",
+      "size_bytes": 538,
+      "sha256": "a1b701f12a023817aed9d13069b690dced519d6c69a98e20b9e1c58c18d5654d"
+    },
+    {
+      "path": "outputs/application/model_service/demo/single_hour_demo_predictions.csv",
+      "size_bytes": 577,
+      "sha256": "76a4e86521043de32bc96bfb5a0af60c652508462800201439a7d2c5b744acf8"
+    },
+    {
+      "path": "outputs/application/model_service/demo/step9c_handoff.json",
+      "size_bytes": 2015,
+      "sha256": "86f5d54907053778c126148bb0ab2e81e0006002be263e9028ee2210197a653d"
+    },
+    {
+      "path": "outputs/verification/application_9b3_protected_sha256_before.json",
+      "size_bytes": 407632,
+      "sha256": "e2e735468ce533ff2136e33b9c92affd73a017c4cd6d374ab934e0e037f15a18"
+    },
+    {
+      "path": "outputs/verification/application_9b3_pytest_full.log",
+      "size_bytes": 216562,
+      "sha256": "24e3b0d505f093d51dc4ccb50c0d21aa110a36830a74edbc3ca12baf97c83e12"
+    },
+    {
+      "path": "outputs/verification/application_9b3_test_inventory.json",
+      "size_bytes": 201885,
+      "sha256": "a39c0d71a7cb8e91cc45d84dae49d44ace068dbc32b30b7ad34d15ffb18311b8"
+    },
+    {
+      "path": "outputs/verification/application_9b3_test_inventory_before.json",
+      "size_bytes": 100585,
+      "sha256": "6c3e206f704f05a4e24e3b57f59242bc9e3fba99c207fe841d0cbd6f4e76527c"
+    },
+    {
+      "path": "tests/test_app_demo_prediction_9b3.py",
+      "size_bytes": 6363,
+      "sha256": "5299dda11359338f933ef2ef6ffd0abcbd75b4c5ca2e9534d92dcfefe5752dd7"
+    }
+  ],
+  "not_reverified_due_to_access_scope": [
+    {
+      "path": "data/raw/**",
+      "reason": "Not opened or hashed; raw dataset access is outside the authorized 9B.3 scope."
+    },
+    {
+      "path": "data/processed/**",
+      "reason": "Not opened or hashed; processed dataset access is outside the authorized 9B.3 scope."
+    }
+  ],
+  "dataset_access_calls": 0,
+  "dataset_rehash_calls": 0,
+  "model_sha256_before": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "model_sha256_after": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "model_unchanged": true,
+  "self_referential_path_excluded": "outputs/verification/application_9b3_protected_sha256_after.json"
+}

@@ -1,0 +1,1377 @@
+{
+  "project": "BikeSharingForecast",
+  "source_dataset": "data/processed/hour_cleaned.csv",
+  "environment": {
+    "python_version": "3.13.7",
+    "scikit_learn_version": "1.9.1"
+  },
+  "data_integrity": {
+    "input_files_read_only": true,
+    "source_shape": [
+      17379,
+      18
+    ]
+  },
+  "temporal_split": {
+    "boundary_source": "outputs/eda/eda_scope.json",
+    "summary": [
+      {
+        "split_name": "train",
+        "row_count": 10437,
+        "row_percentage": 60.05523908165027,
+        "start_timestamp": "2011-01-01 00:00:00",
+        "end_timestamp": "2012-03-15 23:00:00",
+        "calendar_days": 440,
+        "expected_hours": 10560,
+        "observed_hours": 10437,
+        "missing_hours": 123,
+        "coverage_percentage": 98.83522727272728,
+        "feature_count": 11,
+        "target_column": "cnt"
+      },
+      {
+        "split_name": "validation",
+        "row_count": 3478,
+        "row_percentage": 20.01265895621152,
+        "start_timestamp": "2012-03-16 00:00:00",
+        "end_timestamp": "2012-08-07 23:00:00",
+        "calendar_days": 145,
+        "expected_hours": 3480,
+        "observed_hours": 3478,
+        "missing_hours": 2,
+        "coverage_percentage": 99.94252873563218,
+        "feature_count": 11,
+        "target_column": "cnt"
+      },
+      {
+        "split_name": "test",
+        "row_count": 3464,
+        "row_percentage": 19.932101962138212,
+        "start_timestamp": "2012-08-08 00:00:00",
+        "end_timestamp": "2012-12-31 23:00:00",
+        "calendar_days": 146,
+        "expected_hours": 3504,
+        "observed_hours": 3464,
+        "missing_hours": 40,
+        "coverage_percentage": 98.85844748858447,
+        "feature_count": 11,
+        "target_column": "cnt"
+      }
+    ],
+    "checks": {
+      "source_rows": 17379,
+      "split_rows": {
+        "train": 10437,
+        "validation": 3478,
+        "test": 3464
+      },
+      "row_count_conserved": true,
+      "chronological_order": true,
+      "timestamp_and_instant_disjoint": true,
+      "reconstruction_matches": true,
+      "coverage_by_split": [
+        {
+          "split_name": "train",
+          "calendar_days": 440,
+          "expected_hours": 10560,
+          "observed_hours": 10437,
+          "missing_hours": 123,
+          "coverage_percentage": 98.83522727272728
+        },
+        {
+          "split_name": "validation",
+          "calendar_days": 145,
+          "expected_hours": 3480,
+          "observed_hours": 3478,
+          "missing_hours": 2,
+          "coverage_percentage": 99.94252873563218
+        },
+        {
+          "split_name": "test",
+          "calendar_days": 146,
+          "expected_hours": 3504,
+          "observed_hours": 3464,
+          "missing_hours": 40,
+          "coverage_percentage": 98.85844748858447
+        }
+      ]
+    }
+  },
+  "missing_hour_coverage": [
+    {
+      "split_name": "train",
+      "expected_hours": 10560,
+      "observed_hours": 10437,
+      "missing_hours": 123,
+      "coverage_percentage": 98.83522727272728
+    },
+    {
+      "split_name": "validation",
+      "expected_hours": 3480,
+      "observed_hours": 3478,
+      "missing_hours": 2,
+      "coverage_percentage": 99.94252873563218
+    },
+    {
+      "split_name": "test",
+      "expected_hours": 3504,
+      "observed_hours": 3464,
+      "missing_hours": 40,
+      "coverage_percentage": 98.85844748858447
+    }
+  ],
+  "raw_feature_schema": {
+    "dataset_name": "UCI Bike Sharing Dataset — hour.csv",
+    "target_column": "cnt",
+    "raw_feature_columns": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "categorical_features": [
+      "season",
+      "mnth",
+      "hr",
+      "weekday",
+      "weathersit"
+    ],
+    "binary_features": [
+      "holiday",
+      "workingday"
+    ],
+    "numerical_features": [
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "metadata_columns": [
+      "instant",
+      "dteday",
+      "timestamp"
+    ],
+    "excluded_columns": [
+      "cnt",
+      "casual",
+      "registered",
+      "instant",
+      "yr"
+    ],
+    "exclusion_reasons": {
+      "cnt": "Biến mục tiêu; không đưa vào X.",
+      "casual": "Thành phần trực tiếp của cnt; gây rò rỉ mục tiêu.",
+      "registered": "Thành phần trực tiếp của cnt; gây rò rỉ mục tiêu.",
+      "instant": "Mã định danh bản ghi, không phải đặc trưng nghiệp vụ.",
+      "yr": "Mã năm nhị phân 2011–2012; không ngoại suy trực tiếp sang 2026–2028.",
+      "dteday/timestamp": "Metadata quản lý/thứ tự; chỉ dùng dẫn xuất lịch, không đưa datetime thô vào X."
+    },
+    "feature_availability": {
+      "calendar_features": {
+        "columns": [
+          "mnth",
+          "hr",
+          "weekday",
+          "holiday",
+          "workingday",
+          "season"
+        ],
+        "availability": "Có thể biết trước từ timestamp và lịch phù hợp Washington D.C.; cách ánh xạ season còn cần nhóm kiểm tra."
+      },
+      "weather_features": {
+        "columns": [
+          "weathersit",
+          "temp",
+          "atemp",
+          "hum",
+          "windspeed"
+        ],
+        "availability": "Dữ liệu UCI là quan sát lịch sử; dự báo vận hành cần dự báo thời tiết hoặc kịch bản có sẵn tại thời điểm dự đoán."
+      }
+    },
+    "expected_dtypes": {
+      "instant": "int64",
+      "dteday": "datetime64[us]",
+      "season": "int64",
+      "yr": "int64",
+      "mnth": "int64",
+      "hr": "int64",
+      "holiday": "int64",
+      "weekday": "int64",
+      "workingday": "int64",
+      "weathersit": "int64",
+      "temp": "float64",
+      "atemp": "float64",
+      "hum": "float64",
+      "windspeed": "float64",
+      "casual": "int64",
+      "registered": "int64",
+      "cnt": "int64",
+      "timestamp": "datetime64[us]"
+    },
+    "feature_order": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "candidate_engineered_features": [
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "is_morning_rush",
+      "is_evening_rush",
+      "is_rush_hour",
+      "day_period",
+      "hr_workingday_interaction"
+    ],
+    "review_status": "pending_student_review",
+    "student_decision": "",
+    "encoding_or_scaling_applied": false
+  },
+  "engineered_feature_schema": {
+    "raw_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "engineered_features": [
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "is_rush_hour",
+      "is_nonworking_peak",
+      "day_period",
+      "hour_workingday"
+    ],
+    "all_feature_columns": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "is_rush_hour",
+      "is_nonworking_peak",
+      "day_period",
+      "hour_workingday"
+    ],
+    "categorical_features": [
+      "season",
+      "mnth",
+      "hr",
+      "weekday",
+      "weathersit",
+      "day_period",
+      "hour_workingday"
+    ],
+    "binary_features": [
+      "holiday",
+      "workingday",
+      "is_weekend",
+      "is_rush_hour",
+      "is_nonworking_peak"
+    ],
+    "numerical_features": [
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos"
+    ],
+    "feature_order": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "is_rush_hour",
+      "is_nonworking_peak",
+      "day_period",
+      "hour_workingday"
+    ],
+    "expected_dtypes": {
+      "season": "int64",
+      "mnth": "int64",
+      "hr": "int64",
+      "holiday": "int64",
+      "weekday": "int64",
+      "workingday": "int64",
+      "weathersit": "int64",
+      "temp": "float64",
+      "atemp": "float64",
+      "hum": "float64",
+      "windspeed": "float64",
+      "hour_sin": "float64",
+      "hour_cos": "float64",
+      "month_sin": "float64",
+      "month_cos": "float64",
+      "is_weekend": "int8",
+      "is_rush_hour": "int8",
+      "is_nonworking_peak": "int8",
+      "day_period": "category",
+      "hour_workingday": "category"
+    },
+    "expected_domains": {
+      "hour_sin": "[-1, 1]",
+      "hour_cos": "[-1, 1]",
+      "month_sin": "[-1, 1]",
+      "month_cos": "[-1, 1]",
+      "is_weekend": "{0, 1}",
+      "is_rush_hour": "{0, 1}",
+      "is_nonworking_peak": "{0, 1}",
+      "day_period": "{night, morning, afternoon, evening}",
+      "hour_workingday": "h00_w0 đến h23_w1"
+    },
+    "feature_rules": {
+      "hour_sin": {
+        "source_columns": "hr",
+        "feature_type": "numerical_cyclical",
+        "formula_or_rule": "sin(2*pi*hr/24)",
+        "expected_domain": "[-1, 1]"
+      },
+      "hour_cos": {
+        "source_columns": "hr",
+        "feature_type": "numerical_cyclical",
+        "formula_or_rule": "cos(2*pi*hr/24)",
+        "expected_domain": "[-1, 1]"
+      },
+      "month_sin": {
+        "source_columns": "mnth",
+        "feature_type": "numerical_cyclical",
+        "formula_or_rule": "sin(2*pi*(mnth-1)/12)",
+        "expected_domain": "[-1, 1]"
+      },
+      "month_cos": {
+        "source_columns": "mnth",
+        "feature_type": "numerical_cyclical",
+        "formula_or_rule": "cos(2*pi*(mnth-1)/12)",
+        "expected_domain": "[-1, 1]"
+      },
+      "is_weekend": {
+        "source_columns": "weekday",
+        "feature_type": "binary",
+        "formula_or_rule": "1 nếu weekday thuộc {0, 6}; ngược lại 0",
+        "expected_domain": "{0, 1}"
+      },
+      "is_rush_hour": {
+        "source_columns": "workingday, hr",
+        "feature_type": "binary",
+        "formula_or_rule": "workingday=1 và hr thuộc [07,09] hoặc [16,19] (hai đầu mút gồm cả hai)",
+        "expected_domain": "{0, 1}"
+      },
+      "is_nonworking_peak": {
+        "source_columns": "workingday, hr",
+        "feature_type": "binary",
+        "formula_or_rule": "workingday=0 và hr thuộc [12,16] (hai đầu mút gồm cả hai)",
+        "expected_domain": "{0, 1}"
+      },
+      "day_period": {
+        "source_columns": "hr",
+        "feature_type": "categorical",
+        "formula_or_rule": "00-05 night; 06-11 morning; 12-17 afternoon; 18-23 evening",
+        "expected_domain": "{night, morning, afternoon, evening}"
+      },
+      "hour_workingday": {
+        "source_columns": "hr, workingday",
+        "feature_type": "categorical_interaction",
+        "formula_or_rule": "h{hr:02d}_w{workingday}; tối đa 48 nhãn",
+        "expected_domain": "h00_w0 đến h23_w1"
+      }
+    },
+    "feature_availability": {
+      "calendar_features": "Các đặc trưng dẫn xuất dùng lịch/giờ; cần lịch phù hợp Washington D.C.",
+      "weather_features": "Bốn biến thời tiết gốc vẫn cần dự báo thời tiết/kịch bản trong dự báo vận hành."
+    },
+    "excluded_columns": [
+      "cnt",
+      "casual",
+      "registered",
+      "instant",
+      "yr",
+      "dteday",
+      "timestamp"
+    ],
+    "leakage_controls": {
+      "feature_functions_accept_target": false,
+      "cnt_casual_registered_absent_from_X": true,
+      "instant_and_datetime_kept_as_metadata": true,
+      "yr_used_for_cyclical_features": false
+    },
+    "review_status": "pending_student_review",
+    "student_decision": "",
+    "encoding_applied": false,
+    "scaling_applied": false
+  },
+  "encoding_summary": [
+    {
+      "feature_name": "season",
+      "expected_domain": "1;2;3;4",
+      "observed_train_categories": "[1, 2, 3, 4]",
+      "observed_train_category_count": 4,
+      "encoded_column_count": 4,
+      "encoded_feature_names": "[\"season_1\", \"season_2\", \"season_3\", \"season_4\"]",
+      "handle_unknown": "ignore",
+      "drop_strategy": "none",
+      "output_dtype": "float64",
+      "sparse_output": true,
+      "train_missing_count": 0,
+      "fit_scope": "train_only",
+      "limitation": "Category mới hợp lệ được mã hóa toàn 0 cho nhóm đó; cần theo dõi khi vận hành."
+    },
+    {
+      "feature_name": "mnth",
+      "expected_domain": "1;10;11;12;2;3;4;5;6;7;8;9",
+      "observed_train_categories": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
+      "observed_train_category_count": 12,
+      "encoded_column_count": 12,
+      "encoded_feature_names": "[\"mnth_1\", \"mnth_2\", \"mnth_3\", \"mnth_4\", \"mnth_5\", \"mnth_6\", \"mnth_7\", \"mnth_8\", \"mnth_9\", \"mnth_10\", \"mnth_11\", \"mnth_12\"]",
+      "handle_unknown": "ignore",
+      "drop_strategy": "none",
+      "output_dtype": "float64",
+      "sparse_output": true,
+      "train_missing_count": 0,
+      "fit_scope": "train_only",
+      "limitation": "Category mới hợp lệ được mã hóa toàn 0 cho nhóm đó; cần theo dõi khi vận hành."
+    },
+    {
+      "feature_name": "hr",
+      "expected_domain": "0;1;10;11;12;13;14;15;16;17;18;19;2;20;21;22;23;3;4;5;6;7;8;9",
+      "observed_train_categories": "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]",
+      "observed_train_category_count": 24,
+      "encoded_column_count": 24,
+      "encoded_feature_names": "[\"hr_0\", \"hr_1\", \"hr_2\", \"hr_3\", \"hr_4\", \"hr_5\", \"hr_6\", \"hr_7\", \"hr_8\", \"hr_9\", \"hr_10\", \"hr_11\", \"hr_12\", \"hr_13\", \"hr_14\", \"hr_15\", \"hr_16\", \"hr_17\", \"hr_18\", \"hr_19\", \"hr_20\", \"hr_21\", \"hr_22\", \"hr_23\"]",
+      "handle_unknown": "ignore",
+      "drop_strategy": "none",
+      "output_dtype": "float64",
+      "sparse_output": true,
+      "train_missing_count": 0,
+      "fit_scope": "train_only",
+      "limitation": "Category mới hợp lệ được mã hóa toàn 0 cho nhóm đó; cần theo dõi khi vận hành."
+    },
+    {
+      "feature_name": "weekday",
+      "expected_domain": "0;1;2;3;4;5;6",
+      "observed_train_categories": "[0, 1, 2, 3, 4, 5, 6]",
+      "observed_train_category_count": 7,
+      "encoded_column_count": 7,
+      "encoded_feature_names": "[\"weekday_0\", \"weekday_1\", \"weekday_2\", \"weekday_3\", \"weekday_4\", \"weekday_5\", \"weekday_6\"]",
+      "handle_unknown": "ignore",
+      "drop_strategy": "none",
+      "output_dtype": "float64",
+      "sparse_output": true,
+      "train_missing_count": 0,
+      "fit_scope": "train_only",
+      "limitation": "Category mới hợp lệ được mã hóa toàn 0 cho nhóm đó; cần theo dõi khi vận hành."
+    },
+    {
+      "feature_name": "weathersit",
+      "expected_domain": "1;2;3;4",
+      "observed_train_categories": "[1, 2, 3, 4]",
+      "observed_train_category_count": 4,
+      "encoded_column_count": 4,
+      "encoded_feature_names": "[\"weathersit_1\", \"weathersit_2\", \"weathersit_3\", \"weathersit_4\"]",
+      "handle_unknown": "ignore",
+      "drop_strategy": "none",
+      "output_dtype": "float64",
+      "sparse_output": true,
+      "train_missing_count": 0,
+      "fit_scope": "train_only",
+      "limitation": "Category mới hợp lệ được mã hóa toàn 0 cho nhóm đó; cần theo dõi khi vận hành."
+    },
+    {
+      "feature_name": "day_period",
+      "expected_domain": "afternoon;evening;morning;night",
+      "observed_train_categories": "[\"afternoon\", \"evening\", \"morning\", \"night\"]",
+      "observed_train_category_count": 4,
+      "encoded_column_count": 4,
+      "encoded_feature_names": "[\"day_period_afternoon\", \"day_period_evening\", \"day_period_morning\", \"day_period_night\"]",
+      "handle_unknown": "ignore",
+      "drop_strategy": "none",
+      "output_dtype": "float64",
+      "sparse_output": true,
+      "train_missing_count": 0,
+      "fit_scope": "train_only",
+      "limitation": "Category mới hợp lệ được mã hóa toàn 0 cho nhóm đó; cần theo dõi khi vận hành."
+    },
+    {
+      "feature_name": "hour_workingday",
+      "expected_domain": "h00_w0;h00_w1;h01_w0;h01_w1;h02_w0;h02_w1;h03_w0;h03_w1;h04_w0;h04_w1;h05_w0;h05_w1;h06_w0;h06_w1;h07_w0;h07_w1;h08_w0;h08_w1;h09_w0;h09_w1;h10_w0;h10_w1;h11_w0;h11_w1;h12_w0;h12_w1;h13_w0;h13_w1;h14_w0;h14_w1;h15_w0;h15_w1;h16_w0;h16_w1;h17_w0;h17_w1;h18_w0;h18_w1;h19_w0;h19_w1;h20_w0;h20_w1;h21_w0;h21_w1;h22_w0;h22_w1;h23_w0;h23_w1",
+      "observed_train_categories": "[\"h00_w0\", \"h00_w1\", \"h01_w0\", \"h01_w1\", \"h02_w0\", \"h02_w1\", \"h03_w0\", \"h03_w1\", \"h04_w0\", \"h04_w1\", \"h05_w0\", \"h05_w1\", \"h06_w0\", \"h06_w1\", \"h07_w0\", \"h07_w1\", \"h08_w0\", \"h08_w1\", \"h09_w0\", \"h09_w1\", \"h10_w0\", \"h10_w1\", \"h11_w0\", \"h11_w1\", \"h12_w0\", \"h12_w1\", \"h13_w0\", \"h13_w1\", \"h14_w0\", \"h14_w1\", \"h15_w0\", \"h15_w1\", \"h16_w0\", \"h16_w1\", \"h17_w0\", \"h17_w1\", \"h18_w0\", \"h18_w1\", \"h19_w0\", \"h19_w1\", \"h20_w0\", \"h20_w1\", \"h21_w0\", \"h21_w1\", \"h22_w0\", \"h22_w1\", \"h23_w0\", \"h23_w1\"]",
+      "observed_train_category_count": 48,
+      "encoded_column_count": 48,
+      "encoded_feature_names": "[\"hour_workingday_h00_w0\", \"hour_workingday_h00_w1\", \"hour_workingday_h01_w0\", \"hour_workingday_h01_w1\", \"hour_workingday_h02_w0\", \"hour_workingday_h02_w1\", \"hour_workingday_h03_w0\", \"hour_workingday_h03_w1\", \"hour_workingday_h04_w0\", \"hour_workingday_h04_w1\", \"hour_workingday_h05_w0\", \"hour_workingday_h05_w1\", \"hour_workingday_h06_w0\", \"hour_workingday_h06_w1\", \"hour_workingday_h07_w0\", \"hour_workingday_h07_w1\", \"hour_workingday_h08_w0\", \"hour_workingday_h08_w1\", \"hour_workingday_h09_w0\", \"hour_workingday_h09_w1\", \"hour_workingday_h10_w0\", \"hour_workingday_h10_w1\", \"hour_workingday_h11_w0\", \"hour_workingday_h11_w1\", \"hour_workingday_h12_w0\", \"hour_workingday_h12_w1\", \"hour_workingday_h13_w0\", \"hour_workingday_h13_w1\", \"hour_workingday_h14_w0\", \"hour_workingday_h14_w1\", \"hour_workingday_h15_w0\", \"hour_workingday_h15_w1\", \"hour_workingday_h16_w0\", \"hour_workingday_h16_w1\", \"hour_workingday_h17_w0\", \"hour_workingday_h17_w1\", \"hour_workingday_h18_w0\", \"hour_workingday_h18_w1\", \"hour_workingday_h19_w0\", \"hour_workingday_h19_w1\", \"hour_workingday_h20_w0\", \"hour_workingday_h20_w1\", \"hour_workingday_h21_w0\", \"hour_workingday_h21_w1\", \"hour_workingday_h22_w0\", \"hour_workingday_h22_w1\", \"hour_workingday_h23_w0\", \"hour_workingday_h23_w1\"]",
+      "handle_unknown": "ignore",
+      "drop_strategy": "none",
+      "output_dtype": "float64",
+      "sparse_output": true,
+      "train_missing_count": 0,
+      "fit_scope": "train_only",
+      "limitation": "Category mới hợp lệ được mã hóa toàn 0 cho nhóm đó; cần theo dõi khi vận hành."
+    }
+  ],
+  "scaling_summary": [
+    {
+      "feature_name": "temp",
+      "train_count": 10437,
+      "train_mean_before": 0.4598371179457698,
+      "train_std_before": 0.19736622691614647,
+      "scaler_mean": 0.4598371179457698,
+      "scaler_variance": 0.038953427527115815,
+      "scaler_scale": 0.19736622691614647,
+      "train_mean_after": 2.8320952196627546e-16,
+      "train_std_after": 1.0,
+      "constant_feature": false,
+      "fit_scope": "train_only",
+      "finite_check": true,
+      "limitation": "Scaling không biến dữ liệu thành phân phối chuẩn và không loại đa cộng tuyến."
+    },
+    {
+      "feature_name": "atemp",
+      "train_count": 10437,
+      "train_mean_before": 0.4427910989748011,
+      "train_std_before": 0.17728869685214438,
+      "scaler_mean": 0.4427910989748011,
+      "scaler_variance": 0.031431282031531546,
+      "scaler_scale": 0.17728869685214438,
+      "train_mean_after": 3.049948698098351e-16,
+      "train_std_after": 0.9999999999999999,
+      "constant_feature": false,
+      "fit_scope": "train_only",
+      "finite_check": true,
+      "limitation": "Scaling không biến dữ liệu thành phân phối chuẩn và không loại đa cộng tuyến."
+    },
+    {
+      "feature_name": "hum",
+      "train_count": 10437,
+      "train_mean_before": 0.6305451758168056,
+      "train_std_before": 0.19775825128399993,
+      "scaler_mean": 0.6305451758168056,
+      "scaler_variance": 0.03910832595090566,
+      "scaler_scale": 0.19775825128399993,
+      "train_mean_after": 5.990970656978904e-17,
+      "train_std_after": 1.0,
+      "constant_feature": false,
+      "fit_scope": "train_only",
+      "finite_check": true,
+      "limitation": "Scaling không biến dữ liệu thành phân phối chuẩn và không loại đa cộng tuyến."
+    },
+    {
+      "feature_name": "windspeed",
+      "train_count": 10437,
+      "train_mean_before": 0.19561647025007184,
+      "train_std_before": 0.12566624781031763,
+      "scaler_mean": 0.19561647025007184,
+      "scaler_variance": 0.015792005838724157,
+      "scaler_scale": 0.12566624781031763,
+      "train_mean_after": 1.6339010882669738e-16,
+      "train_std_after": 0.9999999999999999,
+      "constant_feature": false,
+      "fit_scope": "train_only",
+      "finite_check": true,
+      "limitation": "Scaling không biến dữ liệu thành phân phối chuẩn và không loại đa cộng tuyến."
+    },
+    {
+      "feature_name": "hour_sin",
+      "train_count": 10437,
+      "train_mean_before": -0.006342726003779726,
+      "train_std_before": 0.7066142054085641,
+      "scaler_mean": -0.006342726003779726,
+      "scaler_variance": 0.49930363528517646,
+      "scaler_scale": 0.7066142054085641,
+      "train_mean_after": -4.765544840778673e-18,
+      "train_std_after": 1.0,
+      "constant_feature": false,
+      "fit_scope": "train_only",
+      "finite_check": true,
+      "limitation": "Scaling không biến dữ liệu thành phân phối chuẩn và không loại đa cộng tuyến."
+    },
+    {
+      "feature_name": "hour_cos",
+      "train_count": 10437,
+      "train_mean_before": -0.005300349256263449,
+      "train_std_before": 0.7075507337565458,
+      "scaler_mean": -0.005300349256263449,
+      "scaler_variance": 0.5006280408394262,
+      "scaler_scale": 0.7075507337565458,
+      "train_mean_after": 1.2935050282113541e-17,
+      "train_std_after": 0.9999999999999998,
+      "constant_feature": false,
+      "fit_scope": "train_only",
+      "finite_check": true,
+      "limitation": "Scaling không biến dữ liệu thành phân phối chuẩn và không loại đa cộng tuyến."
+    },
+    {
+      "feature_name": "month_sin",
+      "train_count": 10437,
+      "train_mean_before": 0.05885906728968305,
+      "train_std_before": 0.6753891041807092,
+      "scaler_mean": 0.05885906728968305,
+      "scaler_variance": 0.4561504420460208,
+      "scaler_scale": 0.6753891041807092,
+      "train_mean_after": 8.71413913742386e-17,
+      "train_std_after": 1.0,
+      "constant_feature": false,
+      "fit_scope": "train_only",
+      "finite_check": true,
+      "limitation": "Scaling không biến dữ liệu thành phân phối chuẩn và không loại đa cộng tuyến."
+    },
+    {
+      "feature_name": "month_cos",
+      "train_count": 10437,
+      "train_mean_before": 0.1346135891336572,
+      "train_std_before": 0.7226785936862409,
+      "scaler_mean": 0.1346135891336572,
+      "scaler_variance": 0.5222643497723228,
+      "scaler_scale": 0.7226785936862409,
+      "train_mean_after": 4.35706956871193e-17,
+      "train_std_after": 0.9999999999999999,
+      "constant_feature": false,
+      "fit_scope": "train_only",
+      "finite_check": true,
+      "limitation": "Scaling không biến dữ liệu thành phân phối chuẩn và không loại đa cộng tuyến."
+    }
+  ],
+  "linear_pipeline": {
+    "factory": "create_linear_preprocessing_pipeline",
+    "fit_scope": "train only",
+    "actual_features": 116
+  },
+  "tree_pipeline": {
+    "factory": "create_tree_preprocessing_pipeline",
+    "fit_scope": "train only",
+    "actual_features": 116
+  },
+  "pipeline_output_shapes": {
+    "linear": {
+      "train": [
+        10437,
+        116
+      ],
+      "validation": [
+        3478,
+        116
+      ],
+      "test": [
+        3464,
+        116
+      ]
+    },
+    "tree": {
+      "train": [
+        10437,
+        116
+      ],
+      "validation": [
+        3478,
+        116
+      ],
+      "test": [
+        3464,
+        116
+      ]
+    }
+  },
+  "pipeline_validation_details": {
+    "linear": {
+      "feature_count": 116,
+      "feature_names": [
+        "categorical__season_1",
+        "categorical__season_2",
+        "categorical__season_3",
+        "categorical__season_4",
+        "categorical__mnth_1",
+        "categorical__mnth_2",
+        "categorical__mnth_3",
+        "categorical__mnth_4",
+        "categorical__mnth_5",
+        "categorical__mnth_6",
+        "categorical__mnth_7",
+        "categorical__mnth_8",
+        "categorical__mnth_9",
+        "categorical__mnth_10",
+        "categorical__mnth_11",
+        "categorical__mnth_12",
+        "categorical__hr_0",
+        "categorical__hr_1",
+        "categorical__hr_2",
+        "categorical__hr_3",
+        "categorical__hr_4",
+        "categorical__hr_5",
+        "categorical__hr_6",
+        "categorical__hr_7",
+        "categorical__hr_8",
+        "categorical__hr_9",
+        "categorical__hr_10",
+        "categorical__hr_11",
+        "categorical__hr_12",
+        "categorical__hr_13",
+        "categorical__hr_14",
+        "categorical__hr_15",
+        "categorical__hr_16",
+        "categorical__hr_17",
+        "categorical__hr_18",
+        "categorical__hr_19",
+        "categorical__hr_20",
+        "categorical__hr_21",
+        "categorical__hr_22",
+        "categorical__hr_23",
+        "categorical__weekday_0",
+        "categorical__weekday_1",
+        "categorical__weekday_2",
+        "categorical__weekday_3",
+        "categorical__weekday_4",
+        "categorical__weekday_5",
+        "categorical__weekday_6",
+        "categorical__weathersit_1",
+        "categorical__weathersit_2",
+        "categorical__weathersit_3",
+        "categorical__weathersit_4",
+        "categorical__day_period_afternoon",
+        "categorical__day_period_evening",
+        "categorical__day_period_morning",
+        "categorical__day_period_night",
+        "categorical__hour_workingday_h00_w0",
+        "categorical__hour_workingday_h00_w1",
+        "categorical__hour_workingday_h01_w0",
+        "categorical__hour_workingday_h01_w1",
+        "categorical__hour_workingday_h02_w0",
+        "categorical__hour_workingday_h02_w1",
+        "categorical__hour_workingday_h03_w0",
+        "categorical__hour_workingday_h03_w1",
+        "categorical__hour_workingday_h04_w0",
+        "categorical__hour_workingday_h04_w1",
+        "categorical__hour_workingday_h05_w0",
+        "categorical__hour_workingday_h05_w1",
+        "categorical__hour_workingday_h06_w0",
+        "categorical__hour_workingday_h06_w1",
+        "categorical__hour_workingday_h07_w0",
+        "categorical__hour_workingday_h07_w1",
+        "categorical__hour_workingday_h08_w0",
+        "categorical__hour_workingday_h08_w1",
+        "categorical__hour_workingday_h09_w0",
+        "categorical__hour_workingday_h09_w1",
+        "categorical__hour_workingday_h10_w0",
+        "categorical__hour_workingday_h10_w1",
+        "categorical__hour_workingday_h11_w0",
+        "categorical__hour_workingday_h11_w1",
+        "categorical__hour_workingday_h12_w0",
+        "categorical__hour_workingday_h12_w1",
+        "categorical__hour_workingday_h13_w0",
+        "categorical__hour_workingday_h13_w1",
+        "categorical__hour_workingday_h14_w0",
+        "categorical__hour_workingday_h14_w1",
+        "categorical__hour_workingday_h15_w0",
+        "categorical__hour_workingday_h15_w1",
+        "categorical__hour_workingday_h16_w0",
+        "categorical__hour_workingday_h16_w1",
+        "categorical__hour_workingday_h17_w0",
+        "categorical__hour_workingday_h17_w1",
+        "categorical__hour_workingday_h18_w0",
+        "categorical__hour_workingday_h18_w1",
+        "categorical__hour_workingday_h19_w0",
+        "categorical__hour_workingday_h19_w1",
+        "categorical__hour_workingday_h20_w0",
+        "categorical__hour_workingday_h20_w1",
+        "categorical__hour_workingday_h21_w0",
+        "categorical__hour_workingday_h21_w1",
+        "categorical__hour_workingday_h22_w0",
+        "categorical__hour_workingday_h22_w1",
+        "categorical__hour_workingday_h23_w0",
+        "categorical__hour_workingday_h23_w1",
+        "numerical__temp",
+        "numerical__atemp",
+        "numerical__hum",
+        "numerical__windspeed",
+        "numerical__hour_sin",
+        "numerical__hour_cos",
+        "numerical__month_sin",
+        "numerical__month_cos",
+        "binary__holiday",
+        "binary__workingday",
+        "binary__is_weekend",
+        "binary__is_rush_hour",
+        "binary__is_nonworking_peak"
+      ],
+      "splits": {
+        "train": {
+          "shape": [
+            10437,
+            116
+          ],
+          "matrix_type": "csr_matrix",
+          "dtype": "float64",
+          "finite": true,
+          "row_count_preserved": true
+        },
+        "validation": {
+          "shape": [
+            3478,
+            116
+          ],
+          "matrix_type": "csr_matrix",
+          "dtype": "float64",
+          "finite": true,
+          "row_count_preserved": true
+        },
+        "test": {
+          "shape": [
+            3464,
+            116
+          ],
+          "matrix_type": "csr_matrix",
+          "dtype": "float64",
+          "finite": true,
+          "row_count_preserved": true
+        }
+      }
+    },
+    "tree": {
+      "feature_count": 116,
+      "feature_names": [
+        "categorical__season_1",
+        "categorical__season_2",
+        "categorical__season_3",
+        "categorical__season_4",
+        "categorical__mnth_1",
+        "categorical__mnth_2",
+        "categorical__mnth_3",
+        "categorical__mnth_4",
+        "categorical__mnth_5",
+        "categorical__mnth_6",
+        "categorical__mnth_7",
+        "categorical__mnth_8",
+        "categorical__mnth_9",
+        "categorical__mnth_10",
+        "categorical__mnth_11",
+        "categorical__mnth_12",
+        "categorical__hr_0",
+        "categorical__hr_1",
+        "categorical__hr_2",
+        "categorical__hr_3",
+        "categorical__hr_4",
+        "categorical__hr_5",
+        "categorical__hr_6",
+        "categorical__hr_7",
+        "categorical__hr_8",
+        "categorical__hr_9",
+        "categorical__hr_10",
+        "categorical__hr_11",
+        "categorical__hr_12",
+        "categorical__hr_13",
+        "categorical__hr_14",
+        "categorical__hr_15",
+        "categorical__hr_16",
+        "categorical__hr_17",
+        "categorical__hr_18",
+        "categorical__hr_19",
+        "categorical__hr_20",
+        "categorical__hr_21",
+        "categorical__hr_22",
+        "categorical__hr_23",
+        "categorical__weekday_0",
+        "categorical__weekday_1",
+        "categorical__weekday_2",
+        "categorical__weekday_3",
+        "categorical__weekday_4",
+        "categorical__weekday_5",
+        "categorical__weekday_6",
+        "categorical__weathersit_1",
+        "categorical__weathersit_2",
+        "categorical__weathersit_3",
+        "categorical__weathersit_4",
+        "categorical__day_period_afternoon",
+        "categorical__day_period_evening",
+        "categorical__day_period_morning",
+        "categorical__day_period_night",
+        "categorical__hour_workingday_h00_w0",
+        "categorical__hour_workingday_h00_w1",
+        "categorical__hour_workingday_h01_w0",
+        "categorical__hour_workingday_h01_w1",
+        "categorical__hour_workingday_h02_w0",
+        "categorical__hour_workingday_h02_w1",
+        "categorical__hour_workingday_h03_w0",
+        "categorical__hour_workingday_h03_w1",
+        "categorical__hour_workingday_h04_w0",
+        "categorical__hour_workingday_h04_w1",
+        "categorical__hour_workingday_h05_w0",
+        "categorical__hour_workingday_h05_w1",
+        "categorical__hour_workingday_h06_w0",
+        "categorical__hour_workingday_h06_w1",
+        "categorical__hour_workingday_h07_w0",
+        "categorical__hour_workingday_h07_w1",
+        "categorical__hour_workingday_h08_w0",
+        "categorical__hour_workingday_h08_w1",
+        "categorical__hour_workingday_h09_w0",
+        "categorical__hour_workingday_h09_w1",
+        "categorical__hour_workingday_h10_w0",
+        "categorical__hour_workingday_h10_w1",
+        "categorical__hour_workingday_h11_w0",
+        "categorical__hour_workingday_h11_w1",
+        "categorical__hour_workingday_h12_w0",
+        "categorical__hour_workingday_h12_w1",
+        "categorical__hour_workingday_h13_w0",
+        "categorical__hour_workingday_h13_w1",
+        "categorical__hour_workingday_h14_w0",
+        "categorical__hour_workingday_h14_w1",
+        "categorical__hour_workingday_h15_w0",
+        "categorical__hour_workingday_h15_w1",
+        "categorical__hour_workingday_h16_w0",
+        "categorical__hour_workingday_h16_w1",
+        "categorical__hour_workingday_h17_w0",
+        "categorical__hour_workingday_h17_w1",
+        "categorical__hour_workingday_h18_w0",
+        "categorical__hour_workingday_h18_w1",
+        "categorical__hour_workingday_h19_w0",
+        "categorical__hour_workingday_h19_w1",
+        "categorical__hour_workingday_h20_w0",
+        "categorical__hour_workingday_h20_w1",
+        "categorical__hour_workingday_h21_w0",
+        "categorical__hour_workingday_h21_w1",
+        "categorical__hour_workingday_h22_w0",
+        "categorical__hour_workingday_h22_w1",
+        "categorical__hour_workingday_h23_w0",
+        "categorical__hour_workingday_h23_w1",
+        "numerical__temp",
+        "numerical__atemp",
+        "numerical__hum",
+        "numerical__windspeed",
+        "numerical__hour_sin",
+        "numerical__hour_cos",
+        "numerical__month_sin",
+        "numerical__month_cos",
+        "binary__holiday",
+        "binary__workingday",
+        "binary__is_weekend",
+        "binary__is_rush_hour",
+        "binary__is_nonworking_peak"
+      ],
+      "splits": {
+        "train": {
+          "shape": [
+            10437,
+            116
+          ],
+          "matrix_type": "csr_matrix",
+          "dtype": "float64",
+          "finite": true,
+          "row_count_preserved": true
+        },
+        "validation": {
+          "shape": [
+            3478,
+            116
+          ],
+          "matrix_type": "csr_matrix",
+          "dtype": "float64",
+          "finite": true,
+          "row_count_preserved": true
+        },
+        "test": {
+          "shape": [
+            3464,
+            116
+          ],
+          "matrix_type": "csr_matrix",
+          "dtype": "float64",
+          "finite": true,
+          "row_count_preserved": true
+        }
+      }
+    }
+  },
+  "sparse_memory_summary": [
+    {
+      "strategy": "linear",
+      "split_name": "train",
+      "matrix_type": "csr_matrix",
+      "shape": [
+        10437,
+        116
+      ],
+      "dtype": "float64",
+      "stored_entries": 169786,
+      "actual_nonzero_values": 169786,
+      "matrix_storage_bytes": 2079184,
+      "dense_float64_estimate_bytes": 9685536,
+      "storage_reduction_percentage": 78.53310338219795,
+      "storage_formula": "CSR data.nbytes + indices.nbytes + indptr.nbytes"
+    },
+    {
+      "strategy": "tree",
+      "split_name": "train",
+      "matrix_type": "csr_matrix",
+      "shape": [
+        10437,
+        116
+      ],
+      "dtype": "float64",
+      "stored_entries": 166626,
+      "actual_nonzero_values": 166626,
+      "matrix_storage_bytes": 2041264,
+      "dense_float64_estimate_bytes": 9685536,
+      "storage_reduction_percentage": 78.92461501356249,
+      "storage_formula": "CSR data.nbytes + indices.nbytes + indptr.nbytes"
+    }
+  ],
+  "feature_availability": {
+    "calendar_features": {
+      "columns": [
+        "mnth",
+        "hr",
+        "weekday",
+        "holiday",
+        "workingday",
+        "season"
+      ],
+      "availability": "Có thể biết trước từ timestamp và lịch phù hợp Washington D.C.; cách ánh xạ season còn cần nhóm kiểm tra."
+    },
+    "weather_features": {
+      "columns": [
+        "weathersit",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed"
+      ],
+      "availability": "Dữ liệu UCI là quan sát lịch sử; dự báo vận hành cần dự báo thời tiết hoặc kịch bản có sẵn tại thời điểm dự đoán."
+    }
+  },
+  "leakage_checks": {
+    "forbidden_columns": [
+      "cnt",
+      "casual",
+      "registered",
+      "instant",
+      "yr",
+      "dteday",
+      "timestamp"
+    ],
+    "excluded_from_feature_schema": true,
+    "target_passed_to_preprocessing": false
+  },
+  "consistency_checks": {
+    "feature_schema": {
+      "raw_feature_count": 11,
+      "engineered_feature_count": 9,
+      "total_feature_count": 20,
+      "group_sizes": [
+        7,
+        5,
+        8
+      ],
+      "groups_disjoint_and_complete": true,
+      "forbidden_features_absent": true
+    },
+    "checks_passed": 13,
+    "checks_failed": 0
+  },
+  "artifact_manifest": [
+    {
+      "artifact_type": "report",
+      "artifact_name": "feature_schema",
+      "path": "outputs/preprocessing/feature_schema.json",
+      "size_bytes": 3072,
+      "sha256": "b9ca2088b3c413412c60867bce2a95dca872c7e814c8217b6e67270207c7e5a5",
+      "rows": null,
+      "schema": "[\"dataset_name\", \"target_column\", \"raw_feature_columns\", \"categorical_features\", \"binary_features\", \"numerical_features\", \"metadata_columns\", \"excluded_columns\", \"exclusion_reasons\", \"feature_availability\", \"expected_dtypes\", \"feature_order\", \"candidate_engineered_features\", \"review_status\", \"student_decision\", \"encoding_or_scaling_applied\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "report",
+      "artifact_name": "split_summary",
+      "path": "outputs/preprocessing/split_summary.csv",
+      "size_bytes": 520,
+      "sha256": "5cda6199741aeabc3a74187a24bc993d374cc7991cdabc84f973a171d6d319a8",
+      "rows": 3.0,
+      "schema": "[\"split_name\", \"row_count\", \"row_percentage\", \"start_timestamp\", \"end_timestamp\", \"calendar_days\", \"expected_hours\", \"observed_hours\", \"missing_hours\", \"coverage_percentage\", \"feature_count\", \"target_column\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "report",
+      "artifact_name": "split_report",
+      "path": "outputs/preprocessing/split_report.json",
+      "size_bytes": 8518,
+      "sha256": "469694f7d832fb9776c735e5ca4490b8075c1e9ca1ef64638a486d4409b5bba8",
+      "rows": null,
+      "schema": "[\"source_dataset\", \"source_shape\", \"boundary_source\", \"split_method\", \"temporal_boundaries\", \"split_sizes\", \"split_percentages\", \"coverage\", \"feature_schema\", \"target_column\", \"feature_target_shapes\", \"overlap_checks\", \"reconstruction_check\", \"leakage_checks\", \"dataset_integrity\", \"limitations\", \"technical_validation\", \"student_review\", \"status\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "report",
+      "artifact_name": "feature_engineering_summary",
+      "path": "outputs/preprocessing/feature_engineering_summary.csv",
+      "size_bytes": 7307,
+      "sha256": "6585a391068872d8852fdb7e2183c401a8fc7c713748e8297ffcad151fdcbc4b",
+      "rows": 9.0,
+      "schema": "[\"feature_name\", \"source_columns\", \"feature_type\", \"formula_or_rule\", \"eda_evidence\", \"available_at_prediction_time\", \"expected_domain\", \"train_dtype\", \"train_missing_count\", \"train_unique_count\", \"leakage_risk\", \"limitation\", \"student_decision\", \"review_status\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "report",
+      "artifact_name": "engineered_feature_schema",
+      "path": "outputs/preprocessing/engineered_feature_schema.json",
+      "size_bytes": 5302,
+      "sha256": "cef3fff0f7556512d21817cef7d262de1fc946188ed9a6aff0ee515b43a5e60f",
+      "rows": null,
+      "schema": "[\"raw_features\", \"engineered_features\", \"all_feature_columns\", \"categorical_features\", \"binary_features\", \"numerical_features\", \"feature_order\", \"expected_dtypes\", \"expected_domains\", \"feature_rules\", \"feature_availability\", \"excluded_columns\", \"leakage_controls\", \"review_status\", \"student_decision\", \"encoding_applied\", \"scaling_applied\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "report",
+      "artifact_name": "feature_engineering_report",
+      "path": "outputs/preprocessing/feature_engineering_report.json",
+      "size_bytes": 17405,
+      "sha256": "0d8ef9d08d2c7b22581cb5b2ca904ce32a2327dba553c0c483a153d64ed5c1fa",
+      "rows": null,
+      "schema": "[\"source_dataset\", \"boundary_source\", \"split_sizes\", \"original_feature_count\", \"engineered_feature_count\", \"total_feature_count\", \"engineered_feature_shapes\", \"feature_rules\", \"train_feature_statistics\", \"train_peak_window_evidence\", \"cyclic_encoding_checks\", \"calendar_consistency_checks\", \"feature_target_alignment\", \"feature_validation\", \"missing_value_checks\", \"finite_value_checks\", \"leakage_checks\", \"dataset_integrity\", \"limitations\", \"technical_validation\", \"student_review\", \"status\", \"split_integrity\", \"eda_evidence_source\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "report",
+      "artifact_name": "peak_window_evidence",
+      "path": "outputs/preprocessing/peak_window_evidence.csv",
+      "size_bytes": 554,
+      "sha256": "cd0c9e051d31cbcd865998248b9dda1533970ca6294861e959d3fcbf09e723b9",
+      "rows": 5.0,
+      "schema": "[\"group_name\", \"workingday\", \"hour_range\", \"observation_count\", \"mean_cnt\", \"median_cnt\", \"std_cnt\", \"min_cnt\", \"max_cnt\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "report",
+      "artifact_name": "encoding_summary",
+      "path": "outputs/preprocessing/encoding_summary.csv",
+      "size_bytes": 4705,
+      "sha256": "f22eff54cd108da3528d58a1fba4f00d0bec3cba218271bd82da0a44280e5adf",
+      "rows": 7.0,
+      "schema": "[\"feature_name\", \"expected_domain\", \"observed_train_categories\", \"observed_train_category_count\", \"encoded_column_count\", \"encoded_feature_names\", \"handle_unknown\", \"drop_strategy\", \"output_dtype\", \"sparse_output\", \"train_missing_count\", \"fit_scope\", \"limitation\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "report",
+      "artifact_name": "scaling_summary",
+      "path": "outputs/preprocessing/scaling_summary.csv",
+      "size_bytes": 2346,
+      "sha256": "588ef790e251810ed4052e22e638b989147fd96b304686c34abc140546a5ce4c",
+      "rows": 8.0,
+      "schema": "[\"feature_name\", \"train_count\", \"train_mean_before\", \"train_std_before\", \"scaler_mean\", \"scaler_variance\", \"scaler_scale\", \"train_mean_after\", \"train_std_after\", \"constant_feature\", \"fit_scope\", \"finite_check\", \"limitation\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "report",
+      "artifact_name": "transformed_feature_names",
+      "path": "outputs/preprocessing/transformed_feature_names.csv",
+      "size_bytes": 9795,
+      "sha256": "6bf6532109b8e018e120314790b97df38ea64f15b11e71899689a1aaf8f73e19",
+      "rows": 116.0,
+      "schema": "[\"output_index\", \"output_feature_name\", \"source_feature\", \"feature_group\", \"transformation_linear\", \"transformation_tree\", \"output_dtype\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "report",
+      "artifact_name": "preprocessing_report",
+      "path": "outputs/preprocessing/preprocessing_report.json",
+      "size_bytes": 18428,
+      "sha256": "f662428f8adaf4e55543e8498893eeb9eb32bc5c94c50a09c03b4c21506e6e97",
+      "rows": null,
+      "schema": "[\"source_dataset\", \"boundary_source\", \"sklearn_version\", \"split_sizes\", \"input_feature_count\", \"categorical_features\", \"numerical_features\", \"binary_features\", \"encoder_configuration\", \"encoder_fit_scope\", \"observed_train_categories\", \"encoded_feature_count\", \"encoded_feature_names\", \"scaler_configuration\", \"scaler_fit_scope\", \"scaler_parameters\", \"linear_preprocessing_strategy\", \"tree_preprocessing_strategy\", \"expected_output_feature_count\", \"actual_output_feature_count\", \"transformed_shapes\", \"sparse_output_information\", \"unknown_category_checks\", \"binary_preservation_checks\", \"scaling_checks\", \"feature_name_checks\", \"leakage_checks\", \"multicollinearity_limitations\", \"cross_validation_requirements\", \"dataset_integrity\", \"technical_validation\", \"student_review\", \"status\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "report",
+      "artifact_name": "pipeline_configuration",
+      "path": "outputs/preprocessing/pipeline_configuration.json",
+      "size_bytes": 2667,
+      "sha256": "225fa2f633104f0c2b8aedcd2ddf7428b462a3d1da394ebc4f53d83ad0a183a5",
+      "rows": null,
+      "schema": "[\"python_version\", \"scikit_learn_version\", \"input_schema\", \"engineered_schema\", \"feature_engineering_transformer\", \"linear_pipeline_steps\", \"tree_pipeline_steps\", \"column_transformer\", \"categorical_features\", \"numerical_features\", \"binary_features\", \"encoder_configuration\", \"scaler_configuration\", \"sparse_configuration\", \"fit_scope\", \"factory_configuration\", \"cross_validation_requirements\", \"limitations\", \"academic_review_status\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "report",
+      "artifact_name": "pipeline_output_summary",
+      "path": "outputs/preprocessing/pipeline_output_summary.csv",
+      "size_bytes": 712,
+      "sha256": "76af50f7b33259d21805e71edc60897ef8949af6dece28896d13a52d70ce040e",
+      "rows": 6.0,
+      "schema": "[\"strategy\", \"split\", \"input_rows\", \"input_features\", \"engineered_features\", \"output_rows\", \"output_features\", \"matrix_type\", \"dtype\", \"finite_check\", \"row_count_preserved\", \"feature_names_unique\", \"fit_scope\", \"validation_status\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "report",
+      "artifact_name": "pipeline_feature_names",
+      "path": "outputs/preprocessing/pipeline_feature_names.csv",
+      "size_bytes": 18906,
+      "sha256": "b44a5b71666bf564184d91ab9a10de87c3215b4f419099f8ed77d3faf7073aa6",
+      "rows": 232.0,
+      "schema": "[\"strategy\", \"output_index\", \"output_feature_name\", \"source_feature\", \"feature_group\", \"transformation\", \"output_dtype\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "report",
+      "artifact_name": "pipeline_memory_summary",
+      "path": "outputs/preprocessing/pipeline_memory_summary.csv",
+      "size_bytes": 552,
+      "sha256": "72bf8fa18b725252ebd13ce405f23052cdc9cbc8c0c12aaeb79464d5a62ce788",
+      "rows": 2.0,
+      "schema": "[\"strategy\", \"rows\", \"columns\", \"matrix_type\", \"dtype\", \"nonzero_count\", \"density\", \"actual_matrix_bytes\", \"estimated_dense_bytes\", \"memory_reduction_percentage\", \"calculation_method\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "report",
+      "artifact_name": "pipeline_report",
+      "path": "outputs/preprocessing/pipeline_report.json",
+      "size_bytes": 24818,
+      "sha256": "ceed6901506d9a47e9cb587d0de90d9b946fb9d1b56a353069bf621806ef6b6e",
+      "rows": null,
+      "schema": "[\"source_dataset\", \"boundary_source\", \"split_sizes\", \"environment\", \"raw_feature_schema\", \"engineered_feature_schema\", \"pipeline_architecture\", \"linear_pipeline\", \"tree_pipeline\", \"fit_scope\", \"actual_output_shapes\", \"actual_output_feature_counts\", \"matrix_types\", \"feature_name_checks\", \"scaler_checks\", \"encoder_checks\", \"binary_checks\", \"preprocessing_equivalence_checks\", \"unknown_category_checks\", \"clone_checks\", \"independent_fitted_state_checks\", \"synthetic_fold_checks\", \"leakage_checks\", \"dataset_integrity\", \"artifact_manifest\", \"technical_validation\", \"limitations\", \"student_review\", \"status\"]",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "figure",
+      "artifact_name": "01_cyclical_encoding",
+      "path": "outputs/preprocessing/figures/01_cyclical_encoding.png",
+      "size_bytes": 379152,
+      "sha256": "194721d8331fb3acdb239590800dec70200975b2c24b05da728e70b1677390cb",
+      "rows": null,
+      "schema": "{\"width\": 3271, \"height\": 2409, \"dpi\": [299.9994, 299.9994]}",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "figure",
+      "artifact_name": "02_peak_hour_features",
+      "path": "outputs/preprocessing/figures/02_peak_hour_features.png",
+      "size_bytes": 288111,
+      "sha256": "384ee2bc37292e2f5c01ebddeb622a6a34c037c79d5020fbd64c19668635e413",
+      "rows": null,
+      "schema": "{\"width\": 3571, \"height\": 1561, \"dpi\": [299.9994, 299.9994]}",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "figure",
+      "artifact_name": "03_scaling_before_after",
+      "path": "outputs/preprocessing/figures/03_scaling_before_after.png",
+      "size_bytes": 239044,
+      "sha256": "75009fd5391a0a38bc764fa8164d92d2ee69c73228fd04b37bffd39865d87bce",
+      "rows": null,
+      "schema": "{\"width\": 3570, \"height\": 2687, \"dpi\": [299.9994, 299.9994]}",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "figure",
+      "artifact_name": "04_encoded_feature_counts",
+      "path": "outputs/preprocessing/figures/04_encoded_feature_counts.png",
+      "size_bytes": 149392,
+      "sha256": "0c5fd44784470ddaaecc7868060a8dcc1d04a3da9d37f634be0b6166d7206104",
+      "rows": null,
+      "schema": "{\"width\": 3867, \"height\": 1797, \"dpi\": [299.9994, 299.9994]}",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "figure",
+      "artifact_name": "05_preprocessing_pipeline_architecture",
+      "path": "outputs/preprocessing/figures/05_preprocessing_pipeline_architecture.png",
+      "size_bytes": 227862,
+      "sha256": "e5899687156ec7e8ceaaf130434820df808ea0ac407959d11418abd80eabeb7a",
+      "rows": null,
+      "schema": "{\"width\": 4234, \"height\": 1984, \"dpi\": [299.9994, 299.9994]}",
+      "technical_status": "passed"
+    },
+    {
+      "artifact_type": "figure",
+      "artifact_name": "06_pipeline_memory_comparison",
+      "path": "outputs/preprocessing/figures/06_pipeline_memory_comparison.png",
+      "size_bytes": 96156,
+      "sha256": "c3a3ec219b4548cb69a69800b1a677c7d83f787d1fa231cf4a2d078e43fd475e",
+      "rows": null,
+      "schema": "{\"width\": 2734, \"height\": 1684, \"dpi\": [299.9994, 299.9994]}",
+      "technical_status": "passed"
+    }
+  ],
+  "technical_validation": {
+    "module_execution": "passed",
+    "pytest": {
+      "status": "not_run"
+    },
+    "notebook": {
+      "status": "not_run"
+    },
+    "artifacts": "passed",
+    "figure_review": {
+      "notes": [
+        "02_peak_hour_features.png legend moved outside the plotting area during Step 6A preflight; plotted training data and rule unchanged; image visually reopened and checked."
+      ]
+    }
+  },
+  "academic_review": {
+    "student_review_pending": true,
+    "academic_review_complete": false,
+    "student_decisions_pending": 20
+  },
+  "modeling_handoff": {
+    "technical_ready": true,
+    "modeling_started": false
+  },
+  "limitations": [
+    "Dữ liệu thuộc Washington D.C. giai đoạn 2011–2012; không chứng minh dự báo thực tế 2026–2028.",
+    "Thời tiết lịch sử không phải dữ báo thời tiết tương lai.",
+    "Nhu cầu toàn hệ thống không cho biết tồn kho từng trạm."
+  ],
+  "status": {
+    "technical_complete": true,
+    "student_review_pending": true,
+    "academic_review_complete": false,
+    "modeling_ready_technical": true,
+    "modeling_started": false
+  }
+}

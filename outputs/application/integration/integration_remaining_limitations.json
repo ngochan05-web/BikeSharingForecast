@@ -1,0 +1,57 @@
+[
+  {
+    "id": "historical_incident_ANA47",
+    "status": "HISTORICAL_FAIL_PRESERVED",
+    "detail": "Closed with documented exception; historical execution compliance remains false."
+  },
+  {
+    "id": "pre_patch_evidence_gap",
+    "status": "ACCEPTED_EXCEPTION",
+    "detail": "Exact immediate pre-patch snapshot unavailable; exact first-patch byte-scope remains unverified."
+  },
+  {
+    "id": "figure_02_uncertainty",
+    "status": "ACCEPTED_QUALIFIED_CONCLUSION",
+    "detail": "No change observed at verified digest checkpoints; unlogged disclosure/copy cannot be ruled out."
+  },
+  {
+    "id": "metadata_count",
+    "status": "PENDING_NONBLOCKING",
+    "detail": "Saved evidence retains 17,379 versus 17,389 discrepancy; source was not reopened."
+  },
+  {
+    "id": "pandas_runtime_pin",
+    "status": "PENDING_NONBLOCKING",
+    "detail": "Runtime 3.1.1 differs from requirements pin 3.0.6; pip check passes; environment unchanged."
+  },
+  {
+    "id": "browser_navigation",
+    "status": "PENDING_NONBLOCKING",
+    "detail": "Browser access host unavailable; AppTest navigation is verified, browser navigation is not."
+  },
+  {
+    "id": "screenshots",
+    "status": "PENDING_NONBLOCKING",
+    "detail": "No browser screenshots were available or fabricated."
+  },
+  {
+    "id": "responsive_matrix",
+    "status": "PENDING_NONBLOCKING",
+    "detail": "Desktop/laptop/tablet/mobile viewport matrix remains unverified."
+  },
+  {
+    "id": "step7_provenance",
+    "status": "PENDING_NONBLOCKING",
+    "detail": "Four inherited Step 7 provenance limitations remain preserved."
+  },
+  {
+    "id": "academic_acceptance",
+    "status": "FALSE_BY_DESIGN",
+    "detail": "Student-owned academic interpretation/acceptance remains with the group."
+  },
+  {
+    "id": "operational_readiness",
+    "status": "FALSE_BY_DESIGN",
+    "detail": "Integration acceptance does not establish operational deployment readiness."
+  }
+]

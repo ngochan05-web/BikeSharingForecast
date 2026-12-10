@@ -1,0 +1,172 @@
+{
+  "step": "9B.2",
+  "snapshot": "after",
+  "source_snapshot": "outputs/verification/application_9b2_protected_sha256_before.json",
+  "scope": "Prior 9B.1 protected paths and generated paths plus the snapshot correction provenance created before 9B.2; dataset paths excluded without opening. Model bytes hashed as bytes only.",
+  "protected_file_count": 1837,
+  "hashed_file_count": 1837,
+  "unchanged_count": 1832,
+  "allowed_modification_count": 5,
+  "allowed_modifications": [
+    {
+      "path": "README.md",
+      "before_sha256": "e6c41a84f3afb1ddcd833897e4690e0ccdb3c14a3fc00695bf4fc4cc23906552",
+      "after_sha256": "cb0664391d2b80aad00e19b9512856946cb9b5f67295ecdd9fdf8aa298784a78",
+      "allowed": true
+    },
+    {
+      "path": "bikeflow_app/services/authorization.py",
+      "before_sha256": "1d5c960591d4465d5faa9d0e200a93ba7cba2c194560b4b35ca31bb84bdc6b78",
+      "after_sha256": "42e8ac763a5feac1d05384e035764e3d9b3f87b2d44c1d64a886ebd56ae757af",
+      "allowed": true
+    },
+    {
+      "path": "bikeflow_app/services/model_service.py",
+      "before_sha256": "6cbce7dc720c054feeaa828d20813e89bbf592d78bbefa957b786f5ad4dcd624",
+      "after_sha256": "3156b889306a49fd36b4a686a3c90546cb2191118744a899f9e0ae5ac1ddd2ef",
+      "allowed": true
+    },
+    {
+      "path": "docs/AI_USAGE.md",
+      "before_sha256": "beb64703e49811dad8b3c8f73946f7da393b991d37316f276fd61b4697a6ac1b",
+      "after_sha256": "cbe68bdcbfa381c5d37ce1e6d90602d74cb8d0ee880de47dc92f82a68a464437",
+      "allowed": true
+    },
+    {
+      "path": "docs/project_progress.md",
+      "before_sha256": "2c81ebabea16739681acd06dda663d552d75eecbb75585ebf4a85ad5192a6d31",
+      "after_sha256": "0333357db6aa7955d160b8843533eefa5d833c41a357684f2285999083879342",
+      "allowed": true
+    }
+  ],
+  "unexpected_modification_count": 0,
+  "unexpected_modifications": [],
+  "missing_count": 0,
+  "missing_paths": [],
+  "newly_created_count": 22,
+  "newly_created_paths": [
+    {
+      "path": "bikeflow_app/model_loading_acceptance.py",
+      "size_bytes": 23326,
+      "sha256": "e1120f3becee96cc70f9ae7a4911c382194c412307bbbf692de2c441504b0ca3"
+    },
+    {
+      "path": "bikeflow_app/services/runtime_inspection.py",
+      "size_bytes": 10837,
+      "sha256": "6906f3b5de5ded80dde01cff6ce56c112017f03910a04460fe31e02bde745fcf"
+    },
+    {
+      "path": "tests/test_app_model_loading_9b2.py",
+      "size_bytes": 9053,
+      "sha256": "57dfb8dcc2895e65fe30da36bec0fd90f3ed1d9bb6c411acdc965e65affb2743"
+    },
+    {
+      "path": "docs/application_model_loading.md",
+      "size_bytes": 2140,
+      "sha256": "c74f449c630c772b30037c6494d08ee40cf22a91ca9255a7775143743fc72767"
+    },
+    {
+      "path": "outputs/application/model_service/loading/model_loading_authorization_confirmation.json",
+      "size_bytes": 1513,
+      "sha256": "07dd13a8fa456dea3646fc6e98b865b912cfe67e0b360c232b7a8950ccecf63b"
+    },
+    {
+      "path": "outputs/application/model_service/loading/model_loading_attempt_ledger.json",
+      "size_bytes": 370,
+      "sha256": "eaeeba0f09ea1c82f5868fd654b37f89f3adf012c83667d989980fd6c08f0c3e"
+    },
+    {
+      "path": "outputs/application/model_service/loading/model_artifact_verification.json",
+      "size_bytes": 964,
+      "sha256": "58f73fce76a164cf3a10227b337e80badec3aab139676cf988c94dc2a918cb0e"
+    },
+    {
+      "path": "outputs/application/model_service/loading/model_environment_compatibility.json",
+      "size_bytes": 769,
+      "sha256": "2fd010aea0a5eb0a547ea7f6864689d2b1963fe2c450ba1e2a77de8d3fb9e7fe"
+    },
+    {
+      "path": "outputs/application/model_service/loading/model_runtime_inspection.json",
+      "size_bytes": 10149,
+      "sha256": "afd933128c9dfe14961b2f8b94027a33103cde3b6086abf0442ff604ef30f875"
+    },
+    {
+      "path": "outputs/application/model_service/loading/model_runtime_schema_comparison.csv",
+      "size_bytes": 148,
+      "sha256": "818d62937e21d996897d459b226cf020707d49792460a2277ff11cbdddf1b437"
+    },
+    {
+      "path": "outputs/application/model_service/loading/model_runtime_configuration_comparison.csv",
+      "size_bytes": 332,
+      "sha256": "49ff2cd4a4e6329701869f6f8c5a8999b07cb9ff01d77a7ff17fd29f61f548e4"
+    },
+    {
+      "path": "outputs/application/model_service/loading/model_runtime_diagnostics_comparison.csv",
+      "size_bytes": 969,
+      "sha256": "d0f9cc24d95e4a4101eba33aa8b482ed1d671dad127f3133889c60ee13603d78"
+    },
+    {
+      "path": "outputs/application/model_service/loading/model_loading_execution_log.json",
+      "size_bytes": 977,
+      "sha256": "ef6f27f883d617a8e18835a2dff13ec84e480b94c814848bc9c8e36763f4cbbd"
+    },
+    {
+      "path": "outputs/application/model_service/loading/model_loading_acceptance_checks.csv",
+      "size_bytes": 1943,
+      "sha256": "d5f34b73c426052a7d2bf500324414ccd26cc55d9298f64e89013e64afcce856"
+    },
+    {
+      "path": "outputs/application/model_service/loading/model_loading_report.json",
+      "size_bytes": 25341,
+      "sha256": "04584cb5c71f70c8a22d28aaa6f5fe73f0e8a1810683ac45310f335afa94c479"
+    },
+    {
+      "path": "outputs/application/model_service/loading/step9b3_handoff.json",
+      "size_bytes": 1434,
+      "sha256": "52b3314d5cf7e5ce9f9c8534103c3d023d1efe67c963fa33e2813900d989fcea"
+    },
+    {
+      "path": "outputs/application/model_service/loading/model_loading_artifact_manifest.csv",
+      "size_bytes": 2900,
+      "sha256": "c83bb290dd50132eae6d8544d6f9065ebc6f54b26ea6046aa142bf1c66d8dee5"
+    },
+    {
+      "path": "outputs/application/model_service/loading/model_loading_dependency_check.json",
+      "size_bytes": 164,
+      "sha256": "bbe6723be3d263f73d8e4104e63eda222de6ec0f2ed52cf949d9488b56eec2e6"
+    },
+    {
+      "path": "outputs/verification/application_9b2_test_inventory.json",
+      "size_bytes": 201149,
+      "sha256": "233ab549df53ffe8b447c163cdcb10c01658489fd931e6bf2340515fb0f60a4b"
+    },
+    {
+      "path": "outputs/verification/application_9b2_pytest_full.log",
+      "size_bytes": 215828,
+      "sha256": "0e9fa7905b24790900d957ab12349ce1be2b95caefb0805a366815ae6d5670c7"
+    },
+    {
+      "path": "outputs/verification/application_9b2_protected_sha256_before.json",
+      "size_bytes": 400885,
+      "sha256": "570e048cecc8917d506f4219841590cfdbf4c32b2fd30fb45820ba62ab625064"
+    },
+    {
+      "path": "outputs/verification/application_9b2_test_inventory_before.json",
+      "size_bytes": 100064,
+      "sha256": "690129555b6f1613669c157babaf15b04bff0eb171386616c0ead7da3e06c15f"
+    }
+  ],
+  "not_reverified_due_to_access_scope": [],
+  "dataset_paths_accessed_or_rehashed": 0,
+  "model_artifact_sha256_before": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "model_artifact_sha256_after": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "model_artifact_unchanged": true,
+  "legacy_9b1_snapshot_repair": {
+    "backup_sha256": "7b155e424d432d29ade533d4ac5f2a92f328741e008f38cb19c47a33f64939ac",
+    "corrected_sha256": "fa243ccf2fc1dcd1df7d376c740eb6a42ea7a485d5f6f565f8cb297d8c91cd7f",
+    "digest_content_unchanged": true
+  },
+  "self_referential_paths_excluded": [
+    "outputs/verification/application_9b2_protected_sha256_after.json"
+  ]
+}

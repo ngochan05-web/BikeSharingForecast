@@ -1,0 +1,3 @@
+aggregation_scope,hourly_mean_reference_mae,target_reduction_pct,target_mae,strongest_baseline_mae,linear_regression_mae,improvement_vs_hourly_mean_pct,improvement_vs_strongest_baseline_pct,target_achieved,strongest_baseline_outperformed
+mean_fold_mae,63.06759493880717,20.0,50.45407595104574,48.917016725237545,53.5209494168937,15.137164388742471,-9.411720092245258,False,False
+pooled_oof_mae,63.043438122272235,20.0,50.43475049781779,48.88074402434355,53.51529905595496,15.113609520847396,-9.481351243964935,False,False

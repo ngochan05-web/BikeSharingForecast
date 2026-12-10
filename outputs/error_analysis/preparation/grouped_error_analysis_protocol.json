@@ -1,0 +1,58 @@
+{
+  "groups": [
+    "hour",
+    "weekday",
+    "workingday",
+    "holiday",
+    "month",
+    "season code",
+    "weather category/code",
+    "day_period",
+    "weekend",
+    "hour × workingday",
+    "hour × weekday",
+    "normalized temperature",
+    "normalized humidity",
+    "normalized windspeed",
+    "forecast hour"
+  ],
+  "metrics": [
+    "n",
+    "actual mean",
+    "prediction mean",
+    "MAE",
+    "RMSE",
+    "bias",
+    "MedianAE",
+    "P90 absolute error",
+    "underprediction rate",
+    "overprediction rate"
+  ],
+  "rare_group_rule": {
+    "n0": "no metric",
+    "n1_to_29": "low sample size warning",
+    "n30_plus": "descriptive reporting only; not significance"
+  },
+  "always_show_n": true,
+  "metadata_access_required_for": [
+    "workingday",
+    "holiday",
+    "season",
+    "weather",
+    "normalized weather variables"
+  ],
+  "missing_hours": "do not impute or treat as zero demand",
+  "peak_windows_posthoc_only": {
+    "workingday": [
+      "07:00–09:00",
+      "16:00–19:00"
+    ],
+    "nonworking": [
+      "12:00–16:00"
+    ]
+  },
+  "season_mapping": "verify source mapping before interpretation",
+  "weather_category_is_rainfall_mm": false,
+  "normalized_temperature_to_celsius": false,
+  "partial_month_note": "August 2012 Test starts on Aug 8; label as partial month"
+}

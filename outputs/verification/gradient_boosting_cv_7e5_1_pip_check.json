@@ -1,0 +1,8 @@
+{
+  "command": "python -m pip check",
+  "returncode": 0,
+  "stdout": "No broken requirements found.",
+  "stderr": "",
+  "clean": true,
+  "python_executable": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\.venv\\Scripts\\python.exe"
+}

@@ -1,0 +1,79 @@
+{
+  "step": "9D.3.1",
+  "incident_id": "ANALYTICS-9D3-ACCESS-001",
+  "start_evidence": "Historical incident/checks/log read without opening daily_demand.csv",
+  "daily_demand_file_opened": false,
+  "daily_demand_file_hashed": false,
+  "raw_or_processed_dataset_access": 0,
+  "raw_or_processed_dataset_hash": 0,
+  "restricted_artifact_content_reads": 0,
+  "model_deserialization": 0,
+  "prediction": 0,
+  "research_fit": 0,
+  "research_predict": 0,
+  "research_refit": 0,
+  "preprocessing_transform": 0,
+  "research_eda_execution": 0,
+  "research_statistics_recomputation": 0,
+  "external_api_calls": 0,
+  "analytics_service_controlled_load": {
+    "approved_content_reads": 36,
+    "verified_figures": 12,
+    "access_audit_events": 38,
+    "denied_requests_from_synthetic_tests_only": 9,
+    "unauthorized_source_content_io": 0
+  },
+  "synthetic_tests": {
+    "collected_items": 14,
+    "passed": 14,
+    "failed": 0
+  },
+  "app_test": {
+    "status": "PASS",
+    "tabs": 6,
+    "plotly_charts": 7,
+    "gallery_items": 12
+  },
+  "streamlit_browser": {
+    "status": "PENDING",
+    "reason": "Browser host was unavailable in original 9D.3 and no browser screenshot/navigation/viewport evidence was produced by this remediation."
+  },
+  "baseline_timing_limitation": {
+    "status": "PENDING",
+    "detail": "The first access-control patch in this remediation turn was applied before this snapshot was created. No pre-patch SHA for analytics_service.py is available in the 9D.3 evidence. This snapshot cannot certify the pre-patch source state."
+  },
+  "pip_check": {
+    "status": "PASS",
+    "output": "No broken requirements found."
+  },
+  "full_pytest": {
+    "status": "PASS",
+    "passed": 1058,
+    "failed": 0,
+    "skipped": 0,
+    "historical_node_ids_preserved": 1044,
+    "new_node_ids": 14
+  },
+  "test_run_history": [
+    {
+      "run": "initial_full_suite",
+      "passed": 1057,
+      "failed": 1,
+      "skipped": 0,
+      "failure": "An existing 9D.3 test expected the historical Vietnamese allowlist error phrase; denial occurred before content I/O but message compatibility differed.",
+      "action": "Adjusted denial message to retain the historical error contract without weakening authorization."
+    },
+    {
+      "run": "focused_analytics_regression",
+      "passed": 26,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "run": "final_full_suite",
+      "passed": 1058,
+      "failed": 0,
+      "skipped": 0
+    }
+  ]
+}

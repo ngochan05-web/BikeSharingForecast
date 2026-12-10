@@ -1,0 +1,582 @@
+{
+  "step": "8D",
+  "technical_analysis_status": "COMPUTED_FROM_SAVED_DIAGNOSTICS",
+  "source_scope": "Saved impurity importance and tree diagnostics from the locked final-refit Random Forest Reference; final refit Development only.",
+  "model": {
+    "method_id": "random_forest_reference",
+    "candidate_id": null,
+    "configuration": {
+      "bootstrap": true,
+      "criterion": "squared_error",
+      "estimator": "RandomForestRegressor",
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "n_estimators": 100,
+      "n_jobs": 2,
+      "random_state": 42
+    },
+    "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+    "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+    "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+    "development_membership_fingerprint": "02a0ed7de002510673a1750f0c880fcc69dca7c23a3ec79dcc7333a2ef0fa534",
+    "development_rows": 13915
+  },
+  "feature_schema": {
+    "raw_feature_count": 11,
+    "raw_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "engineered_feature_count": 7,
+    "engineered_features": [
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "day_period",
+      "hour_workingday"
+    ],
+    "parent_feature_count": 18,
+    "transformed_feature_count": 114,
+    "feature_groups": {
+      "categorical": 7,
+      "binary": 3,
+      "numerical": 8
+    },
+    "excluded_model_features": [
+      "is_rush_hour",
+      "is_nonworking_peak"
+    ]
+  },
+  "importance_method": "Mean Decrease in Impurity (MDI), saved by the final refit; not recalculated from a loaded model.",
+  "top10_transformed_features": [
+    {
+      "rank": 1,
+      "transformed_feature_index": 54,
+      "transformed_feature_name": "categorical__day_period_night",
+      "parent_feature": "day_period",
+      "importance": 0.26807778857078873,
+      "importance_percent": 26.807778857078873,
+      "cumulative_importance": 0.26807778857078873
+    },
+    {
+      "rank": 2,
+      "transformed_feature_index": 107,
+      "transformed_feature_name": "numerical__hour_sin",
+      "parent_feature": "hour_sin",
+      "importance": 0.15140055917983086,
+      "importance_percent": 15.140055917983087,
+      "cumulative_importance": 0.4194783477506196
+    },
+    {
+      "rank": 3,
+      "transformed_feature_index": 104,
+      "transformed_feature_name": "numerical__atemp",
+      "parent_feature": "atemp",
+      "importance": 0.12625299853814767,
+      "importance_percent": 12.625299853814766,
+      "cumulative_importance": 0.5457313462887673
+    },
+    {
+      "rank": 4,
+      "transformed_feature_index": 103,
+      "transformed_feature_name": "numerical__temp",
+      "parent_feature": "temp",
+      "importance": 0.07204535031544139,
+      "importance_percent": 7.204535031544139,
+      "cumulative_importance": 0.6177766966042086
+    },
+    {
+      "rank": 5,
+      "transformed_feature_index": 72,
+      "transformed_feature_name": "categorical__hour_workingday_h08_w1",
+      "parent_feature": "hour_workingday",
+      "importance": 0.06170359976180902,
+      "importance_percent": 6.170359976180903,
+      "cumulative_importance": 0.6794802963660177
+    },
+    {
+      "rank": 6,
+      "transformed_feature_index": 105,
+      "transformed_feature_name": "numerical__hum",
+      "parent_feature": "hum",
+      "importance": 0.05247050170446659,
+      "importance_percent": 5.247050170446659,
+      "cumulative_importance": 0.7319507980704842
+    },
+    {
+      "rank": 7,
+      "transformed_feature_index": 112,
+      "transformed_feature_name": "binary__workingday",
+      "parent_feature": "workingday",
+      "importance": 0.0453114785350438,
+      "importance_percent": 4.531147853504381,
+      "cumulative_importance": 0.777262276605528
+    },
+    {
+      "rank": 8,
+      "transformed_feature_index": 108,
+      "transformed_feature_name": "numerical__hour_cos",
+      "parent_feature": "hour_cos",
+      "importance": 0.03193075426830342,
+      "importance_percent": 3.193075426830342,
+      "cumulative_importance": 0.8091930308738314
+    },
+    {
+      "rank": 9,
+      "transformed_feature_index": 106,
+      "transformed_feature_name": "numerical__windspeed",
+      "parent_feature": "windspeed",
+      "importance": 0.023847008853173184,
+      "importance_percent": 2.3847008853173186,
+      "cumulative_importance": 0.8330400397270046
+    },
+    {
+      "rank": 10,
+      "transformed_feature_index": 51,
+      "transformed_feature_name": "categorical__day_period_afternoon",
+      "parent_feature": "day_period",
+      "importance": 0.021090505636790585,
+      "importance_percent": 2.1090505636790584,
+      "cumulative_importance": 0.8541305453637952
+    }
+  ],
+  "grouped_parent_features": [
+    {
+      "rank": 1,
+      "parent_feature": "day_period",
+      "transformed_column_count": 4,
+      "grouped_importance": 0.28983100053765243,
+      "importance_percent": 28.98310005376524,
+      "cumulative_importance": 0.28983100053765243,
+      "feature_type": "categorical",
+      "source_feature_group": "day_period",
+      "feature_family": "Temporal",
+      "feature_origin": "engineered"
+    },
+    {
+      "rank": 2,
+      "parent_feature": "hour_sin",
+      "transformed_column_count": 1,
+      "grouped_importance": 0.15140055917983086,
+      "importance_percent": 15.140055917983087,
+      "cumulative_importance": 0.4412315597174833,
+      "feature_type": "numerical",
+      "source_feature_group": "hour_sin",
+      "feature_family": "Temporal",
+      "feature_origin": "engineered"
+    },
+    {
+      "rank": 3,
+      "parent_feature": "atemp",
+      "transformed_column_count": 1,
+      "grouped_importance": 0.12625299853814767,
+      "importance_percent": 12.625299853814766,
+      "cumulative_importance": 0.5674845582556309,
+      "feature_type": "numerical",
+      "source_feature_group": "atemp",
+      "feature_family": "Environmental",
+      "feature_origin": "original"
+    },
+    {
+      "rank": 4,
+      "parent_feature": "hour_workingday",
+      "transformed_column_count": 48,
+      "grouped_importance": 0.10395175251961676,
+      "importance_percent": 10.395175251961676,
+      "cumulative_importance": 0.6714363107752477,
+      "feature_type": "categorical",
+      "source_feature_group": "hour_workingday",
+      "feature_family": "Calendar and day type",
+      "feature_origin": "engineered"
+    },
+    {
+      "rank": 5,
+      "parent_feature": "temp",
+      "transformed_column_count": 1,
+      "grouped_importance": 0.07204535031544139,
+      "importance_percent": 7.204535031544139,
+      "cumulative_importance": 0.743481661090689,
+      "feature_type": "numerical",
+      "source_feature_group": "temp",
+      "feature_family": "Environmental",
+      "feature_origin": "original"
+    },
+    {
+      "rank": 6,
+      "parent_feature": "hum",
+      "transformed_column_count": 1,
+      "grouped_importance": 0.05247050170446659,
+      "importance_percent": 5.247050170446659,
+      "cumulative_importance": 0.7959521627951556,
+      "feature_type": "numerical",
+      "source_feature_group": "hum",
+      "feature_family": "Environmental",
+      "feature_origin": "original"
+    },
+    {
+      "rank": 7,
+      "parent_feature": "workingday",
+      "transformed_column_count": 1,
+      "grouped_importance": 0.0453114785350438,
+      "importance_percent": 4.531147853504381,
+      "cumulative_importance": 0.8412636413301994,
+      "feature_type": "binary",
+      "source_feature_group": "workingday",
+      "feature_family": "Calendar and day type",
+      "feature_origin": "original"
+    },
+    {
+      "rank": 8,
+      "parent_feature": "hour_cos",
+      "transformed_column_count": 1,
+      "grouped_importance": 0.03193075426830342,
+      "importance_percent": 3.193075426830342,
+      "cumulative_importance": 0.8731943955985028,
+      "feature_type": "numerical",
+      "source_feature_group": "hour_cos",
+      "feature_family": "Temporal",
+      "feature_origin": "engineered"
+    },
+    {
+      "rank": 9,
+      "parent_feature": "windspeed",
+      "transformed_column_count": 1,
+      "grouped_importance": 0.023847008853173184,
+      "importance_percent": 2.3847008853173186,
+      "cumulative_importance": 0.8970414044516759,
+      "feature_type": "numerical",
+      "source_feature_group": "windspeed",
+      "feature_family": "Environmental",
+      "feature_origin": "original"
+    },
+    {
+      "rank": 10,
+      "parent_feature": "weathersit",
+      "transformed_column_count": 4,
+      "grouped_importance": 0.020278269487146883,
+      "importance_percent": 2.0278269487146883,
+      "cumulative_importance": 0.9173196739388227,
+      "feature_type": "categorical",
+      "source_feature_group": "weathersit",
+      "feature_family": "Environmental",
+      "feature_origin": "original"
+    },
+    {
+      "rank": 11,
+      "parent_feature": "weekday",
+      "transformed_column_count": 7,
+      "grouped_importance": 0.01958970632955503,
+      "importance_percent": 1.958970632955503,
+      "cumulative_importance": 0.9369093802683778,
+      "feature_type": "categorical",
+      "source_feature_group": "weekday",
+      "feature_family": "Calendar and day type",
+      "feature_origin": "original"
+    },
+    {
+      "rank": 12,
+      "parent_feature": "mnth",
+      "transformed_column_count": 12,
+      "grouped_importance": 0.01309858851314711,
+      "importance_percent": 1.309858851314711,
+      "cumulative_importance": 0.9500079687815249,
+      "feature_type": "categorical",
+      "source_feature_group": "mnth",
+      "feature_family": "Temporal",
+      "feature_origin": "original"
+    },
+    {
+      "rank": 13,
+      "parent_feature": "month_sin",
+      "transformed_column_count": 1,
+      "grouped_importance": 0.012848763682830824,
+      "importance_percent": 1.2848763682830824,
+      "cumulative_importance": 0.9628567324643558,
+      "feature_type": "numerical",
+      "source_feature_group": "month_sin",
+      "feature_family": "Temporal",
+      "feature_origin": "engineered"
+    },
+    {
+      "rank": 14,
+      "parent_feature": "hr",
+      "transformed_column_count": 24,
+      "grouped_importance": 0.012143110968885344,
+      "importance_percent": 1.2143110968885344,
+      "cumulative_importance": 0.9749998434332411,
+      "feature_type": "categorical",
+      "source_feature_group": "hr",
+      "feature_family": "Temporal",
+      "feature_origin": "original"
+    },
+    {
+      "rank": 15,
+      "parent_feature": "season",
+      "transformed_column_count": 4,
+      "grouped_importance": 0.00890150612342254,
+      "importance_percent": 0.890150612342254,
+      "cumulative_importance": 0.9839013495566636,
+      "feature_type": "categorical",
+      "source_feature_group": "season",
+      "feature_family": "Temporal",
+      "feature_origin": "original"
+    },
+    {
+      "rank": 16,
+      "parent_feature": "is_weekend",
+      "transformed_column_count": 1,
+      "grouped_importance": 0.007889355162922605,
+      "importance_percent": 0.7889355162922604,
+      "cumulative_importance": 0.9917907047195862,
+      "feature_type": "binary",
+      "source_feature_group": "is_weekend",
+      "feature_family": "Calendar and day type",
+      "feature_origin": "engineered"
+    },
+    {
+      "rank": 17,
+      "parent_feature": "month_cos",
+      "transformed_column_count": 1,
+      "grouped_importance": 0.007015863326609391,
+      "importance_percent": 0.7015863326609392,
+      "cumulative_importance": 0.9988065680461956,
+      "feature_type": "numerical",
+      "source_feature_group": "month_cos",
+      "feature_family": "Temporal",
+      "feature_origin": "engineered"
+    },
+    {
+      "rank": 18,
+      "parent_feature": "holiday",
+      "transformed_column_count": 1,
+      "grouped_importance": 0.001193431953804319,
+      "importance_percent": 0.1193431953804319,
+      "cumulative_importance": 0.9999999999999999,
+      "feature_type": "binary",
+      "source_feature_group": "holiday",
+      "feature_family": "Calendar and day type",
+      "feature_origin": "original"
+    }
+  ],
+  "feature_family_importance": [
+    {
+      "feature_family": "Temporal",
+      "parent_feature_count": 8,
+      "transformed_column_count": 48,
+      "grouped_importance": 0.527170146600682,
+      "importance_percent": 52.717014660068195,
+      "cumulative_importance": 0.527170146600682
+    },
+    {
+      "feature_family": "Calendar and day type",
+      "parent_feature_count": 5,
+      "transformed_column_count": 58,
+      "grouped_importance": 0.17793572450094253,
+      "importance_percent": 17.793572450094253,
+      "cumulative_importance": 0.7051058711016245
+    },
+    {
+      "feature_family": "Environmental",
+      "parent_feature_count": 5,
+      "transformed_column_count": 8,
+      "grouped_importance": 0.29489412889837574,
+      "importance_percent": 29.489412889837574,
+      "cumulative_importance": 1.0000000000000002
+    }
+  ],
+  "original_vs_engineered": [
+    {
+      "feature_origin": "engineered",
+      "parent_feature_count": 7,
+      "transformed_column_count": 57,
+      "grouped_importance": 0.6048680486777663,
+      "importance_percent": 60.486804867776634
+    },
+    {
+      "feature_origin": "original",
+      "parent_feature_count": 11,
+      "transformed_column_count": 57,
+      "grouped_importance": 0.3951319513222339,
+      "importance_percent": 39.51319513222339
+    }
+  ],
+  "preprocessing_type_importance": [
+    {
+      "feature_type": "categorical",
+      "parent_feature_count": 7,
+      "transformed_column_count": 103,
+      "grouped_importance": 0.4677939344794261,
+      "importance_percent": 46.77939344794261
+    },
+    {
+      "feature_type": "numerical",
+      "parent_feature_count": 8,
+      "transformed_column_count": 8,
+      "grouped_importance": 0.47781179986880334,
+      "importance_percent": 47.78117998688033
+    },
+    {
+      "feature_type": "binary",
+      "parent_feature_count": 3,
+      "transformed_column_count": 3,
+      "grouped_importance": 0.054394265651770725,
+      "importance_percent": 5.439426565177072
+    }
+  ],
+  "cumulative_thresholds": [
+    {
+      "threshold": 0.5,
+      "minimum_feature_count": 3,
+      "achieved_cumulative_importance": 0.5457313462887673,
+      "scope": "transformed"
+    },
+    {
+      "threshold": 0.75,
+      "minimum_feature_count": 7,
+      "achieved_cumulative_importance": 0.777262276605528,
+      "scope": "transformed"
+    },
+    {
+      "threshold": 0.8,
+      "minimum_feature_count": 8,
+      "achieved_cumulative_importance": 0.8091930308738314,
+      "scope": "transformed"
+    },
+    {
+      "threshold": 0.9,
+      "minimum_feature_count": 15,
+      "achieved_cumulative_importance": 0.9063434669760734,
+      "scope": "transformed"
+    },
+    {
+      "threshold": 0.95,
+      "minimum_feature_count": 27,
+      "achieved_cumulative_importance": 0.9502728414647255,
+      "scope": "transformed"
+    },
+    {
+      "threshold": 0.5,
+      "minimum_feature_count": 3,
+      "achieved_cumulative_importance": 0.5674845582556309,
+      "scope": "grouped_parent"
+    },
+    {
+      "threshold": 0.75,
+      "minimum_feature_count": 6,
+      "achieved_cumulative_importance": 0.7959521627951556,
+      "scope": "grouped_parent"
+    },
+    {
+      "threshold": 0.8,
+      "minimum_feature_count": 7,
+      "achieved_cumulative_importance": 0.8412636413301994,
+      "scope": "grouped_parent"
+    },
+    {
+      "threshold": 0.9,
+      "minimum_feature_count": 10,
+      "achieved_cumulative_importance": 0.9173196739388227,
+      "scope": "grouped_parent"
+    },
+    {
+      "threshold": 0.95,
+      "minimum_feature_count": 12,
+      "achieved_cumulative_importance": 0.9500079687815249,
+      "scope": "grouped_parent"
+    }
+  ],
+  "importance_totals": {
+    "transformed": 1.0,
+    "grouped": 1.0000000000000002,
+    "parent_reconciliation_max_abs_difference": 1.3877787807814457e-17
+  },
+  "tree_complexity": [
+    {
+      "diagnostic": "depth",
+      "n_trees": 100,
+      "minimum": 30,
+      "median": 34.5,
+      "mean": 34.79,
+      "maximum": 44,
+      "source_artifact": "final_refit_tree_statistics.csv"
+    },
+    {
+      "diagnostic": "node_count",
+      "n_trees": 100,
+      "minimum": 16531,
+      "median": 16717.0,
+      "mean": 16726.28,
+      "maximum": 16925,
+      "source_artifact": "final_refit_tree_statistics.csv"
+    },
+    {
+      "diagnostic": "leaf_count",
+      "n_trees": 100,
+      "minimum": 8266,
+      "median": 8359.0,
+      "mean": 8363.64,
+      "maximum": 8463,
+      "source_artifact": "final_refit_tree_statistics.csv"
+    },
+    {
+      "diagnostic": "fit_duration_seconds",
+      "n_trees": null,
+      "minimum": null,
+      "median": null,
+      "mean": 41.403699399998004,
+      "maximum": null,
+      "source_artifact": "final_refit_fit_summary.csv"
+    },
+    {
+      "diagnostic": "model_artifact_size_bytes",
+      "n_trees": null,
+      "minimum": null,
+      "median": null,
+      "mean": 120468067,
+      "maximum": null,
+      "source_artifact": "final_refit_fit_summary.csv"
+    }
+  ],
+  "saved_eda_context_reference": "outputs/eda/tables/correlation_pearson.csv and correlation_spearman.csv; only saved outer-train values were consulted.",
+  "error_context_reference": "Frozen Final Test metrics and 8B direction summary; context only, not feature attribution.",
+  "correlated_feature_limitations": [
+    "temp and atemp are highly correlated in saved outer-train EDA; their importance may be shared.",
+    "hr/cyclic hour, mnth/cyclic month, weekday/weekend, and hour-derived groups encode related information; no new correlations were computed."
+  ],
+  "unavailable_diagnostics": [
+    "Per-tree feature-importance vectors were not saved; no model was loaded to extract them.",
+    "No permutation importance, SHAP, partial dependence, ICE, or ablation was run."
+  ],
+  "known_limitations": [
+    "MDI is model-use evidence, not causal evidence, direction of effect, local explanation, or performance loss from feature removal.",
+    "Importance can favor features with many split opportunities and can be split among correlated features.",
+    "Categorical grouped sums depend on one-hot representation.",
+    "Importance reflects the fitted Development model and does not establish contemporary or operational performance.",
+    "The 18-feature schema is a confirmed CV schema, not final academic feature selection.",
+    "Observed historical weather is not forecast weather available at forecast origin.",
+    "Historical SHA before-digest limitation and Gradient Boosting temporary-log provenance PENDING are retained from Step 7."
+  ],
+  "flags": {
+    "research_fit_count": 0,
+    "research_predict_count": 0,
+    "model_deserialization_count": 0,
+    "dataset_access_count": 0,
+    "permutation_importance_run": false,
+    "shap_run": false,
+    "academic_acceptance": false,
+    "operational_readiness": false
+  }
+}

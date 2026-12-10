@@ -1,0 +1,24 @@
+check_id,category,expected,actual,status,evidence
+confirmed_schema,contract,18 candidates; 11 raw + 7 derived,18,PASS,confirmed schema JSON and transformer constants
+feature_groups,contract,"7 categorical, 3 binary, 8 numeric; disjoint",7/3/8,PASS,confirmed 7A.1 feature groups
+confirmed_cv_contract,contract,"five folds, gap=0, daily 00:00, horizon=24",5 folds; gap=0; horizon=24,PASS,confirmed contract and policy JSON
+baseline_cv_handoff,contract,"completed, with 7B ML readiness left false",False,PASS,7B handoff/report; not modified
+leakage_feature_exclusion,leakage_protection,forbidden metadata/targets and two target-guided peak flags absent,[],PASS,confirmed candidate schema
+pipeline_cloneability,synthetic_preprocessing,linear/tree preprocessing and LR factories clone successfully,True,PASS,sklearn.base.clone on fresh factory outputs
+synthetic_fold_A_linear_matrix,synthetic_preprocessing,finite matrix with aligned feature names,"csr_matrix (3, 41) float64",PASS,synthetic fold train fitted; validation transformed only
+synthetic_fold_A_linear_scaler,fold_isolation,linear scaler uses train only; tree has no scaler,True,PASS,scaler mean/variance compared with synthetic fold train; tree branch checked
+unknown_categories_ignored,synthetic_preprocessing,valid unseen validation categories transform without refit,"season,mnth,hr,weekday,weathersit,day_period,hour_workingday",PASS,OneHotEncoder(handle_unknown='ignore'); encoder categories captured before validation transform
+synthetic_fold_A_tree_matrix,synthetic_preprocessing,finite matrix with aligned feature names,"csr_matrix (3, 41) float64",PASS,synthetic fold train fitted; validation transformed only
+synthetic_fold_A_tree_scaler,fold_isolation,linear scaler uses train only; tree has no scaler,True,PASS,scaler mean/variance compared with synthetic fold train; tree branch checked
+synthetic_fold_A_linear_model_fit_predict,synthetic_model,fresh LinearRegression Pipeline fits train and predicts validation,n=3; features=41,PASS,only synthetic fold fixture; no research rows
+synthetic_fold_A_metric_compatibility,synthetic_metrics,"finite raw/clipped MAE, RMSE and R2 contract","{'n_samples': 3, 'mae': 6.261076832619939, 'rmse': 6.362401246688482, 'r2': -2.79501402723717, 'r2_status': 'defined'}",PASS,src.metrics.calculate_regression_metrics via CV Evaluate helper
+synthetic_fold_B_linear_matrix,synthetic_preprocessing,finite matrix with aligned feature names,"csr_matrix (3, 41) float64",PASS,synthetic fold train fitted; validation transformed only
+synthetic_fold_B_linear_scaler,fold_isolation,linear scaler uses train only; tree has no scaler,True,PASS,scaler mean/variance compared with synthetic fold train; tree branch checked
+synthetic_fold_B_tree_matrix,synthetic_preprocessing,finite matrix with aligned feature names,"csr_matrix (3, 41) float64",PASS,synthetic fold train fitted; validation transformed only
+synthetic_fold_B_tree_scaler,fold_isolation,linear scaler uses train only; tree has no scaler,True,PASS,scaler mean/variance compared with synthetic fold train; tree branch checked
+synthetic_fold_B_linear_model_fit_predict,synthetic_model,fresh LinearRegression Pipeline fits train and predicts validation,n=3; features=41,PASS,only synthetic fold fixture; no research rows
+synthetic_fold_B_metric_compatibility,synthetic_metrics,"finite raw/clipped MAE, RMSE and R2 contract","{'n_samples': 3, 'mae': 3.999999999481974, 'rmse': 4.082482904097523, 'r2': -0.5624999995858007, 'r2_status': 'defined'}",PASS,src.metrics.calculate_regression_metrics via CV Evaluate helper
+clipping_policy,synthetic_prediction,"clipped=max(0, raw), raw retained, no rounding","[0.0, 1.25, 0.0]",PASS,shared Bước 6 clipping helper
+clone_fitted_is_unfitted,synthetic_model,clone is valid and strips learned state,True,PASS,sklearn.clone on fitted synthetic Pipeline
+fold_estimators_independent,fold_isolation,fit B does not reuse fold A preprocessing state,True,PASS,two synthetic distributions yield independent scaler state
+pipeline_configuration,synthetic_model,"fit_intercept=True, positive=False","{'fit_intercept': True, 'positive': False}",PASS,scikit-learn estimator actual parameters

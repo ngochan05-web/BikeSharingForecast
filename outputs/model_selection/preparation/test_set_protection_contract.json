@@ -1,0 +1,11 @@
+{
+  "outer_test_protection": true,
+  "prohibited_until_7g": [
+    "load or analyze test target",
+    "compute test metrics",
+    "use test to choose features/hyperparameters/family/policy",
+    "inspect test predictions before final model lock"
+  ],
+  "training_after_selection": "Step 7G may refit the approved locked configuration on train+validation and evaluate test only per separately confirmed handoff",
+  "academic_acceptance": false
+}

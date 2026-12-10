@@ -1,0 +1,9 @@
+{
+  "method_count": 4,
+  "refit_fits": 4,
+  "test_predict_calls": 4,
+  "prediction_identities": 13856,
+  "raw_clipped_metric_rows": 8,
+  "retry_authorized": false,
+  "requires_explicit_group_confirmation": true
+}

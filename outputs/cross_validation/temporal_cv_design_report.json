@@ -1,0 +1,421 @@
+{
+  "step": "7A",
+  "input_artifact_verification": {
+    "eda_scope": "verified",
+    "feature_schema": "verified",
+    "engineered_feature_schema": "verified",
+    "prediction_input_contract": "verified",
+    "modeling_handoff": "verified",
+    "step7_modeling_handoff": "verified",
+    "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1"
+  },
+  "step6e_manifest_reconciliation": {
+    "directory_file_count": 26,
+    "manifest_row_count": 22,
+    "unlisted_files": [
+      "outputs/models/comparison/artifact_manifest.csv",
+      "outputs/models/comparison/initial_model_comparison_report.json",
+      "outputs/models/comparison/model_comparison_report.json",
+      "outputs/models/comparison/step7_modeling_handoff.json"
+    ],
+    "reason": "The 22 manifest rows list 11 non-manifest CSV artifacts and 11 PNG figures. The manifest excludes itself to avoid recursive hashing and the three JSON reports/handoff are outside the manifest inventory; these are present files, not missing artifacts."
+  },
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "outer_train_rows": 10437,
+  "outer_train_start": "2011-01-01 00:00:00",
+  "outer_train_end": "2012-03-15 23:00:00",
+  "outer_validation_metadata_only": {
+    "row_count_from_scope": 3478,
+    "start": "2012-03-16 00:00:00",
+    "end": "2012-08-07 23:00:00"
+  },
+  "outer_test_metadata_only": {
+    "row_count_from_scope": 3464,
+    "start": "2012-08-08 00:00:00",
+    "end": "2012-12-31 23:00:00",
+    "target_loaded": false
+  },
+  "leakage_audit": {
+    "features_audited": 20,
+    "target_guided_features_provisionally_excluded": [
+      "is_nonworking_peak",
+      "is_rush_hour"
+    ],
+    "evidence_changed_features": [
+      "hr",
+      "weekday",
+      "workingday",
+      "is_weekend",
+      "is_rush_hour",
+      "day_period"
+    ],
+    "old_evidence_snapshot_available": false,
+    "old_new_evidence_comparison": "PENDING; no archived snapshot found, no cause or magnitude inferred",
+    "day_period": "fixed hour bands; source notes not model-optimized; historical EDA evidence contains target summaries but does not establish target-based selection",
+    "weather_availability": "future weather observations are unavailable; use forecasts/scenarios for operational prediction"
+  },
+  "feature_schema_proposal": {
+    "proposal_only": true,
+    "feature_selection_completed": false,
+    "student_approval": false,
+    "original_feature_schema": {
+      "raw_input_features": [
+        "season",
+        "mnth",
+        "hr",
+        "holiday",
+        "weekday",
+        "workingday",
+        "weathersit",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed"
+      ],
+      "engineered_features": [
+        "hour_sin",
+        "hour_cos",
+        "month_sin",
+        "month_cos",
+        "is_weekend",
+        "is_rush_hour",
+        "is_nonworking_peak",
+        "day_period",
+        "hour_workingday"
+      ],
+      "candidate_count": 20
+    },
+    "proposed_cv_feature_schema": {
+      "features": [
+        "season",
+        "mnth",
+        "hr",
+        "holiday",
+        "weekday",
+        "workingday",
+        "weathersit",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "hour_sin",
+        "hour_cos",
+        "month_sin",
+        "month_cos",
+        "is_weekend",
+        "day_period",
+        "hour_workingday"
+      ],
+      "feature_count": 18
+    },
+    "raw_input_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "derived_features": [
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "day_period",
+      "hour_workingday"
+    ],
+    "categorical_features": [
+      "season",
+      "mnth",
+      "hr",
+      "weekday",
+      "weathersit",
+      "day_period",
+      "hour_workingday"
+    ],
+    "binary_features": [
+      "holiday",
+      "workingday",
+      "is_weekend"
+    ],
+    "numerical_features": [
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos"
+    ],
+    "excluded_features": [
+      "is_nonworking_peak",
+      "is_rush_hour"
+    ],
+    "exclusion_reasons": {
+      "is_nonworking_peak": "Ranges were examined against cnt over the complete outer-train EDA; retaining them can carry later-window target information into earlier CV folds.",
+      "is_rush_hour": "Ranges were examined against cnt over the complete outer-train EDA; retaining them can carry later-window target information into earlier CV folds."
+    },
+    "feature_leakage_evidence": [
+      {
+        "feature_name": "season",
+        "target_dependency": "no direct target dependency established in declared source; verify availability/domain",
+        "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+        "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+      },
+      {
+        "feature_name": "mnth",
+        "target_dependency": "no direct target dependency established in declared source; verify availability/domain",
+        "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+        "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+      },
+      {
+        "feature_name": "hr",
+        "target_dependency": "no direct target dependency established in declared source; verify availability/domain",
+        "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+        "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+      },
+      {
+        "feature_name": "holiday",
+        "target_dependency": "no direct target dependency established in declared source; verify availability/domain",
+        "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+        "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+      },
+      {
+        "feature_name": "weekday",
+        "target_dependency": "no direct target dependency established in declared source; verify availability/domain",
+        "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+        "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+      },
+      {
+        "feature_name": "workingday",
+        "target_dependency": "no direct target dependency established in declared source; verify availability/domain",
+        "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+        "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+      },
+      {
+        "feature_name": "weathersit",
+        "target_dependency": "no direct target dependency; historical observed future weather is not available at forecast time",
+        "cv_leakage_risk": "MEDIUM: availability/domain decision pending; historical weather is not a future input",
+        "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+      },
+      {
+        "feature_name": "temp",
+        "target_dependency": "no direct target dependency; historical observed future weather is not available at forecast time",
+        "cv_leakage_risk": "MEDIUM: availability/domain decision pending; historical weather is not a future input",
+        "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+      },
+      {
+        "feature_name": "atemp",
+        "target_dependency": "no direct target dependency; historical observed future weather is not available at forecast time",
+        "cv_leakage_risk": "MEDIUM: availability/domain decision pending; historical weather is not a future input",
+        "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+      },
+      {
+        "feature_name": "hum",
+        "target_dependency": "no direct target dependency; historical observed future weather is not available at forecast time",
+        "cv_leakage_risk": "MEDIUM: availability/domain decision pending; historical weather is not a future input",
+        "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+      },
+      {
+        "feature_name": "windspeed",
+        "target_dependency": "no direct target dependency; historical observed future weather is not available at forecast time",
+        "cv_leakage_risk": "MEDIUM: availability/domain decision pending; historical weather is not a future input",
+        "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+      },
+      {
+        "feature_name": "hour_sin",
+        "target_dependency": "no_direct_target_dependency; fixed transform from timestamp/calendar inputs",
+        "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+        "evidence_source": "outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+      },
+      {
+        "feature_name": "hour_cos",
+        "target_dependency": "no_direct_target_dependency; fixed transform from timestamp/calendar inputs",
+        "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+        "evidence_source": "outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+      },
+      {
+        "feature_name": "month_sin",
+        "target_dependency": "no_direct_target_dependency; fixed transform from timestamp/calendar inputs",
+        "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+        "evidence_source": "outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+      },
+      {
+        "feature_name": "month_cos",
+        "target_dependency": "no_direct_target_dependency; fixed transform from timestamp/calendar inputs",
+        "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+        "evidence_source": "outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+      },
+      {
+        "feature_name": "is_weekend",
+        "target_dependency": "no_direct_target_dependency; fixed transform from timestamp/calendar inputs",
+        "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+        "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+      },
+      {
+        "feature_name": "is_rush_hour",
+        "target_dependency": "rule itself uses calendar inputs; selection/ranges are informed by outer-train cnt evidence",
+        "cv_leakage_risk": "HIGH: target-guided threshold/feature choice may transmit full outer-train EDA into earlier folds",
+        "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+      },
+      {
+        "feature_name": "is_nonworking_peak",
+        "target_dependency": "rule itself uses calendar inputs; selection/ranges are informed by outer-train cnt evidence",
+        "cv_leakage_risk": "HIGH: target-guided threshold/feature choice may transmit full outer-train EDA into earlier folds",
+        "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+      },
+      {
+        "feature_name": "day_period",
+        "target_dependency": "no_direct_target_dependency; fixed transform from timestamp/calendar inputs",
+        "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+        "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+      },
+      {
+        "feature_name": "hour_workingday",
+        "target_dependency": "no_direct_target_dependency; fixed transform from timestamp/calendar inputs",
+        "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+        "evidence_source": "outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+      }
+    ],
+    "pending_decisions": [
+      "Confirm that the proposed 18-feature CV schema is acceptable; it is not final feature selection.",
+      "Confirm provisional gap=0 in light of the operational 24-hour horizon and label availability.",
+      "Confirm prediction-time weather inputs will use forecasts/scenarios, not historical future observations.",
+      "Review feature evidence changes and missing old evidence snapshots."
+    ],
+    "schema_approval_status": "PENDING_STUDENT_REVIEW"
+  },
+  "fold_design": [
+    {
+      "fold_id": "fold_1",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-08-08 23:00:00",
+      "validation_start": "2011-08-09 00:00:00",
+      "validation_end": "2011-09-21 23:00:00",
+      "train_rows": 5186,
+      "validation_rows": 1040,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_2",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-09-21 23:00:00",
+      "validation_start": "2011-09-22 00:00:00",
+      "validation_end": "2011-11-04 23:00:00",
+      "train_rows": 6226,
+      "validation_rows": 1055,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_3",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-11-04 23:00:00",
+      "validation_start": "2011-11-05 00:00:00",
+      "validation_end": "2011-12-18 23:00:00",
+      "train_rows": 7281,
+      "validation_rows": 1055,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_4",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-12-18 23:00:00",
+      "validation_start": "2011-12-19 00:00:00",
+      "validation_end": "2012-01-31 23:00:00",
+      "train_rows": 8336,
+      "validation_rows": 1050,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_5",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2012-01-31 23:00:00",
+      "validation_start": "2012-02-01 00:00:00",
+      "validation_end": "2012-03-15 23:00:00",
+      "train_rows": 9386,
+      "validation_rows": 1051,
+      "gap_hours": 0
+    }
+  ],
+  "fold_summary_csv": "outputs/cross_validation/temporal_cv_fold_summary.csv",
+  "fold_membership_csv": "outputs/cross_validation/temporal_cv_membership.csv",
+  "fold_checks_csv": "outputs/cross_validation/temporal_cv_checks.csv",
+  "metric_contract": {
+    "primary": "MAE",
+    "secondary": [
+      "RMSE",
+      "R2"
+    ],
+    "report_per_fold": true,
+    "report_unweighted_fold_mean_and_standard_deviation": true,
+    "standard_deviation_ddof": 0,
+    "pooled_out_of_fold_mae": "report separately if applicable; may differ from unweighted mean fold MAE",
+    "tuning_primary_aggregation_proposal": "unweighted mean fold MAE; pending confirmation"
+  },
+  "baseline_contract": "Within each fold, fit Global Mean, Hourly Mean, and Hour × Workingday Mean only on fold-train targets; use declared fallback for unseen groups; never use outer-train/global means or validation targets.",
+  "preprocessing_contract": "Fresh clone/Pipeline per fold; feature engineering from row-local permitted inputs; fit encoders/scalers only on fold train; transform fold validation; predict, clip, then score. Do not reuse full-outer-train transformed matrices.",
+  "figure_inventory": [
+    "outputs/cross_validation/figures/01_temporal_cv_folds.png",
+    "outputs/cross_validation/figures/02_temporal_cv_sample_counts.png",
+    "outputs/cross_validation/figures/03_temporal_cv_data_coverage.png"
+  ],
+  "test_results": {
+    "module_test_items": 19,
+    "module_test_passed": 19,
+    "module_test_failed": 0,
+    "full_suite_collected": 384,
+    "full_suite_passed": 384,
+    "full_suite_failed": 0,
+    "full_suite_skipped": 0,
+    "prior_node_ids": 365,
+    "prior_node_ids_preserved": true,
+    "added_node_ids": 19,
+    "removed_node_ids": 0,
+    "pip_check": "No broken requirements found.",
+    "execution_note": "An initial full-suite attempt logged inside --basetemp and caused Windows cleanup setup errors; moved logging outside basetemp and the rerun passed."
+  },
+  "known_limitations": [
+    "No snapshot of earlier feature evidence is available for quantitative old/new comparison.",
+    "The forecast contract states 24 consecutive hourly predictions but does not settle label availability/update policy for CV gap.",
+    "A fold design is not model CV execution."
+  ],
+  "pending_decisions": [
+    "Confirm that the proposed 18-feature CV schema is acceptable; it is not final feature selection.",
+    "Confirm provisional gap=0 in light of the operational 24-hour horizon and label availability.",
+    "Confirm prediction-time weather inputs will use forecasts/scenarios, not historical future observations.",
+    "Review feature evidence changes and missing old evidence snapshots."
+  ],
+  "cv_design_completed": true,
+  "cv_execution_completed": false,
+  "academic_acceptance": false,
+  "notebook_execution": {
+    "code_cells": 5,
+    "executed_code_cells": 5,
+    "error_outputs": 0,
+    "kernel": "project .venv Python 3.13.7"
+  },
+  "visual_qa": {
+    "figures_opened_and_inspected": 3,
+    "status": "PASS",
+    "note": "All three exported PNGs were opened; labels and panels readable, no clipping noticed."
+  },
+  "protected_files_verification": {
+    "baseline_file_count": 206,
+    "matched": 206,
+    "changed": [],
+    "missing": [],
+    "status": "PASS",
+    "reference_snapshot": "outputs/verification/temporal_cv_7a_protected_sha256_before.json"
+  },
+  "fold_check_status_counts": {
+    "PASS": 22,
+    "PENDING": 2
+  }
+}

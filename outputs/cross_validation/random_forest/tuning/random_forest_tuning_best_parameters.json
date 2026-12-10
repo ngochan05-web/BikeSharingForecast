@@ -1,0 +1,39 @@
+{
+  "selection_completed": true,
+  "best_searched_candidate_id": "rf_cv_017",
+  "best_searched_hyperparameters": {
+    "n_estimators": 100,
+    "max_depth": null,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 0.5
+  },
+  "primary_selection_metric": "clipped unweighted mean fold MAE",
+  "mean_fold_mae": 47.44063724553631,
+  "population_sd_fold_mae": 16.231131092091523,
+  "pooled_oof_metrics": {
+    "pooled_oof_mae": 47.46103396178506,
+    "pooled_oof_rmse": 74.33718792447802,
+    "pooled_oof_r2": 0.7118172787676551
+  },
+  "rank": 1,
+  "tie_breaking_policy": "lowest clipped mean-fold MAE; within 1e-10 of minimum prefer lower population SD (within 1e-10), then lower mean node count per tree (within 1e-10), fewer estimators, then candidate_id order",
+  "reference_comparison_mean_fold_mae": 48.19218133791957,
+  "recommended_random_forest_configuration": {
+    "n_estimators": 100,
+    "max_depth": null,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 0.5
+  },
+  "recommended_configuration_source": "best_searched_candidate",
+  "recommendation_note": "Reference retained unless the searched candidate wins the approved primary metric or its tie-breakers. This is only a configuration recommendation for later outer-validation comparison, not the final project model.",
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "contract_fingerprint_sha256": "4c116b78bc6532ea4895d52dac28a84ef757709cd5bac52b7b0ab7f58468604f",
+  "search_space_fingerprint_sha256": "e78bc52039920fedccccd5bae496e7acbd5e29343eecf4094febd76da57e44ef",
+  "candidate_proposal_fingerprint_sha256": "76aef031c36105194af59927f11e3806a8dd5e48167067deca027666b5d53bbc",
+  "completed_candidate_count": 20,
+  "completed_candidate_fold_count": 100,
+  "final_model_selected": false,
+  "final_model_refitted": false
+}

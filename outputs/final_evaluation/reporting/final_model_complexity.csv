@@ -1,0 +1,5 @@
+﻿method_id,n_samples,size_bytes,model_path,configuration_fingerprint,n_trees,transformed_features,scope_note
+global_mean,13915,590,outputs\final_evaluation\refit\models\global_mean.joblib,795c1ac5b8c2f927910fa1f0afb23488543b7e3734d4947fcde351e52b4eb11c,,,Saved fitted artifact metadata only; no estimator loaded. Tree details are RF-only.
+hourly_mean,13915,1009,outputs\final_evaluation\refit\models\hourly_mean.joblib,1035490fbc89f2d429d656560f50679dc530a6e976faa9ee5dbb1f51511e3c8e,,,Saved fitted artifact metadata only; no estimator loaded. Tree details are RF-only.
+hour_workingday_mean,13915,2182,outputs\final_evaluation\refit\models\hour_workingday_mean.joblib,b6e4cd46ba40718ef54685808abad910038682995465361c55d9c6cda124aef6,,,Saved fitted artifact metadata only; no estimator loaded. Tree details are RF-only.
+random_forest_reference,13915,120468067,outputs\final_evaluation\refit\models\random_forest_reference.joblib,f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210,100.0,114.0,Saved fitted artifact metadata only; no estimator loaded. Tree details are RF-only.

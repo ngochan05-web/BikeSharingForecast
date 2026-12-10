@@ -1,0 +1,96 @@
+{
+  "step": "9D.3.2",
+  "incident_id": "ANALYTICS-9D3-ACCESS-001",
+  "status": "READY_FOR_EXCEPTION_REVIEW",
+  "acceptance_counts": {
+    "PASS": 23,
+    "FAIL": 0,
+    "PENDING": 2
+  },
+  "historical_execution_compliance": "FAIL",
+  "historical_incident_and_ANA47_preserved": true,
+  "snapshot_reconciliation": {
+    "A": "outputs/verification/application_9d3_protected_sha256_after.json",
+    "B": "outputs/verification/application_9d3_1_protected_sha256_before.json",
+    "C": "outputs/verification/application_9d3_1_protected_sha256_after.json",
+    "D": "outputs/verification/application_9d3_2_protected_sha256_before.json",
+    "four_way_rows": 2012,
+    "historical_reference_status": "PASS_WITH_DISCLOSED_LIMITATION",
+    "exact_immediate_pre_patch_snapshot_available": false,
+    "first_patch_exact_scope": "PENDING",
+    "current_state_integrity": "PASS",
+    "current_safe_paths": 2011,
+    "unchanged": 2009,
+    "allowed_modifications": [
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md"
+    ],
+    "unexpected": [],
+    "missing": [],
+    "cross_checked_historical_snapshot_files": 5
+  },
+  "first_patch_assessment": "Analytics Service is identified by contemporaneous 9D.3.1 evidence as the first patch target. A has no digest for this A-created path; B contains only a post-patch digest. Workspace has no Git repository or trusted source backup. Exact patch bytes cannot be verified; no diff was reconstructed.",
+  "figure_02": {
+    "source": "Accepted Step 4 EDA; daily_demand.csv and monthly_demand.csv",
+    "sha256_by_A_B_C_D_current": [
+      "c1c777ad965f8369e7868fbbc2a629ad571b63a939f022ceeb3b03cbdceaaade",
+      "c1c777ad965f8369e7868fbbc2a629ad571b63a939f022ceeb3b03cbdceaaade",
+      "c1c777ad965f8369e7868fbbc2a629ad571b63a939f022ceeb3b03cbdceaaade",
+      "c1c777ad965f8369e7868fbbc2a629ad571b63a939f022ceeb3b03cbdceaaade",
+      "c1c777ad965f8369e7868fbbc2a629ad571b63a939f022ceeb3b03cbdceaaade"
+    ],
+    "changed_or_regenerated_during_9D3": "No change observed in available evidence",
+    "impact_status": "NO_IMPACT_OBSERVED_WITHIN_AVAILABLE_EVIDENCE",
+    "limitation": "No absolute claim about any unlogged copy or exposure."
+  },
+  "current_access_control": "PASS",
+  "synthetic_tests": {
+    "new": 11,
+    "passed": 11,
+    "failed": 0
+  },
+  "pytest": {
+    "before": 1058,
+    "after": 1069,
+    "passed": 1069,
+    "failed": 0,
+    "skipped": 0,
+    "old_node_ids_preserved": 1058
+  },
+  "pip_check": "PASS",
+  "execution_counters": {
+    "restricted_reads": 0,
+    "daily_demand_reads": 0,
+    "daily_demand_hashes": 0,
+    "raw_processed_dataset_access": 0,
+    "raw_processed_dataset_hashes": 0,
+    "model_deserialization": 0,
+    "prediction": 0,
+    "research_fit": 0,
+    "research_predict": 0,
+    "research_refit": 0,
+    "preprocessing_transform": 0,
+    "research_eda": 0,
+    "figure02_regeneration": 0,
+    "research_statistics_recomputation": 0,
+    "external_api": 0
+  },
+  "remaining_limitations": [
+    "Missing exact immediate pre-patch digest/backup for Analytics Service.",
+    "Exact original schema probe command/callsite unavailable.",
+    "Figure 02 source dependency is historical; incident-specific disclosure outside saved logs is unknown.",
+    "Metadata count discrepancy 17,379/17,389.",
+    "Pandas runtime 3.1.1 vs requirements pin 3.0.6.",
+    "Browser screenshot/navigation/viewport limitation.",
+    "Four inherited provenance PENDING preserved."
+  ],
+  "ready_for_incident_closure_review": false,
+  "ready_for_exception_review": true,
+  "exception_authorized": false,
+  "incident_closure_authorized": false,
+  "incident_closed": false,
+  "data_analytics_final_technical_acceptance": false,
+  "ready_for_9d4": false,
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

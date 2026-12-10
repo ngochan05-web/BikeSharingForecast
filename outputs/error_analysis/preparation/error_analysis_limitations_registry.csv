@@ -1,0 +1,11 @@
+﻿limitation_id,limitation,evidence_status,student_interpretation
+historical_dataset,"Capital Bikeshare, Washington D.C., 2011–2012; not direct evidence for Ho Chi Minh City.",documented limitation,PENDING
+missing_hours,40 naturally missing Test hours; summarize observed coverage without imputation.,documented limitation,PENDING
+weather,Observed historical weather is not forecast weather known at forecast origin.,documented limitation,PENDING
+temporal_generalization,One historical test period does not validate 2026–2028 performance.,documented limitation,PENDING
+model_selection,CV tuning has selection bias; outer validation was used in Step 6.,documented limitation,PENDING
+post_hoc_test,Step 8 findings cannot reopen model selection or change the locked Test evaluation.,documented limitation,PENDING
+importance,Impurity importance is not causal evidence.,documented limitation,PENDING
+operational,System-wide demand does not determine station-level dispatch requirements.,documented limitation,PENDING
+demand_units,Do not translate MAE directly into a number of bikes to dispatch.,documented limitation,PENDING
+r2,R² is not accuracy.,documented limitation,PENDING

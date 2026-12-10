@@ -1,0 +1,14 @@
+{
+  "adapter": "bikeflow_app.services.prediction_request_service.PredictionRequestService",
+  "weekday_convention": "sunday_zero",
+  "conversion": "(python_weekday + 1) % 7",
+  "month": "derived from user-selected date",
+  "hour": "user selected for single-hour; generated 0..23 for fixed-origin 24-hour request",
+  "season": "explicit user selection; no date inference",
+  "holiday": "explicit user selection; no external calendar lookup",
+  "workingday": "explicit user selection; no automatic inference",
+  "single_timestamp": "selected date and hour; metadata only",
+  "fixed_origin": "selected date at 00:00; contiguous timestamps through 23:00",
+  "validation": "existing InputValidator calendar consistency and PredictionService request-shape validator",
+  "data_access": "no dataset or external calendar/API access"
+}

@@ -1,0 +1,6 @@
+area,synthetic_test_items,status
+"raw schema, order, domains, finite values, mutation",10,PASS
+"artifact registry, checksum, schema, path boundary and dataset denial",4,PASS
+authorization and model verification denial/byte checks,6,PASS
+"prediction output, request shape, clipping",6,PASS
+"app-only CSV, precision, formula protection",2,PASS

@@ -1,0 +1,9 @@
+context_type,context_name,value,source_artifact,scope
+final_test_canonical_metric,mae,86.25909276366437,final_evaluation_recomputed_metrics.csv,frozen Final Test; context only; no feature-wise attribution
+final_test_canonical_metric,rmse,123.08346027901418,final_evaluation_recomputed_metrics.csv,frozen Final Test; context only; no feature-wise attribution
+final_test_canonical_metric,r2,0.6877159934807124,final_evaluation_recomputed_metrics.csv,frozen Final Test; context only; no feature-wise attribution
+final_test_error_context,underprediction_count,2924.0,prediction_direction_summary.csv,frozen Final Test context only; no feature-wise attribution
+final_test_error_context,overprediction_count,540.0,prediction_direction_summary.csv,frozen Final Test context only; no feature-wise attribution
+final_test_error_context,near_exact_count,0.0,prediction_direction_summary.csv,frozen Final Test context only; no feature-wise attribution
+final_test_error_context,underprediction_rate,0.8441108545034642,prediction_direction_summary.csv,frozen Final Test context only; no feature-wise attribution
+final_test_error_context,overprediction_rate,0.1558891454965358,prediction_direction_summary.csv,frozen Final Test context only; no feature-wise attribution

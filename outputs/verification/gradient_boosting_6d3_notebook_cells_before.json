@@ -1,0 +1,223 @@
+{
+  "cell_count": 31,
+  "code_cell_count": 12,
+  "cells": [
+    {
+      "index": 0,
+      "cell_type": "markdown",
+      "id": "3c0e0ca0",
+      "source_sha256": "37d38d0f24e7d80ba1552268a7120804d9ab8cd0c689839e35d484f45b2248d5",
+      "section": "Bước 6 — Baseline và huấn luyện mô hình"
+    },
+    {
+      "index": 1,
+      "cell_type": "markdown",
+      "id": "3cf4d8b9",
+      "source_sha256": "a59cf4e51691592f1fb205078f65da8f7f9aab649e1d94cecabb6ac4501818c6",
+      "section": "A1 — Phạm vi và chia dữ liệu theo thời gian"
+    },
+    {
+      "index": 2,
+      "cell_type": "code",
+      "id": "5c219ea8",
+      "source_sha256": "74847a36b69f56fd026bd8988723298eff8cda451b4b1483473cc0443e37b262",
+      "section": "A1 — Phạm vi và chia dữ liệu theo thời gian"
+    },
+    {
+      "index": 3,
+      "cell_type": "markdown",
+      "id": "0bd2a197",
+      "source_sha256": "fe0eb812832d8235b95dec74056fc5a8780dfd9c52feebaa1f24a74e03abfe36",
+      "section": "A2 — MAE, RMSE và R²"
+    },
+    {
+      "index": 4,
+      "cell_type": "code",
+      "id": "7bee7cc2",
+      "source_sha256": "c441510258b4ea4cc2db5916fd6147c83cf0b162b740e7e5e6241cdc0f511576",
+      "section": "A2 — MAE, RMSE và R²"
+    },
+    {
+      "index": 5,
+      "cell_type": "markdown",
+      "id": "2fd39cf9",
+      "source_sha256": "d20b2d90041b652311853f05a3a3bb5a83b81d721133266bda9534591ab26666",
+      "section": "A3–A5 — Ba baseline và fallback"
+    },
+    {
+      "index": 6,
+      "cell_type": "code",
+      "id": "210758fd",
+      "source_sha256": "da67b64017b91ea021da171e33a3d32225f38128455d141c2f1b67d7b8a1f880",
+      "section": "A3–A5 — Ba baseline và fallback"
+    },
+    {
+      "index": 7,
+      "cell_type": "markdown",
+      "id": "ed7c2f2d",
+      "source_sha256": "1e681c615c561f08b6c468076f6e53ee70bfd914f09c7beaf9659a61aae0cd31",
+      "section": "A6–A8 — So sánh và biểu đồ"
+    },
+    {
+      "index": 8,
+      "cell_type": "code",
+      "id": "adabe7d4",
+      "source_sha256": "13a96d638241f74b9015646a2e36040074d4f766e86560dca13adf23830595f8",
+      "section": "A6–A8 — So sánh và biểu đồ"
+    },
+    {
+      "index": 9,
+      "cell_type": "markdown",
+      "id": "f1cc837b",
+      "source_sha256": "dd0d79253ed46c359f72c2c8442aa8cd4b525dd5f4bd3190a4c110f8333837f0",
+      "section": "A9 — Câu hỏi nhận định do nhóm hoàn thiện"
+    },
+    {
+      "index": 10,
+      "cell_type": "code",
+      "id": "fedf4b06",
+      "source_sha256": "2b700a0c2cf08302246d95d96db639ad2e09e4b999fa818217a7db82f6dc16b7",
+      "section": "A9 — Câu hỏi nhận định do nhóm hoàn thiện"
+    },
+    {
+      "index": 11,
+      "cell_type": "markdown",
+      "id": "d7f4418e",
+      "source_sha256": "f43d69e2a839bce0cbc0ddbed5f57367a51df1ade74de78e8da3be124caddb5b",
+      "section": "Phần E — Tổng hợp mô hình"
+    },
+    {
+      "index": 12,
+      "cell_type": "markdown",
+      "id": "c2389bae",
+      "source_sha256": "37d38d0f24e7d80ba1552268a7120804d9ab8cd0c689839e35d484f45b2248d5",
+      "section": "Bước 6 — Baseline và huấn luyện mô hình"
+    },
+    {
+      "index": 13,
+      "cell_type": "markdown",
+      "id": "27f5a626",
+      "source_sha256": "627a87907098b08fe7edde010c2e55953828e9bd9e9a939f9b5b98c7d758b290",
+      "section": "B — Linear Regression"
+    },
+    {
+      "index": 14,
+      "cell_type": "markdown",
+      "id": "16bf2262",
+      "source_sha256": "8f43e7bdefffea1f513aad2d31f94a7e1cf7d4d31075d94f3529fe1f032de166",
+      "section": "B1 — Kết quả và so sánh baseline"
+    },
+    {
+      "index": 15,
+      "cell_type": "code",
+      "id": "75519c07",
+      "source_sha256": "0696dfcda645b9323c408b4ea53b66625bb1d1a0202b974705bf285a5e68f616",
+      "section": "B1 — Kết quả và so sánh baseline"
+    },
+    {
+      "index": 16,
+      "cell_type": "markdown",
+      "id": "3737221b",
+      "source_sha256": "3cc1e421a6fcb3a5a3d8232bf7e764ed8707efcbf924ed883cd631f9dc415a57",
+      "section": "B2 — Hệ số và giới hạn diễn giải"
+    },
+    {
+      "index": 17,
+      "cell_type": "code",
+      "id": "81fe3fde",
+      "source_sha256": "d184b9d89c20fd994f215a07810c00a96458807a917a8466710226a9bb32d219",
+      "section": "B2 — Hệ số và giới hạn diễn giải"
+    },
+    {
+      "index": 18,
+      "cell_type": "markdown",
+      "id": "7a6e718c",
+      "source_sha256": "57f42036d459e08260956e9979e8d5fd007b1e370076716c019ea29b81f3acb5",
+      "section": "B3 — Sáu biểu đồ"
+    },
+    {
+      "index": 19,
+      "cell_type": "code",
+      "id": "c72afdad",
+      "source_sha256": "2ea09e37756e519ed2a6c3dadc2588dd029e012824a96debaf467667d15e0fd1",
+      "section": "B3 — Sáu biểu đồ"
+    },
+    {
+      "index": 20,
+      "cell_type": "markdown",
+      "id": "70b52b7f",
+      "source_sha256": "336bf963ecaff6683dea66c8a70f1fe8b504bc3d9a701ef0ec0ada1ffe5902ff",
+      "section": "B4 — Diagnostics và bảng nhận định"
+    },
+    {
+      "index": 21,
+      "cell_type": "code",
+      "id": "09af7293",
+      "source_sha256": "642e203453d659b2d531ad07fe7a8a3a44c4dcc9359cfe1511975ace11612560",
+      "section": "B4 — Diagnostics và bảng nhận định"
+    },
+    {
+      "index": 22,
+      "cell_type": "markdown",
+      "id": "842616d1",
+      "source_sha256": "739f4b3df0c649c682b89c824c9ab9486155ad728db3627fbeaffb317d498721",
+      "section": "B5 — Câu hỏi thảo luận và giới hạn"
+    },
+    {
+      "index": 23,
+      "cell_type": "markdown",
+      "id": "a325faec",
+      "source_sha256": "bac35ec477668776326e36ae65fc1be4b2d1f39de32f8e589f1d03814f17c328",
+      "section": "C ? Random Forest initial experiment report"
+    },
+    {
+      "index": 24,
+      "cell_type": "markdown",
+      "id": "f8b5f57e",
+      "source_sha256": "cee3c7bd95cfbaaa46688e30589d71d6645e4d6f80d33e973f8e9ec20a00865c",
+      "section": "C1 ? Metrics, comparisons, and training diagnostics"
+    },
+    {
+      "index": 25,
+      "cell_type": "code",
+      "id": "d25219e1",
+      "source_sha256": "1b4c7e260c05d6924a35750ec4ecc44fa7ec38714f393a8e54a74a8993c3e687",
+      "section": "C1 ? Metrics, comparisons, and training diagnostics"
+    },
+    {
+      "index": 26,
+      "cell_type": "markdown",
+      "id": "e80f488f",
+      "source_sha256": "ade14edb36b234be7f8127b8cb2b9994b204677fef34f7538933395a80586e76",
+      "section": "C2 ? Feature importance and tree statistics"
+    },
+    {
+      "index": 27,
+      "cell_type": "code",
+      "id": "569ded4b",
+      "source_sha256": "b8cfde2c647c1024771b7154c3f720d8fd2fd18d50be5571cb710353466004ab",
+      "section": "C2 ? Feature importance and tree statistics"
+    },
+    {
+      "index": 28,
+      "cell_type": "markdown",
+      "id": "83449526",
+      "source_sha256": "b63626d70c1c732ecf96261983e90fa2fb91b310b0bae457fc2235a79f26c03c",
+      "section": "C3 ? Figures"
+    },
+    {
+      "index": 29,
+      "cell_type": "code",
+      "id": "038c31f9",
+      "source_sha256": "3895ff1444157a7c06147027cd5e517c7dbeb6a37a5e2eda4839747b0cf7e6fc",
+      "section": "C3 ? Figures"
+    },
+    {
+      "index": 30,
+      "cell_type": "markdown",
+      "id": "a6dbcd0b",
+      "source_sha256": "19a30603e037855efb699c614c495cf5d9f0204db7d51083350e3a8fcb592a98",
+      "section": "C4 ? Questions for the group"
+    }
+  ]
+}

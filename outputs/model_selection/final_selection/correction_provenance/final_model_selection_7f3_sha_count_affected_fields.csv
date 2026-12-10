@@ -1,0 +1,3 @@
+﻿artifact,field,old_value,corrected_interpretation,reason
+outputs/verification/final_model_selection_7f3_protected_sha256_before.json,source_protected_count,1047,1048,"source_files includes 1,047 inherited paths plus the separately inventoried 7F.3 runner"
+outputs/verification/final_model_selection_7f3_protected_sha256_after.json,unchanged_count + changed_within_allowed_scope_count,1042 + 6,1048,Actual mutually exclusive path groups reconcile with all unique records

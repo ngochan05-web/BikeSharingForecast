@@ -1,0 +1,3 @@
+reference_method,aggregation_scope,reference_mae,target_reduction_pct,target_mae,evaluation_scope
+hourly_mean,mean_fold_mae,63.06759493880717,20.0,50.45407595104574,outer-train temporal CV; future ML CV only
+hourly_mean,pooled_oof_mae,63.043438122272235,20.0,50.43475049781779,outer-train temporal CV; future ML CV only

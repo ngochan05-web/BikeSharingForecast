@@ -1,0 +1,36 @@
+{
+  "step": "9D.4",
+  "contract_id": "bikeflow_dashboard_dataset_analytics_integration",
+  "contract_version": "1.0",
+  "status": "verified_summary_only",
+  "source_contracts": {
+    "dashboard": "outputs/application/dashboard/dashboard_data_contract.json",
+    "dataset": "outputs/application/dataset/dataset_data_contract.json",
+    "data_analytics": "outputs/application/analytics/analytics_data_contract.json"
+  },
+  "cross_page_rules": [
+    "Dataset and Dashboard use the same accepted full-observation row summary and temporal split metadata.",
+    "Data Analytics reports outer-train EDA scope only; its rows equal the outer-train split.",
+    "Dashboard Final Test metrics must match the canonical saved Final Test metric artifact and use observed_test_rows.",
+    "Final model schema is 11 raw, 18 parent, and 114 transformed features; historical Step 5 schema is 20 and remains distinct.",
+    "The original 9D.3 historical FAIL remains visible; the 9D.3.3 supplemental acceptance with documented exception governs current integration status."
+  ],
+  "scopes": {
+    "full_observed_dataset": "Accepted Step 2/3 summaries",
+    "train_only_eda": "Accepted Step 4 aggregate/figure artifacts",
+    "final_test": "Accepted Step 7G metric summaries",
+    "restricted_daily_per_date_table": "excluded from content access"
+  },
+  "prohibited_operations": [
+    "raw or processed dataset reads/hashes",
+    "restricted artifact reads/hashes",
+    "model deserialization",
+    "prediction",
+    "research fit/refit",
+    "preprocessing transform",
+    "EDA rerun",
+    "research metric recomputation",
+    "external API"
+  ],
+  "known_nonblocking_discrepancy": "Saved metadata retains 17,379 versus 17,389 row-count discrepancy; dataset is not reopened."
+}

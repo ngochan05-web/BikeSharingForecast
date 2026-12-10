@@ -1,0 +1,16 @@
+{
+  "policy_id": "bikeflow_local_demo_v1",
+  "enabled": true,
+  "scope": "local_demo_only",
+  "model_id": "random_forest_reference",
+  "artifact_sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "refit_authorized": false,
+  "dataset_access_authorized": false,
+  "external_api_authorized": false,
+  "arbitrary_model_uploads_allowed": false,
+  "description": "User-authorized local BikeFlow AI demonstration; model loading is lazy and predictions require validated hypothetical inputs."
+}

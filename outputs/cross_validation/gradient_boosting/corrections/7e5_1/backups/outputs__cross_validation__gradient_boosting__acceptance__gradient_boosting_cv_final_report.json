@@ -1,0 +1,959 @@
+{
+  "step": "7E.5",
+  "technical_acceptance": false,
+  "academic_acceptance": false,
+  "source_artifact_inventory": {
+    "physical_file_count": 249,
+    "group_physical_file_counts": {
+      "preparation": 11,
+      "reference": 26,
+      "tuning": 172,
+      "reporting": 40
+    },
+    "candidate_checkpoints": 145,
+    "reference_reuse_records": 5,
+    "reference_checkpoints": 5,
+    "uncommitted_temporary_files": [
+      "outputs/cross_validation/gradient_boosting/tuning/.gradient_boosting_tuning_execution_log.json.tmp"
+    ],
+    "unique_paths": 249
+  },
+  "confirmed_contract": {
+    "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+    "fold_count": 5,
+    "cv_schema_features": 18,
+    "gap_hours": 0,
+    "forecast_horizon_hours": 24,
+    "forecast_origin": "00:00 daily",
+    "outer_validation_test_used": false
+  },
+  "candidate_proposal": {
+    "fingerprint": "1a38b2bacb91048603be396228ec5ce200558180914f9b2501c822cf845b6ac3",
+    "candidate_count": 30,
+    "search_space_cardinality": 1944,
+    "reference_included": true
+  },
+  "checkpoint_and_reuse": {
+    "logical_candidate_fold_evaluations": 150,
+    "candidate_checkpoint_count": 145,
+    "reuse_count": 5,
+    "reference_checkpoint_count": 5,
+    "verified_candidate_checkpoint_files": 145,
+    "verified_reuse_records": 5,
+    "failed_checkpoint_verifications": 0
+  },
+  "execution_accounting": {
+    "reference_successful_fits": 5,
+    "reference_successful_predicts": 5,
+    "tuning_successful_new_fits": 145,
+    "tuning_successful_new_predicts": 145,
+    "tuning_logical_evaluations": 150,
+    "new_fits_in_7e5": 0,
+    "new_predicts_in_7e5": 0,
+    "failed_fit_attempts": 0,
+    "postprocessing_deviations": [
+      {
+        "type": "reporting_aggregation_retry",
+        "first_attempt_error": "The first post-fit aggregation attempt expected a normalized reference_prediction column.",
+        "resolution": "Normalized comparison source columns and rebuilt reports from checksum-validated checkpoints only.",
+        "additional_research_fits": 0,
+        "additional_research_predicts": 0
+      },
+      {
+        "type": "execution_log_replace_retry",
+        "first_attempt_error": "Windows PermissionError [WinError 5] while atomically replacing the execution log during checkpoint-only resume.",
+        "resolution": "Added unique temporary log filenames, bounded replace retries, and complete-payload fallback; resumed from verified checkpoints only.",
+        "additional_research_fits": 0,
+        "additional_research_predicts": 0,
+        "partial_checkpoint_reuses_before_error": 90
+      }
+    ]
+  },
+  "oof_verification": {
+    "rows": 157530,
+    "candidate_count": 30,
+    "rows_per_candidate": 5251,
+    "negative_rows": 6602,
+    "clipping_changed_rows": 6602,
+    "metric_recomputation_max_abs_difference": 0.0,
+    "reference_metric_max_abs_difference": 0.0,
+    "timestamp_identity_alignment": true
+  },
+  "reference_metrics": {
+    "mean_fold_raw_mae": 50.49720968382942,
+    "mean_fold_clipped_mae": 50.17568635571298,
+    "population_sd_clipped_mae_ddof0": 11.600467487355353,
+    "pooled_raw_mae": 50.51130196247702,
+    "pooled_clipped_mae": 50.18949039468824,
+    "pooled_clipped_rmse": 74.11965411187356,
+    "pooled_clipped_r2": 0.7135014361409238,
+    "negative_prediction_count": 276,
+    "clipping_changed_count": 276
+  },
+  "best_searched_candidate": {
+    "candidate_id": "gb_cv_023",
+    "configuration": {
+      "learning_rate": 0.1,
+      "loss": "squared_error",
+      "max_depth": 4,
+      "max_features": null,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "n_estimators": 300,
+      "n_iter_no_change": null,
+      "random_state": 42,
+      "subsample": 0.8,
+      "warm_start": false
+    },
+    "mean_fold_clipped_mae": 47.47656404095655,
+    "population_sd_fold_mae_ddof0": 18.429064559926108,
+    "pooled_oof_mae": 47.49467184753703,
+    "rank_1_to_2_gap": 0.059757853666077665,
+    "final_model_selected": false
+  },
+  "candidate_ranking_top5": [
+    {
+      "rank": 1,
+      "candidate_id": "gb_cv_023",
+      "mean_fold_clipped_mae": 47.47656404095655
+    },
+    {
+      "rank": 2,
+      "candidate_id": "gb_cv_017",
+      "mean_fold_clipped_mae": 47.53632189462263
+    },
+    {
+      "rank": 3,
+      "candidate_id": "gb_cv_021",
+      "mean_fold_clipped_mae": 47.68254154356913
+    },
+    {
+      "rank": 4,
+      "candidate_id": "gb_cv_004",
+      "mean_fold_clipped_mae": 48.17317850296223
+    },
+    {
+      "rank": 5,
+      "candidate_id": "gb_cv_026",
+      "mean_fold_clipped_mae": 48.28861144297027
+    }
+  ],
+  "metrics_recomputed_for_all_candidates": true,
+  "methods_comparison": [
+    {
+      "method": "RF Tuned",
+      "oof_rows": 5251,
+      "mean_fold_mae": 47.44063724553631,
+      "population_sd_fold_mae_ddof0": 16.231131092091516,
+      "mean_fold_rmse": 71.52862163394146,
+      "mean_fold_r2": 0.6926068449611235,
+      "pooled_oof_mae": 47.46103396178506,
+      "pooled_oof_rmse": 74.33718792447802,
+      "pooled_oof_r2": 0.7118172787676551
+    },
+    {
+      "method": "GB Tuned",
+      "oof_rows": 5251,
+      "mean_fold_mae": 47.47656404095655,
+      "population_sd_fold_mae_ddof0": 18.429064559926108,
+      "mean_fold_rmse": 69.13051392261967,
+      "mean_fold_r2": 0.7059557138107714,
+      "pooled_oof_mae": 47.49467184753703,
+      "pooled_oof_rmse": 72.67021412704904,
+      "pooled_oof_r2": 0.7245970670011554
+    },
+    {
+      "method": "RF Reference",
+      "oof_rows": 5251,
+      "mean_fold_mae": 48.19218133791957,
+      "population_sd_fold_mae_ddof0": 15.93214586966809,
+      "mean_fold_rmse": 72.59691968206326,
+      "mean_fold_r2": 0.684190289428937,
+      "pooled_oof_mae": 48.21657141496858,
+      "pooled_oof_rmse": 75.32896263151005,
+      "pooled_oof_r2": 0.7040763637717167
+    },
+    {
+      "method": "Hour × Workingday Mean",
+      "oof_rows": 5251,
+      "mean_fold_mae": 48.917016725237545,
+      "population_sd_fold_mae_ddof0": 8.64280763693375,
+      "mean_fold_rmse": 72.97068162974382,
+      "mean_fold_r2": 0.7066027544020398,
+      "pooled_oof_mae": 48.88074402434354,
+      "pooled_oof_rmse": 73.59302055360439,
+      "pooled_oof_r2": 0.7175582209689177
+    },
+    {
+      "method": "GB Reference",
+      "oof_rows": 5251,
+      "mean_fold_mae": 50.17568635571298,
+      "population_sd_fold_mae_ddof0": 11.600467487355353,
+      "mean_fold_rmse": 72.36768634166688,
+      "mean_fold_r2": 0.6959852536193353,
+      "pooled_oof_mae": 50.18949039468824,
+      "pooled_oof_rmse": 74.11965411187356,
+      "pooled_oof_r2": 0.7135014361409238
+    },
+    {
+      "method": "Linear Regression",
+      "oof_rows": 5251,
+      "mean_fold_mae": 53.5209494168937,
+      "population_sd_fold_mae_ddof0": 10.925864545091011,
+      "mean_fold_rmse": 73.27587439026922,
+      "mean_fold_r2": 0.7015314933819998,
+      "pooled_oof_mae": 53.51529905595496,
+      "pooled_oof_rmse": 74.40954301690547,
+      "pooled_oof_r2": 0.7112560082711701
+    },
+    {
+      "method": "Hourly Mean",
+      "oof_rows": 5251,
+      "mean_fold_mae": 63.06759493880717,
+      "population_sd_fold_mae_ddof0": 5.533182530718018,
+      "mean_fold_rmse": 92.25063912813926,
+      "mean_fold_r2": 0.5316224312324141,
+      "pooled_oof_mae": 63.043438122272235,
+      "pooled_oof_rmse": 92.62601668452807,
+      "pooled_oof_r2": 0.5525735468842152
+    },
+    {
+      "method": "Global Mean",
+      "oof_rows": 5251,
+      "mean_fold_mae": 109.2829234807281,
+      "population_sd_fold_mae_ddof0": 10.659826377865304,
+      "mean_fold_rmse": 138.54632000979564,
+      "mean_fold_r2": -0.04290566883060944,
+      "pooled_oof_mae": 109.25537447906278,
+      "pooled_oof_rmse": 139.61285271419436,
+      "pooled_oof_r2": -0.016497895067388413
+    }
+  ],
+  "hourly_mean_target": {
+    "mean_fold_mae_threshold": 50.45407595104574,
+    "pooled_oof_mae_threshold": 50.43475049781779,
+    "gb_tuned_meets_mean_fold": true,
+    "gb_tuned_meets_pooled": true
+  },
+  "candidate_success_criteria": {
+    "candidate_count": 30,
+    "mean_fold_target_met_count": 18,
+    "pooled_oof_target_met_count": 18,
+    "both_targets_met_count": 18,
+    "gb_tuned_mean_fold_improvement_vs_hourly_pct": 24.721143898032235,
+    "gb_tuned_pooled_improvement_vs_hourly_pct": 24.663576000690988
+  },
+  "fold_stability": {
+    "fold_metrics": [
+      {
+        "fold_id": "fold_1",
+        "reference_clipped_mae": 38.83791890318045,
+        "tuned_clipped_mae": 29.3340820620324,
+        "tuned_minus_reference_mae": -9.50383684114805,
+        "tuned_improved": true
+      },
+      {
+        "fold_id": "fold_2",
+        "reference_clipped_mae": 49.19260500653458,
+        "tuned_clipped_mae": 40.12724071953245,
+        "tuned_minus_reference_mae": -9.065364287002126,
+        "tuned_improved": true
+      },
+      {
+        "fold_id": "fold_3",
+        "reference_clipped_mae": 38.95137982708077,
+        "tuned_clipped_mae": 31.43014095997871,
+        "tuned_minus_reference_mae": -7.52123886710206,
+        "tuned_improved": true
+      },
+      {
+        "fold_id": "fold_4",
+        "reference_clipped_mae": 53.57656816325078,
+        "tuned_clipped_mae": 58.37678784546511,
+        "tuned_minus_reference_mae": 4.800219682214326,
+        "tuned_improved": false
+      },
+      {
+        "fold_id": "fold_5",
+        "reference_clipped_mae": 70.31995987851835,
+        "tuned_clipped_mae": 78.1145686177741,
+        "tuned_minus_reference_mae": 7.79460873925575,
+        "tuned_improved": false
+      }
+    ],
+    "tuned_improved_folds": 3,
+    "tuned_worse_folds": 2,
+    "reference_population_sd_mae_ddof0": 11.600467487355353,
+    "tuned_population_sd_mae_ddof0": 18.429064559926108
+  },
+  "preprocessing_and_complexity": {
+    "confirmed_features": 18,
+    "reference_transformed_feature_counts": [
+      109,
+      110,
+      113,
+      114,
+      114
+    ],
+    "tuned_transformed_feature_counts": [
+      109,
+      110,
+      113,
+      114,
+      114
+    ],
+    "reference_importance_rows": 560,
+    "reference_grouped_importance_rows": 90,
+    "reference_tree_diagnostic_rows": 500,
+    "reference_train_loss_rows": 500,
+    "tuned_feature_importance_available": false,
+    "tuned_feature_importance_reason": "Not persisted; no estimator reconstruction/refit allowed in acceptance.",
+    "tuned_boosting_stage_counts": [
+      300,
+      300,
+      300,
+      300,
+      300
+    ]
+  },
+  "reporting_consistency": {
+    "reported_logical_evaluations": 300,
+    "execution_logical_evaluations": 150,
+    "fold_metric_records": 300,
+    "issue": "7E.4 report labels 300 raw/clipped metric rows as logical evaluations; the execution log and 30×5 candidate-fold design establish 150. Source report is preserved unchanged."
+  },
+  "figures": {
+    "count": 18,
+    "checksum_metadata_visual_evidence_valid": true,
+    "all_paths_in_7e4_protected_snapshot": true,
+    "snapshot_limitation": "Each current figure hash was checked against the final 7E.4 figure manifest and hash-bound visual QA evidence. The historical 7E.4 protected snapshot does not contain the PNG paths; no claim is made that these PNG hashes match that snapshot."
+  },
+  "notebook": {
+    "path": "notebooks/06_cross_validation_and_tuning.ipynb",
+    "modified_in_7e5": false,
+    "sha256_matches_7e4": true,
+    "execution_evidence_reused": {
+      "path": "notebooks/06_cross_validation_and_tuning.ipynb",
+      "executed": true,
+      "kernel_interpreter": ".venv/Scripts/python.exe",
+      "total_cells": 54,
+      "code_cells": 28,
+      "successful_code_cells": 28,
+      "error_outputs": 0,
+      "preserved_original_source_cells": 48,
+      "fit_or_predict_calls": 0
+    },
+    "not_run_during_7e5": true
+  },
+  "acceptance_checks": {
+    "PASS": 53,
+    "FAIL": 1
+  },
+  "checks": [
+    {
+      "check_id": "input handoff_001",
+      "category": "Input handoff",
+      "check_name": "7E.4 technical review handoff",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "reporting/step7e5_handoff.json",
+      "notes": ""
+    },
+    {
+      "check_id": "candidate proposal_002",
+      "category": "Candidate proposal",
+      "check_name": "candidate proposal fingerprint",
+      "expected_result": "1a38b2bacb91048603be396228ec5ce200558180914f9b2501c822cf845b6ac3",
+      "actual_result": "1a38b2bacb91048603be396228ec5ce200558180914f9b2501c822cf845b6ac3",
+      "status": "PASS",
+      "evidence_source": "7E.4 handoff, 7E.1 proposal and checkpoint envelopes",
+      "notes": ""
+    },
+    {
+      "check_id": "candidate proposal_003",
+      "category": "Candidate proposal",
+      "check_name": "30 unique candidate configurations",
+      "expected_result": "30",
+      "actual_result": "30",
+      "status": "PASS",
+      "evidence_source": "preparation proposal and tuning candidate CSV",
+      "notes": ""
+    },
+    {
+      "check_id": "candidate proposal_004",
+      "category": "Candidate proposal",
+      "check_name": "reference candidate included",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "frozen candidate proposal",
+      "notes": ""
+    },
+    {
+      "check_id": "tuning_005",
+      "category": "Tuning",
+      "check_name": "150 candidate-fold logical evaluations",
+      "expected_result": "150",
+      "actual_result": "150",
+      "status": "PASS",
+      "evidence_source": "30 candidates × 5 confirmed folds",
+      "notes": ""
+    },
+    {
+      "check_id": "checkpoints_006",
+      "category": "Checkpoints",
+      "check_name": "145 candidate checkpoints",
+      "expected_result": "145",
+      "actual_result": "145",
+      "status": "PASS",
+      "evidence_source": "tuning/checkpoints filesystem",
+      "notes": ""
+    },
+    {
+      "check_id": "checkpoint reuse_007",
+      "category": "Checkpoint reuse",
+      "check_name": "5 explicit Reference reuse records",
+      "expected_result": "5",
+      "actual_result": "5",
+      "status": "PASS",
+      "evidence_source": "tuning/checkpoints filesystem",
+      "notes": ""
+    },
+    {
+      "check_id": "reference_008",
+      "category": "Reference",
+      "check_name": "5 source Reference checkpoints",
+      "expected_result": "5",
+      "actual_result": "5",
+      "status": "PASS",
+      "evidence_source": "reference/checkpoints filesystem",
+      "notes": ""
+    },
+    {
+      "check_id": "execution accounting_009",
+      "category": "Execution accounting",
+      "check_name": "tuning cumulative successful research fits",
+      "expected_result": "145",
+      "actual_result": "145",
+      "status": "PASS",
+      "evidence_source": "tuning execution log",
+      "notes": ""
+    },
+    {
+      "check_id": "execution accounting_010",
+      "category": "Execution accounting",
+      "check_name": "tuning cumulative successful research predicts",
+      "expected_result": "145",
+      "actual_result": "145",
+      "status": "PASS",
+      "evidence_source": "tuning execution log",
+      "notes": ""
+    },
+    {
+      "check_id": "execution accounting_011",
+      "category": "Execution accounting",
+      "check_name": "failed research fit attempts",
+      "expected_result": "0",
+      "actual_result": "0",
+      "status": "PASS",
+      "evidence_source": "tuning execution log",
+      "notes": ""
+    },
+    {
+      "check_id": "execution accounting_012",
+      "category": "Execution accounting",
+      "check_name": "post-processing deviations recorded",
+      "expected_result": "2",
+      "actual_result": "2",
+      "status": "PASS",
+      "evidence_source": "tuning execution log",
+      "notes": "The recorded aggregation and Windows log-replace errors report zero additional fit/predict calls."
+    },
+    {
+      "check_id": "execution accounting_013",
+      "category": "Execution accounting",
+      "check_name": "reporting fit and predict calls",
+      "expected_result": "(0, 0)",
+      "actual_result": "(0, 0)",
+      "status": "PASS",
+      "evidence_source": "7E.4 reporting report",
+      "notes": ""
+    },
+    {
+      "check_id": "oof_014",
+      "category": "OOF",
+      "check_name": "157,530 candidate OOF rows",
+      "expected_result": "157530",
+      "actual_result": "157530",
+      "status": "PASS",
+      "evidence_source": "tuning OOF CSV",
+      "notes": ""
+    },
+    {
+      "check_id": "oof_015",
+      "category": "OOF",
+      "check_name": "30 candidates × 5,251 observed rows",
+      "expected_result": "(30, 5251)",
+      "actual_result": "(30, 5251)",
+      "status": "PASS",
+      "evidence_source": "tuning OOF CSV",
+      "notes": ""
+    },
+    {
+      "check_id": "oof_016",
+      "category": "OOF",
+      "check_name": "150 fold candidates each have 5,251 rows",
+      "expected_result": "150",
+      "actual_result": "150",
+      "status": "PASS",
+      "evidence_source": "tuning OOF CSV",
+      "notes": ""
+    },
+    {
+      "check_id": "reporting_017",
+      "category": "Reporting",
+      "check_name": "source reporting checks all pass",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "reporting/gradient_boosting_cv_reporting_checks.csv",
+      "notes": "9 PASS, 0 FAIL, 0 PENDING."
+    },
+    {
+      "check_id": "confirmed contract_018",
+      "category": "Confirmed contract",
+      "check_name": "dataset fingerprint agreement",
+      "expected_result": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+      "actual_result": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+      "status": "PASS",
+      "evidence_source": "confirmed contract and Gradient Boosting handoff",
+      "notes": ""
+    },
+    {
+      "check_id": "confirmed contract_019",
+      "category": "Confirmed contract",
+      "check_name": "18 candidate features",
+      "expected_result": "18",
+      "actual_result": "18",
+      "status": "PASS",
+      "evidence_source": "confirmed CV schema",
+      "notes": ""
+    },
+    {
+      "check_id": "confirmed contract_020",
+      "category": "Confirmed contract",
+      "check_name": "5 temporal folds",
+      "expected_result": "5",
+      "actual_result": "5",
+      "status": "PASS",
+      "evidence_source": "confirmed fold summary",
+      "notes": ""
+    },
+    {
+      "check_id": "confirmed contract_021",
+      "category": "Confirmed contract",
+      "check_name": "29 naturally missing validation hours",
+      "expected_result": "29",
+      "actual_result": "29",
+      "status": "PASS",
+      "evidence_source": "confirmed fold summary",
+      "notes": ""
+    },
+    {
+      "check_id": "confirmed contract_022",
+      "category": "Confirmed contract",
+      "check_name": "gap=0",
+      "expected_result": "0",
+      "actual_result": "0",
+      "status": "PASS",
+      "evidence_source": "confirmed contract",
+      "notes": ""
+    },
+    {
+      "check_id": "scope_023",
+      "category": "Scope",
+      "check_name": "outer validation/test excluded",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "CV contract, outer-train fold membership, report flags",
+      "notes": ""
+    },
+    {
+      "check_id": "preprocessing_024",
+      "category": "Preprocessing",
+      "check_name": "tree preprocessing schema remains per-fold and sparse",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "saved preprocessing diagnostics; no estimator reconstruction",
+      "notes": ""
+    },
+    {
+      "check_id": "checkpoints_025",
+      "category": "Checkpoints",
+      "check_name": "all 145 checkpoint envelopes, provenance and OOF rows",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "checkpoint embedded SHA + identity-keyed OOF comparison",
+      "notes": "Verified 145 candidate checkpoint files; 0 errors."
+    },
+    {
+      "check_id": "checkpoint reuse_026",
+      "category": "Checkpoint reuse",
+      "check_name": "all 5 reuse records map to Reference checkpoints",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "reuse record/source checkpoint hashes and identity-keyed OOF",
+      "notes": "Verified 5 reuse records; 0 errors."
+    },
+    {
+      "check_id": "checkpoints_027",
+      "category": "Checkpoints",
+      "check_name": "150 candidate-fold evaluations covered by checkpoints or verified reuse",
+      "expected_result": "150",
+      "actual_result": "150",
+      "status": "PASS",
+      "evidence_source": "145 verified candidate checkpoints + verified Reference reuse records",
+      "notes": "Expected 150 candidate-fold pairs; observed 150 including reuse."
+    },
+    {
+      "check_id": "metrics_028",
+      "category": "Metrics",
+      "check_name": "Reference raw/clipped fold and pooled metrics recomputed",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "Reference OOF, fold metrics, summary metrics and src.metrics",
+      "notes": "Reference maximum absolute difference: 0"
+    },
+    {
+      "check_id": "metrics_029",
+      "category": "Metrics",
+      "check_name": "raw/clipped fold metrics and pooled metrics are finite/recomputed",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "src.metrics.calculate_regression_metrics over saved OOF",
+      "notes": ""
+    },
+    {
+      "check_id": "metrics_030",
+      "category": "Metrics",
+      "check_name": "fold metrics match saved artifacts within 1e-10",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "OOF recomputation and tuning fold metrics",
+      "notes": "Maximum absolute difference: 0"
+    },
+    {
+      "check_id": "ranking_031",
+      "category": "Ranking",
+      "check_name": "frozen four-key ranking reproduced for all 30 candidates",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "recomputed metrics and persisted rank table",
+      "notes": ""
+    },
+    {
+      "check_id": "ranking_032",
+      "category": "Ranking",
+      "check_name": "best searched candidate and frozen config",
+      "expected_result": "gb_cv_023",
+      "actual_result": "gb_cv_023",
+      "status": "PASS",
+      "evidence_source": "tuning best-parameters artifact",
+      "notes": ""
+    },
+    {
+      "check_id": "timestamp alignment_033",
+      "category": "Timestamp alignment",
+      "check_name": "best candidate 5,251 rows identity/time aligned",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "GB OOF joined to GB Reference by (fold_id,row_identifier)",
+      "notes": ""
+    },
+    {
+      "check_id": "timestamp alignment_034",
+      "category": "Timestamp alignment",
+      "check_name": "daily origin and hour index match timestamp",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "persisted OOF timestamp/origin/hour columns",
+      "notes": ""
+    },
+    {
+      "check_id": "prediction policy_035",
+      "category": "Prediction policy",
+      "check_name": "clipping equals max(raw, 0)",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "157,530 saved OOF rows",
+      "notes": ""
+    },
+    {
+      "check_id": "prediction policy_036",
+      "category": "Prediction policy",
+      "check_name": "residual, absolute error and squared error reconcile",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "157,530 saved OOF rows",
+      "notes": ""
+    },
+    {
+      "check_id": "cross-model comparison_037",
+      "category": "Cross-model comparison",
+      "check_name": "eight methods share the same 5,251 OOF actuals/timestamps",
+      "expected_result": "8",
+      "actual_result": "8",
+      "status": "PASS",
+      "evidence_source": "independent identity-key alignment across Baseline/LR/RF/GB artifacts",
+      "notes": ""
+    },
+    {
+      "check_id": "success criteria_038",
+      "category": "Success criteria",
+      "check_name": "GB Tuned reaches the 20% Hourly Mean threshold on both aggregation scopes",
+      "expected_result": "(True, True)",
+      "actual_result": "(np.True_, np.True_)",
+      "status": "PASS",
+      "evidence_source": "recomputed GB/Hourly OOF metrics",
+      "notes": ""
+    },
+    {
+      "check_id": "reporting_039",
+      "category": "Reporting",
+      "check_name": "report labels 150 logical evaluations",
+      "expected_result": "150",
+      "actual_result": "300",
+      "status": "FAIL",
+      "evidence_source": "7E.4 report vs tuning execution log",
+      "notes": "The 300 in the 7E.4 report equals the 300 raw/clipped fold-metric rows; execution log and 30×5 design confirm 150 logical evaluations. Source report was not modified."
+    },
+    {
+      "check_id": "reporting_040",
+      "category": "Reporting",
+      "check_name": "300 raw/clipped fold metric rows are complete",
+      "expected_result": "300",
+      "actual_result": "300",
+      "status": "PASS",
+      "evidence_source": "tuning fold-metrics CSV; 30 candidates × 5 folds × 2 prediction types",
+      "notes": ""
+    },
+    {
+      "check_id": "figure provenance_041",
+      "category": "Figure provenance",
+      "check_name": "18 figure hashes/metadata and visual evidence match current files",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "7E.4 figure manifest, visual-review SHA evidence, direct PNG reads",
+      "notes": ""
+    },
+    {
+      "check_id": "figure provenance_042",
+      "category": "Figure provenance",
+      "check_name": "all figures are listed in 7E.4 protected snapshot",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "7E.4 protected SHA snapshot",
+      "notes": "A missing path in a prior snapshot is not described as a matching checksum; final report manifest and visual evidence are used instead."
+    },
+    {
+      "check_id": "reporting coverage_043",
+      "category": "Reporting coverage",
+      "check_name": "18 figures cover required technical topics",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "figure manifest and saved CSV analysis tables",
+      "notes": "The 18 figures consolidate several proposed views; no new images were generated during acceptance."
+    },
+    {
+      "check_id": "notebook_044",
+      "category": "Notebook",
+      "check_name": "notebook hash and 7E.4 execution evidence unchanged",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "7E.4 protected snapshot and report execution evidence; notebook not run",
+      "notes": ""
+    },
+    {
+      "check_id": "notebook_045",
+      "category": "Notebook",
+      "check_name": "48 old source cells remain protected",
+      "expected_result": "48",
+      "actual_result": "48",
+      "status": "PASS",
+      "evidence_source": "7E.4 notebook source snapshot; SHA was checked in 7E.4",
+      "notes": ""
+    },
+    {
+      "check_id": "scope_046",
+      "category": "Scope",
+      "check_name": "acceptance adds no research fit/predict",
+      "expected_result": "(0, 0)",
+      "actual_result": "(0, 0)",
+      "status": "PASS",
+      "evidence_source": "acceptance implementation is artifact-only",
+      "notes": ""
+    },
+    {
+      "check_id": "academic boundary_047",
+      "category": "Academic boundary",
+      "check_name": "student observations preserved and pending",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "7E.4 observation register",
+      "notes": ""
+    },
+    {
+      "check_id": "academic boundary_048",
+      "category": "Academic boundary",
+      "check_name": "academic acceptance remains false",
+      "expected_result": "False",
+      "actual_result": "False",
+      "status": "PASS",
+      "evidence_source": "7E.4 report and all confirmed contracts",
+      "notes": ""
+    },
+    {
+      "check_id": "protected sha-256_049",
+      "category": "Protected SHA-256",
+      "check_name": "all historical protected paths preserved",
+      "expected_result": "990",
+      "actual_result": "990",
+      "status": "PASS",
+      "evidence_source": "7E.5 before/after SHA snapshots",
+      "notes": "Missing=0; changed=5; allowed document changes=5."
+    },
+    {
+      "check_id": "protected sha-256_050",
+      "category": "Protected SHA-256",
+      "check_name": "no changes outside allowed documents",
+      "expected_result": "0",
+      "actual_result": "0",
+      "status": "PASS",
+      "evidence_source": "7E.5 before/after SHA snapshots",
+      "notes": "New acceptance module/tests/artifacts are listed separately as in-scope additions."
+    },
+    {
+      "check_id": "tests_051",
+      "category": "Tests",
+      "check_name": "571 old pytest node IDs preserved",
+      "expected_result": "571",
+      "actual_result": "571",
+      "status": "PASS",
+      "evidence_source": "7E.4 and 7E.5 node-ID inventories",
+      "notes": ""
+    },
+    {
+      "check_id": "tests_052",
+      "category": "Tests",
+      "check_name": "full pytest run passed",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "7E.5 pytest execution record",
+      "notes": "Collected=585; passed=585; failed=0; skipped=0."
+    },
+    {
+      "check_id": "dependencies_053",
+      "category": "Dependencies",
+      "check_name": "pip check clean",
+      "expected_result": "True",
+      "actual_result": "True",
+      "status": "PASS",
+      "evidence_source": "7E.5 pip-check execution record",
+      "notes": ""
+    },
+    {
+      "check_id": "artifact inventory_054",
+      "category": "Artifact inventory",
+      "check_name": "physical file inventory by group",
+      "expected_result": "{'preparation': 11, 'reference': 26, 'tuning': 172, 'reporting': 40}",
+      "actual_result": "{'preparation': 11, 'reference': 26, 'tuning': 172, 'reporting': 40}",
+      "status": "PASS",
+      "evidence_source": "filesystem walk; includes the retained temporary log as PENDING",
+      "notes": "Counts are compared with the input inventory; the .tmp file is explicitly PENDING and not treated as a completed artifact."
+    }
+  ],
+  "technical_blockers": [
+    "7E.4 report's source_artifact_verification.logical_evaluations is 300, while tuning execution log and candidate×fold inventory establish 150. The 300 corresponds to raw/clipped metric rows. The source report was not modified; a corrected 7E.4 reporting artifact is required before technical handoff."
+  ],
+  "test_inventory": {
+    "before_count": 571,
+    "after_count": 585,
+    "added_count": 14,
+    "removed_count": 0,
+    "old_node_ids_preserved": true,
+    "execution": {
+      "command": ".venv\\Scripts\\python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+      "collected": 585,
+      "passed": 585,
+      "failed": 0,
+      "skipped": 0,
+      "full_suite_exit_code": 0,
+      "scope": "All tests; no research CV/tuning tests run."
+    }
+  },
+  "pip_check": {
+    "command": ".venv\\Scripts\\python.exe -m pip check",
+    "clean": true,
+    "exit_code": 0,
+    "output": "No broken requirements found.",
+    "stderr": ""
+  },
+  "protected_sha256": {
+    "before_snapshot": "outputs/verification/gradient_boosting_cv_7e5_protected_sha256_before.json",
+    "after_snapshot": "outputs/verification/gradient_boosting_cv_7e5_protected_sha256_after.json",
+    "protected_paths": 990,
+    "missing_paths": [],
+    "changed_paths": [
+      "README.md",
+      "docs/AI_USAGE.md",
+      "docs/gradient_boosting_cv_reporting.md",
+      "docs/project_progress.md",
+      "docs/temporal_cross_validation.md"
+    ],
+    "out_of_scope_changes": [],
+    "unchanged_count": 985,
+    "status": "PASS"
+  },
+  "known_limitations": [
+    "Candidate ranking and scores use the same five folds, so selection bias applies.",
+    "Only five expanding temporal folds; these are not independent inferential samples.",
+    "Observed historical weather is not forecast weather available at forecast origin.",
+    "Gap=0 depends on the group's label availability assumption, not verified vendor publication timing.",
+    "The 18-feature schema is confirmed for CV but is not final feature selection.",
+    "No independent outer validation or test evaluation.",
+    "Tuned feature importance is unavailable without refitting; Reference importance cannot stand in for it.",
+    "Results from Washington, D.C. 2011–2012 do not establish performance in Vietnam or 2026–2028."
+  ],
+  "pending_academic_decisions": [
+    "Student interpretations of metrics, hyperparameters, fold variation, selection bias, weather, gap, and generalization.",
+    "Student feature decisions and final model choice.",
+    "Academic acceptance and operational readiness remain false."
+  ],
+  "flags": {
+    "outer_validation_evaluated": false,
+    "test_evaluated": false,
+    "final_model_selected": false,
+    "final_model_refitted": false,
+    "operational_readiness": false,
+    "academic_acceptance": false
+  }
+}

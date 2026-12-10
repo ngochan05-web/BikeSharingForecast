@@ -1,0 +1,116 @@
+{
+  "python_version": "3.13.7",
+  "scikit_learn_version": "1.9.1",
+  "input_schema": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "engineered_schema": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "is_rush_hour",
+    "is_nonworking_peak",
+    "day_period",
+    "hour_workingday"
+  ],
+  "feature_engineering_transformer": {
+    "class": "BikeFeatureEngineer",
+    "learns_target": false,
+    "output_features": 20
+  },
+  "linear_pipeline_steps": [
+    "feature_engineering",
+    "column_transformer"
+  ],
+  "tree_pipeline_steps": [
+    "feature_engineering",
+    "column_transformer"
+  ],
+  "column_transformer": {
+    "remainder": "drop",
+    "sparse_threshold": 0.3,
+    "verbose_feature_names_out": true
+  },
+  "categorical_features": [
+    "season",
+    "mnth",
+    "hr",
+    "weekday",
+    "weathersit",
+    "day_period",
+    "hour_workingday"
+  ],
+  "numerical_features": [
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos"
+  ],
+  "binary_features": [
+    "holiday",
+    "workingday",
+    "is_weekend",
+    "is_rush_hour",
+    "is_nonworking_peak"
+  ],
+  "encoder_configuration": {
+    "handle_unknown": "ignore",
+    "drop": "none",
+    "dtype": "float64",
+    "sparse_output": true
+  },
+  "scaler_configuration": {
+    "with_mean": true,
+    "with_std": true
+  },
+  "sparse_configuration": {
+    "one_hot_sparse_output": true,
+    "column_transformer_sparse_threshold": 0.3
+  },
+  "fit_scope": "train_only",
+  "factory_configuration": {
+    "returns_new_unfitted_objects": true,
+    "supported_strategies": [
+      "linear",
+      "tree"
+    ]
+  },
+  "cross_validation_requirements": [
+    "Clone and fit a new preprocessing Pipeline within each temporal fold.",
+    "Do not reuse a preprocessor fit on all train rows for fold validation."
+  ],
+  "limitations": [
+    "Feature rules were proposed after EDA on the full train period; this can inform earlier time-series folds.",
+    "handle_unknown=ignore maps a valid unseen category to all-zero columns for that field.",
+    "Weather predictors require a forecast or scenario at prediction time.",
+    "Part D does not add a regression estimator."
+  ],
+  "academic_review_status": "pending_student_review"
+}

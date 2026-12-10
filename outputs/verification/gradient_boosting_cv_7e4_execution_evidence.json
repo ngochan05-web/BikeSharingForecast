@@ -1,0 +1,61 @@
+{
+  "step": "7E.4 execution evidence",
+  "notebook": {
+    "path": "notebooks/06_cross_validation_and_tuning.ipynb",
+    "executed": true,
+    "kernel_interpreter": ".venv/Scripts/python.exe",
+    "total_cells": 54,
+    "code_cells": 28,
+    "successful_code_cells": 28,
+    "error_outputs": 0,
+    "preserved_original_source_cells": 48,
+    "fit_or_predict_calls": 0
+  },
+  "pytest": {
+    "collect_before": 566,
+    "collect_after": 571,
+    "added_items": 5,
+    "added_node_ids": [
+      "tests/test_gradient_boosting_cv_reporting.py::test_default_entrypoint_is_inert",
+      "tests/test_gradient_boosting_cv_reporting.py::test_duplicate_or_unmapped_oof_identity_is_rejected",
+      "tests/test_gradient_boosting_cv_reporting.py::test_observation_generation_preserves_student_fields",
+      "tests/test_gradient_boosting_cv_reporting.py::test_saved_oof_rejects_timestamp_actual_and_clipping_mismatch",
+      "tests/test_gradient_boosting_cv_reporting.py::test_saved_oof_validation_uses_row_identity_and_checks_clipping"
+    ],
+    "removed_items": 0,
+    "old_node_ids_preserved": true,
+    "passed": 571,
+    "failed": 0,
+    "skipped": 0,
+    "command": ".venv/Scripts/python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider"
+  },
+  "pip_check": "No broken requirements found.",
+  "visual_qa": {
+    "status": "PASS",
+    "figure_count": 18,
+    "individually_reviewed": 9
+  },
+  "research_execution": {
+    "new_fit_calls": 0,
+    "new_predict_calls": 0,
+    "outer_validation_or_test_used": false
+  },
+  "academic_acceptance": false,
+  "protected_sha256": {
+    "protected_count": 760,
+    "unchanged_count": 754,
+    "allowed_changed_paths": [
+      "README.md",
+      "docs/AI_USAGE.md",
+      "docs/gradient_boosting_cv.md",
+      "docs/project_progress.md",
+      "docs/temporal_cross_validation.md",
+      "notebooks/06_cross_validation_and_tuning.ipynb"
+    ],
+    "out_of_scope_changed_paths": [],
+    "missing_paths": [],
+    "status": "PASS",
+    "before": "outputs/verification/gradient_boosting_cv_7e4_protected_sha256_before.json",
+    "after": "outputs/verification/gradient_boosting_cv_7e4_protected_sha256_after.json"
+  }
+}

@@ -1,0 +1,13 @@
+check_id,status,evidence
+handoff_8a,PASS,8B protocol confirmation and Step 8C authorization verified
+metadata_authorization_scope,PASS,"exactly 3,464 identities; target fields excluded; authorization closed"
+identity_and_timestamp_alignment,PASS,"one-to-one row_identifier + timestamp; 3,464 identities"
+canonical_metrics_preserved,PASS,recomputation max difference 0; frozen records unchanged
+group_partitions,PASS,52 partition checks pass
+missing_hour_policy,PASS,40 expected hours remain missing; no imputation
+figures_visual_review,PASS,15 PNGs visually reviewed; hashes and 300 DPI rechecked
+notebook_execution,PASS,"Notebook 08: 27 cells, 13/13 code cells succeeded; 8B source cells preserved"
+old_test_ids_preserved,PASS,848/848 prior node IDs retained; 14 added
+protected_checksum_scope,PASS,1599 unchanged; 5 allowed; 0 unexpected; 0 missing
+research_fit_predict,PASS,"0 fit, 0 predict, 0 refit, 0 tuning"
+academic_and_operational_status,PASS,both remain false

@@ -1,0 +1,24 @@
+{
+  "primary": "MAE",
+  "secondary": [
+    "RMSE",
+    "R2"
+  ],
+  "raw_and_clipped": true,
+  "clipping": "max(0, raw_prediction)",
+  "round_before_metrics": false,
+  "residual": "actual - clipped_prediction",
+  "undefined_r2": "null plus reason",
+  "rtol": 1e-10,
+  "atol": 1e-10,
+  "criterion": "at least 20% MAE reduction against Hourly Mean fitted on Development and evaluated on observed Test rows",
+  "threshold_formula": "0.8 * hourly_mean_test_mae",
+  "improvement_formula": "100 * (hourly_mean_test_mae - selected_method_test_mae) / hourly_mean_test_mae",
+  "computed_in_7g1": false,
+  "test_threshold_provenance": {
+    "baseline": "hourly_mean",
+    "fit_scope": "development_set",
+    "evaluation_scope": "observed_test_rows",
+    "computed": false
+  }
+}

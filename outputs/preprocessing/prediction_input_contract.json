@@ -1,0 +1,68 @@
+{
+  "contract_version": "1.0",
+  "source_dataset": "UCI Bike Sharing Dataset, hour.csv (historical Washington D.C. data)",
+  "required_input_features": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "input_feature_types": {
+    "season": "int64",
+    "mnth": "int64",
+    "hr": "int64",
+    "holiday": "int64",
+    "weekday": "int64",
+    "workingday": "int64",
+    "weathersit": "int64",
+    "temp": "float64",
+    "atemp": "float64",
+    "hum": "float64",
+    "windspeed": "float64"
+  },
+  "verified_domains": {
+    "calendar_codes": "Use documented/empirically checked integer codes; season mapping remains under group review.",
+    "weather_numeric": "Retain normalized source values; physical-unit conversion is not asserted."
+  },
+  "calendar_consistency_rules": [
+    "hour, weekday, month and date fields must agree with supplied prediction timestamp and Washington D.C. calendar conventions."
+  ],
+  "weather_availability_requirements": "For future operational inputs, weather fields must come from forecasts or an explicit scenario available at prediction time; historical future observations are not known in advance.",
+  "forbidden_columns": [
+    "cnt",
+    "casual",
+    "registered",
+    "instant",
+    "yr",
+    "dteday",
+    "timestamp"
+  ],
+  "engineered_features": [
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "is_rush_hour",
+    "is_nonworking_peak",
+    "day_period",
+    "hour_workingday"
+  ],
+  "unknown_category_policy": "The current encoder uses handle_unknown='ignore'; a valid unseen category produces all-zero encoded columns for that field and should be monitored.",
+  "invalid_input_policy": "Reject values outside verified domains; do not silently clip or recode.",
+  "missing_input_policy": "Reject missing required inputs; no imputer is configured in this preparation stage.",
+  "output_target_definition": "cnt: total bicycle rentals across the system in one hour.",
+  "forecast_horizon_definition": "Operational design target: 24 consecutive hourly predictions; this contract does not establish future forecast accuracy.",
+  "limitations": [
+    "Historical UCI weather is not a future weather forecast.",
+    "Feature rules and season-code interpretation require student review."
+  ],
+  "academic_review_status": "pending_student_review"
+}

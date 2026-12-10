@@ -1,0 +1,22 @@
+{
+  "step": "9D.2",
+  "status": "PASS",
+  "read_only": true,
+  "accepted_summary_artifact_identities": 17,
+  "summary_artifact_reads_per_verified_load": 17,
+  "all_sources_allowlisted": false,
+  "source_sha256_verification": "PASS",
+  "cross_artifact_checks": {
+    "dictionary_rows": 18,
+    "raw_columns": 17,
+    "cleaned_columns": 18,
+    "split_rows_sum": 17379,
+    "dataset_rows": 17379,
+    "missing_values": 0,
+    "missing_hour_timestamps": 165,
+    "expected_naive_hours": 17544
+  },
+  "raw_or_processed_dataset_access": false,
+  "dataset_hashing": false,
+  "method": "Pinned 9D.1 SHA snapshot, allowlist, file size, strict JSON/CSV schema and cross-source summary consistency"
+}

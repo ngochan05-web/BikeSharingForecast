@@ -1,0 +1,5 @@
+﻿method_id,display_name,prediction_type,evaluation_scope,n_samples,mae,rmse,r2,source_artifact,verification_status
+global_mean,Global Mean,clipped,observed_test_rows,3464,174.72225691450654,232.14297767635645,-0.1108654249861476,outputs/final_evaluation/test/final_test_metrics.csv,PASS
+hourly_mean,Hourly Mean,clipped,observed_test_rows,3464,113.45093701671273,166.9904176394208,0.42517790923842724,outputs/final_evaluation/test/final_test_metrics.csv,PASS
+hour_workingday_mean,Hour × Workingday,clipped,observed_test_rows,3464,101.18190972166344,144.51637084369344,0.5694888123250357,outputs/final_evaluation/test/final_test_metrics.csv,PASS
+random_forest_reference,Random Forest Reference,clipped,observed_test_rows,3464,86.25909276366437,123.08346027901418,0.6877159934807124,outputs/final_evaluation/test/final_test_metrics.csv,PASS

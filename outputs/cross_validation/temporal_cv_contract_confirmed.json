@@ -1,0 +1,114 @@
+{
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "outer_temporal_boundaries": {
+    "train": {
+      "start": "2011-01-01 00:00:00",
+      "end": "2012-03-15 23:00:00",
+      "start_date": "2011-01-01",
+      "end_date": "2012-03-15",
+      "row_count": 10437,
+      "actual_ratio": 0.6005523908165027
+    },
+    "validation": {
+      "start": "2012-03-16 00:00:00",
+      "end": "2012-08-07 23:00:00",
+      "start_date": "2012-03-16",
+      "end_date": "2012-08-07",
+      "row_count": 3478,
+      "actual_ratio": 0.2001265895621152
+    },
+    "test": {
+      "start": "2012-08-08 00:00:00",
+      "end": "2012-12-31 23:00:00",
+      "start_date": "2012-08-08",
+      "end_date": "2012-12-31",
+      "row_count": 3464,
+      "actual_ratio": 0.19932101962138213
+    }
+  },
+  "cv_scope": "Only timestamps in the outer train; validation and test are excluded from fold construction.",
+  "fold_membership_reference": "outputs/cross_validation/temporal_cv_membership.csv",
+  "fold_summary_reference": "outputs/cross_validation/temporal_cv_fold_summary.csv",
+  "fold_count": 5,
+  "split_strategy": "Expanding window; chronological; whole-calendar-day validation windows.",
+  "calendar_boundary_policy": "Do not split a calendar date across fold train/validation. Missing hours remain missing; do not impute or insert rows.",
+  "gap_hours": 0,
+  "gap_rationale": "Group-confirmed research assumption: labels for completed hours are available at origin without extra publication delay; there are no target lag/rolling features. Horizon=24 alone is not a reason to set gap=24.",
+  "label_availability_assumption": {
+    "assumption": "Targets for completed hours are available at the forecast origin with no additional publication delay.",
+    "gap_hours": 0,
+    "verified_from_vendor": false,
+    "status": "research assumption confirmed by group; operational publication timing unverified"
+  },
+  "forecast_mode": "fixed-origin 24-hour operational target; each origin issues 24 consecutive hourly predictions.",
+  "forecast_origin_schedule": {
+    "origin_time": "00:00 on each validation calendar day",
+    "issued_predictions_per_origin": 24,
+    "missing_actual_hours": "Do not impute or score missing actuals; score only observed target timestamps.",
+    "confirmation_source": "group follow-up response for Step 7A.1"
+  },
+  "weather_policy": {
+    "retrospective_cv": "historical observed weather may be used as retrospective input",
+    "operational_forecast": "must use weather forecast or explicit scenario available at forecast origin",
+    "observed_weather_is_forecast": false,
+    "operational_weather_source_verified": false
+  },
+  "feature_schema_reference": "outputs/cross_validation/cv_feature_schema_confirmed.json",
+  "baseline_contract": "For each fold, fit Global Mean, Hourly Mean and Hour × Workingday Mean only on that fold's training targets. Predict validation rows without using validation targets for fitting. Use train-only fallback: global mean for unseen hours; hourly mean then global mean for unseen (hour, workingday) pairs. Never reuse outer-train fitted means.",
+  "preprocessing_contract": "For future model CV, create a fresh Pipeline per fold; feature engineering is row-local; fit OneHotEncoder and all learned preprocessing on fold train only; transform validation with the same fitted pipeline. Do not reuse outer-train transformed matrices.",
+  "metric_contract": {
+    "primary": "MAE",
+    "secondary": [
+      "RMSE",
+      "R2"
+    ],
+    "tuning_primary_aggregation": "unweighted_mean_fold_mae",
+    "standard_deviation": "population",
+    "standard_deviation_ddof": 0,
+    "pooled_oof_mae": "additional_summary",
+    "clipping": "max(0, raw_prediction)",
+    "round_before_metrics": false,
+    "raw_predictions_for_diagnostics": true,
+    "random_state": 42,
+    "undefined_r2": "null with reason; preserve metrics module contract"
+  },
+  "tuning_constraints": [
+    "Search only within outer train.",
+    "Use verified temporal folds.",
+    "Do not use outer validation or test to select hyperparameters.",
+    "Use unweighted mean fold MAE as primary tuning aggregation.",
+    "Report population standard deviation (ddof=0) and pooled OOF MAE separately.",
+    "Record candidate and fit counts before search and control compute resources."
+  ],
+  "random_seed": 42,
+  "fold_statistics": {
+    "fold_count": 5,
+    "validation_rows": 5251,
+    "validation_expected_hours": 5280,
+    "validation_missing_hours": 29,
+    "validation_calendar_days": 220,
+    "membership_rows": 41666,
+    "fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+    "test_isolated": true,
+    "random_forest_handoff_status": "pending_historical_test_inventory",
+    "gradient_boosting_handoff_status": "PENDING"
+  },
+  "known_limitations": [
+    "The 7A design has 44-day validation windows; operational 24-hour forecast-origin cadence has not been specified.",
+    "Weather features in historical data are observations, not future weather forecasts.",
+    "The no-delay label availability assumption is not verified with the dataset provider.",
+    "No old snapshot exists to quantify the full history of six evidence-changed features.",
+    "Academic acceptance remains false."
+  ],
+  "pending_student_decisions": [
+    "Review final feature decisions and six evidence-changed items.",
+    "Verify operational weather forecast/scenario source and target publication delay."
+  ],
+  "cv_design_completed": true,
+  "cv_policy_confirmed": true,
+  "cv_execution_completed": false,
+  "tuning_completed": false,
+  "test_evaluated": false,
+  "final_model_selected": false,
+  "academic_acceptance": false
+}

@@ -1,0 +1,5 @@
+split,prediction_type,n_samples,mae,rmse,r2,r2_status,primary_for_initial_experiment,fit_scope,evaluation_scope
+train,raw,10437,9.671086694771805,15.715990946795568,0.9864229396210195,defined,False,train,train
+train,clipped,10437,9.671086694771805,15.715990946795568,0.9864229396210195,defined,True,train,train
+validation,raw,3478,90.0988948150278,123.33556735604701,0.6729442739054752,defined,False,train,validation
+validation,clipped,3478,90.0988948150278,123.33556735604701,0.6729442739054752,defined,True,train,validation

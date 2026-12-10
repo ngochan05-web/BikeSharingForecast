@@ -1,0 +1,149 @@
+{
+  "project_name": "BikeSharingForecast",
+  "dataset_path": "data/processed/hour_cleaned.csv",
+  "temporal_boundary_source": "outputs/eda/eda_scope.json",
+  "target_column": "cnt",
+  "metadata_columns": [
+    "instant",
+    "dteday",
+    "timestamp"
+  ],
+  "raw_feature_columns": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "engineered_feature_columns": [
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "is_rush_hour",
+    "is_nonworking_peak",
+    "day_period",
+    "hour_workingday"
+  ],
+  "split_sizes": {
+    "train": 10437,
+    "validation": 3478,
+    "test": 3464
+  },
+  "available_pipeline_factories": [
+    "src.preprocessing_pipeline.create_linear_preprocessing_pipeline()",
+    "src.preprocessing_pipeline.create_tree_preprocessing_pipeline()"
+  ],
+  "linear_preprocessing_strategy": "OneHotEncoder + StandardScaler for numerical + binary passthrough.",
+  "tree_preprocessing_strategy": "OneHotEncoder + numerical and binary passthrough.",
+  "required_fit_scope": "Pass X_train only to a fresh unfitted preprocessing Pipeline inside each temporal CV fold; transform validation/test only after fitting. Never pass y to preprocessing.",
+  "expected_reference_output_shapes": {
+    "linear": {
+      "train": [
+        10437,
+        116
+      ],
+      "validation": [
+        3478,
+        116
+      ],
+      "test": [
+        3464,
+        116
+      ]
+    },
+    "tree": {
+      "train": [
+        10437,
+        116
+      ],
+      "validation": [
+        3478,
+        116
+      ],
+      "test": [
+        3464,
+        116
+      ]
+    }
+  },
+  "sparse_output_information": [
+    {
+      "strategy": "linear",
+      "split_name": "train",
+      "matrix_type": "csr_matrix",
+      "shape": [
+        10437,
+        116
+      ],
+      "dtype": "float64",
+      "stored_entries": 169786,
+      "actual_nonzero_values": 169786,
+      "matrix_storage_bytes": 2079184,
+      "dense_float64_estimate_bytes": 9685536,
+      "storage_reduction_percentage": 78.53310338219795,
+      "storage_formula": "CSR data.nbytes + indices.nbytes + indptr.nbytes"
+    },
+    {
+      "strategy": "tree",
+      "split_name": "train",
+      "matrix_type": "csr_matrix",
+      "shape": [
+        10437,
+        116
+      ],
+      "dtype": "float64",
+      "stored_entries": 166626,
+      "actual_nonzero_values": 166626,
+      "matrix_storage_bytes": 2041264,
+      "dense_float64_estimate_bytes": 9685536,
+      "storage_reduction_percentage": 78.92461501356249,
+      "storage_formula": "CSR data.nbytes + indices.nbytes + indptr.nbytes"
+    }
+  ],
+  "candidate_model_families": [
+    "LinearRegression",
+    "RandomForestRegressor",
+    "GradientBoostingRegressor"
+  ],
+  "candidate_baselines": [
+    "Global Mean",
+    "Hourly Mean",
+    "Hour and Workingday Mean"
+  ],
+  "candidate_feature_comparisons": [
+    "11 original features",
+    "20 candidate features",
+    "keep both temp and atemp",
+    "temp only",
+    "atemp only",
+    "review redundancy for linear models"
+  ],
+  "temporal_validation_requirements": [
+    "Use chronological validation such as TimeSeriesSplit.",
+    "Fit preprocessing anew within every fold.",
+    "EDA feature rules were proposed using the full train period and may inform earlier folds."
+  ],
+  "test_set_usage_policy": "Do not use the test target to select features, models, or hyperparameters; reserve it for final evaluation.",
+  "known_limitations": [
+    "No model has been trained and no performance metric exists.",
+    "Weather inputs require forecast/scenario data for operational use.",
+    "Historical 2011–2012 data do not establish 2026–2028 forecast accuracy."
+  ],
+  "technical_readiness": true,
+  "academic_review_status": "pending_student_review",
+  "remaining_student_tasks": [
+    "Review and decide candidate features.",
+    "Explain the schema, pipeline and leakage controls.",
+    "Verify instructor requirements and complete academic interpretation."
+  ],
+  "fitted_objects_included": false,
+  "model_training_performed": false
+}

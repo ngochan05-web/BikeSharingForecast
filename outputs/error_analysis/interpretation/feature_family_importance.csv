@@ -1,0 +1,4 @@
+feature_family,parent_feature_count,transformed_column_count,grouped_importance,importance_percent,cumulative_importance
+Temporal,8,48,0.527170146600682,52.717014660068195,0.527170146600682
+Calendar and day type,5,58,0.17793572450094253,17.793572450094253,0.7051058711016245
+Environmental,5,8,0.29489412889837574,29.489412889837574,1.0000000000000002

@@ -1,0 +1,92 @@
+{
+  "confirmation_scope": "Initial temporal CV and tuning conventions only; not final feature selection or academic acceptance.",
+  "confirmation_source": "Group confirmation in the user instruction for Step 7A.1; no signature or member attribution recorded.",
+  "feature_policy": {
+    "candidate_feature_count": 18,
+    "raw_input_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "derived_features": [
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "day_period",
+      "hour_workingday"
+    ],
+    "temporarily_excluded": {
+      "is_rush_hour": "Selected with outer-train cnt evidence; excluded to avoid carrying later-window target-guided choices into earlier folds.",
+      "is_nonworking_peak": "Selected with outer-train cnt evidence; excluded for the same reason."
+    },
+    "day_period_rule": {
+      "night": "00-05",
+      "morning": "06-11",
+      "afternoon": "12-17",
+      "evening": "18-23"
+    },
+    "selection_is_final": false,
+    "prior_evidence_snapshot_available": false
+  },
+  "forecast_policy": {
+    "mode": "fixed_origin_24_hour",
+    "horizon_hours": 24,
+    "predictions_per_origin": 24,
+    "origin_schedule": "one origin at 00:00 on each validation calendar day",
+    "target_future_values_used": false,
+    "target_lag_or_rolling_features": false,
+    "model_refit_within_fold_validation": false,
+    "schedule_confirmation_source": "group follow-up response for Step 7A.1"
+  },
+  "label_availability_assumption": {
+    "assumption": "Targets for completed hours are available at the forecast origin with no additional publication delay.",
+    "gap_hours": 0,
+    "verified_from_vendor": false,
+    "status": "research assumption confirmed by group; operational publication timing unverified"
+  },
+  "weather_policy": {
+    "retrospective_cv": "historical observed weather may be used as retrospective input",
+    "operational_forecast": "must use weather forecast or explicit scenario available at forecast origin",
+    "observed_weather_is_forecast": false,
+    "operational_weather_source_verified": false
+  },
+  "metric_policy": {
+    "primary": "MAE",
+    "secondary": [
+      "RMSE",
+      "R2"
+    ],
+    "tuning_primary_aggregation": "unweighted_mean_fold_mae",
+    "standard_deviation": "population",
+    "standard_deviation_ddof": 0,
+    "pooled_oof_mae": "additional_summary",
+    "clipping": "max(0, raw_prediction)",
+    "round_before_metrics": false,
+    "raw_predictions_for_diagnostics": true,
+    "random_state": 42,
+    "undefined_r2": "null with reason; preserve metrics module contract"
+  },
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "limitations": [
+    "The 7A design has 44-day validation windows; operational 24-hour forecast-origin cadence has not been specified.",
+    "Weather features in historical data are observations, not future weather forecasts.",
+    "The no-delay label availability assumption is not verified with the dataset provider.",
+    "No old snapshot exists to quantify the full history of six evidence-changed features.",
+    "Academic acceptance remains false."
+  ],
+  "pending_decisions": [
+    "Review final feature decisions and six evidence-changed items.",
+    "Verify operational weather forecast/scenario source and target publication delay."
+  ],
+  "academic_acceptance": false
+}

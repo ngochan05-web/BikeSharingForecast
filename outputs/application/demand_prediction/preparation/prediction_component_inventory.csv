@@ -1,0 +1,7 @@
+﻿component,module,responsibility,status
+Demand Prediction page,bikeflow_app/pages/demand_prediction.py,existing route entry point delegates to view,implemented
+Request preparation UI,bikeflow_app/ui/demand_prediction_view.py,"forms, accepted metadata summary, preview, empty/locked result and export state",implemented
+Calendar/input adapter,bikeflow_app/services/prediction_request_service.py,date/hour to canonical raw rows and separate metadata,implemented
+Input Validator,bikeflow_app/services/input_validator.py,reused canonical schema/domain validation,reused
+Prediction Service,bikeflow_app/services/prediction_service.py,isolated fake-predictor tests only; production path not invoked,reused
+Export Service,bikeflow_app/services/export_service.py,synthetic CSV bytes test; UI remains disabled,reused

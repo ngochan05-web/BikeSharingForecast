@@ -1,0 +1,41 @@
+{
+  "selection_scope": "Step 7F.4; application of the user-confirmed policy to verified saved outer-validation results",
+  "candidate_count": 8,
+  "eligible_method_ids": [
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean",
+    "linear_regression_cv",
+    "random_forest_reference",
+    "random_forest_tuned",
+    "gradient_boosting_reference",
+    "gradient_boosting_tuned"
+  ],
+  "decision": {
+    "decision_status": "unique_policy_winner",
+    "selected_method_id": "random_forest_reference",
+    "remaining_tied_method_ids": [],
+    "candidate_count": 8,
+    "stages": [
+      {
+        "metric": "clipped_mae",
+        "direction": "min",
+        "best_value": 90.40283668775157,
+        "remaining_method_ids": [
+          "random_forest_reference"
+        ]
+      }
+    ],
+    "used_cv_sd_runtime_complexity_or_method_id": false,
+    "used_weighted_score_or_practical_margin": false,
+    "rtol": 1e-10,
+    "atol": 1e-10
+  },
+  "selected_method_id": "random_forest_reference",
+  "runner_up_method_id": "random_forest_tuned",
+  "top_two_clipped_mae_absolute_difference": 0.049866733755038695,
+  "top_two_clipped_mae_relative_to_runner_up_pct": 0.05513017507355348,
+  "selection_rationale": "Unique method selected by full-precision clipped MAE under confirmed policy; RMSE and R² were not needed as tie-breaks.",
+  "academic_acceptance": false,
+  "test_evaluated": false
+}

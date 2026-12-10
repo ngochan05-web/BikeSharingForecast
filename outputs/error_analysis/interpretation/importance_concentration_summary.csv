@@ -1,0 +1,11 @@
+threshold,minimum_feature_count,achieved_cumulative_importance,scope
+0.5,3,0.5457313462887673,transformed
+0.75,7,0.777262276605528,transformed
+0.8,8,0.8091930308738314,transformed
+0.9,15,0.9063434669760734,transformed
+0.95,27,0.9502728414647255,transformed
+0.5,3,0.5674845582556309,grouped_parent
+0.75,6,0.7959521627951556,grouped_parent
+0.8,7,0.8412636413301994,grouped_parent
+0.9,10,0.9173196739388227,grouped_parent
+0.95,12,0.9500079687815249,grouped_parent

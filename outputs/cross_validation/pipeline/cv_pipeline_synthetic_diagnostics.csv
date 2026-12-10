@@ -1,0 +1,5 @@
+fixture_id,strategy,input_rows,raw_column_count,engineered_column_count,transformed_column_count,matrix_type,dtype,unknown_validation_categories,finite_values,input_mutated
+synthetic_fold_A,linear,3,11,18,41,csr_matrix,float64,"season,mnth,hr,weekday,weathersit,day_period,hour_workingday",True,False
+synthetic_fold_A,tree,3,11,18,41,csr_matrix,float64,"season,mnth,hr,weekday,weathersit,day_period,hour_workingday",True,False
+synthetic_fold_B,linear,3,11,18,41,csr_matrix,float64,,True,False
+synthetic_fold_B,tree,3,11,18,41,csr_matrix,float64,,True,False

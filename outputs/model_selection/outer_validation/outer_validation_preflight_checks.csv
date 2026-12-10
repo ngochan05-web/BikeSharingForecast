@@ -1,0 +1,17 @@
+﻿check_id,status,evidence,actual,expected
+historical_7f2_handoff_preserved,PASS,preparation true; historical research authorization remains false,,
+random_forest_technical_acceptance,PASS,outputs\cross_validation\random_forest\acceptance\random_forest_cv_final_report.json,,
+random_forest_recovered_oof_provenance,PASS,7D.5 recovered OOF and timestamp recovery report,,
+gradient_boosting_corrected_acceptance,PASS,outputs\cross_validation\gradient_boosting\acceptance\gradient_boosting_cv_final_report.json,,
+gradient_boosting_7e5_1_correction_provenance,PASS,outputs\cross_validation\gradient_boosting\corrections\7e5_1\gradient_boosting_cv_reacceptance_report.json,,
+eight_candidate_registry_and_configurations,PASS,8 IDs/configuration fingerprints matched source and factory,,
+confirmed_feature_schema_18,PASS,"11 raw + 7 derived; 7 categorical, 8 numerical, 3 binary",,
+dataset_fingerprint,PASS,SHA-256 over file bytes; no CSV parsing of outer-test values,e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1,e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1
+outer_split_metadata,PASS,"{'train': {'start': '2011-01-01 00:00:00', 'end': '2012-03-15 23:00:00', 'start_date': '2011-01-01', 'end_date': '2012-03-15', 'row_count': 10437, 'actual_ratio': 0.6005523908165027}, 'validation': {'start': '2012-03-16 00:00:00', 'end': '2012-08-07 23:00:00', 'start_date': '2012-03-16', 'end_date': '2012-08-07', 'row_count': 3478, 'actual_ratio': 0.2001265895621152}, 'test': {'start': '2012-08-08 00:00:00', 'end': '2012-12-31 23:00:00', 'start_date': '2012-08-08', 'end_date': '2012-12-31', 'row_count': 3464, 'actual_ratio': 0.19932101962138213}}",,
+atomic_output_write_probe,PASS,temporary file fsync + same-directory os.replace + read-back,,
+step_scoped_user_authorization,PASS,"Current user request: BƯỚC 7F.3, section 3; authorization is limited to this step's eight method evaluations.",,
+policy_and_candidate_eligibility_confirmed,PASS,new 7F.3 records bound to source authorization; historical 7F.1 proposal remains unchanged,,
+outer_test_guard_and_selection_lock,PASS,test access=false; final selection/refit=false,,
+scoped_data_rows,PASS,read_csv nrows=13915; no outer-test row values parsed,13915,13915
+train_validation_boundaries,PASS,typed timestamps from scoped records,2011-01-01 00:00:00..2012-08-07 23:00:00,2011-01-01 00:00:00..2012-08-07 23:00:00
+unique_row_identity_and_alignment,PASS,scoped DataFrame indexes and metadata,unique instant IDs; aligned X/y/metadata,no duplicates or misalignment

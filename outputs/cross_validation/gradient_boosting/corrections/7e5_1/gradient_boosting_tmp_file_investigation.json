@@ -1,0 +1,33 @@
+{
+  "path": "outputs/cross_validation/gradient_boosting/tuning/.gradient_boosting_tuning_execution_log.json.tmp",
+  "size_bytes": 36548,
+  "sha256": "ca416cf27fae7c0b3b4d5121c6c748bcd0288bc8e7904f8beda8292e3d2b34a6",
+  "strict_json_valid": true,
+  "step": "7E.3",
+  "status": "RUNNING",
+  "attempt_id": "gb-tuning-20261207T160535",
+  "accounting": null,
+  "completed_evaluations_count": 91,
+  "referenced_by": [
+    "src/gradient_boosting_cv_acceptance.py (7E.5.1 audit only)",
+    "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_artifact_manifest.csv",
+    "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_final_report.json"
+  ],
+  "relationship_to_permission_error": "The finalized execution log records the Windows replace retry and checkpoint resume. This uniquely named stale .tmp has RUNNING status and is not referenced by source execution code; no evidence connects this exact file to the PermissionError event.",
+  "classification": "PENDING_NONBLOCKING_SUPERSEDED_PARTIAL_ATTEMPT_LOG",
+  "reason": "The .tmp remains an incomplete historical attempt with 91 completed entries and is retained. The final COMPLETE log and full verified checkpoint/reuse inventory supersede it and cover all 150 candidate-fold pairs; exact causal linkage to the PermissionError is not asserted.",
+  "expected_logical_evaluations": 150,
+  "completed_pairs_present_in_final_execution_log": 91,
+  "all_tmp_pairs_represented_by_final_complete_execution_log": true,
+  "all_tmp_pairs_finally_complete": true,
+  "tmp_reference_reuses": 91,
+  "tmp_source_metadata": "The stale log records 91/150 complete checkpoint reuses; all 91 identities are present as COMPLETE in the later final execution log. Final log records a Windows PermissionError during checkpoint-only resume after 90 prior reuses and a retry strategy, but it does not contain the temporary file path or attempt ID.",
+  "reference_audit": {
+    "source_execution_log": "The finalized execution log does not name or load this temporary path; it independently records the 150 completed candidate/fold pairs and the replace-retry deviation.",
+    "checkpoint_records": "No checkpoint references this temporary-log path. The log contents list 91 candidate/fold identities; all 91 identities are COMPLETE in the finalized execution log.",
+    "source_group_manifest": "The 7E.5 acceptance manifest inventories the file as a physical .tmp and marks it PENDING; the final acceptance report also lists it under uncommitted temporary files.",
+    "current_module_reference": "src/gradient_boosting_cv_acceptance.py reads the path only for this 7E.5.1 integrity audit (strict JSON, status, pair-subset and SHA verification). The reporting/tuning execution path does not use it as a completed result.",
+    "tuning_writer_reference": "src/gradient_boosting_cv_tuning.py writes attempt-specific temporary names; no code path was found that resumes research from this fixed stale filename."
+  },
+  "integrity_impact": "Non-blocking for completed tuning results: the file is retained, incomplete, and not accepted as a checkpoint/evaluation source; its 91 candidate-fold identities are all covered by the final COMPLETE execution log and the full checkpoint/reuse verification."
+}

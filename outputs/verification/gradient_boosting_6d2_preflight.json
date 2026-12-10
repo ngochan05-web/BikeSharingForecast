@@ -1,0 +1,48 @@
+{
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "sklearn_version": "1.9.1",
+  "dataset_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "dataset_rows": 17379,
+  "raw_feature_count": 11,
+  "engineered_feature_count": 20,
+  "split_counts": {
+    "train": 10437,
+    "validation": 3478,
+    "test": 3464
+  },
+  "time_ranges": {
+    "train": {
+      "start": "2011-01-01 00:00:00",
+      "end": "2012-03-15 23:00:00"
+    },
+    "validation": {
+      "start": "2012-03-16 00:00:00",
+      "end": "2012-08-07 23:00:00"
+    },
+    "test": {
+      "start": "2012-08-08 00:00:00",
+      "end": "2012-12-31 23:00:00"
+    }
+  },
+  "evidence_changed_features": [
+    "day_period",
+    "hr",
+    "is_rush_hour",
+    "is_weekend",
+    "weekday",
+    "workingday"
+  ],
+  "baseline_metric_rows": 6,
+  "linear_metric_rows": 4,
+  "random_forest_metric_rows": 4,
+  "validation_alignment": {
+    "baseline": true,
+    "linear_regression": true,
+    "random_forest": true
+  },
+  "linear_regression_technical_acceptance": true,
+  "random_forest_handoff_status": "pending_historical_test_inventory",
+  "random_forest_artifacts_allowed_for_initial_comparison": true,
+  "test_target_selected_or_summarized": false,
+  "test_metrics_present_in_prior_artifacts": false
+}

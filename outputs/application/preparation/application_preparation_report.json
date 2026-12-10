@@ -1,0 +1,222 @@
+{
+  "step": "9A",
+  "technical_preparation_complete": true,
+  "input_handoff": "outputs/error_analysis/acceptance/step9_handoff.json",
+  "input_handoff_validation_errors": [],
+  "final_model": {
+    "method_id": "random_forest_reference",
+    "artifact": {
+      "path": "outputs/final_evaluation/refit/models/random_forest_reference.joblib",
+      "size_bytes": 120468067,
+      "sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+      "checksum_matches": true,
+      "deserialized": false,
+      "access_mode": "bytes hash only"
+    },
+    "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+    "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+    "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4"
+  },
+  "requirements": {
+    "functional_count": 21,
+    "nonfunctional_count": 16,
+    "page_count": 7
+  },
+  "check_counts": {
+    "PASS": 15,
+    "FAIL": 0,
+    "PENDING": 2
+  },
+  "checks": [
+    {
+      "check_id": "step8_handoff_valid",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "8F canonical handoff flags and authorization boundaries checked; valid",
+      "note": ""
+    },
+    {
+      "check_id": "locked_model_configuration_provenance",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "method=random_forest_reference; reference=reference; config/schema fingerprints cross-checked",
+      "note": ""
+    },
+    {
+      "check_id": "model_artifact_path_size_and_checksum",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "outputs/final_evaluation/refit/models/random_forest_reference.joblib; size=120468067; bytes SHA-256 matched acceptance, sidecar and 8F handoff=True; deserialized=false",
+      "note": ""
+    },
+    {
+      "check_id": "final_refit_scope_metadata",
+      "status": "PASS",
+      "blocking": false,
+      "evidence": "saved refit report states complete=True; development metadata rows=13915; no source data opened",
+      "note": ""
+    },
+    {
+      "check_id": "locked_raw_and_engineered_schema",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "raw=11 and derived=7; ordered schemas match lock and confirmed CV schema; prohibited fields absent=True",
+      "note": ""
+    },
+    {
+      "check_id": "legacy_input_contract_schema_reconciliation",
+      "status": "PENDING",
+      "blocking": false,
+      "evidence": "saved prediction_input_contract engineered_features=['hour_sin', 'hour_cos', 'month_sin', 'month_cos', 'is_weekend', 'is_rush_hour', 'is_nonworking_peak', 'day_period', 'hour_workingday']; locked model schema=['hour_sin', 'hour_cos', 'month_sin', 'month_cos', 'is_weekend', 'day_period', 'hour_workingday']; historical contract preserved",
+      "note": "Resolve contract provenance before 9B service implementation; 9A uses the locked model schema without editing the historical contract."
+    },
+    {
+      "check_id": "step8_handoff_input_contract_reconciliation",
+      "status": "PENDING",
+      "blocking": false,
+      "evidence": "8F handoff raw_schema length=0 and prediction_policy=None; locked raw schema length=11 and policy=max(0, raw_prediction); source handoff preserved",
+      "note": "Use the locked model metadata as the 9A contract source; resolve the incomplete historical handoff fields before 9B implementation."
+    },
+    {
+      "check_id": "environment_versions_and_dependencies",
+      "status": "PASS",
+      "blocking": false,
+      "evidence": "model runtime exact matches={'python': True, 'scikit-learn': True, 'numpy': True, 'pandas': True, 'joblib': True}; app packages present={'streamlit': True, 'pandas': True, 'numpy': True, 'plotly': True, 'matplotlib': True, 'scikit-learn': True, 'joblib': True, 'pytest': True}",
+      "note": ""
+    },
+    {
+      "check_id": "final_evaluation_acceptance_inherited",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "saved final evaluation technical status=True; academic/operational flags remain false",
+      "note": ""
+    },
+    {
+      "check_id": "authorization_boundaries_preserved",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "No model load, demo prediction, research execution, data access, weather API or deployment authorized in 9A",
+      "note": ""
+    },
+    {
+      "check_id": "application_directory_collision_avoided",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Proposed root app.py with application/ package; no app.py and app/ package collision; no application files existed at preflight",
+      "note": ""
+    },
+    {
+      "check_id": "application_requirements_and_contracts_defined",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Functional/nonfunctional requirements, page/artifact registries, model/input/output and authorization contracts are generated",
+      "note": ""
+    },
+    {
+      "check_id": "no_research_execution_or_source_data_access",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "9A preparation reads saved metadata and hashes pinned model bytes only; fit=0, predict=0, deserialization=0, dataset access=0",
+      "note": ""
+    },
+    {
+      "check_id": "synthetic_regression_tests",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "tests/test_application_protocol.py: 9/9 passed; new node IDs=9",
+      "note": ""
+    },
+    {
+      "check_id": "full_project_pytest_and_node_preservation",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "before=928; after=937; preserved=928; added=9; failed=0; skipped=0",
+      "note": ""
+    },
+    {
+      "check_id": "pip_check",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "No broken requirements found.",
+      "note": ""
+    },
+    {
+      "check_id": "protected_sha256_scope",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "baseline=1768; unchanged=1765; allowed=3; unexpected=0; missing=0; new=26; datasets excluded/not accessed",
+      "note": ""
+    }
+  ],
+  "blocking_failures": [],
+  "blocking_pending": [],
+  "pending_decision_count": 14,
+  "pending_decisions": [
+    "DEC01",
+    "DEC02",
+    "DEC03",
+    "DEC07",
+    "DEC08",
+    "DEC09",
+    "DEC10",
+    "DEC11",
+    "DEC12",
+    "DEC13",
+    "DEC14",
+    "DEC15",
+    "DEC16",
+    "DEC17"
+  ],
+  "known_schema_discrepancy": "Legacy prediction_input_contract lists is_rush_hour/is_nonworking_peak; locked final model schema has seven safe derived features. The 8F handoff also carries an empty raw_schema and null prediction_policy. Historical artifacts were not edited; use the lock for 9A and resolve provenance before 9B implementation.",
+  "application_execution": {
+    "research_fit": 0,
+    "research_predict": 0,
+    "model_deserialization": 0,
+    "demo_prediction": 0,
+    "dataset_access": 0,
+    "weather_api_calls": 0
+  },
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "application_implementation_started": false,
+  "verification": {
+    "test_inventory": {
+      "before_count": 928,
+      "after_count": 937,
+      "preserved_old_count": 928,
+      "added_count": 9,
+      "removed_count": 0
+    },
+    "full_pytest": {
+      "collected": 937,
+      "passed": 937,
+      "failed": 0,
+      "skipped": 0,
+      "summary": "937 passed in 26.19s"
+    },
+    "pip_check": {
+      "step": "9A",
+      "command": ".venv/Scripts/python.exe -m pip check",
+      "status": "PASS",
+      "exit_code": 0,
+      "output": "No broken requirements found."
+    },
+    "protected_sha256": {
+      "baseline_file_count": 1768,
+      "unchanged_count": 1765,
+      "allowed_modification_count": 3,
+      "unexpected_modification_count": 0,
+      "missing_count": 0,
+      "new_path_count": 26,
+      "status": "PASS"
+    }
+  },
+  "execution_counts": {
+    "research_fit": 0,
+    "research_predict": 0,
+    "model_deserialization": 0,
+    "demo_prediction": 0,
+    "dataset_access": 0,
+    "weather_api_calls": 0
+  }
+}

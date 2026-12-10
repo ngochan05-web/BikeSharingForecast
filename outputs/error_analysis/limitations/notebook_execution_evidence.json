@@ -1,0 +1,16 @@
+{
+  "step": "8E",
+  "notebook": "notebooks/08_error_analysis.ipynb",
+  "total_cells": 58,
+  "code_cells": 26,
+  "code_cells_succeeded": 26,
+  "code_cells_failed": 0,
+  "execution_environment": ".venv/Scripts/python.exe via temporary Jupyter kernel spec",
+  "execution_scope": "saved reports/artifacts only",
+  "source_dataset_read": false,
+  "model_loaded": false,
+  "research_fit_count": 0,
+  "research_predict_count": 0,
+  "old_41_cell_source_prefix_preserved": true,
+  "new_8e_code_cells": 6
+}

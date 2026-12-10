@@ -1,0 +1,234 @@
+{
+  "cell_count": 38,
+  "code_cell_count": 15,
+  "cells": [
+    {
+      "index": 0,
+      "cell_type": "markdown",
+      "source_sha256": "37d38d0f24e7d80ba1552268a7120804d9ab8cd0c689839e35d484f45b2248d5",
+      "source": "# Bước 6 — Baseline và huấn luyện mô hình\n \n Notebook trình bày Phần A (baseline) và Phần B (Linear Regression ban đầu). Kết quả được đọc từ artifact đã tạo; không fit lại mô hình trong notebook. Chỉ dùng train/validation; không đánh giá test. Nhóm tự kiểm chứng kết quả và viết nhận định."
+    },
+    {
+      "index": 1,
+      "cell_type": "markdown",
+      "source_sha256": "a59cf4e51691592f1fb205078f65da8f7f9aab649e1d94cecabb6ac4501818c6",
+      "source": "## A1 — Phạm vi và chia dữ liệu theo thời gian\n \n Ranh giới đọc từ `outputs/eda/eda_scope.json`. Dữ liệu được giữ đúng thứ tự thời gian; không shuffle. Mọi trung bình của baseline được fit từ train. Validation chỉ dùng để đánh giá. Test được giữ lại và không được sử dụng ở Phần A."
+    },
+    {
+      "index": 2,
+      "cell_type": "code",
+      "source_sha256": "74847a36b69f56fd026bd8988723298eff8cda451b4b1483473cc0443e37b262",
+      "source": "from pathlib import Path\n import json\n import sys\n import pandas as pd\n from IPython.display import display, Image\n PROJECT_ROOT = next(parent for parent in (Path.cwd(), *Path.cwd().parents) if (parent / 'src').is_dir())\n sys.path.insert(0, str(PROJECT_ROOT))\n from src.baselines import OUTPUT_DIR, FIGURES_DIR, REPORT_PATH\n \n # Read existing baseline artifacts; do not refit or overwrite them in the notebook.\n report = json.loads(REPORT_PATH.read_text(encoding='utf-8'))\n result = {'figures': [path.name for path in sorted(FIGURES_DIR.glob('0*.png'))]}\n print('Train:', report['temporal_split']['train'])\n print('Validation:', report['temporal_split']['validation'])\n print('Test evaluated:', report['test_set_usage']['evaluated'])\n"
+    },
+    {
+      "index": 3,
+      "cell_type": "markdown",
+      "source_sha256": "fe0eb812832d8235b95dec74056fc5a8780dfd9c52feebaa1f24a74e03abfe36",
+      "source": "## A2 — MAE, RMSE và R²\n \n MAE là sai số tuyệt đối trung bình, dễ đọc theo lượt thuê/giờ. RMSE phạt sai số lớn mạnh hơn. R² so sánh sai số với dự đoán bằng trung bình; R² có thể âm. Nếu target hằng hoặc chỉ có một quan sát, R² không xác định và được ghi rõ thay vì thay bằng số giả."
+    },
+    {
+      "index": 4,
+      "cell_type": "code",
+      "source_sha256": "c441510258b4ea4cc2db5916fd6147c83cf0b162b740e7e5e6241cdc0f511576",
+      "source": "metrics = pd.read_csv(OUTPUT_DIR / 'baseline_metrics.csv')\n display(metrics)"
+    },
+    {
+      "index": 5,
+      "cell_type": "markdown",
+      "source_sha256": "d20b2d90041b652311853f05a3a3bb5a83b81d721133266bda9534591ab26666",
+      "source": "## A3–A5 — Ba baseline và fallback\n \n Global Mean dùng một trung bình train. Hourly Mean dùng trung bình theo giờ; nếu giờ hợp lệ chưa xuất hiện, dùng Global Mean train. Hour × Workingday dùng trung bình theo cặp; nếu cặp chưa xuất hiện, lần lượt fallback sang trung bình theo giờ rồi Global Mean. Các bảng profile giữ mean/median/std là thiếu khi nhóm không có quan sát và ghi fallback riêng."
+    },
+    {
+      "index": 6,
+      "cell_type": "code",
+      "source_sha256": "da67b64017b91ea021da171e33a3d32225f38128455d141c2f1b67d7b8a1f880",
+      "source": "hourly_profile = pd.read_csv(OUTPUT_DIR / 'hourly_mean_profile.csv')\n pair_profile = pd.read_csv(OUTPUT_DIR / 'hour_workingday_mean_profile.csv')\n display(hourly_profile)\n display(pair_profile)"
+    },
+    {
+      "index": 7,
+      "cell_type": "markdown",
+      "source_sha256": "1e681c615c561f08b6c468076f6e53ee70bfd914f09c7beaf9659a61aae0cd31",
+      "source": "## A6–A8 — So sánh và biểu đồ\n \n Bảng improvements so sánh các baseline trên cùng split. Giá trị dương biểu thị MAE giảm so với Global Mean; đây chỉ là so sánh baseline ban đầu. Đồ thị tuần đầu validation dùng đúng khoảng lịch đã định trước và để trống giờ không có quan sát, không gán nhu cầu bằng 0."
+    },
+    {
+      "index": 8,
+      "cell_type": "code",
+      "source_sha256": "13a96d638241f74b9015646a2e36040074d4f766e86560dca13adf23830595f8",
+      "source": "display(pd.read_csv(OUTPUT_DIR / 'baseline_improvement.csv'))\n display(pd.read_csv(OUTPUT_DIR / 'baseline_validation_predictions.csv').head())\n for image_name in result['figures']:\n     display(Image(filename=str(FIGURES_DIR / image_name)))"
+    },
+    {
+      "index": 9,
+      "cell_type": "markdown",
+      "source_sha256": "dd0d79253ed46c359f72c2c8442aa8cd4b525dd5f4bd3190a4c110f8333837f0",
+      "source": "## A9 — Câu hỏi nhận định do nhóm hoàn thiện\n \n 1. Vì sao Global Mean có thể bỏ qua quy luật theo giờ?\n 2. Hourly Mean giảm MAE bao nhiêu so với Global Mean trên validation?\n 3. Hour × Workingday có cải thiện so với Hourly Mean không?\n 4. Chênh lệch train và validation nói gì về khả năng khái quát?\n 5. MAE, RMSE và R² bổ sung thông tin cho nhau ra sao?\n 6. Vì sao các kết quả này chưa chứng minh hiệu quả mô hình học máy?\n \n **Nhận định của nhóm:** _Hãy tự viết và đối chiếu số liệu trước khi nộp._"
+    },
+    {
+      "index": 10,
+      "cell_type": "code",
+      "source_sha256": "2b700a0c2cf08302246d95d96db639ad2e09e4b999fa818217a7db82f6dc16b7",
+      "source": "observations = pd.read_csv(OUTPUT_DIR / 'baseline_observations.csv', keep_default_na=False)\n display(observations[['observation_id', 'calculated_evidence', 'student_observation', 'limitation', 'review_status']])"
+    },
+    {
+      "index": 11,
+      "cell_type": "markdown",
+      "source_sha256": "f43d69e2a839bce0cbc0ddbed5f57367a51df1ade74de78e8da3be124caddb5b",
+      "source": "## A10 — Checklist Phần A\n \n - [ ] Xác nhận số dòng và ranh giới train/validation từ scope.\n - [ ] Giải thích được ba phương pháp và fallback.\n - [ ] Xác minh chỉ train được dùng để fit trung bình.\n - [ ] Viết nhận định và hạn chế bằng lời của nhóm.\n - [ ] Xác nhận trạng thái nghiệm thu học thuật.\n \n ## Phần B — Linear Regression\n \n ## Phần C — Random Forest\n \n ## Phần D — Gradient Boosting\n \n ## Phần E — Tổng hợp mô hình"
+    },
+    {
+      "index": 12,
+      "cell_type": "markdown",
+      "source_sha256": "37d38d0f24e7d80ba1552268a7120804d9ab8cd0c689839e35d484f45b2248d5",
+      "source": "# Bước 6 — Baseline và huấn luyện mô hình\n \n Notebook trình bày Phần A (baseline) và Phần B (Linear Regression ban đầu). Kết quả được đọc từ artifact đã tạo; không fit lại mô hình trong notebook. Chỉ dùng train/validation; không đánh giá test. Nhóm tự kiểm chứng kết quả và viết nhận định."
+    },
+    {
+      "index": 13,
+      "cell_type": "markdown",
+      "source_sha256": "627a87907098b08fe7edde010c2e55953828e9bd9e9a939f9b5b98c7d758b290",
+      "source": "## B — Linear Regression\n \n Phần này trình bày artifact của lần thử ban đầu. Pipeline đã fit trên train; validation chỉ dùng để đánh giá. Chính sách chính là clipped prediction và MAE theo quyết định của nhóm. Không có đánh giá test. Nhóm cần tự xem xét và viết nhận định."
+    },
+    {
+      "index": 14,
+      "cell_type": "markdown",
+      "source_sha256": "8f43e7bdefffea1f513aad2d31f94a7e1cf7d4d31075d94f3529fe1f032de166",
+      "source": "### B1 — Kết quả và so sánh baseline\n \n Bảng dưới đọc trực tiếp từ artifact đã tạo; notebook không fit lại mô hình. Raw metrics được giữ để đối chiếu, còn clipped là kết quả chính của thí nghiệm."
+    },
+    {
+      "index": 15,
+      "cell_type": "code",
+      "source_sha256": "0696dfcda645b9323c408b4ea53b66625bb1d1a0202b974705bf285a5e68f616",
+      "source": "from IPython.display import display, Image\n from pathlib import Path\n import json\n import pandas as pd\n LR_DIR = PROJECT_ROOT / 'outputs' / 'models' / 'linear_regression'\n lr_report = json.loads((LR_DIR / 'linear_regression_report.json').read_text(encoding='utf-8'))\n lr_metrics = pd.read_csv(LR_DIR / 'linear_regression_metrics.csv')\n lr_comparison = pd.read_csv(LR_DIR / 'linear_regression_baseline_comparison.csv')\n lr_diagnostics = pd.read_csv(LR_DIR / 'linear_regression_prediction_diagnostics.csv')\n print('Train/validation only; test evaluated:', lr_report['data_scope']['test_evaluated'])\n display(lr_metrics)\n display(lr_comparison[lr_comparison['split'].eq('validation')])"
+    },
+    {
+      "index": 16,
+      "cell_type": "markdown",
+      "source_sha256": "3cc1e421a6fcb3a5a3d8232bf7e764ed8707efcbf924ed883cd631f9dc415a57",
+      "source": "### B2 — Hệ số và giới hạn diễn giải\n \n Tên hệ số được lấy từ feature names thực tế của ColumnTransformer và căn theo estimator. Hệ số phụ thuộc scale/cách mã hóa; chúng không phải feature importance hay quan hệ nhân quả. Với One-Hot đầy đủ, intercept và các biến dư thừa, đa cộng tuyến có thể làm diễn giải từng hệ số kém ổn định.\n \n **Nhóm tự nhận xét:** hệ số nào cần thận trọng khi giải thích và vì sao?"
+    },
+    {
+      "index": 17,
+      "cell_type": "code",
+      "source_sha256": "d184b9d89c20fd994f215a07810c00a96458807a917a8466710226a9bb32d219",
+      "source": "lr_coefficients = pd.read_csv(LR_DIR / 'linear_regression_coefficients.csv')\n print('Intercept:', lr_report['model']['intercept'], '| coefficient count:', len(lr_coefficients))\n display(lr_coefficients.head(20))"
+    },
+    {
+      "index": 18,
+      "cell_type": "markdown",
+      "source_sha256": "57f42036d459e08260956e9979e8d5fd007b1e370076716c019ea29b81f3acb5",
+      "source": "### B3 — Sáu biểu đồ\n \n Các hình dùng metrics, predictions và hệ số thực tế. Biểu đồ dự đoán theo thời gian chọn bảy ngày lịch đầu tiên của validation; giờ không quan sát được để trống."
+    },
+    {
+      "index": 19,
+      "cell_type": "code",
+      "source_sha256": "2ea09e37756e519ed2a6c3dadc2588dd029e012824a96debaf467667d15e0fd1",
+      "source": "lr_figure_dir = LR_DIR / 'figures'\n for image_path in sorted(lr_figure_dir.glob('0*.png')):\n     print(image_path.name)\n     display(Image(filename=str(image_path)))"
+    },
+    {
+      "index": 20,
+      "cell_type": "markdown",
+      "source_sha256": "336bf963ecaff6683dea66c8a70f1fe8b504bc3d9a701ef0ec0ada1ffe5902ff",
+      "source": "### B4 — Diagnostics và bảng nhận định\n \n Diagnostics mô tả số prediction âm và ảnh hưởng số học của clipping. Chúng không có nghĩa clipping làm estimator học tốt hơn. Bảng câu hỏi dưới đây cung cấp bằng chứng và giới hạn; cột nhận định để trống cho nhóm."
+    },
+    {
+      "index": 21,
+      "cell_type": "code",
+      "source_sha256": "642e203453d659b2d531ad07fe7a8a3a44c4dcc9359cfe1511975ace11612560",
+      "source": "lr_observations = pd.read_csv(LR_DIR / 'linear_regression_observations.csv', keep_default_na=False)\n display(lr_diagnostics)\n display(lr_observations)"
+    },
+    {
+      "index": 22,
+      "cell_type": "markdown",
+      "source_sha256": "739f4b3df0c649c682b89c824c9ab9486155ad728db3627fbeaffb317d498721",
+      "source": "### B5 — Câu hỏi thảo luận và giới hạn\n \n 1. Vì sao validation MAE thấp hơn baseline chưa đủ để khẳng định khả năng vận hành lâu dài?\n 2. Khoảng cách train–validation có thể do những yếu tố nào, và cần thêm kiểm tra gì trước khi gọi đó là overfitting?\n 3. Clipping tác động metric ra sao, và vì sao cần giữ cả raw predictions?\n 4. Hệ số nào bị ảnh hưởng bởi mã hóa/scale hoặc đa cộng tuyến?\n 5. Những đặc trưng thời tiết nào cần dự báo khi dùng vận hành?\n 6. Sáu mục feature register có bằng chứng đổi còn cần nhóm xác nhận; snapshot số liệu cũ không được lưu.\n \n **Nhóm tự viết nhận định nghiên cứu tại đây sau khi kiểm tra artifact và giải thích được phương pháp.**\n \n Giới hạn: một split validation theo thời gian; chưa dùng test, chưa cross-validation/tuning và chưa có mô hình thứ hai. Kết quả không tự xác nhận nghiệm thu học thuật."
+    },
+    {
+      "index": 23,
+      "cell_type": "markdown",
+      "source_sha256": "bac35ec477668776326e36ae65fc1be4b2d1f39de32f8e589f1d03814f17c328",
+      "source": "## C ? Random Forest initial experiment report\n \n This section reads the verified reporting artifacts. It does not fit a model, access test targets, or alter the original training artifacts. The experiment uses the group-confirmed 20-candidate schema and the existing train/validation boundaries."
+    },
+    {
+      "index": 24,
+      "cell_type": "markdown",
+      "source_sha256": "cee3c7bd95cfbaaa46688e30589d71d6645e4d6f80d33e973f8e9ec20a00865c",
+      "source": "### C1 ? Metrics, comparisons, and training diagnostics\n \n The values below are loaded from the report artifacts created after one train-only reconstruction. The reconstruction was compared with the saved 6C.2 predictions and metrics."
+    },
+    {
+      "index": 25,
+      "cell_type": "code",
+      "source_sha256": "1b4c7e260c05d6924a35750ec4ecc44fa7ec38714f393a8e54a74a8993c3e687",
+      "source": "RF_DIR = PROJECT_ROOT / 'outputs' / 'models' / 'random_forest'\n rf_report = json.loads((RF_DIR / 'random_forest_report.json').read_text(encoding='utf-8'))\n rf_metrics = pd.read_csv(RF_DIR / 'random_forest_metrics.csv')\n rf_baseline_comparison = pd.read_csv(RF_DIR / 'random_forest_baseline_comparison.csv')\n rf_linear_comparison = pd.read_csv(RF_DIR / 'random_forest_linear_comparison.csv')\n rf_diagnostics = pd.read_csv(RF_DIR / 'random_forest_prediction_diagnostics.csv')\n rf_training_diagnostics = pd.read_csv(RF_DIR / 'random_forest_training_diagnostics.csv')\n display(rf_metrics)\n display(rf_baseline_comparison)\n display(rf_linear_comparison)\n display(rf_diagnostics)\n display(rf_training_diagnostics)\n print('Reconstruction verification:', rf_report['reconstruction_verification'])"
+    },
+    {
+      "index": 26,
+      "cell_type": "markdown",
+      "source_sha256": "ade14edb36b234be7f8127b8cb2b9994b204677fef34f7538933395a80586e76",
+      "source": "### C2 ? Feature importance and tree statistics\n \n Impurity-based importance is descriptive for this fitted forest. It can favor features with many split points and can be shared or masked by correlated features. It is not causal evidence or a feature-selection decision."
+    },
+    {
+      "index": 27,
+      "cell_type": "code",
+      "source_sha256": "b8cfde2c647c1024771b7154c3f720d8fd2fd18d50be5571cb710353466004ab",
+      "source": "rf_importance = pd.read_csv(RF_DIR / 'random_forest_feature_importances.csv')\n rf_grouped_importance = pd.read_csv(RF_DIR / 'random_forest_grouped_feature_importances.csv')\n rf_tree_statistics = pd.read_csv(RF_DIR / 'random_forest_tree_statistics.csv')\n rf_observations = pd.read_csv(RF_DIR / 'random_forest_observations.csv', keep_default_na=False)\n display(rf_importance.head(10))\n display(rf_grouped_importance)\n display(rf_tree_statistics.describe())\n display(rf_observations)"
+    },
+    {
+      "index": 28,
+      "cell_type": "markdown",
+      "source_sha256": "b63626d70c1c732ecf96261983e90fa2fb91b310b0bae457fc2235a79f26c03c",
+      "source": "### C3 ? Figures\n \n All figures use train or validation data as labeled; no test evaluation is included."
+    },
+    {
+      "index": 29,
+      "cell_type": "code",
+      "source_sha256": "3895ff1444157a7c06147027cd5e517c7dbeb6a37a5e2eda4839747b0cf7e6fc",
+      "source": "from IPython.display import display, Image\n rf_figure_dir = RF_DIR / 'figures'\n for image_path in sorted(rf_figure_dir.glob('*.png')):\n     print(image_path.name)\n     display(Image(filename=str(image_path)))"
+    },
+    {
+      "index": 30,
+      "cell_type": "markdown",
+      "source_sha256": "19a30603e037855efb699c614c495cf5d9f0204db7d51083350e3a8fcb592a98",
+      "source": "### C4 ? Questions for the group\n \n Complete `student_observation` and review status in the observations table after discussing the evidence. Consider the limitations of impurity importance, the train-validation gap, temporal generalization, missing hours, and the scope of the initial experiment. The six evidence-changed feature decisions and academic acceptance remain for the group to review. No final model has been selected."
+    },
+    {
+      "index": 31,
+      "cell_type": "markdown",
+      "source_sha256": "63576bd7a37772b8663ba016c7d35181568adc8a47434bc5db4ed9d3bbc6b49f",
+      "source": "## D ? Gradient Boosting initial experiment report\n \n This section reads the verified 6D.2/6D.3 artifacts only. It does not fit a model, construct test features, or evaluate the test split. The estimator reconstruction used for reporting was fit once on train and checked against the original saved results. Staged curves are descriptive; no stage was selected.\n \n Review the evidence and complete your own interpretation in `gradient_boosting_observations.csv`. Impurity importance is not causal evidence; correlated and one-hot features need careful interpretation."
+    },
+    {
+      "index": 32,
+      "cell_type": "code",
+      "source_sha256": "e00ad8678ea94456d42a25541db6fd70bfdd27303bcb27996bb71f076a4139ba",
+      "source": "import sys\n assert Path(sys.executable).resolve() == Path(r'<redacted-local-profile>\\Downloads\\BikeSharingForecast\\.venv\\Scripts\\python.exe').resolve()\n print('Kernel Python:', sys.executable)\n from pathlib import Path\n import json\n import pandas as pd\n from IPython.display import display, Image\n GB_DIR = PROJECT_ROOT / 'outputs' / 'models' / 'gradient_boosting'\n gb_report = json.loads((GB_DIR / 'gradient_boosting_report.json').read_text(encoding='utf-8'))\n gb_metrics = pd.read_csv(GB_DIR / 'gradient_boosting_metrics.csv')\n gb_baseline = pd.read_csv(GB_DIR / 'gradient_boosting_baseline_comparison.csv')\n gb_model_comparison = pd.read_csv(GB_DIR / 'gradient_boosting_model_comparison.csv')\n gb_diagnostics = pd.read_csv(GB_DIR / 'gradient_boosting_prediction_diagnostics.csv')\n gb_generalization = pd.read_csv(GB_DIR / 'gradient_boosting_generalization_comparison.csv')\n display(gb_metrics)\n display(gb_baseline.query(\"split == 'validation'\"))\n display(gb_model_comparison.query(\"split == 'validation'\"))\n display(gb_diagnostics)\n display(gb_generalization)\n print('test_evaluated:', gb_report['test_evaluated'], '| academic_acceptance:', gb_report['academic_acceptance'])"
+    },
+    {
+      "index": 33,
+      "cell_type": "markdown",
+      "source_sha256": "447af8d6682b7bbe9b175c8a46a61532363111fc53215327e5fa7d94bc505bed",
+      "source": "### D1 ? Feature importance, training loss, stages and tree structure\n \n The training loss is the estimator's internal loss, not MAE/RMSE and not validation loss. Staged metrics summarize every fixed boosting stage; they are not used to choose a stage or change the estimator."
+    },
+    {
+      "index": 34,
+      "cell_type": "code",
+      "source_sha256": "193a12e7235ca517dc920c5020ebb0434168bb96824c601524f3fcec7e749862",
+      "source": "gb_importance = pd.read_csv(GB_DIR / 'gradient_boosting_feature_importances.csv')\n gb_grouped = pd.read_csv(GB_DIR / 'gradient_boosting_grouped_feature_importances.csv')\n gb_trees = pd.read_csv(GB_DIR / 'gradient_boosting_tree_statistics.csv')\n gb_loss = pd.read_csv(GB_DIR / 'gradient_boosting_training_loss.csv')\n gb_staged = pd.read_csv(GB_DIR / 'gradient_boosting_staged_metrics.csv')\n gb_observations = pd.read_csv(GB_DIR / 'gradient_boosting_observations.csv', keep_default_na=False)\n display(gb_importance.head(20))\n display(gb_grouped)\n display(gb_trees.describe())\n display(gb_loss.tail())\n display(gb_staged.query(\"split == 'validation'\").tail())\n display(gb_observations[['observation_id','topic','evidence','guiding_question','student_observation','student_review_status']])"
+    },
+    {
+      "index": 35,
+      "cell_type": "markdown",
+      "source_sha256": "2c55c8f5c914313029b3bfb7e993502605734825bd8c16e7b7074cbba3ec67e5",
+      "source": "### D2 ? Eleven reporting figures\n \n Figures show train and/or validation as labeled; none uses test. Large residuals are retained. The grouped importance chart aggregates transformed one-hot columns to the corresponding candidate feature. Complete the group interpretation and limitations after reviewing the plots."
+    },
+    {
+      "index": 36,
+      "cell_type": "code",
+      "source_sha256": "ec8d49e164c28b2a171f4be7b3c275477f1a580947d4cd4b3068de501cf98a69",
+      "source": "gb_figure_dir = GB_DIR / 'figures'\n for gb_image in sorted(gb_figure_dir.glob('*.png')):\n     print(gb_image.name)\n     display(Image(filename=str(gb_image)))"
+    },
+    {
+      "index": 37,
+      "cell_type": "markdown",
+      "source_sha256": "8a25605677d8eb6fd6386b821b66cd538a16321d73a1ab63dbd743a868db8c9e",
+      "source": "### D3 ? Questions for the group\n \n 1. How does validation MAE compare with each baseline and the 20% target?\n 2. What do the train/validation gaps describe, and what additional evidence would be needed to explain them?\n 3. How should one-hot and grouped impurity importance be interpreted given correlated features?\n 4. What does the staged metric curve show without selecting a stage?\n 5. Which limits prevent this 2011?2012 Washington, D.C. experiment from establishing future or other-city performance?\n \n Academic review remains with the group. No final model selection or test evaluation is recorded here."
+    }
+  ]
+}

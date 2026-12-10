@@ -1,0 +1,8 @@
+page_id,title,app_test_status,browser_ax_status,prediction_controls_disabled,notes
+dashboard,Tổng quan,PASS,PASS,True,"Shell only; no model, dataset, or external API access."
+dataset,Dữ liệu,PASS,PASS,True,"Shell only; no model, dataset, or external API access."
+data-analytics,Phân tích dữ liệu,PASS,PASS,True,"Shell only; no model, dataset, or external API access."
+model-evaluation,Đánh giá mô hình,PASS,PASS,True,"Shell only; no model, dataset, or external API access."
+demand-prediction,Dự đoán nhu cầu,PASS,PASS,True,"Shell only; no model, dataset, or external API access."
+future-scenarios,Kịch bản tương lai,PASS,PASS,True,"Shell only; no model, dataset, or external API access."
+bike-operations,Hỗ trợ vận hành,PASS,PASS,True,"Shell only; no model, dataset, or external API access."

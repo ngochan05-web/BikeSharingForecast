@@ -1,0 +1,23 @@
+{
+  "scenario_id": "fixed_origin_24_hour",
+  "scenario_label": "synthetic_hypothetical_june_weekday",
+  "assumption_label": "Synthetic technical assumption only; not observed weather, a weather forecast, or ground-truth demand. Season code is supplied explicitly; no date-to-season inference is made.",
+  "model_id": "random_forest_reference",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "prediction_rows": 24,
+  "predicted_total_rentals_24h": 5749.43,
+  "mean_hourly_prediction": 239.55958333333334,
+  "minimum_hourly_prediction": 6.31,
+  "maximum_hourly_prediction": 691.99,
+  "peak_predicted_hour": 17,
+  "lowest_predicted_hour": 3,
+  "top_three_predicted_hours": [
+    17,
+    18,
+    8
+  ],
+  "tie_policy": "For equal values, choose smaller forecast_hour_index first.",
+  "ground_truth_available": false,
+  "accuracy_metrics_computed": false,
+  "units": "predicted system-wide rentals over 24 hours; not bikes to dispatch"
+}

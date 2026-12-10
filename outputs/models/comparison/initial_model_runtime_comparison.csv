@@ -1,0 +1,7 @@
+model,original_fit_duration_seconds,train_predict_time_seconds,validation_predict_time_seconds,source_artifact,limitations,runtime_available,timing_scope
+Linear Regression,0.1817516999981308,,,outputs/models/linear_regression/linear_regression_training_report.json,Recorded run durations; hardware/load differ and are not a controlled benchmark.,True,original recorded run; not a controlled benchmark
+Random Forest,49.82306740000058,0.3145595999994839,0.13091970000095898,outputs/models/random_forest/random_forest_training_diagnostics.csv,Recorded run durations; hardware/load differ and are not a controlled benchmark.,True,original recorded run; not a controlled benchmark
+Gradient Boosting,2.5793432999998913,0.26679169999988517,0.15640240000357153,outputs/models/gradient_boosting/gradient_boosting_training_diagnostics.csv,Recorded run durations; hardware/load differ and are not a controlled benchmark.,True,original recorded run; not a controlled benchmark
+Global Mean,,,,not persisted,Not reported as zero; baseline timing unavailable.,False,original recorded run; not a controlled benchmark
+Hourly Mean,,,,not persisted,Not reported as zero; baseline timing unavailable.,False,original recorded run; not a controlled benchmark
+Hour × Workingday Mean,,,,not persisted,Not reported as zero; baseline timing unavailable.,False,original recorded run; not a controlled benchmark

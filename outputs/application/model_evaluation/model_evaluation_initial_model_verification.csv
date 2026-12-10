@@ -1,0 +1,13 @@
+﻿method,scope,rows,metric_verification_status,source_id,academic_acceptance
+Global Mean,train,1,saved_baseline_metrics; train predictions not persisted,initial_model_metrics,PENDING
+Global Mean,validation,1,recomputed_from_saved_validation_predictions,initial_model_metrics,PENDING
+Gradient Boosting,train,1,saved_training_metrics; train predictions not persisted,initial_model_metrics,PENDING
+Gradient Boosting,validation,1,recomputed_from_saved_validation_predictions; cross-checked with metrics CSV,initial_model_metrics,PENDING
+Hour × Workingday Mean,train,1,saved_baseline_metrics; train predictions not persisted,initial_model_metrics,PENDING
+Hour × Workingday Mean,validation,1,recomputed_from_saved_validation_predictions,initial_model_metrics,PENDING
+Hourly Mean,train,1,saved_baseline_metrics; train predictions not persisted,initial_model_metrics,PENDING
+Hourly Mean,validation,1,recomputed_from_saved_validation_predictions,initial_model_metrics,PENDING
+Linear Regression,train,1,saved_training_metrics; train predictions not persisted,initial_model_metrics,PENDING
+Linear Regression,validation,1,recomputed_from_saved_validation_predictions; cross-checked with metrics CSV,initial_model_metrics,PENDING
+Random Forest,train,1,saved_training_metrics; train predictions not persisted,initial_model_metrics,PENDING
+Random Forest,validation,1,recomputed_from_saved_validation_predictions; cross-checked with metrics CSV,initial_model_metrics,PENDING

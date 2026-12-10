@@ -1,0 +1,18 @@
+{
+  "step": "7F.5 handoff",
+  "final_model_selection_complete": true,
+  "final_model_selected": true,
+  "selected_method_id": "random_forest_reference",
+  "final_model_configuration_locked": true,
+  "configuration_lock": "final_model_configuration_lock.json",
+  "ready_for_final_model_selection_technical_review": true,
+  "group_review_required": false,
+  "final_model_refitted": false,
+  "test_evaluated": false,
+  "ready_for_test_execution": false,
+  "research_execution_authorized": false,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "known_limitation": "Outer validation was previously used at Step 6; test remains protected.",
+  "source_report": "final_model_selection_report.json"
+}

@@ -1,0 +1,49 @@
+{
+  "step": "8D",
+  "confirmation_status": "CONFIRMED_BY_USER",
+  "confirmation_source": "Explicit reply in the current conversation",
+  "scope": "Descriptive interpretation choices for Step 8D only; not academic acceptance or feature selection.",
+  "confirmed_feature_families": {
+    "Temporal": [
+      "season",
+      "mnth",
+      "hr",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "day_period"
+    ],
+    "Calendar and day type": [
+      "holiday",
+      "weekday",
+      "workingday",
+      "is_weekend",
+      "hour_workingday"
+    ],
+    "Environmental": [
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ]
+  },
+  "confirmed_cumulative_importance_thresholds": [
+    0.5,
+    0.75,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "ranking_policy": "importance descending; ties by transformed feature index ascending",
+  "importance_method": "saved impurity-based Mean Decrease in Impurity (MDI); no recomputation from an estimator",
+  "model_configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "research_model_deserialization_authorized": false,
+  "research_dataset_access_authorized": false,
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

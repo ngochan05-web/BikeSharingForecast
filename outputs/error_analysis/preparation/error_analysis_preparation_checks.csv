@@ -1,0 +1,29 @@
+﻿check_id,status,evidence
+handoff_step7_technical_acceptance,PASS,actual=True; expected=True
+handoff_final_model_selected,PASS,actual=True; expected=True
+handoff_final_model_configuration_locked,PASS,actual=True; expected=True
+handoff_final_model_refitted,PASS,actual=True; expected=True
+handoff_test_evaluated,PASS,actual=True; expected=True
+handoff_prediction_freeze_verified,PASS,actual=True; expected=True
+handoff_metric_recomputation_verified,PASS,actual=True; expected=True
+handoff_research_success_criterion_achieved,PASS,actual=True; expected=True
+handoff_ready_for_error_analysis_preparation,PASS,actual=True; expected=True
+handoff_research_fit_authorized,PASS,actual=False; expected=False
+handoff_research_predict_authorized,PASS,actual=False; expected=False
+handoff_model_selection_reopened,PASS,actual=False; expected=False
+handoff_test_evaluation_reopened,PASS,actual=False; expected=False
+handoff_academic_acceptance,PASS,actual=False; expected=False
+handoff_operational_readiness,PASS,actual=False; expected=False
+locked_model_is_random_forest_reference,PASS,random_forest_reference
+configuration_fingerprint_present,PASS,f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210
+source_schema_final_test_frozen_predictions,PASS,"header_columns=['method_id', 'row_identifier', 'timestamp', 'forecast_origin', 'forecast_hour_index', 'raw_prediction', 'clipped_prediction', 'clipping_applied']; missing=[]"
+source_schema_final_test_actual_targets,PASS,"header_columns=['row_identifier', 'timestamp', 'actual']; missing=[]"
+source_schema_final_test_metrics,PASS,"header_columns=['method_id', 'prediction_type', 'evaluation_scope', 'primary_metric', 'n_samples', 'mae', 'rmse', 'r2', 'r2_status']; missing=[]"
+source_schema_recomputed_metrics,PASS,"header_columns=['method_id', 'display_name', 'prediction_type', 'n_samples', 'mae', 'rmse', 'r2', 'r2_status', 'max_abs_difference', 'status']; missing=[]"
+source_schema_transformed_feature_names_and_importance,PASS,"header_columns=['transformed_feature_index', 'transformed_feature_name', 'source_feature', 'importance', 'scope']; missing=[]"
+source_schema_grouped_feature_importance,PASS,"header_columns=['source_feature_group', 'importance_sum', 'scope']; missing=[]"
+metric_sources_reconciled,PASS,8A scope controls
+r2_display_reconciled,PASS,8A scope controls
+research_dataset_not_parsed,PASS,8A scope controls
+research_fit_predict_zero,PASS,8A scope controls
+actual_prediction_rows_not_read,PASS,8A scope controls

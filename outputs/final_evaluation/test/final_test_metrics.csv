@@ -1,0 +1,9 @@
+﻿method_id,prediction_type,evaluation_scope,primary_metric,n_samples,mae,rmse,r2,r2_status
+global_mean,raw,observed_test_rows,MAE,3464,174.72225691450654,232.14297767635645,-0.1108654249861476,defined
+global_mean,clipped,observed_test_rows,MAE,3464,174.72225691450654,232.14297767635645,-0.1108654249861476,defined
+hourly_mean,raw,observed_test_rows,MAE,3464,113.45093701671273,166.9904176394208,0.42517790923842724,defined
+hourly_mean,clipped,observed_test_rows,MAE,3464,113.45093701671273,166.9904176394208,0.42517790923842724,defined
+hour_workingday_mean,raw,observed_test_rows,MAE,3464,101.18190972166344,144.51637084369344,0.5694888123250357,defined
+hour_workingday_mean,clipped,observed_test_rows,MAE,3464,101.18190972166344,144.51637084369344,0.5694888123250357,defined
+random_forest_reference,raw,observed_test_rows,MAE,3464,86.25909276366437,123.08346027901418,0.6877159934807124,defined
+random_forest_reference,clipped,observed_test_rows,MAE,3464,86.25909276366437,123.08346027901418,0.6877159934807124,defined

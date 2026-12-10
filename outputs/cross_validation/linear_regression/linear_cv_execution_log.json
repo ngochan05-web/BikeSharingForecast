@@ -1,0 +1,175 @@
+{
+  "experiment": "Linear Regression temporal CV",
+  "attempts": [
+    {
+      "attempt_id": "e16338c8-871d-4c5b-b888-1246ff078a02",
+      "started_at_utc": "2026-12-06T19:51:14.950962+00:00",
+      "status": "failed",
+      "preflight": {
+        "status": "PASS",
+        "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+        "temporal_boundaries": {
+          "train": {
+            "start": "2011-01-01 00:00:00",
+            "end": "2012-03-15 23:00:00",
+            "start_date": "2011-01-01",
+            "end_date": "2012-03-15",
+            "row_count": 10437,
+            "actual_ratio": 0.6005523908165027
+          },
+          "validation": {
+            "start": "2012-03-16 00:00:00",
+            "end": "2012-08-07 23:00:00",
+            "start_date": "2012-03-16",
+            "end_date": "2012-08-07",
+            "row_count": 3478,
+            "actual_ratio": 0.2001265895621152
+          },
+          "test": {
+            "start": "2012-08-08 00:00:00",
+            "end": "2012-12-31 23:00:00",
+            "start_date": "2012-08-08",
+            "end_date": "2012-12-31",
+            "row_count": 3464,
+            "actual_ratio": 0.19932101962138213
+          }
+        },
+        "fold_count": 5,
+        "gap_hours": 0,
+        "feature_count": 18,
+        "baseline_cv_completed": true,
+        "ready_for_retrospective_linear_cv": true,
+        "ready_for_operational_forecast": false,
+        "academic_acceptance": false,
+        "dataset_rows_loaded": 0
+      },
+      "completed_folds": [],
+      "fit_calls": 1,
+      "predict_calls": 1,
+      "fit_events": [
+        {
+          "fold_id": "fold_1",
+          "train_rows": 5186
+        }
+      ],
+      "predict_events": [
+        {
+          "fold_id": "fold_1",
+          "validation_rows": 1040
+        }
+      ],
+      "failure": {
+        "type": "ValueError",
+        "message": "columns are missing: {'is_weekend', 'month_sin', 'month_cos', 'hour_workingday', 'hour_cos', 'day_period', 'hour_sin'}"
+      },
+      "failed_at_utc": "2026-12-06T19:51:15.208665+00:00"
+    },
+    {
+      "attempt_id": "1a47c9ea-920d-435a-bf9d-080c0720eb59",
+      "started_at_utc": "2026-12-06T19:52:12.487789+00:00",
+      "status": "completed",
+      "preflight": {
+        "status": "PASS",
+        "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+        "temporal_boundaries": {
+          "train": {
+            "start": "2011-01-01 00:00:00",
+            "end": "2012-03-15 23:00:00",
+            "start_date": "2011-01-01",
+            "end_date": "2012-03-15",
+            "row_count": 10437,
+            "actual_ratio": 0.6005523908165027
+          },
+          "validation": {
+            "start": "2012-03-16 00:00:00",
+            "end": "2012-08-07 23:00:00",
+            "start_date": "2012-03-16",
+            "end_date": "2012-08-07",
+            "row_count": 3478,
+            "actual_ratio": 0.2001265895621152
+          },
+          "test": {
+            "start": "2012-08-08 00:00:00",
+            "end": "2012-12-31 23:00:00",
+            "start_date": "2012-08-08",
+            "end_date": "2012-12-31",
+            "row_count": 3464,
+            "actual_ratio": 0.19932101962138213
+          }
+        },
+        "fold_count": 5,
+        "gap_hours": 0,
+        "feature_count": 18,
+        "baseline_cv_completed": true,
+        "ready_for_retrospective_linear_cv": true,
+        "ready_for_operational_forecast": false,
+        "academic_acceptance": false,
+        "dataset_rows_loaded": 0
+      },
+      "completed_folds": [
+        "fold_1",
+        "fold_2",
+        "fold_3",
+        "fold_4",
+        "fold_5"
+      ],
+      "fit_calls": 5,
+      "predict_calls": 5,
+      "fit_events": [
+        {
+          "fold_id": "fold_1",
+          "train_rows": 5186
+        },
+        {
+          "fold_id": "fold_2",
+          "train_rows": 6226
+        },
+        {
+          "fold_id": "fold_3",
+          "train_rows": 7281
+        },
+        {
+          "fold_id": "fold_4",
+          "train_rows": 8336
+        },
+        {
+          "fold_id": "fold_5",
+          "train_rows": 9386
+        }
+      ],
+      "predict_events": [
+        {
+          "fold_id": "fold_1",
+          "validation_rows": 1040
+        },
+        {
+          "fold_id": "fold_2",
+          "validation_rows": 1055
+        },
+        {
+          "fold_id": "fold_3",
+          "validation_rows": 1055
+        },
+        {
+          "fold_id": "fold_4",
+          "validation_rows": 1050
+        },
+        {
+          "fold_id": "fold_5",
+          "validation_rows": 1051
+        }
+      ],
+      "failure": null,
+      "completed_at_utc": "2026-12-06T19:52:13.735429+00:00"
+    }
+  ],
+  "attempt_summary": {
+    "attempt_count": 2,
+    "completed_attempt_count": 1,
+    "failed_attempt_count": 1,
+    "cumulative_fit_calls": 6,
+    "cumulative_predict_calls": 6,
+    "successful_attempt_fit_calls": 5,
+    "successful_attempt_predict_calls": 5
+  }
+}

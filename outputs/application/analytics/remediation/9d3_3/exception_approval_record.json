@@ -1,0 +1,50 @@
+{
+  "step": "9D.3.3",
+  "exception_id": "EXC-ANALYTICS-9D3-001",
+  "incident_id": "ANALYTICS-9D3-ACCESS-001",
+  "decision_ids": [
+    "DEC-01",
+    "DEC-02",
+    "DEC-03",
+    "DEC-04",
+    "DEC-05"
+  ],
+  "approval_status": "ACCEPTED_EXCEPTION",
+  "approved_exception_scope": "Accept the unavailable exact immediate pre-patch SHA-256 baseline and unverifiable exact byte-scope of the first Analytics Service patch, with the Figure 02 conclusion limited to available evidence. Applies only to this historical incident review.",
+  "historical_violation": "Two rows were read during the preliminary schema probe before the artifact was excluded from the allowlist. Historical execution compliance remains FAIL and ANA-47 remains FAIL.",
+  "missing_evidence": [
+    "Exact immediate pre-patch digest for Analytics Service.",
+    "Exact first-patch byte-scope evidence.",
+    "Exact original schema-probe command/callsite."
+  ],
+  "current_controls_and_evidence": {
+    "access_control": "PASS",
+    "authorization_before_content_io_hashing_parsing": "PASS per 9D.3.2 evidence and verified unchanged implementation",
+    "synthetic_negative_tests": "PASS",
+    "targeted_regression": "78 passed",
+    "full_pytest": "1069 passed, 0 failed, 0 skipped",
+    "pip_check": "PASS",
+    "current_state_integrity": "PASS; protected safe scope had 0 unexpected modifications and 0 missing files"
+  },
+  "figure_02_assessment": {
+    "status": "VERIFIED_UNCHANGED_WITH_RESIDUAL_LIMITATIONS",
+    "sha256": "c1c777ad965f8369e7868fbbc2a629ad571b63a939f022ceeb3b03cbdceaaade",
+    "scope": "No modification/regeneration observed at verified checkpoints; unlogged copy or disclosure cannot be ruled out."
+  },
+  "residual_uncertainty": [
+    "Exact schema-probe callsite unavailable.",
+    "No absolute conclusion about unlogged copying/disclosure.",
+    "Historical metadata count discrepancy and other nonblocking limitations remain."
+  ],
+  "confirmation_record": "outputs/application/analytics/remediation/9d3_3/group_decision_confirmation.json",
+  "confirmation_timestamp_utc": "2026-12-08T20:55:24+00:00",
+  "approval_timestamp_utc": "2026-12-08T20:55:24+00:00",
+  "approval_scope": "One-time documented exception and incident closure review for ANALYTICS-9D3-ACCESS-001 only.",
+  "restrictions": [
+    "Does not change historical execution compliance or ANA-47 FAIL.",
+    "Does not authorize future restricted artifact access or dataset access.",
+    "Does not authorize model loading, prediction, fit, refit, EDA, or research execution.",
+    "Does not apply to future incidents."
+  ],
+  "exception_authorized": true
+}

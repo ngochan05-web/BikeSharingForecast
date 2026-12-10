@@ -1,0 +1,25 @@
+﻿method_id,absolute_error_threshold,unit,count,denominator,percentage,interpretation
+global_mean,25,rentals per observed hour,300,3464,8.6605080831408774,descriptive empirical coverage; not predictive interval coverage or SLA
+global_mean,50,rentals per observed hour,601,3464,17.349884526558892,descriptive empirical coverage; not predictive interval coverage or SLA
+global_mean,100,rentals per observed hour,1165,3464,33.631639722863746,descriptive empirical coverage; not predictive interval coverage or SLA
+global_mean,150,rentals per observed hour,1852,3464,53.464203233256349,descriptive empirical coverage; not predictive interval coverage or SLA
+global_mean,200,rentals per observed hour,2625,3464,75.779445727482681,descriptive empirical coverage; not predictive interval coverage or SLA
+global_mean,300,rentals per observed hour,2903,3464,83.804849884526561,descriptive empirical coverage; not predictive interval coverage or SLA
+hourly_mean,25,rentals per observed hour,1005,3464,29.01270207852194,descriptive empirical coverage; not predictive interval coverage or SLA
+hourly_mean,50,rentals per observed hour,1441,3464,41.599307159353351,descriptive empirical coverage; not predictive interval coverage or SLA
+hourly_mean,100,rentals per observed hour,2099,3464,60.594688221709006,descriptive empirical coverage; not predictive interval coverage or SLA
+hourly_mean,150,rentals per observed hour,2514,3464,72.575057736720552,descriptive empirical coverage; not predictive interval coverage or SLA
+hourly_mean,200,rentals per observed hour,2824,3464,81.524249422632806,descriptive empirical coverage; not predictive interval coverage or SLA
+hourly_mean,300,rentals per observed hour,3102,3464,89.549653579676672,descriptive empirical coverage; not predictive interval coverage or SLA
+hour_workingday_mean,25,rentals per observed hour,1022,3464,29.503464203233253,descriptive empirical coverage; not predictive interval coverage or SLA
+hour_workingday_mean,50,rentals per observed hour,1467,3464,42.349884526558888,descriptive empirical coverage; not predictive interval coverage or SLA
+hour_workingday_mean,100,rentals per observed hour,2093,3464,60.421478060046184,descriptive empirical coverage; not predictive interval coverage or SLA
+hour_workingday_mean,150,rentals per observed hour,2593,3464,74.855658198614321,descriptive empirical coverage; not predictive interval coverage or SLA
+hour_workingday_mean,200,rentals per observed hour,2901,3464,83.747113163972287,descriptive empirical coverage; not predictive interval coverage or SLA
+hour_workingday_mean,300,rentals per observed hour,3232,3464,93.302540415704385,descriptive empirical coverage; not predictive interval coverage or SLA
+random_forest_reference,25,rentals per observed hour,1118,3464,32.274826789838336,descriptive empirical coverage; not predictive interval coverage or SLA
+random_forest_reference,50,rentals per observed hour,1559,3464,45.005773672055426,descriptive empirical coverage; not predictive interval coverage or SLA
+random_forest_reference,100,rentals per observed hour,2302,3464,66.454965357967666,descriptive empirical coverage; not predictive interval coverage or SLA
+random_forest_reference,150,rentals per observed hour,2762,3464,79.734411085450347,descriptive empirical coverage; not predictive interval coverage or SLA
+random_forest_reference,200,rentals per observed hour,3073,3464,88.712471131639731,descriptive empirical coverage; not predictive interval coverage or SLA
+random_forest_reference,300,rentals per observed hour,3344,3464,96.535796766743658,descriptive empirical coverage; not predictive interval coverage or SLA

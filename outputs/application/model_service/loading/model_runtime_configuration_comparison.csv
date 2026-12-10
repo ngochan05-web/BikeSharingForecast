@@ -1,0 +1,11 @@
+parameter,locked,runtime,status
+bootstrap,True,True,PASS
+criterion,squared_error,squared_error,PASS
+estimator,RandomForestRegressor,RandomForestRegressor,PASS
+max_depth,,,PASS
+max_features,1.0,1.0,PASS
+min_samples_leaf,1,1,PASS
+min_samples_split,2,2,PASS
+n_estimators,100,100,PASS
+n_jobs,2,2,PASS
+random_state,42,42,PASS

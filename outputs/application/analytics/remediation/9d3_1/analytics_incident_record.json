@@ -1,0 +1,35 @@
+{
+  "incident_id": "ANALYTICS-9D3-ACCESS-001",
+  "step": "9D.3.1",
+  "historical_source": "outputs/application/analytics/analytics_execution_log.json",
+  "original_acceptance": "outputs/application/analytics/analytics_acceptance_checks.csv",
+  "historical_status": {
+    "pass": 40,
+    "fail": 1,
+    "pending": 6,
+    "technical_acceptance": false,
+    "step9d4_readiness": false
+  },
+  "affected_artifact_id": "daily_per_date_aggregate (historical execution log path: outputs/eda/tables/daily_demand.csv)",
+  "expected_access_policy": "Analytics Data scope excludes row-level/per-date daily aggregate; deny before any content I/O, hash, schema probe, preview, parser, image decoding, or cache retrieval.",
+  "observed_violation": "The preserved 9D.3 execution log records a preliminary generic schema probe reading the first two rows before the artifact was excluded.",
+  "reported_rows_accessed": 2,
+  "execution_context": "Preliminary schema exploration preceding final allowlist; exact command, process, and callsite were not preserved.",
+  "detection_method": "Blocking 9D.3 acceptance check ANA-47 and original execution log.",
+  "initial_containment": "The final 9D.3 Analytics allowlist excluded the artifact; original log reports zero subsequent content reads. This remediation did not reopen it.",
+  "available_evidence": [
+    "Original 9D.3 report/check ANA-47",
+    "Original 9D.3 execution log scope_exception",
+    "Final analytics contract and service allowlist",
+    "Saved EDA observation register and figure provenance metadata",
+    "Synthetic access-control tests"
+  ],
+  "unknown_information": [
+    "Exact exploratory command/callsite/process identity",
+    "Whether the two probed rows contributed to the saved Figure 02 derivative whose provenance lists daily_demand.csv and monthly_demand.csv",
+    "Any downstream copying not captured by available logs"
+  ],
+  "current_remediation_status": "REMEDIATED_PENDING_REVIEW",
+  "incident_closure_authorized": false,
+  "incident_closed": false
+}

@@ -1,0 +1,35 @@
+{
+  "step": "8C",
+  "authorization_status": "CLOSED_AFTER_COMPLETION",
+  "authorized_scope": "metadata-only access for exactly the 3,464 locked Final Test row identities",
+  "source_path": "data/processed/hour_cleaned.csv",
+  "columns_requested": [
+    "instant",
+    "dteday",
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "physical_rows_scanned": 17379,
+  "metadata_rows_materialized": 3464,
+  "target_columns_in_usecols": false,
+  "target_columns_materialized": 0,
+  "join_keys": [
+    "row_identifier",
+    "timestamp"
+  ],
+  "source_fingerprint_before_access": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "research_fit_count": 0,
+  "research_predict_count": 0,
+  "authorization_closed_after_run": true,
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

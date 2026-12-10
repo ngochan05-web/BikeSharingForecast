@@ -1,0 +1,36 @@
+{
+  "step": "7G.2 handoff",
+  "final_refit_protocol_prepared": true,
+  "final_test_protocol_prepared": true,
+  "final_model_selected": true,
+  "final_model_configuration_locked": true,
+  "locked_method_id": "random_forest_reference",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "ready_for_final_refit_pipeline_preparation": true,
+  "ready_for_synthetic_testing": true,
+  "protocol_confirmation_pending": true,
+  "research_execution_authorized": false,
+  "final_refit_authorized": false,
+  "test_evaluation_authorized": false,
+  "ready_for_final_refit_execution": false,
+  "ready_for_test_execution": false,
+  "final_model_refitted": false,
+  "test_evaluated": false,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "technical_blockers": [],
+  "pending_items": [
+    "group confirmation of methods, Development Set, metric/success policies, budget, checkpoint policy and separate authorizations",
+    "academic review",
+    "GB stale .tmp provenance remains non-blocking PENDING"
+  ],
+  "preparation_test_results": {
+    "passed": 726,
+    "failed": 0,
+    "skipped": 0,
+    "old_node_ids_preserved": true
+  },
+  "research_fit_calls_new": 0,
+  "research_predict_calls_new": 0,
+  "test_target_accessed": false
+}

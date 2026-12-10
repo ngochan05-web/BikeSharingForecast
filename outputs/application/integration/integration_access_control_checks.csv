@@ -1,0 +1,6 @@
+check_id,status,evidence
+authorization_before_content_io,PASS,9D.3.3 accepted remediation and 9D.3.1 negative tests preserved; regression tests passed.
+unknown_or_restricted_source_rejected,PASS,Synthetic denied-access tests passed; no restricted content was read in 9D.4.
+registered_path_and_operation_scope,PASS,Dashboard/Dataset/Analytics source validation suites passed.
+exception_not_expanded,PASS,EXC-ANALYTICS-9D3-001 remains confined to historical incident; final handoff leaves dataset/model/prediction authorization false.
+new_unauthorized_reads,PASS,0 restricted artifact reads and 0 raw/processed dataset accesses in this step.

@@ -1,0 +1,9 @@
+﻿method_id,display_name,prediction_type,n_samples,mae,rmse,r2,r2_status,max_abs_difference,status
+global_mean,Global Mean,raw,3464,174.72225691450654,232.14297767635645,-0.1108654249861476,defined,0.0,PASS
+global_mean,Global Mean,clipped,3464,174.72225691450654,232.14297767635645,-0.1108654249861476,defined,0.0,PASS
+hourly_mean,Hourly Mean,raw,3464,113.45093701671273,166.9904176394208,0.42517790923842724,defined,0.0,PASS
+hourly_mean,Hourly Mean,clipped,3464,113.45093701671273,166.9904176394208,0.42517790923842724,defined,0.0,PASS
+hour_workingday_mean,Hour × Workingday Mean,raw,3464,101.18190972166344,144.51637084369344,0.5694888123250357,defined,0.0,PASS
+hour_workingday_mean,Hour × Workingday Mean,clipped,3464,101.18190972166344,144.51637084369344,0.5694888123250357,defined,0.0,PASS
+random_forest_reference,Random Forest Reference,raw,3464,86.25909276366437,123.08346027901418,0.6877159934807124,defined,0.0,PASS
+random_forest_reference,Random Forest Reference,clipped,3464,86.25909276366437,123.08346027901418,0.6877159934807124,defined,0.0,PASS

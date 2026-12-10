@@ -1,0 +1,16 @@
+{
+  "method_id": "global_mean",
+  "artifact_scope": "research",
+  "configuration_fingerprint": "795c1ac5b8c2f927910fa1f0afb23488543b7e3734d4947fcde351e52b4eb11c",
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "development_membership_fingerprint": "02a0ed7de002510673a1750f0c880fcc69dca7c23a3ec79dcc7333a2ef0fa534",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "preprocessing_fingerprint": "not_applicable",
+  "authorization_fingerprint": "60bfafe8adf40155f3a50af66d7c6fcc1b7dccfdd1ff93f0cdfba41bea699879",
+  "attempt_id": "7g3-global_mean-972061d8a6464a108ad575fc905a6938",
+  "fit_runtime_seconds": 0.0004093000025022775,
+  "model_artifact": "outputs\\final_evaluation\\refit\\models\\global_mean.joblib",
+  "model_sha256": "8d9c6d0a7c6a29942c5446402974e9502c40768d61c25ad5700498b0f7a62c6f",
+  "payload_digest": "08fed4af63daed317fa1f507b172053edf7ddd08a32a72c50aec3ddd05d18c77",
+  "completion_status": "COMPLETE"
+}

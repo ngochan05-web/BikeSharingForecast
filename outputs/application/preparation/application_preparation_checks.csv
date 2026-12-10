@@ -1,0 +1,18 @@
+﻿check_id,status,blocking,evidence,note
+step8_handoff_valid,PASS,True,8F canonical handoff flags and authorization boundaries checked; valid,
+locked_model_configuration_provenance,PASS,True,method=random_forest_reference; reference=reference; config/schema fingerprints cross-checked,
+model_artifact_path_size_and_checksum,PASS,True,"outputs/final_evaluation/refit/models/random_forest_reference.joblib; size=120468067; bytes SHA-256 matched acceptance, sidecar and 8F handoff=True; deserialized=false",
+final_refit_scope_metadata,PASS,False,saved refit report states complete=True; development metadata rows=13915; no source data opened,
+locked_raw_and_engineered_schema,PASS,True,raw=11 and derived=7; ordered schemas match lock and confirmed CV schema; prohibited fields absent=True,
+legacy_input_contract_schema_reconciliation,PENDING,False,"saved prediction_input_contract engineered_features=['hour_sin', 'hour_cos', 'month_sin', 'month_cos', 'is_weekend', 'is_rush_hour', 'is_nonworking_peak', 'day_period', 'hour_workingday']; locked model schema=['hour_sin', 'hour_cos', 'month_sin', 'month_cos', 'is_weekend', 'day_period', 'hour_workingday']; historical contract preserved",Resolve contract provenance before 9B service implementation; 9A uses the locked model schema without editing the historical contract.
+step8_handoff_input_contract_reconciliation,PENDING,False,"8F handoff raw_schema length=0 and prediction_policy=None; locked raw schema length=11 and policy=max(0, raw_prediction); source handoff preserved",Use the locked model metadata as the 9A contract source; resolve the incomplete historical handoff fields before 9B implementation.
+environment_versions_and_dependencies,PASS,False,"model runtime exact matches={'python': True, 'scikit-learn': True, 'numpy': True, 'pandas': True, 'joblib': True}; app packages present={'streamlit': True, 'pandas': True, 'numpy': True, 'plotly': True, 'matplotlib': True, 'scikit-learn': True, 'joblib': True, 'pytest': True}",
+final_evaluation_acceptance_inherited,PASS,True,saved final evaluation technical status=True; academic/operational flags remain false,
+authorization_boundaries_preserved,PASS,True,"No model load, demo prediction, research execution, data access, weather API or deployment authorized in 9A",
+application_directory_collision_avoided,PASS,True,Proposed root app.py with application/ package; no app.py and app/ package collision; no application files existed at preflight,
+application_requirements_and_contracts_defined,PASS,True,"Functional/nonfunctional requirements, page/artifact registries, model/input/output and authorization contracts are generated",
+no_research_execution_or_source_data_access,PASS,True,"9A preparation reads saved metadata and hashes pinned model bytes only; fit=0, predict=0, deserialization=0, dataset access=0",
+synthetic_regression_tests,PASS,True,tests/test_application_protocol.py: 9/9 passed; new node IDs=9,
+full_project_pytest_and_node_preservation,PASS,True,before=928; after=937; preserved=928; added=9; failed=0; skipped=0,
+pip_check,PASS,True,No broken requirements found.,
+protected_sha256_scope,PASS,True,baseline=1768; unchanged=1765; allowed=3; unexpected=0; missing=0; new=26; datasets excluded/not accessed,

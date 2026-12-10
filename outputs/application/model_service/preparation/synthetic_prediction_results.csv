@@ -1,0 +1,2 @@
+timestamp,forecast_origin,forecast_hour_index,method_id,configuration_fingerprint,raw_prediction,clipped_prediction,weather_source_or_scenario,assumption_label
+2026-01-01T00:00:00,2026-01-01T00:00:00,0,random_forest_reference,f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210,-1.25,0.0,synthetic_fixture,synthetic only; not a weather forecast

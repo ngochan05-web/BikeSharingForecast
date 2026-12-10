@@ -1,0 +1,50 @@
+{
+  "step": "9D.3.3",
+  "incident_id": "ANALYTICS-9D3-ACCESS-001",
+  "review_status": "APPROVED_EXCEPTION_AND_CLOSED",
+  "historical_violation": {
+    "event": "Preliminary schema probe read first two rows of a per-date daily aggregate before exclusion from the content allowlist.",
+    "reported_rows_read": 2,
+    "historical_compliance": "FAIL",
+    "source": "outputs/application/analytics/analytics_report.json",
+    "content_reopened": false
+  },
+  "corrective_actions": {
+    "fail_closed_access_policy": "PASS per 9D.3.2 evidence",
+    "authorization_before_content_io_hashing_and_parsing": "PASS per 9D.3.2 evidence",
+    "synthetic_negative_tests": "PASS per 9D.3.2 evidence",
+    "current_access_control": "PASS per 9D.3.2 evidence"
+  },
+  "historical_evidence_gap": {
+    "exact_immediate_pre_patch_snapshot_available": false,
+    "exact_first_patch_byte_scope_verified": false,
+    "reason": "Snapshot A has no digest for the newly created Analytics Service; snapshot B was captured after the patch; no Git history or suitable source backup was found."
+  },
+  "figure_02": {
+    "disposition": "VERIFIED_UNCHANGED_WITH_RESIDUAL_LIMITATIONS",
+    "sha256": "c1c777ad965f8369e7868fbbc2a629ad571b63a939f022ceeb3b03cbdceaaade",
+    "observed_modification_or_regeneration": false,
+    "claim_scope": "No change observed across the available historical digests and current PNG; this does not prove that every possible unlogged copy or disclosure was absent."
+  },
+  "historical_ana47_check_evidence": [
+    {
+      "check_id": "ANA-47",
+      "check": "Daily per-date artifact content access stayed within 9D.3 scope",
+      "status": "FAIL",
+      "blocking": "True",
+      "evidence": "A preliminary generic schema probe read the first 2 rows before the daily table was excluded. The final Analytics service allowlist excludes the file and no later content reads occurred."
+    }
+  ],
+  "source_report": "outputs/application/analytics/remediation/9d3_2/analytics_reconciliation_report.json",
+  "incident_closure_authorized": true,
+  "incident_closed": true,
+  "exception_authorized": true,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "group_decisions": "DEC-01 through DEC-05 confirmed by user-reported group decision.",
+  "incident_closure_status": "CLOSED_WITH_DOCUMENTED_EXCEPTION",
+  "closure_timestamp_utc": "2026-12-08T20:55:24+00:00",
+  "historical_execution_compliance": "FAIL",
+  "exact_immediate_pre_patch_snapshot_available": false,
+  "exact_patch_byte_scope_verified": false
+}

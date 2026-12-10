@@ -1,0 +1,95 @@
+{
+  "step": "7E.4 handoff",
+  "gradient_boosting_tuning_completed": true,
+  "ready_for_gradient_boosting_tuning_reporting": true,
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "candidate_proposal_fingerprint": "1a38b2bacb91048603be396228ec5ce200558180914f9b2501c822cf845b6ac3",
+  "candidate_count": 30,
+  "fold_count": 5,
+  "logical_evaluations": 150,
+  "valid_oof_rows": 157530,
+  "best_searched_candidate_id": "gb_cv_023",
+  "best_searched_parameters": {
+    "learning_rate": 0.1,
+    "loss": "squared_error",
+    "max_depth": 4,
+    "max_features": null,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "n_estimators": 300,
+    "n_iter_no_change": null,
+    "random_state": 42,
+    "subsample": 0.8,
+    "warm_start": false
+  },
+  "best_searched_mean_fold_clipped_mae": 47.47656404095655,
+  "ranking_policy": {
+    "primary_metric": "mean fold clipped MAE",
+    "keys": [
+      "mean fold clipped MAE ascending",
+      "population SD MAE ascending",
+      "pooled OOF MAE ascending",
+      "candidate ID ascending"
+    ],
+    "approved_from_current_user_request": true
+  },
+  "research_fit_predict_completed": true,
+  "outer_validation_evaluated": false,
+  "test_evaluated": false,
+  "best_candidate_refitted": false,
+  "final_model_selected": false,
+  "final_model_refitted": false,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "report": "outputs/cross_validation/gradient_boosting/tuning/gradient_boosting_tuning_report.json",
+  "execution_log": "outputs/cross_validation/gradient_boosting/tuning/gradient_boosting_tuning_execution_log.json",
+  "checkpoint_inventory": "gradient_boosting_tuning_checkpoint_inventory.csv",
+  "known_limitations": [
+    "Candidate ranking and performance estimate use the same five folds, causing selection bias.",
+    "Five expanding-window folds are not five fully independent samples.",
+    "Weather is historical observed weather, not verified forecast weather.",
+    "Gap=0 depends on the group's label availability assumption.",
+    "The 18-feature schema is not final feature selection.",
+    "No outer validation/test evaluation or best-candidate refit was performed.",
+    "The Washington, D.C. 2011–2012 study does not establish forecast performance in Vietnam or 2026–2028.",
+    "Random Forest PNG provenance before the 7D.5 baseline remains unresolved."
+  ],
+  "test_results": {
+    "pytest_before_count": 560,
+    "pytest_after_count": 566,
+    "pytest_passed": 566,
+    "pytest_failed": 0,
+    "pytest_skipped": 0,
+    "new_pytest_items": 6,
+    "old_node_ids_preserved": 560,
+    "removed_node_ids": [],
+    "new_test_node_ids": [
+      "tests/test_gradient_boosting_cv_tuning.py::test_comparison_frame_requires_unique_complete_fold_keys",
+      "tests/test_gradient_boosting_cv_tuning.py::test_default_cli_does_not_read_or_fit",
+      "tests/test_gradient_boosting_cv_tuning.py::test_incomplete_candidate_cannot_be_ranked",
+      "tests/test_gradient_boosting_cv_tuning.py::test_proposal_configuration_validates_fixed_and_tunable_parameters",
+      "tests/test_gradient_boosting_cv_tuning.py::test_ranking_uses_frozen_four_key_policy",
+      "tests/test_gradient_boosting_cv_tuning.py::test_reference_reuse_preflight_is_metadata_only"
+    ],
+    "pip_check": "No broken requirements found."
+  },
+  "protected_sha256": {
+    "before_count": 760,
+    "after_count": 760,
+    "unchanged_count": 755,
+    "allowed_document_changes": [
+      "README.md",
+      "docs/AI_USAGE.md",
+      "docs/gradient_boosting_cv.md",
+      "docs/project_progress.md",
+      "docs/temporal_cross_validation.md"
+    ],
+    "missing_paths": [],
+    "unapproved_changed_paths": [],
+    "status": "PASS",
+    "before_snapshot": "outputs/verification/gradient_boosting_cv_7e3_protected_sha256_before.json",
+    "after_snapshot": "outputs/verification/gradient_boosting_cv_7e3_protected_sha256_after.json"
+  },
+  "successful_tuning_research_fits_total": 145,
+  "successful_tuning_research_predicts_total": 145
+}

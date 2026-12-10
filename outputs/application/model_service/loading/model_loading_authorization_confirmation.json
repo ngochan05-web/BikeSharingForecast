@@ -1,0 +1,37 @@
+{
+  "record_type": "model_service_authorization",
+  "record_id": "DEC12_STEP9B2_SINGLE_LOAD_CONFIRMATION",
+  "step_scope": "9B.2",
+  "scope": "step9b2_single_runtime_inspection",
+  "confirmation_source": "explicit_user_or_group_confirmation",
+  "confirmation_reference": "Explicit user confirmation in current conversation, after 9B.2 prechecks",
+  "confirmed_at_utc": "2026-12-08T15:52:23.904557+00:00",
+  "model_id": "random_forest_reference",
+  "artifact_path": "outputs/final_evaluation/refit/models/random_forest_reference.joblib",
+  "artifact_sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "max_deserialization_attempts": 1,
+  "automatic_retry_authorized": false,
+  "inspection_scope": [
+    "pipeline_structure",
+    "locked_configuration",
+    "fitted_estimator",
+    "feature_schema",
+    "preprocessing_metadata",
+    "tree_depth",
+    "fitted_feature_importance",
+    "saved_diagnostic_reconciliation"
+  ],
+  "grants": {
+    "model_loading": true,
+    "demo_prediction": false
+  },
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "refit_authorized": false,
+  "dataset_access_authorized": false,
+  "other_model_loading_authorized": false,
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

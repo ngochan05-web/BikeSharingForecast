@@ -1,0 +1,422 @@
+{
+  "policy_id": "bikeflow_model_evaluation_source_discovery_9e",
+  "version": "1.0",
+  "created_at_utc": "2026-12-08T21:44:34.229482+00:00",
+  "metadata_access_authorized_before_parse": true,
+  "restricted_categories": [
+    "raw_dataset",
+    "processed_dataset",
+    "OOF row predictions",
+    "Final Test row predictions",
+    "row-level residuals",
+    "top-error records",
+    "restricted daily table",
+    "serialized model"
+  ],
+  "sources": [
+    {
+      "source_id": "baseline_step6_report",
+      "relative_path": "outputs/baselines/baseline_report.json",
+      "file_kind": "json",
+      "classification": "accepted baseline summary metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "04bdbe8fd919f7c76f7504a79ae3298c9eee9b98f44d0189021b64c63ad6b905",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "baseline_step6_metrics",
+      "relative_path": "outputs/baselines/baseline_metrics.csv",
+      "file_kind": "csv",
+      "classification": "aggregate Train/Validation metrics",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "03e04d5040065522fed73631004272d6cb55bc5c93677d8bf403cf58d4211ff8",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "baseline_step6_improvement",
+      "relative_path": "outputs/baselines/baseline_improvement.csv",
+      "file_kind": "csv",
+      "classification": "aggregate improvement summary",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "edc4bbc5bc1f8f4cea9888738383d8d775ade1d9addc703caed558176bc501a3",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "baseline_step7_cv_report",
+      "relative_path": "outputs/cross_validation/baselines/baseline_cv_report.json",
+      "file_kind": "json",
+      "classification": "CV protocol/fold summary metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "f8a89414eeda4bc82bb541862897f40f9c5fe55aea4772022cc6181dfee1273b",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "baseline_step7_cv_metrics",
+      "relative_path": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "file_kind": "csv",
+      "classification": "aggregate CV summary metrics",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "f8f37f9454ddc61af64bff29c423d84a6e889f43b32e7e1e7b332c63d3e88594",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "rf_cv_manifest",
+      "relative_path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+      "file_kind": "csv",
+      "classification": "trusted acceptance manifest metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "1cda51ae051cff5630464d9d00b91124e864afcb5d79bbe94348000c19cbec6c",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "rf_cv_report",
+      "relative_path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_final_report.json",
+      "file_kind": "json",
+      "classification": "accepted CV report metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "cb94f6850f32884e360e138602c46de7e65e6e1b09b2862da9ae46fd8d5bed86",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "rf_cv_reporting_report",
+      "relative_path": "outputs/cross_validation/random_forest/reporting/random_forest_cv_report.json",
+      "file_kind": "json",
+      "classification": "accepted CV reporting summary",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "7542ee51cc74e161ae4d5e6f9bf54f72365b22ae4d3af8f8213e674a2de8fcc5",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "rf_tuning_report",
+      "relative_path": "outputs/cross_validation/random_forest/tuning/random_forest_tuning_report.json",
+      "file_kind": "json",
+      "classification": "accepted tuning summary",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "0f39fa38137ed90c76ccd95f94e436f8075b9bfecdec2a767922478ec0d322f6",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "rf_tuning_metrics",
+      "relative_path": "outputs/cross_validation/random_forest/tuning/random_forest_tuning_summary_metrics.csv",
+      "file_kind": "csv",
+      "classification": "aggregate candidate metrics",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "2452442c3494396b787adf7d180c72084d67b169eff1994e1cdf6a3ba27e926f",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "selection_manifest",
+      "relative_path": "outputs/model_selection/acceptance/final_model_selection_artifact_manifest.csv",
+      "file_kind": "csv",
+      "classification": "trusted selection acceptance manifest metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "feb9f0dc058089ac66ae246e73e47f724bdabda7bddd1773306d36c4ae4089b6",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "selection_report",
+      "relative_path": "outputs/model_selection/acceptance/final_model_selection_acceptance_report.json",
+      "file_kind": "json",
+      "classification": "accepted model selection report",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "31717777fd2033ec778b73681c866649eb9eeee25a509fbd81f5e52174b6aeeb",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "selection_decision",
+      "relative_path": "outputs/model_selection/final_selection/final_model_selection_decision.json",
+      "file_kind": "json",
+      "classification": "locked final selection decision",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "c7c0d50fd0b3d6ae23aa596870ded3ff9f38000e62ac6f4d6dbcf655f0422c5c",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "configuration_lock",
+      "relative_path": "outputs/model_selection/final_selection/final_model_configuration_lock.json",
+      "file_kind": "json",
+      "classification": "locked configuration metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "1e2d6ae5f74a70f92a3bcba910e7d7bcc6646442a03afcb9c2a68596892c454f",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "selection_comparison",
+      "relative_path": "outputs/model_selection/final_selection/final_model_comparison.csv",
+      "file_kind": "csv",
+      "classification": "aggregate Outer Validation comparison",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "8e1e98d304b93112d9958a72f467d34f095faf9a11d868a8f70df03a79ef511d",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "final_manifest",
+      "relative_path": "outputs/final_evaluation/acceptance/final_evaluation_acceptance_manifest.csv",
+      "file_kind": "csv",
+      "classification": "trusted Final Test acceptance manifest metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "e1da89143a4c189f56ef35fb98e3186ddd7ed946451295ee28ea866f4d0488d4",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "final_report",
+      "relative_path": "outputs/final_evaluation/acceptance/final_evaluation_acceptance_report.json",
+      "file_kind": "json",
+      "classification": "accepted Final Test summary",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "12c05324a7a7c0a8039927d86003e3cfa8b3673537da07f1abfb37b9dd98ea39",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "final_metrics",
+      "relative_path": "outputs/final_evaluation/test/final_test_metrics.csv",
+      "file_kind": "csv",
+      "classification": "aggregate Final Test metrics",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "c8b11a801c49bef5e8178b2ea5e9e430c2e2c9fef7c300456d8ef2f112557bed",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "final_reporting_manifest",
+      "relative_path": "outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv",
+      "file_kind": "csv",
+      "classification": "trusted reporting manifest metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "28aed4526241fa2a305346898b4ff342695560e2ee53c7733c8b8ab4c72c5cc0",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "final_figures_manifest",
+      "relative_path": "outputs/final_evaluation/reporting/final_figure_manifest.csv",
+      "file_kind": "csv",
+      "classification": "accepted figure manifest metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "885fc15ccc68b12505a914d0924877cbc58400637a30a793eac16f1135d6da09",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "error_acceptance_manifest",
+      "relative_path": "outputs/error_analysis/acceptance/error_analysis_acceptance_artifact_manifest.csv",
+      "file_kind": "csv",
+      "classification": "trusted Step 8 acceptance manifest metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "05cc4d592279a430b89a1b242ad2568af2f38ca05b1e64f0063347b9ed5af7e2",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "error_acceptance_report",
+      "relative_path": "outputs/error_analysis/acceptance/error_analysis_final_acceptance_report.json",
+      "file_kind": "json",
+      "classification": "accepted Step 8 summary",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "7b8c427ac46d334439976282b07ba5cd7056135646fb575afae0564ea5a8faba",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "error_evidence_registry",
+      "relative_path": "outputs/error_analysis/acceptance/error_analysis_evidence_registry.csv",
+      "file_kind": "csv",
+      "classification": "trusted Step 8 evidence registry metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "c1191dfee75a0722c3c1752dfd1eb7fcb312efa2829eab1ac10a286650571230",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "residual_manifest",
+      "relative_path": "outputs/error_analysis/residual/residual_analysis_artifact_manifest.csv",
+      "file_kind": "csv",
+      "classification": "trusted residual summary manifest metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "c2fd42165cb2ae8a33bb983457f1e5b63f0387843185304dc7a6433c7e5a5c01",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "residual_figures_manifest",
+      "relative_path": "outputs/error_analysis/residual/residual_analysis_figure_manifest.csv",
+      "file_kind": "csv",
+      "classification": "accepted residual figure manifest metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "73b4e5f5a8674ea7bb4bc1a4f9a20b5daa53faff2e5cada9ba7c614b0df65d05",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "residual_report",
+      "relative_path": "outputs/error_analysis/residual/residual_analysis_report.json",
+      "file_kind": "json",
+      "classification": "accepted residual aggregate report",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "c0ab71831c5a9f5cb5ba386401e3e94daba72e2b3ea1f694ceb12816378ee560",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "grouped_manifest",
+      "relative_path": "outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv",
+      "file_kind": "csv",
+      "classification": "trusted grouped summary manifest metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "f4c615bf76a972a9314702aae1a009e531c45f9be6b28a3610921289286bb525",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "grouped_figures_manifest",
+      "relative_path": "outputs/error_analysis/grouped/grouped_error_analysis_figure_manifest.csv",
+      "file_kind": "csv",
+      "classification": "accepted grouped figure manifest metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "9e53629b8f01b0ffec475c0ae16d5e60d3034b87bf7c9fbaf4a5980a6e3a1438",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "grouped_report",
+      "relative_path": "outputs/error_analysis/grouped/grouped_error_analysis_report.json",
+      "file_kind": "json",
+      "classification": "accepted grouped aggregate report",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "bf647622a7771764a5f008eb8d521286bbc8b54b1090d11c66ac0d1e6d9400e0",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "importance_manifest",
+      "relative_path": "outputs/error_analysis/interpretation/model_interpretation_artifact_manifest.csv",
+      "file_kind": "csv",
+      "classification": "trusted interpretation manifest metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "78279e7048b7f2c6f516841445f654dbc2732107d90d150a8999f371bcf316f8",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "importance_figures_manifest",
+      "relative_path": "outputs/error_analysis/interpretation/model_interpretation_figure_manifest.csv",
+      "file_kind": "csv",
+      "classification": "accepted interpretation figure manifest metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "3827cee6923f933734b9657b16026d13e6f973501283a3b0beacbca848413fc9",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "importance_report",
+      "relative_path": "outputs/error_analysis/interpretation/model_interpretation_report.json",
+      "file_kind": "json",
+      "classification": "accepted MDI aggregate report",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "9e0cee4ff8b79df5546c787aca5f1ba419afd6018585634eb884f714bad1b4a1",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "importance_registry",
+      "relative_path": "outputs/error_analysis/interpretation/feature_importance_source_registry.csv",
+      "file_kind": "csv",
+      "classification": "trusted feature-importance registry metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "c3af884bdff64fafb34d21fc16a5ab44712eb33e63cd8428b753ed1e855cff5d",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "limitations_report",
+      "relative_path": "outputs/error_analysis/limitations/research_limitations_report.json",
+      "file_kind": "json",
+      "classification": "accepted research limitations summary",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "8d0055ff262c9520881c821d521f17d94ec7dafed234fab3cb98ed57fe644b95",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "gb_cv_acceptance_manifest",
+      "relative_path": "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_artifact_manifest.csv",
+      "file_kind": "csv",
+      "classification": "trusted acceptance manifest metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "4447520133bdddc6a88b433ab56eb357293a51959ec5caaf2b00ab98e6652dd4",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "gb_cv_final_report",
+      "relative_path": "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_final_report.json",
+      "file_kind": "json",
+      "classification": "accepted CV/tuning report metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "5859e8d2ec88e3880e6f86ea7fc697450149d4888f7f8ee02abc696f3eb877d2",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "gb_cv_reporting_manifest",
+      "relative_path": "outputs/cross_validation/gradient_boosting/reporting/gradient_boosting_cv_artifact_manifest.csv",
+      "file_kind": "csv",
+      "classification": "trusted reporting manifest metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "fa84f1df61e6f05b2043bb0e97de6c7794076f63688551dd158b71bb8f1d9cdb",
+      "acceptance_source": "9E explicit source-discovery policy"
+    },
+    {
+      "source_id": "initial_model_manifest",
+      "relative_path": "outputs/models/comparison/artifact_manifest.csv",
+      "file_kind": "csv",
+      "classification": "trusted Step 6/7 modeling artifact manifest metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "eec48220af568e7f047781248d5c7d2b798c44af71b2674a6eba8073c79417d3",
+      "acceptance_source": "outputs/verification/application_9e_protected_sha256_before.json historical digest"
+    },
+    {
+      "source_id": "initial_model_report",
+      "relative_path": "outputs/models/comparison/initial_model_comparison_report.json",
+      "file_kind": "json",
+      "classification": "trusted initial modeling acceptance/handoff metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "b43915dacd8f25f62cd7e1da985ec328265d169aecfb43810ef7762b46a5ca67",
+      "acceptance_source": "outputs/verification/application_9e_protected_sha256_before.json historical digest"
+    },
+    {
+      "source_id": "step7_modeling_handoff",
+      "relative_path": "outputs/models/comparison/step7_modeling_handoff.json",
+      "file_kind": "json",
+      "classification": "trusted initial modeling acceptance/handoff metadata",
+      "operation": "read_authorized_metadata_only",
+      "scope": "application:model_evaluation:source_discovery",
+      "expected_sha256": "bc9ab70ab691c982885f9e43e1b7235f0420b8f3ab56a6e6a5e26d5ee6e20d51",
+      "acceptance_source": "outputs/verification/application_9e_protected_sha256_before.json historical digest"
+    }
+  ],
+  "missing_sources": [
+    "outputs/cross_validation/random_forest/reporting/random_forest_cv_artifact_manifest.csv"
+  ],
+  "source_snapshot": "outputs/verification/application_9e_protected_sha256_before.json"
+}

@@ -1,0 +1,17 @@
+{
+  "scope": "synthetic",
+  "complete": true,
+  "method_id": "hourly_mean",
+  "fit_attempt_id": "synthetic-fit-002",
+  "configuration_fingerprint": "1035490fbc89f2d429d656560f50679dc530a6e976faa9ee5dbb1f51511e3c8e",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "dataset_fingerprint": "702febbb538ea85bdc57746018dcc5e647a3384566e48872c97dca96981a96f0",
+  "membership_fingerprint": "3a95423a9e99edaf05d5f7740e7e0bdddf88a9559c9a7c74cfcd5c9df034eb3f",
+  "metric_policy_fingerprint": "43a648cc856fdc3a3191321dbd501f77b0073aeb5c15e88ca83a9661a05fd9ba",
+  "row_identity_source": "synthetic fixture metadata; keyed by row_identifier",
+  "test_target_accessed": false,
+  "sha256": "894cd55c308a7a285bd5878064ca330de9efa05e3fb2428a50872d22da48af21",
+  "row_count": 72,
+  "artifact": "hourly_mean_predictions.csv"
+}

@@ -1,0 +1,8 @@
+﻿source_id,scope,aggregate_rows,row_level_observations_read,status
+final_test_metrics,observed_test_rows,8,False,PASS
+baseline_cv_summary,outer-train temporal folds; observed validation targets only,3,False,PASS
+rf_cv_summary,outer-train temporal folds; retrospective observed weather,2,False,PASS
+gb_reference_summary,outer-train temporal folds only; retrospective observed weather,2,False,PASS
+gb_cv_method_comparison,outer-train temporal CV; recovered/verified persisted OOF | outer-train temporal CV; same-fold candidate selection bias | outer-train temporal CV | outer-train temporal CV; retrospective | outer-train temporal CV; clipped,8,False,PASS
+residual_metrics,final model MDI,4,False,PASS
+feature_family,final model MDI,3,False,PASS

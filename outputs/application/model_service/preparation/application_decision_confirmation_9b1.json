@@ -1,0 +1,25 @@
+{
+  "record_id": "application_decisions_confirmed_9b1",
+  "step": "9B.1",
+  "source": "explicit user response during Step 9B.1",
+  "confirmed_decision_ids": ["DEC07", "DEC08", "DEC09", "DEC10", "DEC11", "DEC14", "DEC15"],
+  "policies": {
+    "DEC07": "Accept normalized source weather values without physical-unit conversion.",
+    "DEC08": "Use Washington D.C. calendar conventions; weekday mapping follows saved empirical documentation; no external calendar lookup.",
+    "DEC09": "Do not infer season from date while season-code mapping is unresolved; require explicit season input.",
+    "DEC10": "Accept single-hour requests and fixed-origin 24-hour requests; 24-hour origin is 00:00.",
+    "DEC11": "Label scenario assumptions explicitly and never invent future weather forecasts.",
+    "DEC14": "CSV export is app-only and must never overwrite canonical research artifacts.",
+    "DEC15": "Artifact reads use a trusted workspace allowlist with offline-first behavior."
+  },
+  "csv_export_app_only": true,
+  "trusted_workspace_allowlist": true,
+  "offline_first": true,
+  "actual_model_loading_authorized": false,
+  "actual_demo_prediction_authorized": false,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "dataset_access_authorized": false,
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

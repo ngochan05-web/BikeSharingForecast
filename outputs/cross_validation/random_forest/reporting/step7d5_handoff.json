@@ -1,0 +1,92 @@
+{
+  "step": "7D.4 handoff",
+  "status": "READY_FOR_TECHNICAL_REVIEW",
+  "ready_for_step_7d5_technical_acceptance_review": true,
+  "scope": "Read-only reporting, analysis, visualization and Notebook 06 integration from saved 7D.2/7D.3 artifacts.",
+  "source_evidence": {
+    "tuning_handoff": "outputs/cross_validation/random_forest/tuning/step7d4_handoff.json",
+    "source_issue": "OOF/checkpoint timestamps and tuning fold date fields were malformed in source serialization; repaired only in memory from confirmed membership/reference boundaries. Source artifacts unchanged."
+  },
+  "results": {
+    "candidate_count": 20,
+    "candidate_fold_evaluations": 100,
+    "valid_checkpoints": 100,
+    "best_searched_candidate": "rf_cv_017",
+    "mean_fold_clipped_mae": 47.44063724553631,
+    "mean_fold_mae_improvement_vs_reference_pct": 1.559473,
+    "population_sd_mae": 16.231131092091523,
+    "pooled_oof_mae": 47.46103396178506,
+    "pooled_oof_rmse": 74.33718792447802,
+    "pooled_oof_r2": 0.7118172787676551
+  },
+  "verification": {
+    "reporting_checks": {
+      "PASS": 21,
+      "FAIL": 0,
+      "PENDING": 0
+    },
+    "pytest": {
+      "before_count": 517,
+      "after_count": 524,
+      "new_pytest_items": 7,
+      "old_node_ids_preserved": 517,
+      "failed": 0,
+      "skipped": 0,
+      "passed": 524,
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider"
+    },
+    "pip_check": {
+      "status": "PASS",
+      "output": "No broken requirements found."
+    },
+    "protected_sha256": {
+      "status": "PASS",
+      "protected_count": 627,
+      "unchanged_count": 621,
+      "permitted_changed_count": 6,
+      "missing_count": 0,
+      "unexpected_changed_count": 0,
+      "changed_paths": [
+        "README.md",
+        "docs/AI_USAGE.md",
+        "docs/project_progress.md",
+        "docs/random_forest_cv.md",
+        "docs/temporal_cross_validation.md",
+        "notebooks/06_cross_validation_and_tuning.ipynb"
+      ],
+      "before_snapshot": "outputs/verification/random_forest_cv_7d4_protected_sha256_before.json",
+      "after_snapshot": "outputs/verification/random_forest_cv_7d4_protected_sha256_after.json"
+    },
+    "visual_qa": "PASS",
+    "notebook_execution": {
+      "code_cells": 23,
+      "passed": 23,
+      "errors": 0
+    }
+  },
+  "artifacts": {
+    "report_directory": "outputs/cross_validation/random_forest/reporting/",
+    "csv_count": 16,
+    "figure_count": 20,
+    "report": "random_forest_cv_report.json",
+    "checks": "random_forest_cv_reporting_checks.csv"
+  },
+  "limitations": [
+    "Tuning results have candidate-selection bias; no independent outer validation/test evaluation.",
+    "Observed weather does not establish forecast-weather availability.",
+    "Gap=0 depends on the group label-availability assumption.",
+    "Tuned feature importance is unavailable because refit was prohibited.",
+    "Failed attempt runtime was not recorded and is left unestimated."
+  ],
+  "flags": {
+    "reporting_requires_refit": false,
+    "reporting_requires_predict": false,
+    "outer_validation_evaluated": false,
+    "test_evaluated": false,
+    "final_model_selected": false,
+    "final_model_refitted": false,
+    "gradient_boosting_cv_started": false,
+    "operational_readiness": false,
+    "academic_acceptance": false
+  }
+}

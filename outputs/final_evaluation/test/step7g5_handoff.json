@@ -1,0 +1,33 @@
+{
+  "step": "7G.5 handoff",
+  "final_model_selected": true,
+  "final_model_configuration_locked": true,
+  "final_model_refitted": true,
+  "baseline_refit_complete": true,
+  "final_test_prediction_complete": true,
+  "prediction_freeze_verified": true,
+  "test_target_alignment_verified": true,
+  "test_evaluated": true,
+  "final_test_evaluation_complete": true,
+  "metric_recomputation_verified": true,
+  "ready_for_final_evaluation_reporting": true,
+  "research_success_criterion_achieved": true,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "additional_prediction_authorized": false,
+  "test_authorization_used_and_closed": true,
+  "outer_validation_evaluated": true,
+  "test_evaluated_scope": "locked Random Forest Reference and three baselines on observed Test rows",
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "authorization_fingerprint": "15c69786ad7430c5586a21cea1f6732635c217cc2c45f26c0388dcfd1de51fa1",
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "prediction_freeze_manifest": "outputs/final_evaluation/test/final_test_predictions_frozen.csv",
+  "final_test_evaluation_report": "outputs/final_evaluation/test/final_test_evaluation_report.json",
+  "known_pending": [
+    "Student group must review and explain the evaluation and write its own academic interpretation.",
+    "Step 7G.5 reporting/visualization remains unperformed.",
+    "Gradient Boosting stale .tmp provenance remains a historical non-blocking PENDING item.",
+    "SHA coverage limitation: two historical 7F verification summary files were not in the 7G.4 before snapshot. They were preserved read-only; current hashes are recorded in the 7G.4 after snapshot, but no before digest is available."
+  ]
+}

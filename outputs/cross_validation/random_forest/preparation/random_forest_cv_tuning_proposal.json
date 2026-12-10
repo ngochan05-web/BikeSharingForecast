@@ -1,0 +1,146 @@
+{
+  "search_space": {
+    "n_estimators": [
+      100,
+      200,
+      300
+    ],
+    "max_depth": [
+      10,
+      20,
+      30,
+      null
+    ],
+    "min_samples_split": [
+      2,
+      5,
+      10
+    ],
+    "min_samples_leaf": [
+      1,
+      2,
+      4
+    ],
+    "max_features": [
+      0.5,
+      0.75,
+      1.0
+    ]
+  },
+  "fixed_parameters": {
+    "criterion": "squared_error",
+    "bootstrap": true,
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "total_grid_combinations": 324,
+  "proposed_method": "deterministic random sampling without replacement from the finite grid",
+  "candidate_budget": 20,
+  "search_seed": 42,
+  "full_grid_candidate_fold_fit_count": 1620,
+  "reference_configuration": {
+    "n_estimators": 100,
+    "criterion": "squared_error",
+    "max_depth": null,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 1.0,
+    "bootstrap": true,
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "baseline_cv_reference_metrics": {
+    "hour_workingday_mean": {
+      "mean_fold_mae": 48.917016725237545,
+      "std_fold_mae": 8.64280763693375,
+      "pooled_oof_mae": 48.88074402434355,
+      "mean_fold_rmse": 72.97068162974382,
+      "mean_fold_r2": 0.7066027544020398,
+      "total_oof_samples": 5251
+    },
+    "hourly_mean": {
+      "mean_fold_mae": 63.06759493880717,
+      "std_fold_mae": 5.533182530718018,
+      "pooled_oof_mae": 63.043438122272235,
+      "mean_fold_rmse": 92.25063912813926,
+      "mean_fold_r2": 0.5316224312324141,
+      "total_oof_samples": 5251
+    },
+    "global_mean": {
+      "mean_fold_mae": 109.2829234807281,
+      "std_fold_mae": 10.659826377865304,
+      "pooled_oof_mae": 109.25537447906278,
+      "mean_fold_rmse": 138.54632000979564,
+      "mean_fold_r2": -0.04290566883060944,
+      "total_oof_samples": 5251
+    }
+  },
+  "linear_regression_cv_clipped_reference_metrics": {
+    "total_oof_samples": 5251.0,
+    "mean_fold_mae": 53.5209494168937,
+    "std_fold_mae": 10.925864545091011,
+    "mean_fold_rmse": 73.27587439026922,
+    "mean_fold_r2": 0.7015314933819998,
+    "pooled_oof_mae": 53.51529905595496
+  },
+  "reference_configuration_excluded_from_candidate_proposal": true,
+  "candidate_generation": "seeded permutation of ParameterGrid; skip reference configuration; take first budget candidates",
+  "candidate_generation_fingerprint": "275d613a9b7f4fa0b33c2345445c997c992b548d3db3e9d141f6d849d22fcb86",
+  "fold_count": 5,
+  "expected_candidate_fold_fit_count": 100,
+  "primary_selection_metric": "unweighted mean fold MAE after clipping",
+  "secondary_metrics": [
+    "RMSE",
+    "R2",
+    "population SD of fold MAE (ddof=0)"
+  ],
+  "supplementary_metric": "pooled OOF MAE; not the tuning selection metric",
+  "scorer": {
+    "name": "clipped_mae_scorer",
+    "greater_is_better": false,
+    "sklearn_score_sign": "negative MAE",
+    "clip": "max(raw,0)"
+  },
+  "resource_policy": {
+    "estimator_n_jobs": 2,
+    "search_n_jobs": 1,
+    "nested_parallelism": false,
+    "n_jobs_minus_one": false,
+    "cpu_count_visible": 12,
+    "available_ram_bytes": null,
+    "ram_status": "not measured; no extra resource package installed or required"
+  },
+  "failure_policy": "record candidate-fold error; never rank incomplete candidates as complete; require review before resuming",
+  "execution_log_fields": [
+    "candidate_id",
+    "fold_id",
+    "fit_started",
+    "fit_completed",
+    "predict_completed",
+    "fit_seconds",
+    "predict_seconds",
+    "status",
+    "error_type",
+    "error_message",
+    "configuration_fingerprint"
+  ],
+  "checkpoint_resume_policy": "resume only when candidate ID, fold ID, config fingerprint, dataset fingerprint, fold contract, schema, metric and clipping policy all match",
+  "candidate_reuse_policy": "exclude the reference configuration from tuning candidates; reference CV remains a separate 7D.2 run",
+  "tie_breaking_proposal": {
+    "primary": "lowest mean fold MAE",
+    "mean_mae_absolute_tolerance": 1e-10,
+    "secondary": "lower population SD of fold MAE",
+    "complexity_order": [
+      "finite smaller max_depth",
+      "larger min_samples_leaf",
+      "larger min_samples_split",
+      "fewer estimators",
+      "lower max_features",
+      "candidate_id"
+    ]
+  },
+  "tuning_plan_approved": false,
+  "outer_validation_used_for_search": false,
+  "test_used": false,
+  "proposal_scope": "proposal only; no tuning/search execution in Step 7D.1"
+}

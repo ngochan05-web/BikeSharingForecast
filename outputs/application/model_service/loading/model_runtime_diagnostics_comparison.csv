@@ -1,0 +1,15 @@
+field,expected,runtime,absolute_difference,tolerance,status
+n_estimators,100.0,100.0,0.0,rtol=1e-10; atol=1e-10,PASS
+n_estimators_fitted,100.0,100.0,0.0,rtol=1e-10; atol=1e-10,PASS
+n_features_in,114.0,114.0,0.0,rtol=1e-10; atol=1e-10,PASS
+transformed_feature_count,114.0,114.0,0.0,rtol=1e-10; atol=1e-10,PASS
+tree_depth_min,30.0,30.0,0.0,rtol=1e-10; atol=1e-10,PASS
+tree_depth_mean,34.79,34.79,0.0,rtol=1e-10; atol=1e-10,PASS
+tree_depth_max,44.0,44.0,0.0,rtol=1e-10; atol=1e-10,PASS
+tree_node_count_min,16531.0,16531.0,0.0,rtol=1e-10; atol=1e-10,PASS
+tree_node_count_mean,16726.28,16726.28,0.0,rtol=1e-10; atol=1e-10,PASS
+tree_node_count_max,16925.0,16925.0,0.0,rtol=1e-10; atol=1e-10,PASS
+tree_leaf_count_min,8266.0,8266.0,0.0,rtol=1e-10; atol=1e-10,PASS
+tree_leaf_count_mean,8363.64,8363.64,0.0,rtol=1e-10; atol=1e-10,PASS
+tree_leaf_count_max,8463.0,8463.0,0.0,rtol=1e-10; atol=1e-10,PASS
+feature_importance_sum,1.0,1.0,0.0,rtol=1e-10; atol=1e-10,PASS

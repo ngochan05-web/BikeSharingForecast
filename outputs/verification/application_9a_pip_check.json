@@ -1,0 +1,7 @@
+﻿{
+    "step":  "9A",
+    "command":  ".venv/Scripts/python.exe -m pip check",
+    "status":  "PASS",
+    "exit_code":  0,
+    "output":  "No broken requirements found."
+}

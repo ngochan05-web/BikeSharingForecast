@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">BikeFlow AI</title>
+  <desc id="desc">Hai bánh xe và đường chuyển động màu xanh ngọc.</desc>
+  <circle cx="24" cy="66" r="15" fill="none" stroke="#5EEAD4" stroke-width="5"/>
+  <circle cx="72" cy="66" r="15" fill="none" stroke="#5EEAD4" stroke-width="5"/>
+  <path d="M24 66 40 39l14 27H24l17-18h17l14 18M52 31h10" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="41" cy="39" r="4" fill="#60A5FA"/>
+</svg>

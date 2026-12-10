@@ -1,0 +1,17 @@
+﻿method_id,split,prediction_type,n_samples,mae,rmse,r2,r2_status,scope
+global_mean,synthetic_validation,raw,48,41.25000000000001,46.94596901856642,-3.387127548543865,defined,synthetic_only
+global_mean,synthetic_validation,clipped,48,41.25000000000001,46.94596901856642,-3.387127548543865,defined,synthetic_only
+hourly_mean,synthetic_validation,raw,48,41.25,47.883286241083695,-3.5640620725838277,defined,synthetic_only
+hourly_mean,synthetic_validation,clipped,48,41.25,47.883286241083695,-3.5640620725838277,defined,synthetic_only
+hour_workingday_mean,synthetic_validation,raw,48,41.25,47.883286241083695,-3.5640620725838277,defined,synthetic_only
+hour_workingday_mean,synthetic_validation,clipped,48,41.25,47.883286241083695,-3.5640620725838277,defined,synthetic_only
+linear_regression_cv,synthetic_validation,raw,48,8.815251257282332,9.464594818402302,0.8216850737728054,defined,synthetic_only
+linear_regression_cv,synthetic_validation,clipped,48,8.815251257282332,9.464594818402302,0.8216850737728054,defined,synthetic_only
+random_forest_reference,synthetic_validation,raw,48,40.50781600877193,48.45359159228961,-3.6734284077253463,defined,synthetic_only
+random_forest_reference,synthetic_validation,clipped,48,40.50781600877193,48.45359159228961,-3.6734284077253463,defined,synthetic_only
+random_forest_tuned,synthetic_validation,raw,48,40.11741382512131,48.12390228166663,-3.6100466260253476,defined,synthetic_only
+random_forest_tuned,synthetic_validation,clipped,48,40.11741382512131,48.12390228166663,-3.6100466260253476,defined,synthetic_only
+gradient_boosting_reference,synthetic_validation,raw,48,41.28462000516579,49.555460393728126,-3.888399330292744,defined,synthetic_only
+gradient_boosting_reference,synthetic_validation,clipped,48,41.28462000516579,49.555460393728126,-3.888399330292744,defined,synthetic_only
+gradient_boosting_tuned,synthetic_validation,raw,48,41.1993295483881,49.24903520008461,-3.828131602236846,defined,synthetic_only
+gradient_boosting_tuned,synthetic_validation,clipped,48,41.1993295483881,49.24903520008461,-3.828131602236846,defined,synthetic_only

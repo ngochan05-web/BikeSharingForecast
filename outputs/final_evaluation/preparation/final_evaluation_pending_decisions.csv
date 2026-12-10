@@ -1,0 +1,11 @@
+﻿decision_id,proposal,evidence,student_decision,review_status
+methods,Confirm four-method evaluation registry,technical protocol proposal; no student sign-off recorded,PENDING,PENDING
+development,Confirm outer-train + outer-validation as Development Set,technical protocol proposal; no student sign-off recorded,PENDING,PENDING
+locked_model,Confirm retaining locked RF Reference,technical protocol proposal; no student sign-off recorded,PENDING,PENDING
+metrics,"Confirm raw/clipped MAE, RMSE, R² and clipping policy",technical protocol proposal; no student sign-off recorded,PENDING,PENDING
+success,Confirm 20% improvement against Test Hourly Mean,technical protocol proposal; no student sign-off recorded,PENDING,PENDING
+budget,Confirm 4 fit / 4 predict budget and no implicit retry,technical protocol proposal; no student sign-off recorded,PENDING,PENDING
+checkpoint,Confirm checkpoint/resume policy,technical protocol proposal; no student sign-off recorded,PENDING,PENDING
+authorization,Issue separate explicit refit and Test-evaluation authorizations,technical protocol proposal; no student sign-off recorded,PENDING,PENDING
+weather,Acknowledge observed-weather retrospective limitation,technical protocol proposal; no student sign-off recorded,PENDING,PENDING
+academic,Complete student academic review,technical protocol proposal; no student sign-off recorded,PENDING,PENDING

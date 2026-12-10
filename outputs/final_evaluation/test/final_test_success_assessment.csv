@@ -1,0 +1,5 @@
+﻿method_id,reference_mae,target_mae,improvement_pct,criterion_met,status,is_selected_model,research_success_criterion
+global_mean,113.45093701671273,90.7607496133702,-54.00688747838882,False,defined,False,
+hourly_mean,113.45093701671273,90.7607496133702,0.0,False,defined,False,
+hour_workingday_mean,113.45093701671273,90.7607496133702,10.814390447248492,False,defined,False,
+random_forest_reference,113.45093701671273,90.7607496133702,23.967932718830397,True,defined,True,True

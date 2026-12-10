@@ -1,0 +1,25 @@
+﻿method_id,display_name,quantile,absolute_error_quantile
+global_mean,Global Mean,0.5,141.84549047790154
+global_mean,Global Mean,0.75,191.40450952209846
+global_mean,Global Mean,0.9,399.554509522099
+global_mean,Global Mean,0.95,524.0045095220984
+global_mean,Global Mean,0.99,695.5245095220984
+global_mean,Global Mean,1.0,802.1545095220985
+hourly_mean,Hourly Mean,0.5,69.20408961854744
+hourly_mean,Hourly Mean,0.75,161.86496459515325
+hourly_mean,Hourly Mean,0.9,306.657900631863
+hourly_mean,Hourly Mean,0.95,396.2020185213468
+hourly_mean,Hourly Mean,0.99,489.7855060034304
+hourly_mean,Hourly Mean,1.0,580.7958833619211
+hour_workingday_mean,Hour × Workingday Mean,0.5,69.97010869565219
+hour_workingday_mean,Hour × Workingday Mean,0.75,150.68
+hour_workingday_mean,Hour × Workingday Mean,0.9,252.85566347289688
+hour_workingday_mean,Hour × Workingday Mean,0.95,325.99557497234355
+hour_workingday_mean,Hour × Workingday Mean,0.99,417.02282784885597
+hour_workingday_mean,Hour × Workingday Mean,1.0,521.4875
+random_forest_reference,Random Forest Reference,0.5,61.495000000000005
+random_forest_reference,Random Forest Reference,0.75,128.45499999999998
+random_forest_reference,Random Forest Reference,0.9,214.44400000000007
+random_forest_reference,Random Forest Reference,0.95,275.142
+random_forest_reference,Random Forest Reference,0.99,362.28799999999995
+random_forest_reference,Random Forest Reference,1.0,486.66999999999996

@@ -1,0 +1,40 @@
+{
+  "incident_id": "ANALYTICS-9D3-ACCESS-001",
+  "method": "Read only the saved reports, checks, execution logs, registry/contract metadata, source code, and saved observation provenance. Restricted daily_demand.csv was not reopened or hashed.",
+  "findings": {
+    "in_final_analytics_allowlist": {
+      "status": "NO",
+      "evidence": "Current code-owned ALLOWED_SOURCE_PATHS has no daily_demand entry; service checks contract source IDs exactly."
+    },
+    "referenced_directly_by_analytics_charts_or_kpis": {
+      "status": "NO_DIRECT_TABLE_READ_OBSERVED",
+      "evidence": "Current service returns only allowlisted tables/registers and saved figures; no daily table ID is used by the page."
+    },
+    "saved_figure_provenance": {
+      "status": "PENDING_IMPACT_NOT_INDEPENDENTLY_VERIFIABLE",
+      "evidence": "Saved observation metadata for Figure 02 lists source_tables daily_demand.csv|monthly_demand.csv; the figure is part of the 12-image gallery. The contribution of the two probe rows to this full saved figure cannot be assessed without reopening the excluded table or recreating EDA, both out of scope."
+    },
+    "research_statistics_or_model_selection": {
+      "status": "NO_IMPACT_OBSERVED_WITHIN_AVAILABLE_EVIDENCE",
+      "evidence": "Original 9D.3 log says not used for display/analysis; no research statistics or selection execution was performed in this remediation."
+    },
+    "frozen_predictions_or_final_model": {
+      "status": "NO_IMPACT_OBSERVED_WITHIN_AVAILABLE_EVIDENCE",
+      "evidence": "No model/prediction execution occurred in this remediation; preserved 9D.3 log records model and prediction counters at zero."
+    },
+    "copy_to_other_artifact": {
+      "status": "UNKNOWN",
+      "evidence": "No saved evidence demonstrates copying; records do not prove absence of every unlogged transfer."
+    },
+    "external_api_transfer": {
+      "status": "NO_TRANSFER_RECORDED",
+      "evidence": "Original 9D.3 execution log records external_api_calls=0; no external calls were made during remediation."
+    }
+  },
+  "absolute_no_impact_claim": "NOT MADE",
+  "daily_file_reopened": false,
+  "daily_file_hashed": false,
+  "raw_or_processed_dataset_accessed": false,
+  "eda_rerun": false,
+  "metrics_recomputed": false
+}

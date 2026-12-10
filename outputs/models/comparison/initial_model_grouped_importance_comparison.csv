@@ -1,0 +1,21 @@
+feature_name,random_forest_importance,gradient_boosting_importance,random_forest_rank,gradient_boosting_rank,importance_difference,limitation
+atemp,0.09696803617528528,0.10291227041622042,3,4,-0.0059442342409351395,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+day_period,0.1558773051468704,0.15798446359004825,2,2,-0.0021071584431778534,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+holiday,0.001524889623499481,1.6604147602702947e-05,18,20,0.001508285475896778,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+hour_cos,0.0168075555920258,0.04206619195665373,13,8,-0.02525863636462793,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+hour_sin,0.06918737328004668,0.10865114541547957,6,3,-0.039463772135432895,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+hour_workingday,0.046310573181110225,0.07269360181665392,7,7,-0.026383028635543697,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+hr,0.02782393158100867,0.015417986588320401,9,11,0.01240594499268827,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+hum,0.045924907800388944,0.025312270831976333,8,9,0.02061263696841261,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+is_nonworking_peak,0.07311017666189573,0.07498165210918084,5,6,-0.0018714754472851092,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+is_rush_hour,0.2963792788369871,0.2821878045902073,1,1,0.0141914742467798,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+is_weekend,0.0013071784877501593,0.0010427565135381117,19,17,0.00026442197421204755,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+mnth,0.01384203012614903,0.0017295920547020845,14,16,0.012112438071446945,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+month_cos,0.005150651698218951,0.0006056649622997868,17,19,0.004544986735919165,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+month_sin,0.007113862844499078,0.0010266033411166263,16,18,0.006087259503382451,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+season,0.00857863413012838,0.004283365785485249,15,13,0.004295268344643131,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+temp,0.07555812356665396,0.07959925610287438,4,5,-0.004041132536220418,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+weathersit,0.02217089902628697,0.019520291466423634,10,10,0.0026506075598633355,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+weekday,0.01704689211452661,0.0018028872927767516,12,15,0.01524400482174986,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+windspeed,0.01858751918521116,0.002115849171846941,11,14,0.016471670013364217,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.
+workingday,0.0007301809414574382,0.006049741846592897,20,12,-0.005319560905135459,Impurity-based; correlated and one-hot encoded features affect attribution; not causal.

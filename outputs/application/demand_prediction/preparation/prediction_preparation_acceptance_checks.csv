@@ -1,0 +1,22 @@
+﻿check_id,status,mandatory,blocking,evidence
+valid_9e_handoff,PASS,True,True,step9f_handoff.json
+canonical_input_contract,PASS,True,True,Canonical saved contract: RF Reference; ordered feature names match required_order; 11/18/114 schema stages.
+prediction_ui_and_single_hour_form,PASS,True,True,AppTest from app.py; legacy 7-page route regression
+fixed_origin_24_hour_request_preparation,PASS,True,True,synthetic adapter tests; 24 explicit hourly weather objects
+calendar_adapter,PASS,True,True,explicit season; holiday/workingday; Sunday=0; fixed origin 00:00
+canonical_input_validation,PASS,True,True,InputValidator reused; 11-column order and synthetic domain rejection
+request_preview_and_metadata_separation,PASS,True,True,AppTest and adapter evidence; no timestamp in raw feature frame
+authorization_guard_and_locked_controls,PASS,True,True,real AuthorizationGuard synthetic denied test; UI prediction/export buttons disabled
+synthetic_prediction_service,PASS,True,True,fake predictor only in isolated tests; negative clipping and output alignment
+synthetic_export_preparation,PASS,True,True,"CSV bytes round-trip, full precision, UTF-8 and formula-injection test"
+historical_incident_and_exception_preserved,PASS,False,False,9E handoff keeps CLOSED_WITH_DOCUMENTED_EXCEPTION and ANA-47 historical FAIL
+cross_page_navigation,PASS,True,True,legacy 9C/9D.4 regression tests pass; seven-page registry retained
+AppTest_render_and_mode_switch,PASS,True,True,new 9F.1 AppTest from app.py; no exception
+streamlit_local_startup,PASS,True,True,localhost /_stcore/health returned 200 on 127.0.0.1:8501; process stopped
+full_pytest,PASS,True,True,"1095 passed, 0 failed, 0 skipped"
+old_node_id_preservation,PASS,True,True,1086 old IDs; preserved=1086; missing=0; new=9
+pip_check,PASS,True,True,pip check: No broken requirements found
+restricted_data_and_execution_boundaries,PASS,True,True,"9F.1 actions: no dataset/restricted reads/hash, model load, actual prediction, research fit/predict/refit/transform, EDA or external API"
+historical_9e_digest_reconciliation,PENDING,False,False,Three 9E saved digest mismatches were recorded in 9F.1 before snapshot; cause/timing unknown; not modified
+browser_screenshot_and_viewport_matrix,PENDING,False,False,AppTest is not browser visual QA; no browser screenshot or viewport matrix claimed
+pandas_pin_consistency,PENDING,False,False,Runtime 3.1.1; requirements pin 3.0.6; not changed

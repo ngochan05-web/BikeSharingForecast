@@ -1,0 +1,26 @@
+check_id,status,evidence_or_reason,mandatory
+valid_9d3_2_handoff,PASS,9D.3.2 handoff valid; historical reference reconciliation and exception review readiness supported.,True
+historical_incident_and_ANA47_preserved,PASS,Original historical unauthorized read and ANA-47 FAIL preserved.,True
+group_confirmation_DEC01_DEC05,PASS,Actual user message confirms all five decisions.,True
+exception_scope_and_approval,PASS,Exception limited to defined historical evidence gaps for this incident.,True
+current_access_control,PASS,Fail-closed controls and authorization-before-I/O verified.,True
+restricted_artifact_exclusion,PASS,Restricted artifact remains excluded; no content read/hash in this step.,True
+synthetic_negative_tests,PASS,Existing remediation tests passed; reuse supported by unchanged test/source hashes.,True
+figure_02_disposition,PASS,Accepted digest matches current saved PNG; conclusion remains qualified.,True
+analytics_functionality,PASS,"Existing accepted implementation: 6 tabs, 7 charts, 12-figure gallery per verified report.",True
+dashboard_regression,PASS,Existing 9D.1 and targeted regression evidence; source unchanged.,True
+dataset_regression,PASS,Existing 9D.2 and targeted regression evidence; source unchanged.,True
+navigation_preserved,PASS,Existing navigation regression included in targeted suite.,True
+full_pytest,PASS,"1,069 passed; 0 failed; 0 skipped.",True
+all_1069_node_ids_preserved,PASS,"1,069 collected/passed and all test source files unchanged since prior accepted snapshot.",True
+pip_check,PASS,No broken requirements found.,True
+current_state_sha256,PASS,Final safe-path comparison: 2057 baseline paths; 2046 unchanged; 11 allowed changes; 0 unexpected; 0 missing. Restricted paths excluded.,True
+no_new_unauthorized_read_or_dataset_access,PASS,Counters for this continuation are zero.,True
+no_model_or_research_execution,PASS,Model load/predict/fit/refit/transform/EDA counters are zero.,True
+historical_evidence_gap_disclosed,PASS,Exact pre-patch baseline and byte-scope remain false and are covered only by the approved exception.,True
+academic_acceptance_false,PASS,Remains false.,True
+operational_readiness_false,PASS,Remains false.,True
+metadata_count_discrepancy,PENDING,"17,379/17,389 historical discrepancy remains; nonblocking and not re-investigated.",False
+pandas_runtime_vs_pin,PENDING,Runtime 3.1.1 vs requirements 3.0.6 remains; no environment changes.,False
+browser_visual_evidence,PENDING,Browser/screenshot/viewport limitations from prior evidence remain.,False
+inherited_step7_provenance,PENDING,Four historical provenance limitations remain preserved.,False

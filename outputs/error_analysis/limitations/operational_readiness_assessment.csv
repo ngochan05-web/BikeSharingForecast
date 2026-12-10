@@ -1,0 +1,17 @@
+﻿assessment_id,category,status,evidence,required_before_use,operational_readiness_contribution
+O01,Data freshness,NOT_VERIFIED,Historical dataset only,Document and monitor freshness/late data,Not sufficient for operational readiness
+O02,Input validation,PARTIALLY_VERIFIED,Research schema and synthetic pipeline checks,Production-grade validation and alerting,Not sufficient for operational readiness
+O03,Feature availability,PARTIALLY_VERIFIED,Retrospective features saved; weather observed historically,Origin-time availability proof for every input,Not sufficient for operational readiness
+O04,Weather forecast availability,NOT_VERIFIED,Historical evaluation used observed weather,Archived/prod forecast feed and uncertainty evaluation,Not sufficient for operational readiness
+O05,Model artifact integrity,PARTIALLY_VERIFIED,Saved hashes/metadata in research acceptance,Operational artifact release/signature controls,Not sufficient for operational readiness
+O06,Model reproducibility,PARTIALLY_VERIFIED,Research environment and experiment artifacts saved,Clean environment deployment reproduction,Not sufficient for operational readiness
+O07,Forecast evaluation,PARTIALLY_VERIFIED,Historical temporal CV and held-out test,Prospective evaluation with operational inputs,Not sufficient for operational readiness
+O08,Drift monitoring,NOT_VERIFIED,No new drift analysis or monitor,Define and validate monitoring,Not sufficient for operational readiness
+O09,Error monitoring,NOT_VERIFIED,Post-hoc error analysis only,Ongoing monitoring and escalation,Not sufficient for operational readiness
+O10,Uncertainty handling,NOT_VERIFIED,No validated prediction intervals,Calibrated uncertainty and decision thresholds,Not sufficient for operational readiness
+O11,Operational integration,NOT_VERIFIED,No production integration,"Architecture, reliability, ownership and rollback",Not sufficient for operational readiness
+O12,Human review,PARTIALLY_VERIFIED,Proposed human-reviewed use only,Define user workflow and override,Not sufficient for operational readiness
+O13,Security,NOT_VERIFIED,No operational security assessment,Threat/privacy/security review,Not sufficient for operational readiness
+O14,Reliability,NOT_VERIFIED,No service-level testing,"Availability, recovery and failure-mode tests",Not sufficient for operational readiness
+O15,Station-level data,NOT_APPLICABLE,Current target is system-level,Needed before station dispatch,Not sufficient for operational readiness
+O16,Geographic validation,NOT_VERIFIED,D.C. evidence only,Independent local validation,Not sufficient for operational readiness

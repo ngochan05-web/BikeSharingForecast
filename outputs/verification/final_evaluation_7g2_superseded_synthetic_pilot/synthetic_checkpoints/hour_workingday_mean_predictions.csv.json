@@ -1,0 +1,15 @@
+{
+  "scope": "synthetic",
+  "complete": true,
+  "method_id": "hour_workingday_mean",
+  "fit_attempt_id": "synthetic-fit-007",
+  "configuration_fingerprint": "b6e4cd46ba40718ef54685808abad910038682995465361c55d9c6cda124aef6",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "dataset_fingerprint": "synthetic-fixture-sha256-not-research-data",
+  "row_identity_source": "synthetic fixture metadata; keyed by row_identifier",
+  "test_target_accessed": false,
+  "sha256": "ddcf6204626c22b405d7327dbab5a3c4137ae828931eba1105b833490ef1179e",
+  "row_count": 71,
+  "artifact": "hour_workingday_mean_predictions.csv"
+}

@@ -1,0 +1,28 @@
+﻿check_id,status,blocking,evidence
+source_allowlist_exact,PASS,True,15 fixed IDs; no arbitrary path support
+dataset_summary_finite,PASS,True,Integer summary values from saved quality/cleaning reports
+split_rows_sum_to_dataset,PASS,True,Train + Validation + Test equals observed row count
+split_metadata_complete,PASS,True,Date ranges and percentages read from temporal split metadata
+final_test_scope_isolated,PASS,True,Only clipped observed_test_rows summary rows shown
+baseline_metric_consistency,PASS,True,Stored baseline comparison values match stored Final Test metrics
+selected_method_matches_lock,PASS,True,Model lock/refit diagnostics aligned; no deserialization
+schema_counts_reconciled,PASS,True,11 raw + 7 derived parent; 114 is fitted transformed count
+demo_is_hypothetical,PASS,True,Saved 9B.3 outputs only; no ground truth
+limitations_available,PASS,True,Accepted Step 8E limitation register
+valid_9c_handoff,PASS,True,step9d_handoff.json says shell technical acceptance and dashboard preparation readiness true; authorization flags false
+dashboard_implemented,PASS,True,Dashboard route wired to summary view; six other pages unchanged
+kpi_cards,PASS,True,Six metrics drawn from accepted reports and stored success assessment
+final_test_comparison,PASS,True,Only four observed_test_rows methods; no Validation/CV substitution
+navigation_preserved,PASS,True,Seven page registry retained; live route Dataset ? Dashboard verified
+streamlit_startup,PASS,True,Started at 127.0.0.1:8501
+dashboard_render,PASS,True,Streamlit AppTest and live Chrome view passed
+model_prediction_dataset_boundaries,PASS,True,"Model load, prediction, fit/refit, dataset and external API calls all zero for 9D.1"
+regression_tests,PASS,True,New Dashboard test file: 10 tests passed; legacy 9C guard retained
+full_pytest,PASS,True,"1017 passed, 0 failed, 0 skipped"
+old_node_ids_preserved,PASS,True,1007/1007 preserved; 10 new; 0 removed
+pip_check,PASS,True,No broken requirements found
+sha_protection,PASS,True,"1933 historical entries checked; 1929 unchanged, 4 allowed modifications, 0 unexpected, 0 missing"
+dependency_pin_consistency,PENDING,False,Runtime Pandas 3.1.1 vs requirements pin 3.0.6; no package changes.
+responsive_viewport_matrix,PENDING,False,Only observed 1536x816 at 75% browser zoom; exact 1440x900 and 1366x768 not separately exercised.
+screenshot_persistence,PENDING,False,Visual screenshots inspected live but could not be persisted to workspace.
+inherited_step8_provenance,PENDING,False,Four historical provenance limitations from 9B.3 carried forward without alteration.

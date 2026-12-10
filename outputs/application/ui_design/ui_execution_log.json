@@ -1,0 +1,16 @@
+{
+  "step": "9C",
+  "startup_attempts": 2,
+  "successful_startups": 2,
+  "localhost_url": "http://127.0.0.1:8501",
+  "streamlit_app_test_executions": 16,
+  "browser_route_checks": 7,
+  "browser_screenshot_inspections": 4,
+  "screenshots_persisted": 0,
+  "actual_model_deserialization": 0,
+  "actual_demo_prediction": 0,
+  "research_fit_predict_refit": 0,
+  "dataset_access": 0,
+  "external_api_calls": 0,
+  "notes": "Server bound to loopback only; no actual model or application service was invoked."
+}

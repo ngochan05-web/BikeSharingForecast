@@ -1,0 +1,208 @@
+{
+  "raw_features": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "engineered_features": [
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "is_rush_hour",
+    "is_nonworking_peak",
+    "day_period",
+    "hour_workingday"
+  ],
+  "all_feature_columns": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "is_rush_hour",
+    "is_nonworking_peak",
+    "day_period",
+    "hour_workingday"
+  ],
+  "categorical_features": [
+    "season",
+    "mnth",
+    "hr",
+    "weekday",
+    "weathersit",
+    "day_period",
+    "hour_workingday"
+  ],
+  "binary_features": [
+    "holiday",
+    "workingday",
+    "is_weekend",
+    "is_rush_hour",
+    "is_nonworking_peak"
+  ],
+  "numerical_features": [
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos"
+  ],
+  "feature_order": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "is_rush_hour",
+    "is_nonworking_peak",
+    "day_period",
+    "hour_workingday"
+  ],
+  "expected_dtypes": {
+    "season": "int64",
+    "mnth": "int64",
+    "hr": "int64",
+    "holiday": "int64",
+    "weekday": "int64",
+    "workingday": "int64",
+    "weathersit": "int64",
+    "temp": "float64",
+    "atemp": "float64",
+    "hum": "float64",
+    "windspeed": "float64",
+    "hour_sin": "float64",
+    "hour_cos": "float64",
+    "month_sin": "float64",
+    "month_cos": "float64",
+    "is_weekend": "int8",
+    "is_rush_hour": "int8",
+    "is_nonworking_peak": "int8",
+    "day_period": "category",
+    "hour_workingday": "category"
+  },
+  "expected_domains": {
+    "hour_sin": "[-1, 1]",
+    "hour_cos": "[-1, 1]",
+    "month_sin": "[-1, 1]",
+    "month_cos": "[-1, 1]",
+    "is_weekend": "{0, 1}",
+    "is_rush_hour": "{0, 1}",
+    "is_nonworking_peak": "{0, 1}",
+    "day_period": "{night, morning, afternoon, evening}",
+    "hour_workingday": "h00_w0 đến h23_w1"
+  },
+  "feature_rules": {
+    "hour_sin": {
+      "source_columns": "hr",
+      "feature_type": "numerical_cyclical",
+      "formula_or_rule": "sin(2*pi*hr/24)",
+      "expected_domain": "[-1, 1]"
+    },
+    "hour_cos": {
+      "source_columns": "hr",
+      "feature_type": "numerical_cyclical",
+      "formula_or_rule": "cos(2*pi*hr/24)",
+      "expected_domain": "[-1, 1]"
+    },
+    "month_sin": {
+      "source_columns": "mnth",
+      "feature_type": "numerical_cyclical",
+      "formula_or_rule": "sin(2*pi*(mnth-1)/12)",
+      "expected_domain": "[-1, 1]"
+    },
+    "month_cos": {
+      "source_columns": "mnth",
+      "feature_type": "numerical_cyclical",
+      "formula_or_rule": "cos(2*pi*(mnth-1)/12)",
+      "expected_domain": "[-1, 1]"
+    },
+    "is_weekend": {
+      "source_columns": "weekday",
+      "feature_type": "binary",
+      "formula_or_rule": "1 nếu weekday thuộc {0, 6}; ngược lại 0",
+      "expected_domain": "{0, 1}"
+    },
+    "is_rush_hour": {
+      "source_columns": "workingday, hr",
+      "feature_type": "binary",
+      "formula_or_rule": "workingday=1 và hr thuộc [07,09] hoặc [16,19] (hai đầu mút gồm cả hai)",
+      "expected_domain": "{0, 1}"
+    },
+    "is_nonworking_peak": {
+      "source_columns": "workingday, hr",
+      "feature_type": "binary",
+      "formula_or_rule": "workingday=0 và hr thuộc [12,16] (hai đầu mút gồm cả hai)",
+      "expected_domain": "{0, 1}"
+    },
+    "day_period": {
+      "source_columns": "hr",
+      "feature_type": "categorical",
+      "formula_or_rule": "00-05 night; 06-11 morning; 12-17 afternoon; 18-23 evening",
+      "expected_domain": "{night, morning, afternoon, evening}"
+    },
+    "hour_workingday": {
+      "source_columns": "hr, workingday",
+      "feature_type": "categorical_interaction",
+      "formula_or_rule": "h{hr:02d}_w{workingday}; tối đa 48 nhãn",
+      "expected_domain": "h00_w0 đến h23_w1"
+    }
+  },
+  "feature_availability": {
+    "calendar_features": "Các đặc trưng dẫn xuất dùng lịch/giờ; cần lịch phù hợp Washington D.C.",
+    "weather_features": "Bốn biến thời tiết gốc vẫn cần dự báo thời tiết/kịch bản trong dự báo vận hành."
+  },
+  "excluded_columns": [
+    "cnt",
+    "casual",
+    "registered",
+    "instant",
+    "yr",
+    "dteday",
+    "timestamp"
+  ],
+  "leakage_controls": {
+    "feature_functions_accept_target": false,
+    "cnt_casual_registered_absent_from_X": true,
+    "instant_and_datetime_kept_as_metadata": true,
+    "yr_used_for_cyclical_features": false
+  },
+  "review_status": "pending_student_review",
+  "student_decision": "",
+  "encoding_applied": false,
+  "scaling_applied": false
+}

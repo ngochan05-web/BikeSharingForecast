@@ -1,0 +1,71 @@
+check_id,actual,expected,status,evidence
+source_artifacts,17,17,PASS,All 17 source artifacts exist and match handoff hashes where present
+oof_rows,5251,5251,PASS,
+negative_predictions,858,858,PASS,
+baseline_rows,15753,15753,PASS,
+pooled_raw_mae,59.59428187236942,59.59428187236942,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+pooled_raw_rmse,77.74200530335477,77.74200530335477,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+pooled_raw_r2,0.6848138256249385,0.6848138256249385,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_1_raw_mae,51.09517419923632,51.09517419923632,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_1_raw_rmse,71.73856146260093,71.73856146260093,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_1_raw_r2,0.7703235627813694,0.7703235627813694,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_2_raw_mae,58.67082946357875,58.67082946357875,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_2_raw_rmse,75.75341385043815,75.75341385043815,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_2_raw_r2,0.7315309735132719,0.7315309735132719,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_3_raw_mae,38.00523060720849,38.00523060720849,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_3_raw_rmse,53.89147243945093,53.89147243945093,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_3_raw_r2,0.7904339934323266,0.7904339934323266,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_4_raw_mae,67.86244449816495,67.86244449816495,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_4_raw_rmse,81.24073733251929,81.24073733251929,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_4_raw_r2,0.48816308052317614,0.48816308052317614,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_5_raw_mae,82.34232430718582,82.34232430718582,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_5_raw_rmse,99.16650213652244,99.16650213652244,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_5_raw_r2,0.5677026512920568,0.5677026512920568,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+pooled_clipped_mae,53.51529905595496,53.51529905595496,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+pooled_clipped_rmse,74.40954301690547,74.40954301690547,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+pooled_clipped_r2,0.7112560082711701,0.7112560082711701,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_1_clipped_mae,50.82121673837982,50.82121673837982,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_1_clipped_rmse,71.68222649851573,71.68222649851573,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_1_clipped_r2,0.7706841424549162,0.7706841424549162,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_2_clipped_mae,55.26097562868091,55.26097562868091,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_2_clipped_rmse,74.50773262281197,74.50773262281197,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_2_clipped_r2,0.7402877323107157,0.7402877323107157,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_3_clipped_mae,36.920539715296684,36.920539715296684,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_3_clipped_rmse,53.531767882632586,53.531767882632586,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_3_clipped_r2,0.7932221998739756,0.7932221998739756,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_4_clipped_mae,53.44652021065149,53.44652021065149,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_4_clipped_rmse,72.22125487796939,72.22125487796939,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_4_clipped_r2,0.5955042558070041,0.5955042558070041,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_5_clipped_mae,71.1554947914596,71.1554947914596,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_5_clipped_rmse,94.43639006941643,94.43639006941643,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+fold_5_clipped_r2,0.6079591364633874,0.6079591364633874,PASS,recomputed from saved OOF rows; rtol=atol=1e-10
+baseline_actual_alignment,True,True,PASS,
+baseline_prediction_alignment,True,True,PASS,
+saved_residual_consistency,True,True,PASS,
+saved_error_consistency,True,True,PASS,
+saved_squared_error_consistency,True,True,PASS,
+coefficient_rows,560,560,PASS,
+transformed_feature_rows,560,560,PASS,
+coefficient_feature_name_alignment,True,True,PASS,
+preprocessing_dimensions_match_feature_names,True,True,PASS,
+integrity_7c2_pass,54,54,PASS,
+figure_metadata_01_mean_fold_mae_comparison,PASS,PASS,PASS,outputs/cross_validation/linear_regression/figures/01_mean_fold_mae_comparison.png
+figure_metadata_02_fold_mae_comparison,PASS,PASS,PASS,outputs/cross_validation/linear_regression/figures/02_fold_mae_comparison.png
+figure_metadata_03_raw_vs_clipped_mae,PASS,PASS,PASS,outputs/cross_validation/linear_regression/figures/03_raw_vs_clipped_mae.png
+figure_metadata_04_fold_rmse_and_r2,PASS,PASS,PASS,outputs/cross_validation/linear_regression/figures/04_fold_rmse_and_r2.png
+figure_metadata_05_mae_stability,PASS,PASS,PASS,outputs/cross_validation/linear_regression/figures/05_mae_stability.png
+figure_metadata_06_oof_actual_vs_predicted,PASS,PASS,PASS,outputs/cross_validation/linear_regression/figures/06_oof_actual_vs_predicted.png
+figure_metadata_07_oof_time_series,PASS,PASS,PASS,outputs/cross_validation/linear_regression/figures/07_oof_time_series.png
+figure_metadata_08_oof_residual_distribution,PASS,PASS,PASS,outputs/cross_validation/linear_regression/figures/08_oof_residual_distribution.png
+figure_metadata_09_negative_prediction_rate,PASS,PASS,PASS,outputs/cross_validation/linear_regression/figures/09_negative_prediction_rate.png
+figure_metadata_10_transformed_feature_dimensions,PASS,PASS,PASS,outputs/cross_validation/linear_regression/figures/10_transformed_feature_dimensions.png
+figure_metadata_11_unknown_category_diagnostics,PASS,PASS,PASS,outputs/cross_validation/linear_regression/figures/11_unknown_category_diagnostics.png
+figure_metadata_12_coefficient_stability,PASS,PASS,PASS,outputs/cross_validation/linear_regression/figures/12_coefficient_stability.png
+figure_visual_qa,all 12 figures visually reviewed,review all 12 figures,PASS,outputs/verification/linear_cv_7c3_visual_review.json
+research_fit_or_predict,False,False,PASS,module contains only artifact readers and reporting computations
+academic_acceptance,False,False,PASS,group interpretation remains pending
+notebook_execution,17/17 code cells; 0 error outputs,all code cells executed successfully,PASS,notebooks/06_cross_validation_and_tuning.ipynb
+old_notebook_source_preservation,True,True,PASS,pre-edit cell source SHA-256 snapshot
+pytest_inventory_reconciliation,471 to 477; 6 added; 0 removed,no old nodes removed,PASS,outputs/verification/linear_cv_7c3_test_inventory.json
+full_test_suite,"477 passed, 0 failed, 0 skipped",0 failures,PASS,outputs/verification/linear_cv_7c3_test_results.json
+protected_sha256,403 matched; 1 allowed in-scope change; 0 unexpected,no unexpected changes or missing protected files,PASS,outputs/verification/linear_cv_7c3_protected_sha256.json

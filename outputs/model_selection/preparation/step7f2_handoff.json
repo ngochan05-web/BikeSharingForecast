@@ -1,0 +1,42 @@
+{
+  "step": "7F.2 handoff",
+  "final_model_selection_preparation_complete": true,
+  "ready_for_outer_validation_pipeline_preparation": true,
+  "selection_policy_approved": false,
+  "candidate_eligibility_approved": false,
+  "research_execution_authorized": false,
+  "ready_for_outer_validation_execution": false,
+  "ready_for_final_model_selection": false,
+  "outer_validation_evaluated": false,
+  "outer_validation_evaluated_scope_note": "This flag refers to evaluation of the locked Step 7 CV configurations; it does not deny initial baseline/ML validation evaluations in Step 6.",
+  "test_evaluated": false,
+  "final_model_selected": false,
+  "final_model_refitted": false,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "evidence": {
+    "candidate_registry": "outputs/model_selection/preparation/final_model_candidate_registry.csv",
+    "cv_comparison": "outputs/model_selection/preparation/final_model_cv_comparison.csv",
+    "policy_proposal": "outputs/model_selection/preparation/final_model_selection_policy_proposal.json",
+    "evaluation_plan": "outputs/model_selection/preparation/outer_validation_evaluation_plan.json",
+    "test_protection": "outputs/model_selection/preparation/test_set_protection_contract.json"
+  },
+  "pending_group_decisions": [
+    "Candidate eligibility",
+    "Baseline eligibility",
+    "Confirmed CV schema 18",
+    "Primary metric",
+    "Tie-breaking policy",
+    "Numerical tolerance",
+    "Clipping policy",
+    "Success criterion",
+    "Training budget",
+    "Outer validation limitations",
+    "Observed weather limitation",
+    "Gap assumption",
+    "Test protection",
+    "Final model refit protocol",
+    "Academic acceptance"
+  ]
+}

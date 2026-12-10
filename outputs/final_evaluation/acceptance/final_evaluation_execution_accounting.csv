@@ -1,0 +1,7 @@
+﻿stage,research_fit_calls,research_predict_calls,retry_count,checkpoints,source
+7G.1,0,0,0,0,protocol/preparation records
+7G.2,0,0,0,0,synthetic-only pipeline report
+7G.3,4,0,0,4,final_refit_execution_log.json
+7G.4,0,4,0,4,final_test_execution_log.json
+7G.5,0,0,0,0,final_evaluation_reporting_report.json
+7G.6,0,0,0,0,acceptance scope

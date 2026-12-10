@@ -1,0 +1,79 @@
+{
+  "scope": "Bước 7F.3 only",
+  "method_ids": [
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean",
+    "linear_regression_cv",
+    "random_forest_reference",
+    "random_forest_tuned",
+    "gradient_boosting_reference",
+    "gradient_boosting_tuned"
+  ],
+  "logical_evaluation_budget": 8,
+  "research_fit_call_budget": 8,
+  "research_predict_call_budget": 8,
+  "expected_train_rows": 10437,
+  "expected_validation_rows": 3478,
+  "scoped_loader": "pandas.read_csv(data/processed/hour_cleaned.csv, nrows=13915, usecols=allowlist); no test rows parsed",
+  "outer_train_boundary": {
+    "start": "2011-01-01 00:00:00",
+    "end": "2012-03-15 23:00:00"
+  },
+  "outer_validation_boundary": {
+    "start": "2012-03-16 00:00:00",
+    "end": "2012-08-07 23:00:00"
+  },
+  "outer_test_boundary_metadata_only": {
+    "start": "2012-08-08 00:00:00",
+    "rows": 3464
+  },
+  "outer_test_target_access": false,
+  "fit_scope": "outer-train only",
+  "prediction_scope": "outer validation only",
+  "fresh_factory_per_method": true,
+  "preprocessing_fit_on_outer_train_only": true,
+  "resume_requires_all_fingerprints": true,
+  "resume_reuse_does_not_fit_or_predict": true,
+  "test_evaluated": false,
+  "final_model_selected": false,
+  "final_model_refitted": false,
+  "training_configuration_fingerprints": {
+    "global_mean": "533afad283bc0068d14ba31565e38342ee56a2e6e2a10f499cadc14430954ecc",
+    "hourly_mean": "3cec78ef2c6ba4b98e7aa643e211139b07d8176e86eb84e7ec9c9e6f8707ed32",
+    "hour_workingday_mean": "e66deef7d18d0d76c7a6a5a5feb02d7121bc91c51a6cafb4ea7284a637549a3f",
+    "linear_regression_cv": "e45629beae2376f7157738ff6f2b8f69d983f4985d7728941986c4199f30bd78",
+    "random_forest_reference": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+    "random_forest_tuned": "3ed23f90653ad2e9fbc9fe8ee5a4d2bac9526c7fd4e87d05e482c967d8a20f4d",
+    "gradient_boosting_reference": "950206c654538b8ed472e359af4b1372e216370322eb61e85b46a260ad919c54",
+    "gradient_boosting_tuned": "d2e18cc13e1d595b465cdd928d8cee8fc5037ae760cec6dad4cb9f527c62400a"
+  },
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "candidate_registry_fingerprint": "ff5f39e65f7e57169c784b56d7435e9d9faa39956cb7dfbd23dccdd9353f98d0",
+  "split_fingerprint": "03d20253e0445e9b828be14112e4b5ae089fb4d9cb8307d299786694f5cb0871",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "metric_policy_fingerprint": "43a648cc856fdc3a3191321dbd501f77b0073aeb5c15e88ca83a9661a05fd9ba",
+  "selection_policy_fingerprint": "6e5c1d28fc9ef966c5d16bb2498133dcc359cc1bd967719a740058cae66c34ab",
+  "eligibility_fingerprint": "033104569b41fd1b1baacecb217124bcf4434944b0f67435503050e3cee83c89",
+  "source_code_sha256": {
+    "src/outer_validation_research.py": "02bd56200e1f88febcb6df8edb2b1e891afd71306f96cbba0ff3d972cef4167a",
+    "src/outer_validation_evaluation.py": "097cf7c96fadb7e8e348ab0d9274d128c0db17b0b6618bcacb02ef5b85a7b507",
+    "src/baselines.py": "d543fdac43d6b9b9391600c196e668a593fc2b79fe2b65becb447082e677bb70",
+    "src/cv_feature_engineering.py": "5ec0f3a360d0ce33903dd0c449b8b9d5e9361cdea5deb3d3be0fc85b0b5169b2",
+    "src/cv_preprocessing_pipeline.py": "b65c5f91aadeb68e0440b3216a1f19009e362edd31e5dd6690a889451967ce28",
+    "src/linear_regression_cv.py": "e898ff59ce001b54f263514bdcee532de16cb838cd8572ae287a9d393f46d66f",
+    "src/random_forest_cv.py": "d8f71e83c93048560967b49be867cf3f4f8005878c32b38be952d5347f148625",
+    "src/gradient_boosting_cv.py": "a9c161d431826ece7161e8ef8728b44ae72b289ce7884095d3258af8f24a9976",
+    "src/metrics.py": "497ad43a4de23e4855cafe2a150b1c22bb2829b5bf4d3653bd68826206305863",
+    "src/cv_artifact_serialization.py": "bf4910430f0f48b0df2ae46a736f62b84ed64def47371034cd9eb44ca3c68bde"
+  },
+  "environment": {
+    "python": "3.13.7",
+    "scikit_learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "academic_acceptance": false,
+  "fingerprint": "d264b7a7f40711516a49ccf48e3cdc9185ec1d7892b7df7a6034e5ecfef9b1e4"
+}

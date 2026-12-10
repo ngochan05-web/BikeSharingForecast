@@ -1,0 +1,31 @@
+{
+  "step": "Step 8 handoff",
+  "technical_acceptance": true,
+  "step7_technical_acceptance": true,
+  "step7g_technical_acceptance": true,
+  "final_model_selected": true,
+  "final_model_configuration_locked": true,
+  "final_model_refitted": true,
+  "test_evaluated": true,
+  "final_test_evaluation_complete": true,
+  "prediction_freeze_verified": true,
+  "metric_recomputation_verified": true,
+  "research_success_criterion_achieved": true,
+  "final_evaluation_reporting_complete": true,
+  "final_evaluation_visualization_complete": true,
+  "reporting_notebook_verified": true,
+  "ready_for_error_analysis_preparation": true,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "model_selection_reopened": false,
+  "test_evaluation_reopened": false,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "blocking_issues": [],
+  "pending_items": [
+    "Student academic interpretation",
+    "Historical 7F SHA before digests",
+    "Gradient Boosting temporary-log provenance"
+  ],
+  "scope": "Handoff only; Step 8 work not performed."
+}

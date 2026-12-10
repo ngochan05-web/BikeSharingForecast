@@ -1,0 +1,13 @@
+{
+  "runtime_versions": {
+    "streamlit": "1.67.0",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "plotly": "7.2.0",
+    "scikit-learn": "1.9.1"
+  },
+  "requirements_pandas_pin": "3.0.6",
+  "pandas_pin_matches_runtime": false,
+  "pip_check": "PASS",
+  "interpretation": "pip check and installed-version pin consistency are separate; no environment changes."
+}

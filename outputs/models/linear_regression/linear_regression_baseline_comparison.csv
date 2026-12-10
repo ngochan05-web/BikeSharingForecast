@@ -1,0 +1,13 @@
+split,prediction_type,primary_for_initial_experiment,baseline_name,baseline_n_samples,model_n_samples,baseline_mae,linear_regression_mae,improvement_pct,improvement_status,fit_scope
+train,raw,False,global_mean,10437,10437,107.08842496388701,44.33005292556373,58.60425350310926,defined,train
+train,raw,False,hourly_mean,10437,10437,65.56836219737791,44.33005292556373,32.39109314318592,defined,train
+train,raw,False,hour_workingday_mean,10437,10437,53.050316620645944,44.33005292556373,16.437722242902684,defined,train
+train,clipped,True,global_mean,10437,10437,107.08842496388701,41.33700526178824,61.39918457505733,defined,train
+train,clipped,True,hourly_mean,10437,10437,65.56836219737791,41.33700526178824,36.95586731699497,defined,train
+train,clipped,True,hour_workingday_mean,10437,10437,53.050316620645944,41.33700526178824,22.079625730827694,defined,train
+validation,raw,False,global_mean,3478,3478,187.74684218016552,104.07526478547847,44.566170287111504,defined,train
+validation,raw,False,hourly_mean,3478,3478,134.10333654150375,104.07526478547847,22.391740974119514,defined,train
+validation,raw,False,hour_workingday_mean,3478,3478,125.8426423551082,104.07526478547847,17.297298564508527,defined,train
+validation,clipped,True,global_mean,3478,3478,187.74684218016552,103.49065022977514,44.87755478173982,defined,train
+validation,clipped,True,hourly_mean,3478,3478,134.10333654150375,103.49065022977514,22.82768430765648,defined,train
+validation,clipped,True,hour_workingday_mean,3478,3478,125.8426423551082,103.49065022977514,17.76185854573781,defined,train

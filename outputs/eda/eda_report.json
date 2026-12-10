@@ -1,0 +1,426 @@
+{
+  "project_name": "BikeSharingForecast",
+  "dataset_name": "UCI Bike Sharing Dataset",
+  "source": "UCI Bike Sharing",
+  "target": "cnt",
+  "data_scope": {
+    "cleaned_rows": 17379,
+    "train_rows": 10437,
+    "train_start": "2011-01-01 00:00:00",
+    "train_end": "2012-03-15 23:00:00",
+    "calendar_days": 440,
+    "expected_hours": 10560,
+    "observed_hours": 10437,
+    "missing_hours": 123,
+    "coverage": 0.9883522727272728
+  },
+  "temporal_boundaries": {
+    "method": "Chọn cumulative row count gần 60% và 80% nhất tại ranh giới ngày; không dùng cnt và không shuffle.",
+    "requested_ratios": {
+      "train": 0.6,
+      "validation": 0.2,
+      "test": 0.2
+    },
+    "total_rows": 17379,
+    "train_end_date": "2012-03-15",
+    "validation_end_date": "2012-08-07",
+    "regions": {
+      "train": {
+        "start": "2011-01-01 00:00:00",
+        "end": "2012-03-15 23:00:00",
+        "start_date": "2011-01-01",
+        "end_date": "2012-03-15",
+        "row_count": 10437,
+        "actual_ratio": 0.6005523908165027
+      },
+      "validation": {
+        "start": "2012-03-16 00:00:00",
+        "end": "2012-08-07 23:00:00",
+        "start_date": "2012-03-16",
+        "end_date": "2012-08-07",
+        "row_count": 3478,
+        "actual_ratio": 0.2001265895621152
+      },
+      "test": {
+        "start": "2012-08-08 00:00:00",
+        "end": "2012-12-31 23:00:00",
+        "start_date": "2012-08-08",
+        "end_date": "2012-12-31",
+        "row_count": 3464,
+        "actual_ratio": 0.19932101962138213
+      }
+    }
+  },
+  "dataset_integrity": {
+    "input_files_checksum_status": "verified_unchanged_after_E_FIX"
+  },
+  "coverage": {
+    "seasonal_demand.csv": 10437,
+    "weather_demand.csv": 10437,
+    "workingday_demand.csv": 10437,
+    "holiday_demand.csv": 10437,
+    "hourly_demand.csv": 10437,
+    "workingday_hourly_demand.csv": 10437,
+    "holiday_hourly_demand.csv": 10437
+  },
+  "figures": [
+    {
+      "path": "outputs/eda/figures/01_target_distribution.png",
+      "bytes": 145607,
+      "height": 1713,
+      "width": 3264,
+      "technical_check": "passed",
+      "visual_check": "checked_by_codex_12_of_12"
+    },
+    {
+      "path": "outputs/eda/figures/02_demand_over_time.png",
+      "bytes": 611009,
+      "height": 2443,
+      "width": 4234,
+      "technical_check": "passed",
+      "visual_check": "checked_by_codex_12_of_12"
+    },
+    {
+      "path": "outputs/eda/figures/03_hourly_demand.png",
+      "bytes": 277743,
+      "height": 1713,
+      "width": 3264,
+      "technical_check": "passed",
+      "visual_check": "checked_by_codex_12_of_12"
+    },
+    {
+      "path": "outputs/eda/figures/04_hour_weekday_heatmap.png",
+      "bytes": 164266,
+      "height": 1974,
+      "width": 3589,
+      "technical_check": "passed",
+      "visual_check": "checked_by_codex_12_of_12"
+    },
+    {
+      "path": "outputs/eda/figures/05_seasonal_demand.png",
+      "bytes": 135097,
+      "height": 1713,
+      "width": 2730,
+      "technical_check": "passed",
+      "visual_check": "checked_by_codex_12_of_12"
+    },
+    {
+      "path": "outputs/eda/figures/06_weather_demand.png",
+      "bytes": 149905,
+      "height": 1713,
+      "width": 2730,
+      "technical_check": "passed",
+      "visual_check": "checked_by_codex_12_of_12"
+    },
+    {
+      "path": "outputs/eda/figures/07_temperature_vs_demand.png",
+      "bytes": 844713,
+      "height": 1714,
+      "width": 2750,
+      "technical_check": "passed",
+      "visual_check": "checked_by_codex_12_of_12"
+    },
+    {
+      "path": "outputs/eda/figures/08_humidity_vs_demand.png",
+      "bytes": 1090387,
+      "height": 1714,
+      "width": 2730,
+      "technical_check": "passed",
+      "visual_check": "checked_by_codex_12_of_12"
+    },
+    {
+      "path": "outputs/eda/figures/09_windspeed_vs_demand.png",
+      "bytes": 563684,
+      "height": 1714,
+      "width": 2730,
+      "technical_check": "passed",
+      "visual_check": "checked_by_codex_12_of_12"
+    },
+    {
+      "path": "outputs/eda/figures/10_workingday_hourly_demand.png",
+      "bytes": 292993,
+      "height": 1713,
+      "width": 3264,
+      "technical_check": "passed",
+      "visual_check": "checked_by_codex_12_of_12"
+    },
+    {
+      "path": "outputs/eda/figures/11_holiday_demand.png",
+      "bytes": 141693,
+      "height": 1715,
+      "width": 2514,
+      "technical_check": "passed",
+      "visual_check": "checked_by_codex_12_of_12"
+    },
+    {
+      "path": "outputs/eda/figures/12_correlation_heatmap.png",
+      "bytes": 297526,
+      "height": 1912,
+      "width": 3913,
+      "technical_check": "passed",
+      "visual_check": "checked_by_codex_12_of_12"
+    }
+  ],
+  "statistical_tables": [
+    {
+      "path": "outputs/eda/tables/target_statistics.csv",
+      "rows": 1,
+      "columns": 10,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/daily_demand.csv",
+      "rows": 440,
+      "columns": 7,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/monthly_demand.csv",
+      "rows": 15,
+      "columns": 8,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/hourly_demand.csv",
+      "rows": 24,
+      "columns": 7,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/hour_weekday_mean.csv",
+      "rows": 7,
+      "columns": 25,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/hour_weekday_count.csv",
+      "rows": 7,
+      "columns": 25,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/seasonal_demand.csv",
+      "rows": 4,
+      "columns": 10,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/weather_demand.csv",
+      "rows": 4,
+      "columns": 10,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/temperature_demand.csv",
+      "rows": 10,
+      "columns": 5,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/humidity_demand.csv",
+      "rows": 10,
+      "columns": 5,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/windspeed_demand.csv",
+      "rows": 10,
+      "columns": 5,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/weather_correlations.csv",
+      "rows": 4,
+      "columns": 6,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/workingday_demand.csv",
+      "rows": 2,
+      "columns": 11,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/workingday_hourly_demand.csv",
+      "rows": 48,
+      "columns": 10,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/holiday_demand.csv",
+      "rows": 2,
+      "columns": 15,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/holiday_hourly_demand.csv",
+      "rows": 48,
+      "columns": 10,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/correlation_pearson.csv",
+      "rows": 5,
+      "columns": 5,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/correlation_spearman.csv",
+      "rows": 5,
+      "columns": 5,
+      "technical_check": "passed"
+    },
+    {
+      "path": "outputs/eda/tables/correlation_pair_counts.csv",
+      "rows": 5,
+      "columns": 5,
+      "technical_check": "passed"
+    }
+  ],
+  "key_evidence": [
+    {
+      "figure_id": "01",
+      "figure_name": "Phân bố cnt",
+      "source_tables": "target_statistics.csv",
+      "calculated_evidence": "n=10437; mean=145.0121; median=111.0; IQR=181.0; skew=1.1575"
+    },
+    {
+      "figure_id": "02",
+      "figure_name": "Nhu cầu theo thời gian",
+      "source_tables": "daily_demand.csv|monthly_demand.csv",
+      "calculated_evidence": "440 ngày; 15 tháng; observed=10437; expected=10560; thiếu=123; coverage=98.8352%; 03/2012 chưa đầy đủ"
+    },
+    {
+      "figure_id": "03",
+      "figure_name": "Nhu cầu theo giờ",
+      "source_tables": "hourly_demand.csv",
+      "calculated_evidence": "Top mean giờ=[17, 18, 8]; thấp=[4, 3, 5]"
+    },
+    {
+      "figure_id": "04",
+      "figure_name": "Heatmap giờ-thứ",
+      "source_tables": "hour_weekday_mean.csv|hour_weekday_count.csv",
+      "calculated_evidence": "weekday UCI 0=Chủ nhật, 6=Thứ bảy; cao nhất=(2, '17'), mean=427.5238, n=63; thấp nhất=(3, '3'), mean=3.6034, n=58"
+    },
+    {
+      "figure_id": "05",
+      "figure_name": "Theo season",
+      "source_tables": "seasonal_demand.csv",
+      "calculated_evidence": "mã 1: n=3860, mean=108.9088, median=76.0; mã 2: n=2203, mean=157.6559, median=130.0; mã 3: n=2240, mean=187.3438, median=163.0; mã 4: n=2134, mean=152.8290, median=127.0"
+    },
+    {
+      "figure_id": "06",
+      "figure_name": "Theo weathersit",
+      "source_tables": "weather_demand.csv",
+      "calculated_evidence": "mã 1: n=6833, mean=156.8494; mã 2: n=2670, mean=135.2689; mã 3: n=931, mean=86.3029; mã 4: n=3, mean=74.3333; mã 4 rất hiếm"
+    },
+    {
+      "figure_id": "07",
+      "figure_name": "Nhiệt độ",
+      "source_tables": "temperature_demand.csv|weather_correlations.csv",
+      "calculated_evidence": "temp Pearson/Spearman=0.4094/0.4139; atemp=0.4055/0.4105"
+    },
+    {
+      "figure_id": "08",
+      "figure_name": "Độ ẩm",
+      "source_tables": "humidity_demand.csv|weather_correlations.csv",
+      "calculated_evidence": "hum Pearson/Spearman=-0.2868/-0.3199; n=10437"
+    },
+    {
+      "figure_id": "09",
+      "figure_name": "Tốc độ gió",
+      "source_tables": "windspeed_demand.csv|weather_correlations.csv",
+      "calculated_evidence": "windspeed Pearson/Spearman=0.0932/0.1246"
+    },
+    {
+      "figure_id": "10",
+      "figure_name": "Workingday theo giờ",
+      "source_tables": "workingday_demand.csv|workingday_hourly_demand.csv",
+      "calculated_evidence": "workingday 0/1 count=[3307, 7130]; peaks={0: [13, 14, 15], 1: [17, 18, 8]}; workingday=1, 07-09h: mean=260.3913 so với mean nhóm=147.9050; workingday=1, 16-19h: mean=315.2970 so với mean nhóm=147.9050; workingday=0, 12-16h: mean=280.2604 so với mean nhóm=138.7747"
+    },
+    {
+      "figure_id": "11",
+      "figure_name": "Ngày lễ",
+      "source_tables": "holiday_demand.csv|holiday_hourly_demand.csv",
+      "calculated_evidence": "holiday 0/1 count=[10128, 309]; days=[427, 13]; mean=[145.7436, 121.0356]"
+    },
+    {
+      "figure_id": "12",
+      "figure_name": "Ma trận tương quan",
+      "source_tables": "correlation_pearson.csv|correlation_spearman.csv|correlation_pair_counts.csv",
+      "calculated_evidence": "temp-atemp Pearson/Spearman=0.9920/0.9939; n=10437"
+    }
+  ],
+  "calendar_consistency": {
+    "mismatches": 0
+  },
+  "correlation_summary": {
+    "temp_atemp_high_correlation": true,
+    "threshold": 0.8
+  },
+  "candidate_features": [
+    "hr",
+    "weekday",
+    "mnth",
+    "season",
+    "holiday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "hour_sin/hour_cos",
+    "month_sin/month_cos",
+    "is_weekend",
+    "is_morning_rush",
+    "is_evening_rush",
+    "is_rush_hour",
+    "day_period",
+    "hr_workingday_interaction",
+    "cnt",
+    "casual",
+    "registered",
+    "instant",
+    "yr"
+  ],
+  "excluded_feature_candidates": [
+    "cnt",
+    "casual",
+    "registered",
+    "instant",
+    "yr"
+  ],
+  "leakage_checks": {
+    "cnt_as_input": false,
+    "casual_as_input": false,
+    "registered_as_input": false,
+    "instant_as_input": false
+  },
+  "limitations": [
+    "Washington D.C. 2011-2012; không đại diện trực tiếp TP.HCM.",
+    "Train không phủ trọn hai năm và thiếu 123 giờ; không gán nhu cầu bằng 0.",
+    "Weather mã 4 và holiday có ít quan sát.",
+    "Tương quan không chứng minh nhân quả.",
+    "Thời tiết lịch sử không đồng nghĩa dự báo thời tiết tương lai.",
+    "Dữ liệu toàn hệ thống không đủ tối ưu điều phối từng trạm."
+  ],
+  "student_review": {
+    "observations_required": 12,
+    "observations_entered": 0,
+    "observations_approved": 0,
+    "feature_decisions_pending": 24
+  },
+  "technical_validation": {
+    "outputs": "passed",
+    "strict_json": "passed",
+    "notebook": "34 cells; 14/14 code cells executed; 0 errors",
+    "pytest": "52 passed in 3.53s; second consecutive run 52 passed in 4.80s",
+    "checksum": "verified_unchanged_after_E_FIX"
+  },
+  "status": {
+    "technical_complete": true,
+    "student_review_pending": true,
+    "academic_review_complete": false
+  }
+}

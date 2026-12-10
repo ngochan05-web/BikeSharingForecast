@@ -1,0 +1,150 @@
+{
+  "step": "9A.1 reconciliation handoff",
+  "source_step": "9A.1",
+  "reconciliation_report": "outputs/application/preparation/reconciliation/application_input_contract_reconciliation_report.json",
+  "canonical_input_contract": "outputs/application/preparation/reconciliation/canonical_application_input_contract.json",
+  "application_preparation_complete": true,
+  "application_input_contract_reconciled": true,
+  "historical_prediction_input_contract_reconciled": true,
+  "step8f_input_contract_reconciled": true,
+  "canonical_application_input_contract_verified": true,
+  "raw_feature_schema_verified": true,
+  "engineered_feature_schema_verified": true,
+  "preprocessing_schema_verified": true,
+  "input_contract_blocking_pending": false,
+  "ready_for_model_service_preparation": true,
+  "ready_for_model_service_authorization_review": true,
+  "inherited_step8_provenance_pending_ids": [
+    "historical_step7_digest_gap",
+    "gradient_boosting_temporary_log_provenance",
+    "dataset_fresh_sha_not_reverified"
+  ],
+  "demo_model_loading_authorized": false,
+  "demo_prediction_authorized": false,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "research_dataset_access_authorized": false,
+  "metadata_only_access_authorized": false,
+  "model_deserialization_authorized": false,
+  "model_selection_reopened": false,
+  "test_evaluation_reopened": false,
+  "future_forecast_validated": false,
+  "geographic_transfer_validated": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "decision_confirmation_state": "unchanged from Step 9A; technical schema reconciliation does not approve UI/calendar/weather/scenario decisions",
+  "pending_student_decisions": [
+    {
+      "decision_id": "DEC01",
+      "topic": "Application name BikeFlow AI",
+      "status": "student_confirmation_required",
+      "evidence": "Proposed in 9A; no group confirmation recorded"
+    },
+    {
+      "decision_id": "DEC02",
+      "topic": "Primary UI language Vietnamese",
+      "status": "student_confirmation_required",
+      "evidence": "Prompt proposes Vietnamese as primary language"
+    },
+    {
+      "decision_id": "DEC03",
+      "topic": "Seven-page navigation",
+      "status": "student_confirmation_required",
+      "evidence": "Prompt proposal for seven pages"
+    },
+    {
+      "decision_id": "DEC07",
+      "topic": "Weather UI uses normalized units",
+      "status": "student_confirmation_required",
+      "evidence": "Canonical input contract says retain normalized values; exact physical conversion is unverified"
+    },
+    {
+      "decision_id": "DEC08",
+      "topic": "Washington calendar and holiday policy",
+      "status": "student_confirmation_required",
+      "evidence": "Holiday/workingday and season mapping need review"
+    },
+    {
+      "decision_id": "DEC09",
+      "topic": "Season-code derivation from date",
+      "status": "student_confirmation_required",
+      "evidence": "Season mapping remains under review"
+    },
+    {
+      "decision_id": "DEC10",
+      "topic": "Single-hour vs fixed-origin 24-hour UI",
+      "status": "student_confirmation_required",
+      "evidence": "Both are proposed; 24-hour research contract uses daily 00:00 origin"
+    },
+    {
+      "decision_id": "DEC11",
+      "topic": "Future scenario variables and labels",
+      "status": "student_confirmation_required",
+      "evidence": "Weather/demand assumptions must be explicit; future accuracy unvalidated"
+    },
+    {
+      "decision_id": "DEC12",
+      "topic": "Model load authorization",
+      "status": "authorization_required_in_later_step",
+      "evidence": "8F handoff explicitly false"
+    },
+    {
+      "decision_id": "DEC13",
+      "topic": "Demo prediction authorization",
+      "status": "authorization_required_in_later_step",
+      "evidence": "8F handoff explicitly false"
+    },
+    {
+      "decision_id": "DEC14",
+      "topic": "CSV export policy",
+      "status": "student_confirmation_required",
+      "evidence": "9A proposal: application output only, never canonical research artifacts"
+    },
+    {
+      "decision_id": "DEC15",
+      "topic": "Artifact read allowlist and offline support",
+      "status": "student_confirmation_required",
+      "evidence": "9A security proposal"
+    },
+    {
+      "decision_id": "DEC16",
+      "topic": "Directory structure",
+      "status": "student_confirmation_required",
+      "evidence": "9A recommends app.py with application package to avoid app.py/app package collision"
+    }
+  ],
+  "technical_decisions_reconciled_in_9a1": [
+    {
+      "decision_id": "DEC17",
+      "topic": "Legacy prediction contract lists two excluded peak flags",
+      "status": "technical_issue_reconciled_in_9A.1; historical register unchanged",
+      "evidence": "Conflict with locked CV18 schema; preserve historic contract and resolve before service implementation"
+    }
+  ],
+  "check_counts": {
+    "PASS": 23,
+    "FAIL": 0,
+    "PENDING": 0
+  },
+  "blocking_failures": [],
+  "verification": {
+    "new_synthetic_tests": 18,
+    "full_pytest": "============================ 955 passed in 25.55s =============================",
+    "old_node_ids_preserved": true,
+    "old_node_ids_preserved_count": 937,
+    "pip_check": "No broken requirements found.",
+    "protected_sha256": {
+      "baseline_count": 1790,
+      "unchanged": 1787,
+      "allowed_modifications": 3,
+      "unexpected_modifications": 0,
+      "missing": 0,
+      "new_paths": 16,
+      "status": "PASS"
+    },
+    "research_fit_calls": 0,
+    "research_predict_calls": 0,
+    "model_deserialization_count": 0,
+    "dataset_access_count": 0
+  }
+}

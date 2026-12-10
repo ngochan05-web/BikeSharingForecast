@@ -1,0 +1,17 @@
+﻿method_id,split,prediction_type,n_samples,mae,rmse,r2,r2_status,r2_undefined_reason,evaluation_scope
+global_mean,outer_validation,raw,3478,187.74684218016552,246.49053941709215,-0.30630802758859743,defined,,outer validation only
+global_mean,outer_validation,clipped,3478,187.74684218016552,246.49053941709215,-0.30630802758859743,defined,,outer validation only
+hourly_mean,outer_validation,raw,3478,134.10333654150375,187.72719119999326,0.2422962272157584,defined,,outer validation only
+hourly_mean,outer_validation,clipped,3478,134.10333654150375,187.72719119999326,0.2422962272157584,defined,,outer validation only
+hour_workingday_mean,outer_validation,raw,3478,125.8426423551082,169.8010812030036,0.3800937888278436,defined,,outer validation only
+hour_workingday_mean,outer_validation,clipped,3478,125.8426423551082,169.8010812030036,0.3800937888278436,defined,,outer validation only
+linear_regression_cv,outer_validation,raw,3478,104.07510177441495,142.5078714814997,0.5633607301045961,defined,,outer validation only
+linear_regression_cv,outer_validation,clipped,3478,103.49048256634987,142.394396018355,0.5640558231686889,defined,,outer validation only
+random_forest_reference,outer_validation,raw,3478,90.40283668775157,123.37904534831873,0.672713647282672,defined,,outer validation only
+random_forest_reference,outer_validation,clipped,3478,90.40283668775157,123.37904534831873,0.672713647282672,defined,,outer validation only
+random_forest_tuned,outer_validation,raw,3478,90.45270342150661,123.22408327372717,0.6735352636635301,defined,,outer validation only
+random_forest_tuned,outer_validation,clipped,3478,90.45270342150661,123.22408327372717,0.6735352636635301,defined,,outer validation only
+gradient_boosting_reference,outer_validation,raw,3478,97.62600246626924,135.0942650361012,0.6076091143803812,defined,,outer validation only
+gradient_boosting_reference,outer_validation,clipped,3478,97.60591952657504,135.09234482612678,0.6076202690735485,defined,,outer validation only
+gradient_boosting_tuned,outer_validation,raw,3478,92.64844724172886,125.12777919340905,0.6633702004071853,defined,,outer validation only
+gradient_boosting_tuned,outer_validation,clipped,3478,92.5378567749752,125.11402657064185,0.663444193380808,defined,,outer validation only

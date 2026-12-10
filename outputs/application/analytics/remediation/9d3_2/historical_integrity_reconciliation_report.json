@@ -1,0 +1,90 @@
+{
+  "step": "9D.3.2",
+  "historical_reference_status": "PASS_WITH_DISCLOSED_LIMITATION",
+  "exact_immediate_pre_patch_snapshot_available": false,
+  "current_state_integrity_status": "PASS",
+  "snapshot_structure": {
+    "A_files": 1973,
+    "B_files": 1992,
+    "C_files": 1992,
+    "D_files": 2011,
+    "A_B_common_digest_changes": [],
+    "B_C_changes": [
+      "bikeflow_app/services/analytics_service.py",
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md"
+    ],
+    "B_C_changes_declared_allowed": [
+      "bikeflow_app/services/analytics_service.py",
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md"
+    ],
+    "B_C_unexpected_changes": [],
+    "C_D_common_digest_changes": []
+  },
+  "A_to_B": {
+    "interpretation": "No changed digest among common entries. Newly created paths in A had path-only records with no digest, so B supplies their first digest; exact first patch bytes cannot be compared."
+  },
+  "B_to_C": {
+    "interpretation": "All modified path digests are declared allowed changes in 9D.3.1: Analytics Service and two documentation records.",
+    "modified_paths": [
+      "bikeflow_app/services/analytics_service.py",
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md"
+    ],
+    "unexpected": []
+  },
+  "C_to_D": {
+    "interpretation": "No changed digest among common safe entries; later created remediation artifacts are path additions."
+  },
+  "daily_saved_digest": {
+    "A_before": "17532d14afc84aabf76d18fce51bce267993d994ee094b0bd13b50fde0f0c2d9",
+    "A_after": "17532d14afc84aabf76d18fce51bce267993d994ee094b0bd13b50fde0f0c2d9",
+    "same_in_historical_metadata": true,
+    "B_C_D": "not reverified by policy; no content/hash attempted in 9D.3.1/9D.3.2"
+  },
+  "unexplained_changes": {
+    "A_B": [],
+    "B_C": [],
+    "C_D": []
+  },
+  "four_way_transition_counts": {
+    "a_to_b_unchanged": 1972,
+    "a_to_b_changed": 0,
+    "a_to_b_first_digest_recorded": 20,
+    "a_to_b_newly_created_or_first_recorded": 0,
+    "a_to_b_missing_in_later_snapshot": 1,
+    "a_to_b_no_digest_in_either_snapshot": 19,
+    "b_to_c_unchanged": 1989,
+    "b_to_c_changed": 3,
+    "b_to_c_first_digest_recorded": 0,
+    "b_to_c_newly_created_or_first_recorded": 0,
+    "b_to_c_missing_in_later_snapshot": 0,
+    "b_to_c_no_digest_in_either_snapshot": 20,
+    "c_to_d_unchanged": 1992,
+    "c_to_d_changed": 0,
+    "c_to_d_first_digest_recorded": 0,
+    "c_to_d_newly_created_or_first_recorded": 19,
+    "c_to_d_missing_in_later_snapshot": 0,
+    "c_to_d_no_digest_in_either_snapshot": 1,
+    "restricted_not_reverified": 1
+  },
+  "git_or_backup_evidence": "No Git repository; no pre-patch backup or patch file found in saved 9D.3.1 remediation artifacts.",
+  "conclusion": "Historical reference digests for the tracked safe baseline paths reconcile with no unexplained common-path changes. The exact immediate pre-patch Analytics Service content remains missing because A records that path only as newly created without a digest. This limitation requires group review/exception; no exception is approved by this report.",
+  "current_state_comparison": {
+    "snapshot_D": "outputs/verification/application_9d3_2_protected_sha256_before.json",
+    "safe_paths_compared": 2011,
+    "unchanged": 2009,
+    "allowed_modifications": [
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md"
+    ],
+    "unexpected_modifications": [],
+    "missing": [],
+    "excluded_restricted_paths": [
+      "data/processed/**",
+      "data/raw/**",
+      "outputs/eda/tables/daily_demand.csv"
+    ]
+  }
+}

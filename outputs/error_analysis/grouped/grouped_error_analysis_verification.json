@@ -1,0 +1,186 @@
+{
+  "step": "8C",
+  "technical_acceptance": true,
+  "acceptance_checks": [
+    {
+      "check_id": "handoff_8a",
+      "status": "PASS",
+      "evidence": "8B protocol confirmation and Step 8C authorization verified"
+    },
+    {
+      "check_id": "metadata_authorization_scope",
+      "status": "PASS",
+      "evidence": "exactly 3,464 identities; target fields excluded; authorization closed"
+    },
+    {
+      "check_id": "identity_and_timestamp_alignment",
+      "status": "PASS",
+      "evidence": "one-to-one row_identifier + timestamp; 3,464 identities"
+    },
+    {
+      "check_id": "canonical_metrics_preserved",
+      "status": "PASS",
+      "evidence": "recomputation max difference 0; frozen records unchanged"
+    },
+    {
+      "check_id": "group_partitions",
+      "status": "PASS",
+      "evidence": "52 partition checks pass"
+    },
+    {
+      "check_id": "missing_hour_policy",
+      "status": "PASS",
+      "evidence": "40 expected hours remain missing; no imputation"
+    },
+    {
+      "check_id": "figures_visual_review",
+      "status": "PASS",
+      "evidence": "15 PNGs visually reviewed; hashes and 300 DPI rechecked"
+    },
+    {
+      "check_id": "notebook_execution",
+      "status": "PASS",
+      "evidence": "Notebook 08: 27 cells, 13/13 code cells succeeded; 8B source cells preserved"
+    },
+    {
+      "check_id": "old_test_ids_preserved",
+      "status": "PASS",
+      "evidence": "848/848 prior node IDs retained; 14 added"
+    },
+    {
+      "check_id": "protected_checksum_scope",
+      "status": "PASS",
+      "evidence": "1599 unchanged; 5 allowed; 0 unexpected; 0 missing"
+    },
+    {
+      "check_id": "research_fit_predict",
+      "status": "PASS",
+      "evidence": "0 fit, 0 predict, 0 refit, 0 tuning"
+    },
+    {
+      "check_id": "academic_and_operational_status",
+      "status": "PASS",
+      "evidence": "both remain false"
+    }
+  ],
+  "metadata_access": {
+    "authorization_status": "AUTHORIZED",
+    "source_path": "data/processed/hour_cleaned.csv",
+    "physical_rows_scanned": 17379,
+    "metadata_rows_materialized": 3464,
+    "metadata_columns_materialized": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "target_columns_in_usecols": false,
+    "target_columns_materialized": 0,
+    "join_key": [
+      "row_identifier",
+      "timestamp"
+    ]
+  },
+  "coverage": {
+    "start": "2012-08-08",
+    "end": "2012-12-31",
+    "observed_hours": 3464,
+    "expected_hours": 3504,
+    "missing_hours": 40,
+    "missing_hours_imputed": false
+  },
+  "methods": [
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean",
+    "random_forest_reference"
+  ],
+  "test_identities": 3464,
+  "prediction_rows": 13856,
+  "group_partition_checks": 52,
+  "canonical_metric_recomputation_max_difference": 0.0,
+  "visual_qa": {
+    "status": "PASS",
+    "figure_count": 15,
+    "figures": [
+      "outputs/error_analysis/grouped/figures/01_hourly_mae.png",
+      "outputs/error_analysis/grouped/figures/02_weekday_mae.png",
+      "outputs/error_analysis/grouped/figures/03_workingday_mae.png",
+      "outputs/error_analysis/grouped/figures/04_holiday_mae.png",
+      "outputs/error_analysis/grouped/figures/05_month_mae.png",
+      "outputs/error_analysis/grouped/figures/06_season_code_mae.png",
+      "outputs/error_analysis/grouped/figures/07_weather_code_mae.png",
+      "outputs/error_analysis/grouped/figures/08_day_period_mae.png",
+      "outputs/error_analysis/grouped/figures/09_peak_group_mae.png",
+      "outputs/error_analysis/grouped/figures/10_forecast_hour_mae.png",
+      "outputs/error_analysis/grouped/figures/11_temperature_error.png",
+      "outputs/error_analysis/grouped/figures/12_humidity_error.png",
+      "outputs/error_analysis/grouped/figures/13_windspeed_error.png",
+      "outputs/error_analysis/grouped/figures/14_hour_weekday_heatmap.png",
+      "outputs/error_analysis/grouped/figures/15_daily_observed_totals.png"
+    ]
+  },
+  "notebook": {
+    "step": "8C",
+    "notebook": "notebooks/08_error_analysis.ipynb",
+    "total_cells": 27,
+    "code_cells": 13,
+    "code_cells_succeeded": 13,
+    "code_cells_failed": 0,
+    "8B_source_cells_preserved": true,
+    "previous_step8b_cell_count": 15,
+    "step8c_appended_cell_count": 12,
+    "source_dataset_read_by_8C_cells": false,
+    "research_fit_count": 0,
+    "research_predict_count": 0,
+    "academic_acceptance": false
+  },
+  "pytest_collection": {
+    "before_count": 848,
+    "after_count": 862,
+    "added": 14,
+    "removed": 0,
+    "old_ids_preserved": true
+  },
+  "full_pytest": {
+    "passed": 862,
+    "failed": 0,
+    "skipped": 0,
+    "evidence": "full suite completed during Step 8C"
+  },
+  "pip_check": "No broken requirements found.",
+  "protected_sha256": {
+    "before": "outputs/verification/error_analysis_8c_protected_sha256_before.json",
+    "after": "outputs/verification/error_analysis_8c_protected_sha256_after.json",
+    "unchanged": 1599,
+    "allowed_modifications": 5,
+    "unexpected_modifications": 0,
+    "missing": 0
+  },
+  "inherited_provenance_issues": [
+    "Historical 7F SHA before digests are unavailable for the earlier protected inventory; this limitation is retained.",
+    "Gradient Boosting temporary-log provenance remains PENDING: exact linkage to the failed attempt is unresolved; the partial log is not treated as a completed result."
+  ],
+  "research_fit_count": 0,
+  "research_predict_count": 0,
+  "raw_dataset_access": false,
+  "processed_dataset_access": "metadata-only, authorized; exactly 3,464 rows materialized; targets excluded",
+  "residual_analysis_complete": true,
+  "grouped_error_analysis_complete": true,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "known_limitations": [
+    "Observed historical weather is not forecast weather.",
+    "Test analysis is post-hoc and cannot reopen model selection.",
+    "Normalized weather values are not converted to physical units.",
+    "Season codes are preserved without season-name mapping.",
+    "Grouped descriptions are not causal or inferential."
+  ]
+}

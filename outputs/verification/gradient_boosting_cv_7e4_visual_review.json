@@ -1,0 +1,39 @@
+{
+  "step": "7E.4 visual QA",
+  "method": "Contact sheet reviewed for all figures; selected figures opened individually at full resolution.",
+  "contact_sheet": "outputs/verification/gradient_boosting_cv_7e4_contact_sheet.png",
+  "individual_full_size_review": [
+    "01_candidate_ranking.png",
+    "02_all_methods_mean_fold_mae.png",
+    "05_candidate_success_criteria.png",
+    "06_hyperparameter_descriptive_summary.png",
+    "10_clipping_diagnostics.png",
+    "12_tuned_tree_complexity.png",
+    "13_reference_feature_importance.png",
+    "15_oof_timeline.png",
+    "17_paired_error_rf_tuned.png"
+  ],
+  "figure_sha256": {
+    "01_candidate_ranking.png": "09ab6a5794577a107ee7d3b351a52fb28983de03027b9bba17e9bd9936832894",
+    "02_all_methods_mean_fold_mae.png": "5421abfb2b15e90cf0ddd54c9e86684f89c7b3b18533ce7b9c34721bdd2c7ba0",
+    "03_reference_tuned_fold_mae.png": "08edbb7d0d37c4cffe74d0f3cd0882a554e37e77b9cb7288b9d7212248755995",
+    "04_fold_stability.png": "9f9158e9f586bab22d4e8677a548c18cf79bd8b023e41c39e17019b3c535a6f6",
+    "05_candidate_success_criteria.png": "0ecdf42211f357a64440e9b58e5cbe822758f274d849b0c6351a79f43444187d",
+    "06_hyperparameter_descriptive_summary.png": "7ed22f0443cbe58a58dd09112104e665999f7a648566ff978ba19871066e5aba",
+    "07_residual_distribution.png": "249f948d1ae353a536d141003984b4c64ad2fa207e984121b9a5f63ad47e86c7",
+    "08_residual_vs_prediction.png": "f6d28410757c7c01d89792b21a8d18a4f94a996cb262539dba4b7f60df3f0997",
+    "09_hourly_mae.png": "ca039e02cf08dea35f450a7c7a42c1a1ac1c338387b1a38bf4a5356fb027ab33",
+    "10_clipping_diagnostics.png": "14f073e7000faeb2062b38467d0fa809122b2cc9cf35b06b01eb2a4cba588d48",
+    "11_runtime_vs_candidate_mae.png": "664bb41933aa60e911729371be94c7a49fcb232c368f3b1b2353d6c7fc528d9c",
+    "12_tuned_tree_complexity.png": "70e28c1fdea70fdc13d915061480ca3e7fbde39cb70576152c2e40ad3babfcc5",
+    "13_reference_feature_importance.png": "eb387329a73943e4d8d6eb26bb94248f9cb5d672d05ed8d08c9bab776a5097bd",
+    "14_actual_vs_predicted.png": "75cb5414a705f5416d66ee10ce54e2c39d2bbcaec5c88ed46644b78e76ab098a",
+    "15_oof_timeline.png": "603af360da5591bb348c89a0bd5f9cc54a288113d15d5ae0d282cbe5b36e6dd9",
+    "16_mean_vs_pooled_mae.png": "7a03109a7d9cb6bc9175801bef6dc2c75067790c9f56b0674171d1cdc6d69d26",
+    "17_paired_error_rf_tuned.png": "1d91a925f7793445d37968ed985a239d640265f1acb055b1d52758e434a8dade",
+    "18_fold_relative_change.png": "54d349b26b1140da6e46ae41ea9d24530c0b5674218904684faabb618e17726f"
+  },
+  "figure_count": 18,
+  "visual_review_status": "PASS",
+  "notes": "All 18 figures were reviewed in the contact sheet; nine were also inspected individually. Labels, legends, plotting range, disconnected time gaps, and source/scope notes were checked."
+}

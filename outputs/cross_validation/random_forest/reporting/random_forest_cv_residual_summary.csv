@@ -1,0 +1,3 @@
+﻿method,n,mean_residual,median_residual,residual_population_sd,mae,rmse,underprediction_count,overprediction_count,exact_prediction_count,absolute_error_q50,absolute_error_q90,absolute_error_q95,absolute_error_q99
+RF Reference,5251,27.149308988764,11.98,70.2664047221149,48.2165714149686,75.3289626315101,1695,3553,3,28.33,124.47,166.145,270.585
+RF Tuned,5251,27.2491248016251,11.43,69.1628708633803,47.4610339617851,74.337187924478,1734,3516,1,26.98,122,167.45,267.17

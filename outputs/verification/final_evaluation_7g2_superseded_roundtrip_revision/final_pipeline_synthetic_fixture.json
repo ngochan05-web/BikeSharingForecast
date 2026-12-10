@@ -1,0 +1,19 @@
+{
+  "scope": "synthetic",
+  "seed": 42,
+  "development_rows": 168,
+  "test_rows": 72,
+  "development_timestamp_start": "2024-01-01T00:00",
+  "development_timestamp_end": "2024-01-08T00:00",
+  "test_timestamp_start": "2024-02-01T00:00",
+  "test_timestamp_end": "2024-02-04T00:00",
+  "development_test_row_identity_overlap": 0,
+  "development_test_timestamp_overlap": 0,
+  "development_missing_hour_fixture": true,
+  "test_missing_hour_fixture": true,
+  "unknown_weather_category_in_test": true,
+  "synthetic_dataset_fingerprint": "702febbb538ea85bdc57746018dcc5e647a3384566e48872c97dca96981a96f0",
+  "development_membership_fingerprint": "c94da7a9d493d7a6d54f448b9b9ee8a6552c5dc032062d52a4bbbc4ae297d7cb",
+  "combined_membership_fingerprint": "3a95423a9e99edaf05d5f7740e7e0bdddf88a9559c9a7c74cfcd5c9df034eb3f",
+  "source": "generated in code; no research rows used"
+}

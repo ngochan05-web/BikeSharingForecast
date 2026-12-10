@@ -1,0 +1,23 @@
+{
+  "step": "9B.2",
+  "actual_model_deserialization_attempts": 1,
+  "actual_successful_model_deserializations": 1,
+  "actual_model_loading_failures": 0,
+  "actual_demo_prediction_calls": 0,
+  "research_fit_calls": 0,
+  "research_predict_calls": 0,
+  "research_preprocessing_transform_calls": 0,
+  "dataset_access_calls": 0,
+  "external_api_calls": 0,
+  "synthetic_model_fit_calls_in_9b2_regression_tests": 2,
+  "synthetic_model_predict_calls_in_9b2_regression_tests": 0,
+  "synthetic_loader_calls_in_actual_inspection_process": 0,
+  "synthetic_predictor_calls_in_actual_inspection_process": 0,
+  "model_bytes_sha256_before": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "model_bytes_sha256_after": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "model_bytes_unchanged": true,
+  "runtime_inspection_completed": true,
+  "model_reference_released": true,
+  "automatic_retry": false,
+  "warning_records": []
+}

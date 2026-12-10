@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "recomputed_rows": 8,
+  "maximum_absolute_difference": 0.0,
+  "tolerance": {
+    "rtol": 1e-10,
+    "atol": 1e-10
+  },
+  "records": [
+    {
+      "method_id": "global_mean",
+      "prediction_type": "raw",
+      "maximum_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method_id": "global_mean",
+      "prediction_type": "clipped",
+      "maximum_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method_id": "hourly_mean",
+      "prediction_type": "raw",
+      "maximum_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method_id": "hourly_mean",
+      "prediction_type": "clipped",
+      "maximum_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "prediction_type": "raw",
+      "maximum_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "prediction_type": "clipped",
+      "maximum_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method_id": "random_forest_reference",
+      "prediction_type": "raw",
+      "maximum_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method_id": "random_forest_reference",
+      "prediction_type": "clipped",
+      "maximum_absolute_difference": 0.0,
+      "status": "PASS"
+    }
+  ],
+  "prediction_freeze_unchanged": true
+}

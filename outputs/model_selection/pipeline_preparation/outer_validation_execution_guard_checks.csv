@@ -1,0 +1,2 @@
+﻿check_id,status,loader_called,fit_predict_called,denial_reason
+research_fail_closed,PASS,False,False,"Research execution denied; required authorization evidence missing/false: ['pipeline_handoff_valid', 'selection_policy_approved', 'candidate_eligibility_approved', 'evaluation_plan_confirmed', 'explicit_research_execution_authorized']"

@@ -1,0 +1,25 @@
+{
+  "step": "8C",
+  "source_step": "8B",
+  "residual_analysis_complete": true,
+  "residual_analysis_integrity_verified": true,
+  "ready_for_grouped_error_analysis_preparation": true,
+  "grouped_error_analysis_complete": false,
+  "feature_importance_analysis_complete": false,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "research_dataset_access_authorized": false,
+  "metadata_only_access_authorized": false,
+  "model_selection_reopened": false,
+  "test_evaluation_reopened": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "next_step_scope": "8C preparation only; no analysis execution authorization",
+  "inherited_nonblocking_pending": [
+    "7F historical SHA before-digest limitation",
+    "Gradient Boosting temporary-file provenance"
+  ],
+  "verification_artifact": "outputs/error_analysis/residual/residual_analysis_verification.json",
+  "verification_status": "PASS",
+  "nonblocking_pending_count": 2
+}

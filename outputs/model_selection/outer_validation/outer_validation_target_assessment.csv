@@ -1,0 +1,9 @@
+﻿method_id,hourly_mean_outer_validation_mae,target_mae_20pct_reduction,candidate_clipped_mae,improvement_pct,improvement_status,achieved_20pct_reduction,scope
+global_mean,134.10333654150375,107.28266923320301,187.74684218016552,-40.00161891725907,defined,False,outer validation; not test or final research success
+hourly_mean,134.10333654150375,107.28266923320301,134.10333654150375,0.0,defined,False,outer validation; not test or final research success
+hour_workingday_mean,134.10333654150375,107.28266923320301,125.8426423551082,6.159946798817303,defined,False,outer validation; not test or final research success
+linear_regression_cv,134.10333654150375,107.28266923320301,103.49048256634987,22.827809333199912,defined,True,outer validation; not test or final research success
+random_forest_reference,134.10333654150375,107.28266923320301,90.40283668775157,32.58718312368557,defined,True,outer validation; not test or final research success
+random_forest_tuned,134.10333654150375,107.28266923320301,90.45270342150661,32.54999781939629,defined,True,outer validation; not test or final research success
+gradient_boosting_reference,134.10333654150375,107.28266923320301,97.60591952657504,27.21589033963603,defined,True,outer validation; not test or final research success
+gradient_boosting_tuned,134.10333654150375,107.28266923320301,92.5378567749752,30.99511230554985,defined,True,outer validation; not test or final research success

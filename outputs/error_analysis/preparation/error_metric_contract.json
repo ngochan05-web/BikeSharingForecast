@@ -1,0 +1,44 @@
+{
+  "residual": "actual - clipped_prediction",
+  "positive_residual": "underprediction",
+  "negative_residual": "overprediction",
+  "absolute_error": "abs(residual)",
+  "squared_error": "residual ** 2",
+  "bias": "mean(residual)",
+  "primary": "MAE",
+  "additional": [
+    "RMSE",
+    "R²",
+    "MedianAE",
+    "WAPE",
+    "absolute-error quantiles",
+    "maximum absolute error",
+    "population residual standard deviation",
+    "under/overprediction rates",
+    "near-exact rate"
+  ],
+  "quantiles": {
+    "values": [
+      25,
+      50,
+      75,
+      90,
+      95,
+      99
+    ],
+    "interpolation": "linear"
+  },
+  "residual_std_ddof": 0,
+  "near_exact_tolerance": {
+    "value": 1e-08,
+    "status": "proposed; student confirmation required"
+  },
+  "wape": {
+    "formula": "sum(abs(error)) / sum(abs(actual))",
+    "percent_display_multiplier": 100,
+    "zero_denominator": "null with reason"
+  },
+  "undefined_r2": "null with reason under src/metrics.py contract",
+  "round_predictions_before_metrics": false,
+  "mape_primary": false
+}

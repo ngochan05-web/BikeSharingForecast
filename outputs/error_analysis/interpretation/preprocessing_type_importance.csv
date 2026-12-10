@@ -1,0 +1,4 @@
+feature_type,parent_feature_count,transformed_column_count,grouped_importance,importance_percent
+categorical,7,103,0.4677939344794261,46.77939344794261
+numerical,8,8,0.47781179986880334,47.78117998688033
+binary,3,3,0.054394265651770725,5.439426565177072

@@ -1,0 +1,21 @@
+{
+  "apptest": {
+    "status": "PASS",
+    "entry_point": "app.py",
+    "demand_prediction_page_rendered": true,
+    "mode_switch_verified": true,
+    "prediction_button_disabled": true,
+    "export_button_disabled": true,
+    "exceptions": 0
+  },
+  "streamlit": {
+    "status": "PASS",
+    "address": "127.0.0.1:8501",
+    "health_status": 200,
+    "process_stopped": true
+  },
+  "browser_navigation": "PENDING",
+  "screenshot_evidence": "PENDING",
+  "responsive_viewport_matrix": "PENDING",
+  "actual_prediction": false
+}

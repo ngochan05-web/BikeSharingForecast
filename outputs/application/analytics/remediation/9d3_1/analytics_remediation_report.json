@@ -1,0 +1,107 @@
+{
+  "step": "9D.3.1",
+  "incident_id": "ANALYTICS-9D3-ACCESS-001",
+  "status": "REMEDIATED_PENDING_REVIEW",
+  "technical_remediation_complete": false,
+  "historical_execution_compliance": "FAIL",
+  "original_9d3_acceptance_modified": false,
+  "original_9d3_readiness_modified": false,
+  "root_cause": "A generic schema/content probe was run before the explicit analytics allowlist was established; original logs do not identify exact initiating command/callsite.",
+  "impact": "No direct use in current UI/analysis is recorded by original report. Saved Figure 02 provenance includes daily_demand.csv and monthly_demand.csv; contribution of two probe rows is unknown and no absolute no-impact claim is made.",
+  "corrective_controls": [
+    "Code-owned classifications and explicit allowlist",
+    "Authorization before hash, parser, image decode, or content access",
+    "Fail-closed unknown/restricted IDs, invalid operations/scopes, registry mismatch, and path escapes",
+    "Per-read audit fields for decision, scope, operation, I/O attempt/completion, verification"
+  ],
+  "changed_existing_files": [
+    "bikeflow_app/services/analytics_service.py",
+    "docs/AI_USAGE.md",
+    "docs/project_progress.md"
+  ],
+  "new_test_items": 14,
+  "new_test_file": "tests/test_application_analytics_remediation_9d3_1.py",
+  "test_inventory": "outputs/verification/application_9d3_1_test_inventory.json",
+  "test_inventory_status": "PASS",
+  "pytest": {
+    "passed": 1058,
+    "failed": 0,
+    "skipped": 0,
+    "historical_node_ids_preserved": 1044,
+    "new_node_ids": 14
+  },
+  "pip_check": "PASS",
+  "sha256_protection": {
+    "before_snapshot": "outputs/verification/application_9d3_1_protected_sha256_before.json",
+    "after_snapshot": "outputs/verification/application_9d3_1_protected_sha256_after.json",
+    "historical_protected_paths": 1973,
+    "before_inventory_paths": 1992,
+    "unchanged": 1989,
+    "modified": [
+      "bikeflow_app/services/analytics_service.py",
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md"
+    ],
+    "missing": [],
+    "unexpected_modifications": [],
+    "excluded_from_reverification": [
+      "data/processed/**",
+      "data/raw/**",
+      "outputs/eda/tables/daily_demand.csv"
+    ],
+    "status": "PENDING_LIMITED_BASELINE",
+    "limitation": "The first access-control patch in this remediation turn was applied before this snapshot was created. No pre-patch SHA for analytics_service.py is available in the 9D.3 evidence. This snapshot cannot certify the pre-patch source state.",
+    "after_snapshot_paths": 1992,
+    "allowed_modifications": [
+      "bikeflow_app/services/analytics_service.py",
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md"
+    ],
+    "missing_after": [],
+    "newly_created_count": 17
+  },
+  "execution_counters": {
+    "restricted_content_reads": 0,
+    "daily_demand_content_reads": 0,
+    "daily_demand_hashes": 0,
+    "raw_processed_dataset_access": 0,
+    "raw_processed_dataset_hashes": 0,
+    "model_deserialization": 0,
+    "actual_prediction": 0,
+    "research_fit": 0,
+    "research_predict": 0,
+    "research_refit": 0,
+    "preprocessing_transform": 0,
+    "research_eda": 0,
+    "research_statistics_recomputation": 0,
+    "external_api_calls": 0
+  },
+  "check_counts": {
+    "PASS": 16,
+    "FAIL": 0,
+    "PENDING": 5
+  },
+  "blocking_pending": [
+    "sha_protection_complete_pre_edit_baseline"
+  ],
+  "nonblocking_pending": [
+    "browser_visual_qa",
+    "figure02_probe_contribution_assessed",
+    "original_command_callsite_identified",
+    "incident_closure_authorized"
+  ],
+  "limitations": [
+    "Exact original command/callsite unknown",
+    "Potential contribution to Figure 02 cannot be independently assessed",
+    "Pre-patch source SHA unavailable",
+    "Pandas 3.1.1 runtime vs 3.0.6 pin",
+    "Historical count discrepancy 17,379/17,389",
+    "Browser screenshot/navigation/viewport PENDING",
+    "Four inherited provenance PENDING preserved"
+  ],
+  "incident_closure_authorized": false,
+  "incident_closed": false,
+  "ready_for_9d4": false,
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

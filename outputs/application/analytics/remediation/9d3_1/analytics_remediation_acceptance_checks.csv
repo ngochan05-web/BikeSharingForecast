@@ -1,0 +1,22 @@
+﻿check_id,status,blocking,evidence
+historical_incident_preserved,PASS,False,Historical two-row event retained; not overwritten.
+original_9D3_blocking_FAIL_preserved,PASS,False,ANA-47 remains FAIL and original readiness remains false.
+root_cause_documented_with_unknowns,PASS,False,Workflow order confirmed; exact initiating callsite unknown.
+impact_assessed_without_reopening_restricted_artifact,PASS,False,Saved provenance only; Figure 02 contribution remains unverified.
+preauthorization_before_content_io,PASS,False,Current service authorizes before checksum/parser; spies verify.
+negative_security_tests,PASS,False,14/14 new synthetic items pass.
+analytics_regression,PASS,False,"6 tabs, 7 charts, 12 gallery items via AppTest."
+dashboard_dataset_navigation_regression,PASS,False,Full suite passed; existing dashboard/dataset/page tests pass.
+no_new_restricted_content_reads,PASS,False,Remediation actual restricted reads=0; no restricted file opened.
+no_dataset_model_research_execution,PASS,False,Dataset/model/predict/fit/refit/transform/EDA/stats/API counters=0.
+full_pytest,PASS,False,"1,058 passed; 0 failed; 0 skipped."
+old_1044_node_ids_preserved,PASS,False,"1,044 historical IDs retained; 14 new IDs; total 1,058."
+pip_check,PASS,False,No broken requirements found.
+sha_protection_complete_pre_edit_baseline,PENDING,True,"Safe before/after diff has no unexpected changes, but before snapshot followed initial patch; pre-patch source SHA unavailable."
+browser_visual_qa,PENDING,False,Browser host unavailable; no screenshots or viewport evidence.
+four_inherited_provenance_limits_preserved,PASS,False,All four historical IDs retained.
+figure02_probe_contribution_assessed,PENDING,False,Saved metadata lists daily and monthly sources; exact contribution cannot be independently checked without prohibited reopen.
+original_command_callsite_identified,PENDING,False,Not present in historical execution logs.
+incident_closure_authorized,PENDING,False,Requires group review; not authorized by this remediation.
+academic_acceptance_false,PASS,False,academic_acceptance remains false.
+operational_readiness_false,PASS,False,operational_readiness remains false.

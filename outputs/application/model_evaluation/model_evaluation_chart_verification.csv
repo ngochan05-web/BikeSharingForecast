@@ -1,0 +1,6 @@
+﻿chart,sources,scope,negative_R2_retained,status
+Final Test MAE/RMSE/R?,final_test_metrics,observed_test_rows,True,PASS
+Temporal CV comparison,"baseline_cv_summary, rf_cv_summary, gb_cv_method_comparison",outer-train temporal CV,,PASS
+Tuning candidate ranking,"rf_tuning_ranking, gb_tuning_ranking",outer-train temporal CV tuning,,PASS
+Grouped error summary,accepted grouped aggregates,Final Test aggregate,,PASS
+MDI importance,"feature_family, parent_importance, transformed_importance",final model MDI,,PASS

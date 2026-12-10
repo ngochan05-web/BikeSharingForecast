@@ -1,0 +1,28 @@
+﻿check_id,status,blocking,evidence
+protocol_confirmation,PASS,True,692d81026c4eaa1f858ffa3aa3a906bb4fdd6d04eaf2766c7bc5b1e280e943cb
+scoped_authorization,PASS,True,"read canonical saved actual targets, frozen predictions, their evaluation metadata; derive residual/error statistics and reporting; create Step 8B figures, notebook, synthetic tests and handoff"
+execution_prohibitions,PASS,True,fit/predict/refit/tuning/reselection/test reopening false
+four_methods_13856_identities,PASS,True,"13856 rows; counts {'global_mean': 3464, 'hour_workingday_mean': 3464, 'hourly_mean': 3464, 'random_forest_reference': 3464}"
+identity_unique_aligned,PASS,True,"all four methods share 3,464 row/timestamp keys"
+finite_values,PASS,True,finite records
+derived_formulas,PASS,True,clipping/residual/absolute/squared formulas within tolerance
+canonical_metric_recomputation,PASS,True,8 raw/clipped rows; max difference=0
+extended_metrics,PASS,True,4 methods
+quantile_interpolation,PASS,True,linear
+quantile_monotonicity,PASS,True,ordered quantile values
+absolute_error_coverage_thresholds,PASS,True,"[np.int64(25), np.int64(50), np.int64(100), np.int64(150), np.int64(200), np.int64(300)]"
+top20_tie_break_and_direction,PASS,True,top-20 tables and direction filters; stable timestamp/row identity ordering
+concentration_contract,PASS,True,fixed top 20 and ceil(n*p) fractions
+paired_metrics_and_wtl,PASS,True,"3 paired comparisons; 10,392 rows"
+natural_missing_hours,PASS,True,"report metadata: observed=3464, missing=40; analyzed rows=3464"
+visual_qa,PASS,True,15/15 images opened individually; 300 DPI
+notebook_execution,PASS,True,"{'path': 'notebooks/08_error_analysis.ipynb', 'cell_count': 15, 'code_cell_count': 7, 'executed_code_cells': 7, 'error_cells': 0, 'execution_scope': 'read-only saved Step 8B artifacts', 'execution_status': 'PASS'}"
+synthetic_tests,PASS,True,21 targeted tests passed
+pytest_inventory,PASS,True,"before 827, after 848; added 21, removed 0"
+pip_check,PASS,True,No broken requirements found
+zero_research_execution,PASS,True,fit=0 predict=0 dataset source parse=0
+academic_operational_status,PASS,True,both false
+inherited_provenance_notes,PASS,False,7F historical SHA and Gradient Boosting temporary-file provenance remain pending; nonblocking for 8B
+inherited_7f_sha_before_digest_limitation,PENDING,False,Preserved as a historical limitation; no new evidence in 8B.
+inherited_gb_tmp_provenance,PENDING,False,Preserved as a non-blocking historical PENDING; no new evidence in 8B.
+protected_sha256_inventory,PASS,True,prior=1557; unchanged=1554; changed=3 all allowed; new=48; missing=0; unexpected=0

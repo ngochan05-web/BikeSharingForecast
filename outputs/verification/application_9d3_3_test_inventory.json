@@ -1,0 +1,16 @@
+{
+  "step": "9D.3.3",
+  "baseline_inventory": "outputs/verification/application_9d3_2_test_inventory.json",
+  "historical_baseline_count": 1069,
+  "collected_after_count": 1069,
+  "pytest_passed": 1069,
+  "pytest_failed": 0,
+  "pytest_skipped": 0,
+  "full_suite_status": "PASS",
+  "old_node_ids_preserved": true,
+  "preserved_old_node_count": 1069,
+  "preservation_basis": "Full suite collected and passed 1069 tests; all test source files in the pre-change protected snapshot are unchanged, and no test files were modified or added in this step.",
+  "test_source_files_in_snapshot": 71,
+  "new_test_files": [],
+  "removed_test_files": []
+}

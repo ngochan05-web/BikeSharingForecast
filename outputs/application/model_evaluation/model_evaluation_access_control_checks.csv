@@ -1,0 +1,7 @@
+﻿case,expected,evidence,status
+unknown source,deny before content I/O,synthetic regression test,PASS
+scope mismatch,deny before content I/O,synthetic regression test,PASS
+checksum mismatch,fail before parser,synthetic regression test,PASS
+missing approved path,fail before content I/O,synthetic regression test,PASS
+invalid strict JSON,fail closed,synthetic regression test,PASS
+restricted rows,excluded from allowlist,synthetic regression test,PASS

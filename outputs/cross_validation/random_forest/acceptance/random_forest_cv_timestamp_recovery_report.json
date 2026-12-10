@@ -1,0 +1,49 @@
+{
+  "serialization_issue": "pd.Timestamp(int) interpreted RangeIndex row positions as nanoseconds after Unix epoch; fold date fields similarly stored RangeIndex bounds.",
+  "affected_checkpoint_files": 100,
+  "affected_checkpoint_rows": 105020,
+  "affected_oof_rows": 105020,
+  "affected_tuning_fold_metric_rows": 100,
+  "fold_metric_date_recovery": "fold date ranges reconstructed from confirmed fold membership; cross-checked against independent clipped Reference fold metadata and train/validation row counts",
+  "best_candidate": "rf_cv_017",
+  "best_candidate_oof_rows": 5251,
+  "recovery_source": "confirmed temporal_cv_membership.csv, keyed by (fold_id,row_identifier); do not use row count alone",
+  "order_proof": [
+    "membership_to_positional_splits sorts each fold validation membership chronologically and maps row_identifier to the outer-train frame's original RangeIndex position",
+    "tuning loop selects Xv and yv with the same val_idx via iloc and asserts Xv.index equals yv.index",
+    "prediction helper returns raw/clipped Series indexed exactly by Xv.index",
+    "checkpoint writer enumerates val_idx in order and pairs position j with timestamps[j], actual[j], raw[j], clipped[j]",
+    "all 100 checkpoint row_identifier sequences equal the exact sorted membership sequence for their fold",
+    "OOF CSV candidate/fold/row_identifier order and every numeric actual/prediction/error value match concatenated checkpoints exactly"
+  ],
+  "cross_model_actual_validation": {
+    "reference_rows": 5251,
+    "baseline_rows_per_method": 5251,
+    "linear_rows": 5251,
+    "timestamp_fold_actual_matches": true
+  },
+  "recovered_metadata": {
+    "timestamp_unique_per_candidate": true,
+    "timestamp_in_fold": true,
+    "actual_matches_reference_baseline_linear": true,
+    "forecast_origin": "calendar date at 00:00",
+    "forecast_hour_index": "hour-of-day 0..23; observed rows only",
+    "outer_validation_or_test": false
+  },
+  "recovered_oof_artifact": {
+    "path": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_rf_cv_017_oof_recovered.csv",
+    "rows": 5251,
+    "sha256": "a06fef488738763745272d5596a2a8f25f6eab96a6f1aab52a646c4e4b3a8c19",
+    "provenance": "recovered from immutable source OOF/checkpoints by exact fold membership and row_identifier; actual cross-checked against Reference CV",
+    "source_values_modified": false
+  },
+  "source_artifacts_modified": false,
+  "max_metric_absolute_error": {
+    "fold_mae": 0.0,
+    "fold_rmse": 0.0,
+    "fold_r2": 0.0,
+    "pooled_mae": 0.0,
+    "pooled_rmse": 0.0,
+    "pooled_r2": 0.0
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "step": "9B.1",
+  "technical_preparation_complete": true,
+  "input_contract": {
+    "model_id": "random_forest_reference",
+    "raw_feature_count": 11,
+    "ordered_raw_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "parent_feature_count": 18,
+    "transformed_feature_count": 114,
+    "season_inferred_from_date": false,
+    "weather_unit_conversion": false
+  },
+  "user_confirmed_decisions": [
+    "DEC07",
+    "DEC08",
+    "DEC09",
+    "DEC10",
+    "DEC11",
+    "DEC14",
+    "DEC15"
+  ],
+  "still_unconfirmed_decisions": [
+    "DEC01",
+    "DEC02",
+    "DEC03",
+    "DEC12",
+    "DEC13",
+    "DEC16"
+  ],
+  "inherited_step8_provenance_pending": [
+    "historical_step7_digest_gap",
+    "gradient_boosting_temporary_log_provenance",
+    "dataset_fresh_sha_not_reverified"
+  ],
+  "services": [
+    {
+      "service": "Contract loader",
+      "api": "load_canonical_contract(root)",
+      "module": "bikeflow_app.contracts.contract_loader",
+      "scope": "strict saved contract; no inference"
+    },
+    {
+      "service": "Input validator",
+      "api": "validate_single_input / validate_batch_input / build_ordered_input_dataframe",
+      "module": "bikeflow_app.services.input_validator",
+      "scope": "11 raw columns; no impute/clip"
+    },
+    {
+      "service": "Artifact service",
+      "api": "read_json / read_csv / verify_registered_bytes",
+      "module": "bikeflow_app.services.artifact_service",
+      "scope": "trusted registry; dataset paths denied"
+    },
+    {
+      "service": "Authorization",
+      "api": "is_authorized / require",
+      "module": "bikeflow_app.services.authorization",
+      "scope": "model load and demo prediction independent"
+    },
+    {
+      "service": "Model service",
+      "api": "status / load_verified_model / predict_raw",
+      "module": "bikeflow_app.services.model_service",
+      "scope": "lazy; guard + verifier before deserializer"
+    },
+    {
+      "service": "Prediction service",
+      "api": "predict / validate_request_shape",
+      "module": "bikeflow_app.services.prediction_service",
+      "scope": "fake predictor in tests; clips only output"
+    },
+    {
+      "service": "CSV export",
+      "api": "to_csv_bytes",
+      "module": "bikeflow_app.services.export_service",
+      "scope": "app-only; bytes only; no overwrite"
+    }
+  ],
+  "checks": [
+    {
+      "check_id": "reconciled_handoff",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "9A.1 canonical handoff"
+    },
+    {
+      "check_id": "canonical_input_contract",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Verified saved contract; no inference"
+    },
+    {
+      "check_id": "raw_11_feature_schema",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Ordered canonical input"
+    },
+    {
+      "check_id": "parent_18_feature_schema",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Fitted pipeline owns engineering"
+    },
+    {
+      "check_id": "transformed_114_metadata",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Not application input width"
+    },
+    {
+      "check_id": "decision_confirmation",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Supplemental user confirmation"
+    },
+    {
+      "check_id": "input_validator",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "21 synthetic tests include schema/domain rejection"
+    },
+    {
+      "check_id": "artifact_service",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Allowlist/path traversal/dataset denial implementation"
+    },
+    {
+      "check_id": "authorization_guard",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "No auth record; model/demo capabilities denied"
+    },
+    {
+      "check_id": "model_verification_without_deserialization",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Bytes + manifest + sidecar + environment checked; deserialized=false"
+    },
+    {
+      "check_id": "synthetic_prediction",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Single-hour and 24-hour fake predictors"
+    },
+    {
+      "check_id": "csv_export",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "App-only CSV bytes; formula text escaped; no file write"
+    },
+    {
+      "check_id": "full_pytest",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "983 passed; 0 failed/skipped in final run"
+    },
+    {
+      "check_id": "pip_check",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "pip check"
+    }
+  ],
+  "pytest_passed": 983,
+  "pip_check_clean": true,
+  "execution": {
+    "step": "9B.1",
+    "scope": "synthetic-only service verification",
+    "synthetic_model_loader_calls": 0,
+    "synthetic_predictor_calls_in_demonstration": 2,
+    "actual_research_model_deserialization_calls": 0,
+    "actual_demo_prediction_calls": 0,
+    "research_fit_calls": 0,
+    "research_predict_calls": 0,
+    "dataset_access_calls": 0,
+    "external_api_calls": 0,
+    "model_bytes_checksum_verified": true,
+    "model_deserialized": false,
+    "csv_files_written_to_disk_by_export_service": 0
+  },
+  "authorization": {
+    "model_loading": false,
+    "demo_prediction": false,
+    "research_fit": false,
+    "research_predict": false,
+    "dataset_access": false
+  },
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "known_limitations": [
+    "No runtime inference was performed.",
+    "Normalized weather inputs need a suitable user source; no forecast provider is included.",
+    "Season mapping remains unverified; callers must supply season.",
+    "DEC12/DEC13 require a later authorization record."
+  ]
+}

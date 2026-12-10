@@ -1,0 +1,36 @@
+{
+  "status": "proposal_only",
+  "student_approval": false,
+  "candidate_eligibility": {
+    "proposal": "Evaluate all five ML configurations and retain the three baselines as controls and potential simple alternatives",
+    "approval_required": true
+  },
+  "primary_metric": "outer-validation clipped MAE",
+  "secondary_metric": "outer-validation clipped RMSE",
+  "tertiary_metric": "outer-validation R2; higher is better; undefined represented null with reason",
+  "additional_evidence": [
+    "population SD of clipped fold MAE (ddof=0)",
+    "runtime",
+    "model complexity",
+    "interpretability"
+  ],
+  "tie_breaking_proposal": [
+    "lower primary MAE",
+    "if numerically tied within rtol=1e-10 and atol=1e-10, compare RMSE",
+    "if still tied, compare R2 descending when defined",
+    "if still tied, present complexity/runtime/interpretability evidence for group decision"
+  ],
+  "numerical_tolerance": {
+    "rtol": 1e-10,
+    "atol": 1e-10,
+    "meaning": "floating-point equivalence check only; not practical or statistical equivalence"
+  },
+  "success_criterion": {
+    "definition": "at least 20% MAE reduction versus Hourly Mean fitted on the same eligible training data",
+    "outer_validation_threshold": "calculate from the fold-safe Hourly Mean fitted on outer-train during a future authorized evaluation; do not reuse CV threshold",
+    "cv_thresholds_are_not_outer_thresholds": true
+  },
+  "selection_bias": "Tuned candidates were ranked on the same five temporal folds used to estimate their CV scores; CV ranking has selection bias and is not an independent comparison.",
+  "no_weighted_composite_score": true,
+  "final_model_selected": false
+}

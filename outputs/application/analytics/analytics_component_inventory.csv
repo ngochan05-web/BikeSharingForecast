@@ -1,0 +1,12 @@
+﻿component_id,purpose,sources,status
+scope_kpis,Train rows/date range/missing hours,eda_scope + eda_report,PASS
+target_summary,Saved target statistics and original figure,target_statistics + figure_01,PASS
+time_analysis,Hourly line and weekday/hour heatmap,hourly_demand + matrices,PASS
+calendar_analysis,Monthly/season/day type aggregates,monthly/seasonal/workingday/holiday tables,PASS
+environment_analysis,Weather categories and normalized bins,weather + environmental bins,PASS
+correlations,Pearson/Spearman selector,saved correlation matrices,PASS
+feature_evidence,Feature evidence and historical/final schema comparison,feature_evidence + canonical contracts,PASS
+observations,Student-owned observation register preserved,eda_observations,PASS
+figure_gallery,Twelve verified original EDA PNGs,figure_01..figure_12,PASS
+limitations_and_provenance,Research limitation and source details,eda_report + source registry,PASS
+research_question_scope,RQ evidence scope mapping,docs/problem_definition.md,PASS

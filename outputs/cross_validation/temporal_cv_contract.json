@@ -1,0 +1,135 @@
+{
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "outer_temporal_boundaries": {
+    "train": {
+      "start": "2011-01-01 00:00:00",
+      "end": "2012-03-15 23:00:00",
+      "start_date": "2011-01-01",
+      "end_date": "2012-03-15",
+      "row_count": 10437,
+      "actual_ratio": 0.6005523908165027
+    },
+    "validation": {
+      "start": "2012-03-16 00:00:00",
+      "end": "2012-08-07 23:00:00",
+      "start_date": "2012-03-16",
+      "end_date": "2012-08-07",
+      "row_count": 3478,
+      "actual_ratio": 0.2001265895621152
+    },
+    "test": {
+      "start": "2012-08-08 00:00:00",
+      "end": "2012-12-31 23:00:00",
+      "start_date": "2012-08-08",
+      "end_date": "2012-12-31",
+      "row_count": 3464,
+      "actual_ratio": 0.19932101962138213
+    }
+  },
+  "cv_scope": "outer train timestamps only; no target loaded",
+  "fold_count": 5,
+  "split_strategy": "expanding window, chronological, calendar-day validation blocks",
+  "calendar_boundary_policy": "A calendar date is never split between train and validation; no missing hours are imputed.",
+  "proposed_gap_hours": 0,
+  "gap_status": "PENDING_STUDENT_CONFIRMATION",
+  "gap_rationale": "A 24-hour operational horizon is documented, but this does not alone establish a required purge; provisional zero gap assumes past hourly labels are available and inputs for each prediction time are available.",
+  "gap_is_final": false,
+  "fold_boundaries": [
+    {
+      "fold_id": "fold_1",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-08-08 23:00:00",
+      "validation_start": "2011-08-09 00:00:00",
+      "validation_end": "2011-09-21 23:00:00",
+      "train_rows": 5186,
+      "validation_rows": 1040,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_2",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-09-21 23:00:00",
+      "validation_start": "2011-09-22 00:00:00",
+      "validation_end": "2011-11-04 23:00:00",
+      "train_rows": 6226,
+      "validation_rows": 1055,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_3",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-11-04 23:00:00",
+      "validation_start": "2011-11-05 00:00:00",
+      "validation_end": "2011-12-18 23:00:00",
+      "train_rows": 7281,
+      "validation_rows": 1055,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_4",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-12-18 23:00:00",
+      "validation_start": "2011-12-19 00:00:00",
+      "validation_end": "2012-01-31 23:00:00",
+      "train_rows": 8336,
+      "validation_rows": 1050,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_5",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2012-01-31 23:00:00",
+      "validation_start": "2012-02-01 00:00:00",
+      "validation_end": "2012-03-15 23:00:00",
+      "train_rows": 9386,
+      "validation_rows": 1051,
+      "gap_hours": 0
+    }
+  ],
+  "feature_schema_proposal": "outputs/cross_validation/cv_feature_schema_proposal.json",
+  "baseline_contract": "Within each fold, fit Global Mean, Hourly Mean, and Hour × Workingday Mean only on fold-train targets; use declared fallback for unseen groups; never use outer-train/global means or validation targets.",
+  "preprocessing_contract": "Fresh clone/Pipeline per fold; feature engineering from row-local permitted inputs; fit encoders/scalers only on fold train; transform fold validation; predict, clip, then score. Do not reuse full-outer-train transformed matrices.",
+  "prediction_policy": {
+    "clipping": "max(0, raw_prediction)",
+    "retain_raw": true,
+    "round_before_metrics": false
+  },
+  "metric_contract": {
+    "primary": "MAE",
+    "secondary": [
+      "RMSE",
+      "R2"
+    ],
+    "report_per_fold": true,
+    "report_unweighted_fold_mean_and_standard_deviation": true,
+    "standard_deviation_ddof": 0,
+    "pooled_out_of_fold_mae": "report separately if applicable; may differ from unweighted mean fold MAE",
+    "tuning_primary_aggregation_proposal": "unweighted mean fold MAE; pending confirmation"
+  },
+  "tuning_constraints": [
+    "search only within outer train",
+    "do not use outer validation or test to select hyperparameters",
+    "record candidate count and fit count before search",
+    "control Windows resources; avoid n_jobs=-1 unless resource use is reviewed"
+  ],
+  "random_seed": 42,
+  "pending_student_decisions": [
+    "Confirm that the proposed 18-feature CV schema is acceptable; it is not final feature selection.",
+    "Confirm provisional gap=0 in light of the operational 24-hour horizon and label availability.",
+    "Confirm prediction-time weather inputs will use forecasts/scenarios, not historical future observations.",
+    "Review feature evidence changes and missing old evidence snapshots."
+  ],
+  "leakage_safeguards": [
+    "No cnt, casual, or registered in feature audit/fold membership inputs.",
+    "No target used to make fold boundaries.",
+    "No validation/test membership exported.",
+    "Fit every preprocessing step within each fold.",
+    "Peak-window features are excluded provisionally because their windows were target-informed on full outer train."
+  ],
+  "cv_design_completed": true,
+  "cv_execution_completed": false,
+  "tuning_completed": false,
+  "test_evaluated": false,
+  "final_model_selected": false,
+  "academic_acceptance": false
+}

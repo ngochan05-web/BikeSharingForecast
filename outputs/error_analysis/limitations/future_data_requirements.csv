@@ -1,0 +1,6 @@
+﻿requirement_id,research_direction,data_requirement,purpose,availability_status,privacy_or_license_check,not_performed_in_8e
+D01,Modern Capital Bikeshare,"Recent hourly or trip-level demand, source license, timezone/DST, timestamps and quality metadata",Temporal relevance and future evaluation,NOT_VERIFIED,Required before acquisition,True
+D02,Ho Chi Minh City,Lawful local hourly rentals; station IDs if station scope; service calendar; coverage,Local transfer validation,NOT_VERIFIED,Required; no assumption that a TNGo dataset exists,True
+D03,Operational weather,"Forecast vintages available at each origin, issue time, lead time and observed weather",Measure input uncertainty,NOT_VERIFIED,Source and license review required,True
+D04,Station dispatch,"Station inventory/capacity, bike availability, trip origin/destination, rebalancing actions, vehicle capacity and costs",Evaluate station-level decisions,UNAVAILABLE_IN_CURRENT_EVIDENCE,Governance and access approval required,True
+D05,Label availability and target lags,Timestamped target publication/availability and delay records,Validate gap and leakage assumptions,NOT_VERIFIED,Operational owner confirmation required,True

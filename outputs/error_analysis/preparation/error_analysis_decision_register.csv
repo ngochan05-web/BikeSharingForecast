@@ -1,0 +1,14 @@
+﻿decision_id,topic,decision_class,technical_constraint,proposed_decision,evidence,student_decision,student_reviewer,student_rationale
+D01,metric extensions,new proposal,"do not alter locked model, features, Test membership or metrics",metric extensions,Step 7G canonical artifacts and Step 8A protocol,PENDING,PENDING,PENDING
+D02,linear quantile interpolation,new proposal,"do not alter locked model, features, Test membership or metrics",linear quantile interpolation,Step 7G canonical artifacts and Step 8A protocol,PENDING,PENDING,PENDING
+D03,population residual SD,new proposal,"do not alter locked model, features, Test membership or metrics",population residual SD,Step 7G canonical artifacts and Step 8A protocol,PENDING,PENDING,PENDING
+D04,near-exact tolerance 1e-8,new proposal,"do not alter locked model, features, Test membership or metrics",near-exact tolerance 1e-8,Step 7G canonical artifacts and Step 8A protocol,PENDING,PENDING,PENDING
+D05,low sample threshold n=30,new proposal,"do not alter locked model, features, Test membership or metrics",low sample threshold n=30,Step 7G canonical artifacts and Step 8A protocol,PENDING,PENDING,PENDING
+D06,top error case count 20,new proposal,"do not alter locked model, features, Test membership or metrics",top error case count 20,Step 7G canonical artifacts and Step 8A protocol,PENDING,PENDING,PENDING
+D07,group definitions,new proposal,"do not alter locked model, features, Test membership or metrics",group definitions,Step 7G canonical artifacts and Step 8A protocol,PENDING,PENDING,PENDING
+D08,peak-hour post-hoc groups,new proposal,"do not alter locked model, features, Test membership or metrics",peak-hour post-hoc groups,Step 7G canonical artifacts and Step 8A protocol,PENDING,PENDING,PENDING
+D09,daily/monthly observed-hour coverage,new proposal,"do not alter locked model, features, Test membership or metrics",daily/monthly observed-hour coverage,Step 7G canonical artifacts and Step 8A protocol,PENDING,PENDING,PENDING
+D10,metadata-only access scope,new proposal,"do not alter locked model, features, Test membership or metrics",metadata-only access scope,Step 7G canonical artifacts and Step 8A protocol,PENDING,PENDING,PENDING
+D11,feature-importance interpretation,new proposal,"do not alter locked model, features, Test membership or metrics",feature-importance interpretation,Step 7G canonical artifacts and Step 8A protocol,PENDING,PENDING,PENDING
+D12,visualization plan,new proposal,"do not alter locked model, features, Test membership or metrics",visualization plan,Step 7G canonical artifacts and Step 8A protocol,PENDING,PENDING,PENDING
+D13,post-hoc restrictions,previously confirmed,"do not alter locked model, features, Test membership or metrics",post-hoc restrictions,Step 7G canonical artifacts and Step 8A protocol,PENDING,PENDING,PENDING

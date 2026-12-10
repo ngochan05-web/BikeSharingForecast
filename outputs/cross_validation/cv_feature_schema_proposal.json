@@ -1,0 +1,238 @@
+{
+  "proposal_only": true,
+  "feature_selection_completed": false,
+  "student_approval": false,
+  "original_feature_schema": {
+    "raw_input_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "engineered_features": [
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "is_rush_hour",
+      "is_nonworking_peak",
+      "day_period",
+      "hour_workingday"
+    ],
+    "candidate_count": 20
+  },
+  "proposed_cv_feature_schema": {
+    "features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "day_period",
+      "hour_workingday"
+    ],
+    "feature_count": 18
+  },
+  "raw_input_features": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "derived_features": [
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "day_period",
+    "hour_workingday"
+  ],
+  "categorical_features": [
+    "season",
+    "mnth",
+    "hr",
+    "weekday",
+    "weathersit",
+    "day_period",
+    "hour_workingday"
+  ],
+  "binary_features": [
+    "holiday",
+    "workingday",
+    "is_weekend"
+  ],
+  "numerical_features": [
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos"
+  ],
+  "excluded_features": [
+    "is_nonworking_peak",
+    "is_rush_hour"
+  ],
+  "exclusion_reasons": {
+    "is_nonworking_peak": "Ranges were examined against cnt over the complete outer-train EDA; retaining them can carry later-window target information into earlier CV folds.",
+    "is_rush_hour": "Ranges were examined against cnt over the complete outer-train EDA; retaining them can carry later-window target information into earlier CV folds."
+  },
+  "feature_leakage_evidence": [
+    {
+      "feature_name": "season",
+      "target_dependency": "no direct target dependency established in declared source; verify availability/domain",
+      "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+      "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+    },
+    {
+      "feature_name": "mnth",
+      "target_dependency": "no direct target dependency established in declared source; verify availability/domain",
+      "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+      "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+    },
+    {
+      "feature_name": "hr",
+      "target_dependency": "no direct target dependency established in declared source; verify availability/domain",
+      "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+      "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+    },
+    {
+      "feature_name": "holiday",
+      "target_dependency": "no direct target dependency established in declared source; verify availability/domain",
+      "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+      "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+    },
+    {
+      "feature_name": "weekday",
+      "target_dependency": "no direct target dependency established in declared source; verify availability/domain",
+      "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+      "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+    },
+    {
+      "feature_name": "workingday",
+      "target_dependency": "no direct target dependency established in declared source; verify availability/domain",
+      "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+      "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+    },
+    {
+      "feature_name": "weathersit",
+      "target_dependency": "no direct target dependency; historical observed future weather is not available at forecast time",
+      "cv_leakage_risk": "MEDIUM: availability/domain decision pending; historical weather is not a future input",
+      "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+    },
+    {
+      "feature_name": "temp",
+      "target_dependency": "no direct target dependency; historical observed future weather is not available at forecast time",
+      "cv_leakage_risk": "MEDIUM: availability/domain decision pending; historical weather is not a future input",
+      "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+    },
+    {
+      "feature_name": "atemp",
+      "target_dependency": "no direct target dependency; historical observed future weather is not available at forecast time",
+      "cv_leakage_risk": "MEDIUM: availability/domain decision pending; historical weather is not a future input",
+      "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+    },
+    {
+      "feature_name": "hum",
+      "target_dependency": "no direct target dependency; historical observed future weather is not available at forecast time",
+      "cv_leakage_risk": "MEDIUM: availability/domain decision pending; historical weather is not a future input",
+      "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+    },
+    {
+      "feature_name": "windspeed",
+      "target_dependency": "no direct target dependency; historical observed future weather is not available at forecast time",
+      "cv_leakage_risk": "MEDIUM: availability/domain decision pending; historical weather is not a future input",
+      "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/feature_schema.json"
+    },
+    {
+      "feature_name": "hour_sin",
+      "target_dependency": "no_direct_target_dependency; fixed transform from timestamp/calendar inputs",
+      "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+      "evidence_source": "outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+    },
+    {
+      "feature_name": "hour_cos",
+      "target_dependency": "no_direct_target_dependency; fixed transform from timestamp/calendar inputs",
+      "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+      "evidence_source": "outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+    },
+    {
+      "feature_name": "month_sin",
+      "target_dependency": "no_direct_target_dependency; fixed transform from timestamp/calendar inputs",
+      "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+      "evidence_source": "outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+    },
+    {
+      "feature_name": "month_cos",
+      "target_dependency": "no_direct_target_dependency; fixed transform from timestamp/calendar inputs",
+      "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+      "evidence_source": "outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+    },
+    {
+      "feature_name": "is_weekend",
+      "target_dependency": "no_direct_target_dependency; fixed transform from timestamp/calendar inputs",
+      "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+      "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+    },
+    {
+      "feature_name": "is_rush_hour",
+      "target_dependency": "rule itself uses calendar inputs; selection/ranges are informed by outer-train cnt evidence",
+      "cv_leakage_risk": "HIGH: target-guided threshold/feature choice may transmit full outer-train EDA into earlier folds",
+      "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+    },
+    {
+      "feature_name": "is_nonworking_peak",
+      "target_dependency": "rule itself uses calendar inputs; selection/ranges are informed by outer-train cnt evidence",
+      "cv_leakage_risk": "HIGH: target-guided threshold/feature choice may transmit full outer-train EDA into earlier folds",
+      "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+    },
+    {
+      "feature_name": "day_period",
+      "target_dependency": "no_direct_target_dependency; fixed transform from timestamp/calendar inputs",
+      "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+      "evidence_source": "outputs/eda/feature_evidence.csv; outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+    },
+    {
+      "feature_name": "hour_workingday",
+      "target_dependency": "no_direct_target_dependency; fixed transform from timestamp/calendar inputs",
+      "cv_leakage_risk": "LOW direct leakage risk; retain provenance and domain review",
+      "evidence_source": "outputs/preprocessing/feature_decision_register.csv; outputs/preprocessing/engineered_feature_schema.json"
+    }
+  ],
+  "pending_decisions": [
+    "Confirm that the proposed 18-feature CV schema is acceptable; it is not final feature selection.",
+    "Confirm provisional gap=0 in light of the operational 24-hour horizon and label availability.",
+    "Confirm prediction-time weather inputs will use forecasts/scenarios, not historical future observations.",
+    "Review feature evidence changes and missing old evidence snapshots."
+  ],
+  "schema_approval_status": "PENDING_STUDENT_REVIEW"
+}

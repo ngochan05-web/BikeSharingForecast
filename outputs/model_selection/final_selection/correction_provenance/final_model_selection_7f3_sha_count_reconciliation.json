@@ -1,0 +1,17 @@
+{
+  "classification": "reporting_metadata_count_error",
+  "historical_before_snapshot_protected_count": 1047,
+  "historical_before_snapshot_file_record_count": 1048,
+  "unique_path_count": 1048,
+  "duplicate_path_count": 0,
+  "additional_7f3_runner_path": "src/outer_validation_research.py",
+  "additional_runner_sha256_matches_separate_preexecution_record": true,
+  "historical_after_unchanged_count": 1042,
+  "historical_after_allowed_modified_count": 6,
+  "historical_after_unexpected_modified_count": 0,
+  "historical_after_missing_count": 0,
+  "after_group_sum": 1048,
+  "historical_source_files_currently_match_snapshots": true,
+  "source_snapshots_modified": false,
+  "explanation": "The 7F.3 before snapshot carries forward 1,047 protected paths but includes the separately inventoried 7F.3 runner as a 1,048th SHA record. The after groups contain 1,042 unchanged + 6 allowed changes = 1,048 unique paths. No path is duplicated or missing; the runner has a separate matching pre-execution digest. This is a count-field/reporting discrepancy, not an artifact-content mismatch."
+}

@@ -1,0 +1,60 @@
+{
+  "step": "9D.3.3",
+  "incident_id": "ANALYTICS-9D3-ACCESS-001",
+  "closure_status": "CLOSED_WITH_DOCUMENTED_EXCEPTION",
+  "closure_timestamp_utc": "2026-12-08T20:55:24+00:00",
+  "historical_incident_description": "The 9D.3 preliminary schema probe read the first two rows of the daily aggregate artifact before its exclusion from the content allowlist.",
+  "historical_ANA47_status": "FAIL_PRESERVED",
+  "historical_execution_compliance_passed": false,
+  "confirmed_root_cause": "Preliminary artifact schema inspection occurred before the restricted artifact had been excluded from the content allowlist; the precise original command/callsite remains unavailable.",
+  "corrective_actions": [
+    "Fail-closed artifact classification and allowlist checks were added in 9D.3.1.",
+    "Authorization is checked before content reads, hashing, or parsing.",
+    "Synthetic negative tests exercise denied requests before content I/O."
+  ],
+  "preventive_controls": [
+    "Metadata-first, explicit allowlist workflow documented.",
+    "No content probing for unknown or restricted artifacts.",
+    "Existing Analytics/Dashboard/Dataset regression evidence retained."
+  ],
+  "current_verification": {
+    "access_control": "PASS",
+    "targeted_tests": "78 passed",
+    "full_pytest": "1069 passed, 0 failed, 0 skipped",
+    "all_1069_node_ids_preserved": true,
+    "pip_check": "PASS",
+    "protected_safe_paths": {
+      "baseline": 2057,
+      "unchanged": 2046,
+      "allowed_modifications": 11,
+      "unexpected": 0,
+      "missing": 0
+    },
+    "daily_demand_or_dataset_access_in_this_step": 0,
+    "model_or_research_execution_in_this_step": 0
+  },
+  "figure_02_assessment": {
+    "disposition": "VERIFIED_UNCHANGED_WITH_RESIDUAL_LIMITATIONS",
+    "sha256": "c1c777ad965f8369e7868fbbc2a629ad571b63a939f022ceeb3b03cbdceaaade",
+    "conclusion": "No change/regeneration observed at checkpoints; this does not prove absence of every unlogged copy/disclosure."
+  },
+  "historical_evidence_gap": {
+    "exact_immediate_pre_patch_snapshot_available": false,
+    "exact_patch_byte_scope_verified": false,
+    "status": "ACCEPTED_EXCEPTION"
+  },
+  "approved_exception": "EXC-ANALYTICS-9D3-001",
+  "group_confirmation_record": "outputs/application/analytics/remediation/9d3_3/group_decision_confirmation.json",
+  "remaining_uncertainty": [
+    "Exact schema-probe callsite unavailable.",
+    "Potential unlogged copy/disclosure cannot be ruled out."
+  ],
+  "closure_decision": "Authorized by DEC-05 after all mandatory current checks passed; historical compliance remains failed.",
+  "residual_restrictions": [
+    "No additional access to restricted artifacts or datasets.",
+    "No model loading, prediction, research fit/refit, EDA, or external API authorization.",
+    "This closure does not itself approve 9D.4 execution."
+  ],
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

@@ -1,0 +1,97 @@
+{
+  "step": "7D.1",
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "confirmed_contract_reference": "outputs/cross_validation/temporal_cv_contract_confirmed.json",
+  "confirmed_feature_schema_reference": "outputs/cross_validation/cv_feature_schema_confirmed.json",
+  "raw_features": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "categorical_features": [
+    "season",
+    "mnth",
+    "hr",
+    "weekday",
+    "weathersit",
+    "day_period",
+    "hour_workingday"
+  ],
+  "numerical_features": [
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos"
+  ],
+  "binary_features": [
+    "holiday",
+    "workingday",
+    "is_weekend"
+  ],
+  "candidate_feature_count": 18,
+  "excluded_features": [
+    "is_rush_hour",
+    "is_nonworking_peak"
+  ],
+  "pipeline_steps": [
+    "preprocessing",
+    "regressor"
+  ],
+  "preprocessing": {
+    "factory": "create_cv_tree_preprocessing_pipeline",
+    "one_hot_handle_unknown": "ignore",
+    "numeric": "passthrough",
+    "binary": "passthrough",
+    "standard_scaler": false,
+    "fit_policy": "fresh preprocessing and estimator per fold; fit only on fold train"
+  },
+  "reference_estimator_configuration": {
+    "n_estimators": 100,
+    "criterion": "squared_error",
+    "max_depth": null,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 1.0,
+    "bootstrap": true,
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "known_limitations": [
+    "Observed weather supports retrospective evaluation only, not operational 24-hour forecast verification.",
+    "Gap=0 depends on the group's label-availability assumption and is not vendor-verified.",
+    "Confirmed Random Forest CV readiness is technical only; separate authorization is required before research execution."
+  ],
+  "allowed_override_parameters": [
+    "max_depth",
+    "max_features",
+    "min_samples_leaf",
+    "min_samples_split",
+    "n_estimators"
+  ],
+  "fixed_parameters": {
+    "criterion": "squared_error",
+    "bootstrap": true,
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "metric_policy": "unweighted mean fold MAE primary; RMSE/R2 secondary; pooled OOF MAE supplementary; population SD ddof=0",
+  "prediction_policy": "clipped=max(0,raw); retain raw; do not round before metrics",
+  "scikit_learn_version": "1.9.1",
+  "python_version": "3.13.7",
+  "contract_fingerprint_sha256": "023684eaf46af0a501471a9ab9438729a05e9278c0068975cef8efc9ae666033",
+  "research_data_loaded": false,
+  "research_model_fit": false,
+  "research_prediction": false
+}

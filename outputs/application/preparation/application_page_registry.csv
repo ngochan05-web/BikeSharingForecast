@@ -1,0 +1,8 @@
+﻿page_id,page_name,purpose,data_source,status,model_loading_enabled_in_9a,prediction_enabled_in_9a
+PAGE01,Dashboard,"Research overview, locked model metadata, saved final-test comparison and limitations",Saved reports only,PROPOSED,False,False
+PAGE02,Dataset,"Dataset source description, data dictionary, cleaning/split decisions and temporal coverage",No raw/processed dataset reload in 9A,PROPOSED,False,False
+PAGE03,Data Analytics,Saved demand/time/weather EDA and grouped summaries with scope labels,Reuse EDA and grouped artifacts,PROPOSED,False,False
+PAGE04,Model Evaluation,"Baseline, CV, model selection, final evaluation, residuals and feature importance",Show data scope and fit scope for each result,PROPOSED,False,False
+PAGE05,Demand Prediction,Proposed single-hour and 24-hour input/results experience,Disabled until authorization and 9B+ validation,PROPOSED,False,False
+PAGE06,Future Scenarios,User-defined assumptions and scenario comparison proposal,No operational forecast claim or weather API,PROPOSED,False,False
+PAGE07,Bike Operations,"System-level demand context, staffing/maintenance discussion and human review",No station-level dispatch or fleet inventory inference,PROPOSED,False,False

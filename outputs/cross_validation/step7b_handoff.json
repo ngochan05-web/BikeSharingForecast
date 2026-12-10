@@ -1,0 +1,89 @@
+{
+  "step7b_handoff": true,
+  "temporal_cv_contract": "outputs/cross_validation/temporal_cv_contract.json",
+  "fold_boundaries": [
+    {
+      "fold_id": "fold_1",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-08-08 23:00:00",
+      "validation_start": "2011-08-09 00:00:00",
+      "validation_end": "2011-09-21 23:00:00",
+      "train_rows": 5186,
+      "validation_rows": 1040,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_2",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-09-21 23:00:00",
+      "validation_start": "2011-09-22 00:00:00",
+      "validation_end": "2011-11-04 23:00:00",
+      "train_rows": 6226,
+      "validation_rows": 1055,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_3",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-11-04 23:00:00",
+      "validation_start": "2011-11-05 00:00:00",
+      "validation_end": "2011-12-18 23:00:00",
+      "train_rows": 7281,
+      "validation_rows": 1055,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_4",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-12-18 23:00:00",
+      "validation_start": "2011-12-19 00:00:00",
+      "validation_end": "2012-01-31 23:00:00",
+      "train_rows": 8336,
+      "validation_rows": 1050,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_5",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2012-01-31 23:00:00",
+      "validation_start": "2012-02-01 00:00:00",
+      "validation_end": "2012-03-15 23:00:00",
+      "train_rows": 9386,
+      "validation_rows": 1051,
+      "gap_hours": 0
+    }
+  ],
+  "fold_membership_reference": "outputs/cross_validation/temporal_cv_membership.csv",
+  "baseline_contract": "Within each fold, fit Global Mean, Hourly Mean, and Hour × Workingday Mean only on fold-train targets; use declared fallback for unseen groups; never use outer-train/global means or validation targets.",
+  "metric_contract": {
+    "primary": "MAE",
+    "secondary": [
+      "RMSE",
+      "R2"
+    ],
+    "report_per_fold": true,
+    "report_unweighted_fold_mean_and_standard_deviation": true,
+    "standard_deviation_ddof": 0,
+    "pooled_out_of_fold_mae": "report separately if applicable; may differ from unweighted mean fold MAE",
+    "tuning_primary_aggregation_proposal": "unweighted mean fold MAE; pending confirmation"
+  },
+  "required_student_confirmations": [
+    "Confirm that the proposed 18-feature CV schema is acceptable; it is not final feature selection.",
+    "Confirm provisional gap=0 in light of the operational 24-hour horizon and label availability.",
+    "Confirm prediction-time weather inputs will use forecasts/scenarios, not historical future observations.",
+    "Review feature evidence changes and missing old evidence snapshots."
+  ],
+  "technical_design_status": "COMPLETED_WITH_PENDING_POLICY_CONFIRMATIONS",
+  "student_confirmed": false,
+  "ready_for_actual_cv": false,
+  "conditions_before_baseline_cv": [
+    "Confirm gap policy from prediction-time/label-availability contract.",
+    "Review proposed CV feature schema and target-guided feature exclusion.",
+    "Confirm baseline policy and aggregation used for fold comparison.",
+    "Implement and test CV execution before any research CV run."
+  ],
+  "cv_execution_completed": false,
+  "tuning_completed": false,
+  "test_evaluated": false,
+  "academic_acceptance": false
+}

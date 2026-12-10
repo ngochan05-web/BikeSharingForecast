@@ -1,0 +1,197 @@
+{
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "confirmed_cv_contract": "outputs/cross_validation/temporal_cv_contract_confirmed.json",
+  "fold_membership": "outputs/cross_validation/temporal_cv_membership.csv",
+  "model_configuration": {
+    "estimator": "LinearRegression",
+    "fit_intercept": true,
+    "positive": false
+  },
+  "feature_schema": {
+    "raw_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "derived_features": [
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "day_period",
+      "hour_workingday"
+    ],
+    "candidate_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "day_period",
+      "hour_workingday"
+    ],
+    "excluded_features": [
+      "is_rush_hour",
+      "is_nonworking_peak"
+    ]
+  },
+  "artifact_inventory": [
+    {
+      "path": "linear_cv_fold_metrics.csv",
+      "sha256": "68e196e2b66119d2c95eadda60df89e24e0fbc315ea275058f0740946ac2a59e",
+      "size_bytes": 2420
+    },
+    {
+      "path": "linear_cv_summary_metrics.csv",
+      "sha256": "3b6d1c90538246185eb0b89184fa3925db66aade669b7978642bf31e6e765ccb",
+      "size_bytes": 892
+    },
+    {
+      "path": "linear_cv_oof_predictions.csv",
+      "sha256": "852eaa1eab8cb0f7bd8244f4fd6d13d6632efdd2acbe952fa6b17bbb2ff00708",
+      "size_bytes": 1261414
+    },
+    {
+      "path": "linear_cv_prediction_diagnostics.csv",
+      "sha256": "efe18e30195de8654599fe7b17af9b1eae5c9c022b7de327f1ae9fe990108169",
+      "size_bytes": 901
+    },
+    {
+      "path": "linear_cv_preprocessing_diagnostics.csv",
+      "sha256": "33ce5cb0e055b556919355c502cf2337916db26f0af25c319ab94c32ff642326",
+      "size_bytes": 865
+    },
+    {
+      "path": "linear_cv_encoder_categories.csv",
+      "sha256": "8c26f5841292dfafee0304c76e37d598a116a65633b8683707059ddbcee30b0c",
+      "size_bytes": 13819
+    },
+    {
+      "path": "linear_cv_unknown_category_diagnostics.csv",
+      "sha256": "1e85a7be9392b03c152d1d8585a40f849cd11df97d51b301b430e35e927c2191",
+      "size_bytes": 1362
+    },
+    {
+      "path": "linear_cv_scaler_statistics.csv",
+      "sha256": "9b99a7d370a49915f77222fe7a56652c2f5f80b4a535799c76adb269dea26a8e",
+      "size_bytes": 4911
+    },
+    {
+      "path": "linear_cv_transformed_feature_names.csv",
+      "sha256": "58bb8dc6b00ba21826afb1489e58d2385b1fce799316e81411aebc5c9661946c",
+      "size_bytes": 28113
+    },
+    {
+      "path": "linear_cv_baseline_comparison.csv",
+      "sha256": "5d0ea26d088eaabd30acbe86c918762a62d088679038b3fb0b1f810430f85c31",
+      "size_bytes": 2388
+    },
+    {
+      "path": "linear_cv_target_assessment.csv",
+      "sha256": "197225de193526d91e81c82bfebcf867962e720eb7fa257fe0f711d4047aa931",
+      "size_bytes": 525
+    },
+    {
+      "path": "linear_cv_coefficients.csv",
+      "sha256": "120fe709caceee6dc4da72588359b42ff03a4b98e8543f526e08fad119275038",
+      "size_bytes": 42558
+    },
+    {
+      "path": "linear_cv_training_diagnostics.csv",
+      "sha256": "eaae3de83e21a9d0a27b07f04a24b56d9a1c1085925e9fcbd56fb4b7509a1402",
+      "size_bytes": 593
+    },
+    {
+      "path": "linear_cv_integrity_checks.csv",
+      "sha256": "9b845209f9e8dffe7e0ba566d23a27d01dc013d96537ecadad21aa20536d3da5",
+      "size_bytes": 8609
+    },
+    {
+      "path": "linear_cv_execution_log.json",
+      "sha256": "70af6a8218a4e107d186f979532dced08f6811a987c9471dd49d44c69b6d527e",
+      "size_bytes": 5206
+    },
+    {
+      "path": "linear_cv_training_report.json",
+      "sha256": "c28e87f128baea6234388adc1054d7c91859218e6896b6e7181b9946204750a6",
+      "size_bytes": 42111
+    }
+  ],
+  "summary_metrics_reference": "linear_cv_summary_metrics.csv",
+  "baseline_comparison_reference": "linear_cv_baseline_comparison.csv",
+  "target_assessment_reference": "linear_cv_target_assessment.csv",
+  "preprocessing_diagnostics_reference": "linear_cv_preprocessing_diagnostics.csv",
+  "coefficient_reference": "linear_cv_coefficients.csv",
+  "execution_log_reference": "linear_cv_execution_log.json",
+  "integrity_checks_passed": true,
+  "fit_again_needed_for_reporting": false,
+  "ready_for_7c3_reporting": true,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "test_evaluated": false,
+  "tuning_completed": false,
+  "random_forest_cv_completed": false,
+  "gradient_boosting_cv_completed": false,
+  "known_limitations": [
+    "Retrospective scoring uses observed historical weather; operational weather forecasts are unverified.",
+    "Gap=0 depends on the group-confirmed label availability assumption; vendor publication delay is unverified.",
+    "The 18-feature CV schema is not final feature selection.",
+    "Temporal CV describes the configured model and does not establish final model selection."
+  ],
+  "pending_student_work": [
+    "Student interpretation and academic review remain group-owned.",
+    "Weather forecast availability and label publication timing require operational verification."
+  ],
+  "fit_operations_cumulative_across_attempts": 6,
+  "successful_attempt_fit_operations": 5,
+  "execution_attempt_summary": {
+    "attempt_count": 2,
+    "completed_attempt_count": 1,
+    "failed_attempt_count": 1,
+    "cumulative_fit_calls": 6,
+    "cumulative_predict_calls": 6,
+    "successful_attempt_fit_calls": 5,
+    "successful_attempt_predict_calls": 5
+  },
+  "test_verification": {
+    "inventory_reference": "outputs/verification/linear_cv_7c2_test_inventory.json",
+    "pytest_before_count": 457,
+    "pytest_after_count": 471,
+    "pytest_added_node_ids": 14,
+    "pytest_removed_node_ids": 0,
+    "pytest_old_node_ids_preserved": 457,
+    "new_module_tests_passed": 14,
+    "full_suite_passed": 471,
+    "full_suite_failed": 0,
+    "full_suite_skipped": 0,
+    "pip_check": "No broken requirements found."
+  },
+  "protected_file_verification": {
+    "before_inventory": "outputs/verification/linear_cv_7c2_protected_sha256_before.json",
+    "after_inventory": "outputs/verification/linear_cv_7c2_protected_sha256_after.json",
+    "protected_file_count": 387,
+    "sha256_matched": 387,
+    "changed_count": 0,
+    "missing_count": 0
+  }
+}

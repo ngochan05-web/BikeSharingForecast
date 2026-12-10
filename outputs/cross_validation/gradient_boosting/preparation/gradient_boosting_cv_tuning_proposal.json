@@ -1,0 +1,15 @@
+{
+  "proposal_only": true,
+  "candidate_count": 30,
+  "candidate_proposal_fingerprint": "1a38b2bacb91048603be396228ec5ce200558180914f9b2501c822cf845b6ac3",
+  "candidate_generation": "reference plus deterministic seeded sample without replacement from ParameterGrid excluding reference",
+  "uses_target_or_metrics": false,
+  "ranking_policy_proposal": [
+    "mean fold clipped MAE ascending",
+    "population SD MAE ascending",
+    "pooled OOF MAE ascending",
+    "candidate ID ascending"
+  ],
+  "ranking_policy_approved": false,
+  "research_execution_authorized": false
+}

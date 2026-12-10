@@ -1,0 +1,368 @@
+{
+  "step": "9A.1",
+  "technical_reconciliation_complete": true,
+  "source_artifacts": {
+    "step8_handoff": "outputs/error_analysis/acceptance/step9_handoff.json",
+    "step8_acceptance": "outputs/error_analysis/acceptance/error_analysis_final_acceptance_report.json",
+    "step8_pending_register": "outputs/error_analysis/acceptance/error_analysis_pending_issues.csv",
+    "step9a_report": "outputs/application/preparation/application_preparation_report.json",
+    "step9a_handoff": "outputs/application/preparation/step9b_handoff.json",
+    "step9a_checks": "outputs/application/preparation/application_preparation_checks.csv",
+    "decision_register": "outputs/application/preparation/application_decision_register.csv",
+    "legacy_input_contract": "outputs/preprocessing/prediction_input_contract.json",
+    "cv_schema": "outputs/cross_validation/cv_feature_schema_confirmed.json",
+    "configuration_lock": "outputs/model_selection/final_selection/final_model_configuration_lock.json",
+    "refit_protocol": "outputs/final_evaluation/refit/final_refit_protocol_confirmed.json",
+    "refit_report": "outputs/final_evaluation/refit/final_refit_report.json",
+    "model_sidecar": "outputs/final_evaluation/refit/models/random_forest_reference.json",
+    "preprocessing_diagnostics": "outputs/final_evaluation/refit/final_refit_preprocessing_diagnostics.csv",
+    "transformed_feature_names": "outputs/final_evaluation/refit/final_refit_transformed_feature_names.csv",
+    "final_acceptance": "outputs/final_evaluation/acceptance/final_evaluation_acceptance_report.json",
+    "final_model_manifest": "outputs/model_selection/final_selection/final_model_artifact_manifest.csv",
+    "refit_manifest": "outputs/final_evaluation/refit/final_refit_artifact_manifest.csv",
+    "step9a_input_contract": "outputs/application/preparation/application_input_contract.json",
+    "step9a_model_service": "outputs/application/preparation/application_model_service_contract.json"
+  },
+  "source_sha256": {
+    "outputs/error_analysis/acceptance/step9_handoff.json": "bc2269c73f968100e275de4f97eae15b18005ccdbdae57d75b408ffa073c2395",
+    "outputs/error_analysis/acceptance/error_analysis_final_acceptance_report.json": "7b8c427ac46d334439976282b07ba5cd7056135646fb575afae0564ea5a8faba",
+    "outputs/error_analysis/acceptance/error_analysis_pending_issues.csv": "e1de0f89f2c00db218ec519cf9665f0c162c0d3c3aa58e6e548f20cdea80b846",
+    "outputs/application/preparation/application_preparation_report.json": "4f4801029fc58a33a28f6a1b0ca8a9972b031724eb299dd2ffa02795c8f8d2d5",
+    "outputs/application/preparation/step9b_handoff.json": "5633674fd132faa983512062cd0840a3051d60a8780396c7614fe6ba9d5df371",
+    "outputs/application/preparation/application_preparation_checks.csv": "34cba08a086c7d71e757540b74edbac335cd8c229238a8e2e52d1d3052287aa5",
+    "outputs/application/preparation/application_decision_register.csv": "299bdaf869f46811eeca338678b8c46160c61111bddb6ce2377d4c0f80cf7f7b",
+    "outputs/preprocessing/prediction_input_contract.json": "dafa6473309b1fc02f6d89f9597f6534e80330bf862c84c294a775bb2d542e55",
+    "outputs/cross_validation/cv_feature_schema_confirmed.json": "881801dc121e0095d529224724b1beb360ef2e100f8876961d182579e7b4ce72",
+    "outputs/model_selection/final_selection/final_model_configuration_lock.json": "1e2d6ae5f74a70f92a3bcba910e7d7bcc6646442a03afcb9c2a68596892c454f",
+    "outputs/final_evaluation/refit/final_refit_protocol_confirmed.json": "13902a0184b4987c2ff14ba909af177fb1b0fbd6df8d74fb05bf67cd1464eca6",
+    "outputs/final_evaluation/refit/final_refit_report.json": "56f7dad4eb2f82a97ac40e2e72f0b7ef51f3debd0d0346a7a96a78979fdc8c51",
+    "outputs/final_evaluation/refit/models/random_forest_reference.json": "b924c745bf3b1d8808829e199d43821cf4f7de5e0484e0d510f463d22187a26c",
+    "outputs/final_evaluation/refit/final_refit_preprocessing_diagnostics.csv": "8cf4c0f9b6d870bb723694fe5a8b03bbdbf038963a89a74eaa5ae284dca9896c",
+    "outputs/final_evaluation/refit/final_refit_transformed_feature_names.csv": "b25a20fb3dacac30464efbdae477e357c858495e21c9e50f73bd9c5214469cba",
+    "outputs/final_evaluation/acceptance/final_evaluation_acceptance_report.json": "12c05324a7a7c0a8039927d86003e3cfa8b3673537da07f1abfb37b9dd98ea39",
+    "outputs/model_selection/final_selection/final_model_artifact_manifest.csv": "b94316033ee7f8826f966ba7d257531d71dd0d805e1d05727f4adab1fe50a489",
+    "outputs/final_evaluation/refit/final_refit_artifact_manifest.csv": "eb5d1f5110cfa2b5e0d12a18f52c9dcd20717d0b77a79d4eb531a58f128b6578",
+    "outputs/application/preparation/application_input_contract.json": "b47faedd9d3e264a40f98554bc31b9a4377dd4226d1303c42979f2e2e495e108",
+    "outputs/application/preparation/application_model_service_contract.json": "00652fed2d37bae70aad5bf025b7b62acf70b064320d2321b5e3e6ba4de51112"
+  },
+  "model_artifact_bytes_sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "model_deserialized": false,
+  "dataset_accessed": false,
+  "research_fit_calls": 0,
+  "research_predict_calls": 0,
+  "demo_prediction_calls": 0,
+  "schema_summary": {
+    "raw_features": 11,
+    "parent_features": 18,
+    "fitted_transformed_features": 114,
+    "historical_parent_candidates": 20,
+    "historical_raw_schema_matches": true,
+    "historical_derived_schema_matches": false
+  },
+  "resolved_issues": [
+    {
+      "issue_id": "legacy_input_contract_schema_reconciliation",
+      "source": "outputs/preprocessing/prediction_input_contract.json",
+      "old_status": "PENDING",
+      "new_status": "RESOLVED_WITH_SCOPE_LIMITATION",
+      "root_cause": "Historical Step 5 candidate contract lists two target-EDA-derived peak flags; final locked model was refit from the confirmed CV18 pipeline.",
+      "resolution_method": "Exact ordered raw schema, locked parent schema, schema fingerprint, model sidecar, preprocessing diagnostics, and feature-name inventory were cross-checked.",
+      "canonical_source": "outputs/model_selection/final_selection/final_model_configuration_lock.json + outputs/cross_validation/cv_feature_schema_confirmed.json",
+      "historical_source": "outputs/preprocessing/prediction_input_contract.json",
+      "compatibility_status": "raw-compatible; derived contract differs by design and is not passed into the fitted pipeline",
+      "blocking": "False",
+      "remaining_limitations": "Historical contract is preserved; semantic calendar/weather validation remains a separate student review."
+    },
+    {
+      "issue_id": "step8_handoff_input_contract_reconciliation",
+      "source": "outputs/error_analysis/acceptance/step9_handoff.json",
+      "old_status": "PENDING",
+      "new_status": "RESOLVED_BY_SUPPLEMENT",
+      "root_cause": "8F handoff intentionally referenced saved schema and validation contract but omitted raw_schema and prediction_policy values.",
+      "resolution_method": "Supplemental contract populated the omitted values from configuration lock, confirmed CV schema, refit protocol and model/preprocessing metadata; original 8F handoff was not edited.",
+      "canonical_source": "outputs/model_selection/final_selection/final_model_configuration_lock.json + outputs/final_evaluation/refit/final_refit_protocol_confirmed.json + outputs/final_evaluation/refit/models/random_forest_reference.json",
+      "historical_source": "outputs/error_analysis/acceptance/step9_handoff.json",
+      "compatibility_status": "resolved by a versioned supplemental record; original fields remain blank in the historical handoff",
+      "blocking": "False",
+      "remaining_limitations": "Three inherited Step 8 provenance PENDING items remain unchanged and non-blocking."
+    }
+  ],
+  "checks": [
+    {
+      "check_id": "selected_model_is_locked_reference",
+      "status": "PASS",
+      "evidence": "Configuration lock, model sidecar, and Step 8F identify Random Forest Reference."
+    },
+    {
+      "check_id": "configuration_fingerprint_chain",
+      "status": "PASS",
+      "evidence": "Configuration fingerprint agrees across lock, refit protocol, model sidecar, and Step 8F."
+    },
+    {
+      "check_id": "preprocessing_fingerprint_chain",
+      "status": "PASS",
+      "evidence": "Preprocessing fingerprint agrees across refit protocol, sidecar, and Step 8F."
+    },
+    {
+      "check_id": "feature_schema_fingerprint_chain",
+      "status": "PASS",
+      "evidence": "Feature schema fingerprint agrees across lock, refit protocol, and model sidecar."
+    },
+    {
+      "check_id": "ordered_raw_schema_authority",
+      "status": "PASS",
+      "evidence": "Lock, confirmed CV schema, and historical contract have the same ordered 11 raw inputs."
+    },
+    {
+      "check_id": "raw_feature_data_types",
+      "status": "PASS",
+      "evidence": "Saved input contract records int64 calendar/weather codes and float64 normalized continuous inputs in raw feature order."
+    },
+    {
+      "check_id": "ordered_parent_schema_authority",
+      "status": "PASS",
+      "evidence": "Lock and confirmed CV schema agree on the ordered 7 derived features and 18 parent features."
+    },
+    {
+      "check_id": "feature_groups_partition_parent_schema",
+      "status": "PASS",
+      "evidence": "Confirmed groups partition all 18 parent features without overlap."
+    },
+    {
+      "check_id": "historical_contract_classified_as_20_candidate_schema",
+      "status": "PASS",
+      "evidence": "Historical Step 5 proposal has 11 raw + 9 derived candidates; final locked pipeline uses CV18."
+    },
+    {
+      "check_id": "historical_contract_raw_types_preserved",
+      "status": "PASS",
+      "evidence": "Historical contract records the same raw field order and int64/float64 types."
+    },
+    {
+      "check_id": "pinned_model_artifact_checksum_chain",
+      "status": "PASS",
+      "evidence": "Model SHA-256 metadata agrees across the sidecar, Step 8F, 9A verification, and final acceptance."
+    },
+    {
+      "check_id": "fitted_preprocessing_metadata",
+      "status": "PASS",
+      "evidence": "Saved diagnostics: strategy=tree: OHE + numeric/binary passthrough, matrix=csr_matrix/float64, unknown=ignore, transformed=114, names=114; no model load or refit."
+    },
+    {
+      "check_id": "step8_handoff_incompleteness_reconciled_by_references",
+      "status": "PASS",
+      "evidence": "8F left raw_schema and prediction_policy blank but references schema, legacy validator, and locked preprocessing; supplemental contract fills from canonical sources."
+    },
+    {
+      "check_id": "categorical_domains_have_saved_contract_evidence",
+      "status": "PASS",
+      "evidence": "Categorical code bounds match the saved 9A contract; no domain expansion is inferred."
+    },
+    {
+      "check_id": "continuous_weather_domain_not_overstated",
+      "status": "PASS",
+      "evidence": "Continuous weather inputs are typed float64 and finite normalized source values; no numeric bounds or unit conversion are asserted."
+    },
+    {
+      "check_id": "step8_technical_acceptance",
+      "status": "PASS",
+      "evidence": "Canonical Step 8F handoff and acceptance report."
+    },
+    {
+      "check_id": "step9a_preparation_complete",
+      "status": "PASS",
+      "evidence": "Saved Step 9A preparation report."
+    },
+    {
+      "check_id": "all_inherited_step8_provenance_pending_preserved",
+      "status": "PASS",
+      "evidence": "Inherited non-blocking Step 8F PENDING IDs retained: ['historical_step7_digest_gap', 'gradient_boosting_temporary_log_provenance', 'dataset_fresh_sha_not_reverified']."
+    },
+    {
+      "check_id": "model_bytes_match_saved_sha256",
+      "status": "PASS",
+      "evidence": "Pinned model bytes hashed only; deserialization not performed; actual SHA-256=0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a."
+    },
+    {
+      "check_id": "step9a_authorization_boundaries_preserved",
+      "status": "PASS",
+      "evidence": "Original Step 9A handoff retains all execution/acceptance authorizations as false."
+    },
+    {
+      "check_id": "final_refit_and_final_acceptance_status",
+      "status": "PASS",
+      "evidence": "Saved refit and final evaluation acceptance metadata only; no refit or evaluation rerun."
+    },
+    {
+      "check_id": "refit_manifest_model_entry",
+      "status": "PASS",
+      "evidence": "Pinned model artifact entry matches the refit manifest checksum and PASS status; bytes hashed only."
+    },
+    {
+      "check_id": "two_original_9a_pending_items_verified",
+      "status": "PASS",
+      "evidence": "The two original 9A PENDING check IDs were read from the saved check register before supplemental resolution."
+    }
+  ],
+  "decision_summary": {
+    "pending_student_or_later_authorization_decisions": [
+      {
+        "decision_id": "DEC01",
+        "topic": "Application name BikeFlow AI",
+        "status": "student_confirmation_required",
+        "evidence": "Proposed in 9A; no group confirmation recorded"
+      },
+      {
+        "decision_id": "DEC02",
+        "topic": "Primary UI language Vietnamese",
+        "status": "student_confirmation_required",
+        "evidence": "Prompt proposes Vietnamese as primary language"
+      },
+      {
+        "decision_id": "DEC03",
+        "topic": "Seven-page navigation",
+        "status": "student_confirmation_required",
+        "evidence": "Prompt proposal for seven pages"
+      },
+      {
+        "decision_id": "DEC07",
+        "topic": "Weather UI uses normalized units",
+        "status": "student_confirmation_required",
+        "evidence": "Canonical input contract says retain normalized values; exact physical conversion is unverified"
+      },
+      {
+        "decision_id": "DEC08",
+        "topic": "Washington calendar and holiday policy",
+        "status": "student_confirmation_required",
+        "evidence": "Holiday/workingday and season mapping need review"
+      },
+      {
+        "decision_id": "DEC09",
+        "topic": "Season-code derivation from date",
+        "status": "student_confirmation_required",
+        "evidence": "Season mapping remains under review"
+      },
+      {
+        "decision_id": "DEC10",
+        "topic": "Single-hour vs fixed-origin 24-hour UI",
+        "status": "student_confirmation_required",
+        "evidence": "Both are proposed; 24-hour research contract uses daily 00:00 origin"
+      },
+      {
+        "decision_id": "DEC11",
+        "topic": "Future scenario variables and labels",
+        "status": "student_confirmation_required",
+        "evidence": "Weather/demand assumptions must be explicit; future accuracy unvalidated"
+      },
+      {
+        "decision_id": "DEC12",
+        "topic": "Model load authorization",
+        "status": "authorization_required_in_later_step",
+        "evidence": "8F handoff explicitly false"
+      },
+      {
+        "decision_id": "DEC13",
+        "topic": "Demo prediction authorization",
+        "status": "authorization_required_in_later_step",
+        "evidence": "8F handoff explicitly false"
+      },
+      {
+        "decision_id": "DEC14",
+        "topic": "CSV export policy",
+        "status": "student_confirmation_required",
+        "evidence": "9A proposal: application output only, never canonical research artifacts"
+      },
+      {
+        "decision_id": "DEC15",
+        "topic": "Artifact read allowlist and offline support",
+        "status": "student_confirmation_required",
+        "evidence": "9A security proposal"
+      },
+      {
+        "decision_id": "DEC16",
+        "topic": "Directory structure",
+        "status": "student_confirmation_required",
+        "evidence": "9A recommends app.py with application package to avoid app.py/app package collision"
+      }
+    ],
+    "technical_decisions_reconciled_in_this_step": [
+      {
+        "decision_id": "DEC17",
+        "topic": "Legacy prediction contract lists two excluded peak flags",
+        "status": "technical_issue_reconciled_in_9A.1; historical register unchanged",
+        "evidence": "Conflict with locked CV18 schema; preserve historic contract and resolve before service implementation"
+      }
+    ]
+  },
+  "check_counts": {
+    "PASS": 23,
+    "FAIL": 0,
+    "PENDING": 0
+  },
+  "blocking_failures": [],
+  "inherited_step8_pending_issues": [
+    {
+      "issue_id": "historical_step7_digest_gap",
+      "source": "8E inherited evidence register",
+      "status": "PENDING",
+      "evidence": "Inherited historical before digests remain unavailable; no reconstruction attempted",
+      "impact": "Provenance limitation; no inference made beyond saved evidence.",
+      "blocking": "False",
+      "remaining_requirement": "Inherited historical before digests remain unavailable; no reconstruction attempted"
+    },
+    {
+      "issue_id": "gradient_boosting_temporary_log_provenance",
+      "source": "8E inherited evidence register",
+      "status": "PENDING",
+      "evidence": "Inherited temporary-log provenance remains unresolved; file left untouched",
+      "impact": "Provenance limitation; no inference made beyond saved evidence.",
+      "blocking": "False",
+      "remaining_requirement": "Inherited temporary-log provenance remains unresolved; file left untouched"
+    },
+    {
+      "issue_id": "dataset_fresh_sha_not_reverified",
+      "source": "8E inherited evidence register",
+      "status": "PENDING",
+      "evidence": "Dataset not opened or hashed in 8D/8E by scope; only inherited fingerprint used",
+      "impact": "Provenance limitation; no inference made beyond saved evidence.",
+      "blocking": "False",
+      "remaining_requirement": "Dataset not opened or hashed in 8D/8E by scope; only inherited fingerprint used"
+    }
+  ],
+  "authorization_state": {
+    "demo_model_loading_authorized": false,
+    "demo_prediction_authorized": false,
+    "research_fit_authorized": false,
+    "research_predict_authorized": false,
+    "research_dataset_access_authorized": false,
+    "metadata_only_access_authorized": false,
+    "academic_acceptance": false,
+    "operational_readiness": false
+  },
+  "known_limitations": [
+    "No runtime inference or model deserialization was performed.",
+    "Continuous normalized weather inputs have no asserted numeric limits or physical-unit conversion.",
+    "Season mapping/calendar semantic review remains pending.",
+    "Three inherited Step 8 provenance PENDING items remain non-blocking."
+  ],
+  "verification": {
+    "new_synthetic_tests": 18,
+    "full_pytest": "============================ 955 passed in 25.55s =============================",
+    "old_node_ids_preserved": true,
+    "old_node_ids_preserved_count": 937,
+    "pip_check": "No broken requirements found.",
+    "protected_sha256": {
+      "baseline_count": 1790,
+      "unchanged": 1787,
+      "allowed_modifications": 3,
+      "unexpected_modifications": 0,
+      "missing": 0,
+      "new_paths": 16,
+      "status": "PASS"
+    },
+    "research_fit_calls": 0,
+    "research_predict_calls": 0,
+    "model_deserialization_count": 0,
+    "dataset_access_count": 0
+  }
+}

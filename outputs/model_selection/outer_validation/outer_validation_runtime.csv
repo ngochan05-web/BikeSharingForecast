@@ -1,0 +1,9 @@
+﻿method_id,fit_seconds,predict_seconds,checkpoint_write_seconds,attempt_id,fit_predict_elapsed_seconds,runtime_scope
+global_mean,0.00023540000256616622,0.00011210000229766592,0.0,7f3-global_mean-run-20261207T153339Z,0.12806300000374904,research fit/predict/checkpoint; environment-specific
+hourly_mean,0.001859399999375455,0.0006776000009267591,0.0,7f3-hourly_mean-run-20261207T153339Z,0.13269389999913983,research fit/predict/checkpoint; environment-specific
+hour_workingday_mean,0.004967599998053629,0.0011261999970884062,0.0,7f3-hour_workingday_mean-run-20261207T153339Z,0.11666909999621566,research fit/predict/checkpoint; environment-specific
+linear_regression_cv,0.09058699999877717,0.024128199998813216,0.0,7f3-linear_regression_cv-resume-20261207T154821Z,0.29006359999766573,research fit/predict/checkpoint; environment-specific
+random_forest_reference,25.43844550000358,0.0771078999969177,0.0,7f3-random_forest_reference-resume-20261207T154821Z,25.75612650000403,research fit/predict/checkpoint; environment-specific
+random_forest_tuned,14.22060710000369,0.07623030000104336,0.0,7f3-random_forest_tuned-resume-20261207T154821Z,14.520183300002827,research fit/predict/checkpoint; environment-specific
+gradient_boosting_reference,0.8489886999959708,0.025060200001462363,0.0,7f3-gradient_boosting_reference-resume-20261207T154821Z,1.0469090999977197,research fit/predict/checkpoint; environment-specific
+gradient_boosting_tuned,3.3367729999954463,0.05384739999863086,0.0,7f3-gradient_boosting_tuned-resume-20261207T154821Z,3.5957386000009137,research fit/predict/checkpoint; environment-specific

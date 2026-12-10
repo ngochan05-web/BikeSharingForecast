@@ -1,0 +1,26 @@
+{
+  "step": "9D.2",
+  "before_count": 1017,
+  "after_count": 1032,
+  "added_node_ids": [
+    "tests/test_application_dataset_9d2.py::test_cleaning_summary_preserves_rows_and_original_values",
+    "tests/test_application_dataset_9d2.py::test_data_quality_keeps_unresolved_items_pending_and_reports_iqr_candidates",
+    "tests/test_application_dataset_9d2.py::test_dataset_module_has_no_model_loader_or_transform_calls",
+    "tests/test_application_dataset_9d2.py::test_dataset_page_renders_all_sections_without_model_or_dataset_execution",
+    "tests/test_application_dataset_9d2.py::test_dataset_summary_service_loads_only_verified_sources",
+    "tests/test_application_dataset_9d2.py::test_descriptive_statistics_are_loaded_with_full_dataset_scope",
+    "tests/test_application_dataset_9d2.py::test_dictionary_filters_operate_only_on_saved_summary_frame",
+    "tests/test_application_dataset_9d2.py::test_dictionary_preserves_raw_target_excluded_metadata_and_timestamp_roles",
+    "tests/test_application_dataset_9d2.py::test_final_schema_is_separate_from_historical_step5_schema",
+    "tests/test_application_dataset_9d2.py::test_missing_values_are_distinct_from_missing_hour_timestamps",
+    "tests/test_application_dataset_9d2.py::test_service_rejects_bad_csv_schema_after_integrity_verification",
+    "tests/test_application_dataset_9d2.py::test_service_rejects_nonfinite_numeric_summary",
+    "tests/test_application_dataset_9d2.py::test_service_rejects_path_traversal_even_if_contract_is_edited",
+    "tests/test_application_dataset_9d2.py::test_service_rejects_source_digest_that_is_not_in_protected_snapshot",
+    "tests/test_application_dataset_9d2.py::test_source_metadata_comes_from_saved_document_and_has_no_http_client"
+  ],
+  "removed_node_ids": [],
+  "old_node_ids_preserved": true,
+  "inventory_status": "PASS",
+  "collection_exit_code": 0
+}

@@ -1,0 +1,10 @@
+﻿check_id,check_name,expected,actual,status,evidence
+source_handoff,handoff reporting ready,True,True,PASS,persisted artifacts or reporting execution
+proposal,30 frozen proposal candidates,30,30,PASS,persisted artifacts or reporting execution
+ranking,30 unique ranks,30,30,PASS,persisted artifacts or reporting execution
+oof,157530 candidate OOF rows,157530,157530,PASS,persisted artifacts or reporting execution
+oof_alignment,identity/timestamp/actual alignment,True,True,PASS,persisted artifacts or reporting execution
+fit_scope,reporting performs no research fit/predict,0,0,PASS,persisted artifacts or reporting execution
+metrics,all 30 candidates recompute from OOF within tolerance,True,True,PASS,persisted artifacts or reporting execution
+student_fields,student interpretation fields remain pending/unchanged,True,True,PASS,persisted artifacts or reporting execution
+academic,academic acceptance remains false,False,False,PASS,persisted artifacts or reporting execution

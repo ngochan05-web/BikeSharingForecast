@@ -1,0 +1,112 @@
+{
+  "step": "9E",
+  "created_at_utc": "2026-12-08T22:34:30.865832+00:00",
+  "status": "TECHNICAL_ACCEPTANCE_WITH_NONBLOCKING_PENDING",
+  "acceptance_counts": {
+    "PASS": 24,
+    "FAIL": 0,
+    "PENDING": 7,
+    "blocking_pending": 0
+  },
+  "page": {
+    "tabs": 8,
+    "source_count": 58,
+    "checksum_verified_reads": 58,
+    "accepted_figures": 6,
+    "apptest": {
+      "exceptions": 0,
+      "tabs": 8,
+      "selectors": 8,
+      "charts": 7,
+      "images": 5,
+      "tables": 13,
+      "metrics": 7,
+      "status": "PASS"
+    },
+    "streamlit_runtime": {
+      "address": "127.0.0.1:8502",
+      "health_status": 200,
+      "process_stopped": true
+    },
+    "browser_navigation": "PENDING",
+    "screenshots": 0,
+    "responsive_viewports": "PENDING"
+  },
+  "tests": {
+    "step": "9E",
+    "created_at_utc": "2026-12-08T22:34:30.865832+00:00",
+    "old_node_ids": 1075,
+    "collected_node_ids": 1086,
+    "preserved_node_ids": 1075,
+    "missing_node_ids": [],
+    "new_node_ids": [
+      "tests/test_application_model_evaluation_9e.py::test_accepted_figure_bytes_are_read_only_and_checksum_verified",
+      "tests/test_application_model_evaluation_9e.py::test_approved_aggregate_sources_load_with_manifest_pinned_checksums",
+      "tests/test_application_model_evaluation_9e.py::test_checksum_mismatch_stops_before_csv_parser",
+      "tests/test_application_model_evaluation_9e.py::test_final_test_negative_r2_and_distinct_schema_stages_are_preserved",
+      "tests/test_application_model_evaluation_9e.py::test_gradient_boosting_cv_and_tuning_summaries_keep_execution_counts_distinct",
+      "tests/test_application_model_evaluation_9e.py::test_missing_approved_source_and_invalid_json_fail_closed",
+      "tests/test_application_model_evaluation_9e.py::test_model_evaluation_allowlist_excludes_row_level_and_restricted_sources",
+      "tests/test_application_model_evaluation_9e.py::test_model_evaluation_page_renders_eight_tabs_and_approved_summaries",
+      "tests/test_application_model_evaluation_9e.py::test_model_evaluation_route_is_preserved_in_seven_page_registry",
+      "tests/test_application_model_evaluation_9e.py::test_step6_initial_model_metrics_are_aggregate_and_academic_review_stays_pending",
+      "tests/test_application_model_evaluation_9e.py::test_unknown_source_and_scope_mismatch_are_denied_before_content_io"
+    ],
+    "pytest_passed": 1086,
+    "pytest_failed": 0,
+    "pytest_skipped": 0,
+    "pip_check": "PASS",
+    "full_suite_log": "outputs/verification/application_9e_pytest_full.txt"
+  },
+  "execution_counters": {
+    "actual_model_deserialization": 0,
+    "actual_prediction": 0,
+    "research_fit": 0,
+    "research_predict": 0,
+    "research_refit": 0,
+    "preprocessing_transform": 0,
+    "cross_validation_execution": 0,
+    "tuning_execution": 0,
+    "final_test_execution": 0,
+    "dataset_access_or_hash": 0,
+    "restricted_artifact_access_or_hash": 0,
+    "row_level_prediction_or_residual_access": 0,
+    "research_EDA_or_metric_recomputation": 0,
+    "research_figure_regeneration": 0,
+    "external_API_calls": 0
+  },
+  "limitations": {
+    "historical_incident": "ANA-47 FAIL preserved; incident closed with documented exception EXC-ANALYTICS-9D3-001",
+    "sha_exception": "exact pre-patch digest and exact first-patch byte-scope remain unavailable; exception is incident-specific",
+    "source_row_count": "17,379 / 17,389 discrepancy retained",
+    "pandas": {
+      "runtime": "3.1.1",
+      "pin": "3.0.6",
+      "status": "PENDING"
+    },
+    "initial_step6_model_summary": "available for descriptive comparison; academic acceptance remains PENDING",
+    "browser": "PENDING; not browser-verified",
+    "screenshots": "PENDING; no screenshot created",
+    "responsive_matrix": "PENDING; AppTest does not verify viewport behavior",
+    "inherited_provenance": "four inherited limitations preserved",
+    "academic_acceptance": false,
+    "operational_readiness": false,
+    "initial_model_handoff": "Step 6 readiness records still leave RF/GB handoff decisions PENDING"
+  },
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "sha256_verification": {
+    "status": "PASS",
+    "protected_before_paths": 2034,
+    "unchanged": 2031,
+    "allowed_modifications": 3,
+    "unexpected_modifications": 0,
+    "missing": 0,
+    "newly_created": 35,
+    "restricted_path_exclusion_categories": 12,
+    "excluded_path_metadata_count": 51,
+    "not_reverified_due_to_access_scope": true,
+    "before_path": "outputs/verification/application_9e_protected_sha256_before.json",
+    "after_path": "outputs/verification/application_9e_protected_sha256_after.json"
+  }
+}

@@ -1,0 +1,10 @@
+﻿metric,definition,status
+MAE,mean(abs(actual-clipped_prediction)),protocol
+RMSE,sqrt(mean(residual**2)),protocol
+Bias,mean(residual),protocol
+MedianAE,median(abs(residual)),protocol
+WAPE,sum(abs(error))/sum(abs(actual)); null if denominator zero,protocol
+R2,existing src/metrics.py contract; null with reason if undefined,protocol
+Quantiles,P25/P50/P75/P90/P95/P99 linear interpolation,protocol
+ResidualSD,"population standard deviation, ddof=0",protocol
+NearExact,abs(error)<=1e-8; proposed,protocol

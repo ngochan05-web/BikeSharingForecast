@@ -1,0 +1,31 @@
+{
+  "incident_id": "ANALYTICS-9D3-ACCESS-001",
+  "confirmed_root_cause": "The preliminary workflow performed a generic schema/content probe before establishing the explicit Analytics allowlist. The final service allowlist was constructed afterward and excludes the daily per-date table.",
+  "root_cause_confidence": "workflow sequence confirmed by preserved execution log; exact initiating command/callsite unknown",
+  "application_service_fault_confirmed": false,
+  "direct_read_bypass_confirmed_for_initial_probe": true,
+  "exact_bypass_implementation": "UNKNOWN; original records do not identify a command, module, or call stack.",
+  "contributing_factors": [
+    "Metadata-first discovery and explicit allowlist were not established before exploratory schema inspection.",
+    "The initial probe was not logged with a source-level callsite.",
+    "A generic schema-probing workflow was not blocked by a pre-read authorization gate."
+  ],
+  "unverified_hypotheses": [
+    "Whether the first read was made by a shell, notebook, or ad-hoc Python command is unknown."
+  ],
+  "current_service_assessment": "The final analytics service uses a fixed source registry; its read path now authorizes source ID, code-owned classification, operation, scope, registry path and kind before content hashing or parsing.",
+  "shared_artifact_service_changed": false,
+  "reason": "Analytics uses its own AnalyticsArtifactService; the shared ArtifactService is not on this page's read path. No broader shared-service change was needed.",
+  "preventive_controls": [
+    "Metadata-first artifact discovery",
+    "Code-owned explicit allowlist and classifications",
+    "Authorization before content hash/parser/decoder/cache operation",
+    "Fail-closed unknown/restricted IDs, operations, scopes and path mismatches",
+    "Per-access audit with I/O attempted/completed flags",
+    "Synthetic spies proving denied reads make no content I/O"
+  ],
+  "evidence_gaps": [
+    "No pre-patch SHA for analytics_service.py was present in the historical 9D.3 evidence; the remediation before snapshot was captured after the first small policy patch.",
+    "Exact original command/callsite is not recoverable."
+  ]
+}

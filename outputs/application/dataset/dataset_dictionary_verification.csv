@@ -1,0 +1,19 @@
+﻿field,application_role,verified
+instant,Metadata / thứ tự thời gian,True
+dteday,Metadata / thứ tự thời gian,True
+season,Đầu vào mô hình cuối,True
+yr,Loại khỏi schema cuối,True
+mnth,Đầu vào mô hình cuối,True
+hr,Đầu vào mô hình cuối,True
+holiday,Đầu vào mô hình cuối,True
+weekday,Đầu vào mô hình cuối,True
+workingday,Đầu vào mô hình cuối,True
+weathersit,Đầu vào mô hình cuối,True
+temp,Đầu vào mô hình cuối,True
+atemp,Đầu vào mô hình cuối,True
+hum,Đầu vào mô hình cuối,True
+windspeed,Đầu vào mô hình cuối,True
+casual,Loại khỏi đầu vào — leakage trực tiếp,True
+registered,Loại khỏi đầu vào — leakage trực tiếp,True
+cnt,Biến mục tiêu,True
+timestamp,Metadata / thứ tự thời gian,True

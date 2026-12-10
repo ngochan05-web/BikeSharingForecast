@@ -1,0 +1,15 @@
+{
+  "pytest_command": ".\\.venv\\Scripts\\python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+  "before_count": 477,
+  "after_count": 484,
+  "added_test_items": 7,
+  "removed_test_items": 0,
+  "old_node_ids_preserved": 477,
+  "passed": 484,
+  "failed": 0,
+  "skipped": 0,
+  "targeted_acceptance_tests": 7,
+  "targeted_acceptance_passed": 7,
+  "full_suite_exit_code": 0,
+  "note": "Recorded from the completed full pytest run; no research fit/predict was run by acceptance."
+}

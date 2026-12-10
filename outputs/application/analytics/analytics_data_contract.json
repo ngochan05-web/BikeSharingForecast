@@ -1,0 +1,1127 @@
+{
+  "contract_id": "bikeflow_eda_analytics_sources",
+  "contract_version": "1.0",
+  "snapshot_path": "outputs/verification/application_9d3_protected_sha256_before.json",
+  "snapshot_sha256": "ff299f5d95294cbc768c7d3462151df9f54838482fdb5681ca29a1f69f178b4b",
+  "sources": {
+    "eda_scope": {
+      "relative_path": "outputs/eda/eda_scope.json",
+      "kind": "json",
+      "size_bytes": 2029,
+      "sha256": "dcdd1de542c868aef38fbec07ba6f96a2970a880c27efc99e51109b5d3182db3",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content"
+    },
+    "eda_report": {
+      "relative_path": "outputs/eda/eda_report.json",
+      "kind": "json",
+      "size_bytes": 13068,
+      "sha256": "ff4c0488aac4ba411b6b2c25d777ae17f787fda418f3d854cf92aeda9bf886d8",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content"
+    },
+    "canonical_application_input_contract": {
+      "relative_path": "outputs/application/preparation/reconciliation/canonical_application_input_contract.json",
+      "kind": "json",
+      "size_bytes": 14434,
+      "sha256": "284b3af2a01b32fc9ab4c1881d910c9c0ca3e2145164ee617471747f76a4d9a4",
+      "research_step": "Step 9A canonical model contract",
+      "statistical_scope": "schema metadata; no observations",
+      "access_mode": "content"
+    },
+    "historical_engineered_schema": {
+      "relative_path": "outputs/preprocessing/engineered_feature_schema.json",
+      "kind": "json",
+      "size_bytes": 5302,
+      "sha256": "cef3fff0f7556512d21817cef7d262de1fc946188ed9a6aff0ee515b43a5e60f",
+      "research_step": "Step 5 historical feature schema",
+      "statistical_scope": "schema metadata; no observations",
+      "access_mode": "content"
+    },
+    "target_statistics": {
+      "relative_path": "outputs/eda/tables/target_statistics.csv",
+      "kind": "csv",
+      "size_bytes": 146,
+      "sha256": "b624b4920acfa7f779870b7f2b78a89c824a557d9c1f2cdbf1f3dce252dbb205",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "count",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3",
+        "iqr",
+        "skewness"
+      ],
+      "required_columns": [
+        "count",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3",
+        "iqr",
+        "skewness"
+      ],
+      "numeric_columns": [
+        "count",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3",
+        "iqr",
+        "skewness"
+      ]
+    },
+    "monthly_demand": {
+      "relative_path": "outputs/eda/tables/monthly_demand.csv",
+      "kind": "csv",
+      "size_bytes": 1106,
+      "sha256": "76a99b259d48873376ab898a438eaeae4d8350a28fbec278ac159a6795d31d6e",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "year_month",
+        "observed_total",
+        "observed_mean",
+        "observed_hours",
+        "expected_hours",
+        "missing_hours",
+        "coverage_rate",
+        "is_complete_scope_month"
+      ],
+      "required_columns": [
+        "year_month",
+        "observed_total",
+        "observed_mean",
+        "observed_hours",
+        "expected_hours",
+        "missing_hours",
+        "coverage_rate",
+        "is_complete_scope_month"
+      ],
+      "numeric_columns": [
+        "observed_total",
+        "observed_mean",
+        "observed_hours",
+        "expected_hours",
+        "missing_hours",
+        "coverage_rate",
+        "is_complete_scope_month"
+      ]
+    },
+    "hourly_demand": {
+      "relative_path": "outputs/eda/tables/hourly_demand.csv",
+      "kind": "csv",
+      "size_bytes": 1393,
+      "sha256": "204269ff4439668031180e44813340b0a01cf7d988cd714d27fea9adb1ca36e6",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "hour",
+        "count",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max"
+      ],
+      "required_columns": [
+        "hour",
+        "count",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max"
+      ],
+      "numeric_columns": [
+        "hour",
+        "count",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max"
+      ]
+    },
+    "hour_weekday_mean": {
+      "relative_path": "outputs/eda/tables/hour_weekday_mean.csv",
+      "kind": "csv",
+      "size_bytes": 3130,
+      "sha256": "f95658a11d756441a2ad77991bc1ec140396f2ed95b37a84c20837340d2d3a41",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "weekday",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23"
+      ],
+      "required_columns": [
+        "weekday",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23"
+      ],
+      "numeric_columns": [
+        "weekday",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23"
+      ]
+    },
+    "hour_weekday_count": {
+      "relative_path": "outputs/eda/tables/hour_weekday_count.csv",
+      "kind": "csv",
+      "size_bytes": 599,
+      "sha256": "d80964e9f175b7439ea15bcf5ec11d2fef36add12f7309df30b313d1badaf01c",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "weekday",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23"
+      ],
+      "required_columns": [
+        "weekday",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23"
+      ],
+      "numeric_columns": [
+        "weekday",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23"
+      ]
+    },
+    "seasonal_demand": {
+      "relative_path": "outputs/eda/tables/seasonal_demand.csv",
+      "kind": "csv",
+      "size_bytes": 397,
+      "sha256": "dd6df1e7868c3d8c3c6310548fc400912344c96dc439061890d3085dcb10145f",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "group",
+        "count",
+        "percentage",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3"
+      ],
+      "required_columns": [
+        "group",
+        "count",
+        "percentage",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3"
+      ],
+      "numeric_columns": [
+        "group",
+        "count",
+        "percentage",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3"
+      ]
+    },
+    "weather_demand": {
+      "relative_path": "outputs/eda/tables/weather_demand.csv",
+      "kind": "csv",
+      "size_bytes": 398,
+      "sha256": "e01d849aa0a7f3a539bd4490b2db54c2370a578a69164fee4935dca5aacf4298",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "group",
+        "count",
+        "percentage",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3"
+      ],
+      "required_columns": [
+        "group",
+        "count",
+        "percentage",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3"
+      ],
+      "numeric_columns": [
+        "group",
+        "count",
+        "percentage",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3"
+      ]
+    },
+    "temperature_demand": {
+      "relative_path": "outputs/eda/tables/temperature_demand.csv",
+      "kind": "csv",
+      "size_bytes": 464,
+      "sha256": "99399a516ffb3dc68d75ca7d0d0d8f49b1020a5299b8c12fd65fe752082248ed",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "bin_lower",
+        "bin_upper",
+        "count",
+        "mean_cnt",
+        "median_cnt"
+      ],
+      "required_columns": [
+        "bin_lower",
+        "bin_upper",
+        "count",
+        "mean_cnt",
+        "median_cnt"
+      ],
+      "numeric_columns": [
+        "bin_lower",
+        "bin_upper",
+        "count",
+        "mean_cnt",
+        "median_cnt"
+      ]
+    },
+    "humidity_demand": {
+      "relative_path": "outputs/eda/tables/humidity_demand.csv",
+      "kind": "csv",
+      "size_bytes": 420,
+      "sha256": "163f72c3bdc506f4cdc2259cd6b9332db316c0fd2c6cb7872710507c335801c1",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "bin_lower",
+        "bin_upper",
+        "count",
+        "mean_cnt",
+        "median_cnt"
+      ],
+      "required_columns": [
+        "bin_lower",
+        "bin_upper",
+        "count",
+        "mean_cnt",
+        "median_cnt"
+      ],
+      "numeric_columns": [
+        "bin_lower",
+        "bin_upper",
+        "count",
+        "mean_cnt",
+        "median_cnt"
+      ]
+    },
+    "windspeed_demand": {
+      "relative_path": "outputs/eda/tables/windspeed_demand.csv",
+      "kind": "csv",
+      "size_bytes": 461,
+      "sha256": "ba62dd4e269f2deb782f06f9ddfa6a5d59f99d1082bc514767000a4fb5406f2b",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "bin_lower",
+        "bin_upper",
+        "count",
+        "mean_cnt",
+        "median_cnt"
+      ],
+      "required_columns": [
+        "bin_lower",
+        "bin_upper",
+        "count",
+        "mean_cnt",
+        "median_cnt"
+      ],
+      "numeric_columns": [
+        "bin_lower",
+        "bin_upper",
+        "count",
+        "mean_cnt",
+        "median_cnt"
+      ]
+    },
+    "weather_correlations": {
+      "relative_path": "outputs/eda/tables/weather_correlations.csv",
+      "kind": "csv",
+      "size_bytes": 292,
+      "sha256": "9822ec5776c3689124a57218750e96c6c79834aff74469bdb0dfd50185bc87d7",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "feature",
+        "target",
+        "pearson",
+        "spearman",
+        "sample_count",
+        "status"
+      ],
+      "required_columns": [
+        "feature",
+        "target",
+        "pearson",
+        "spearman",
+        "sample_count",
+        "status"
+      ],
+      "numeric_columns": [
+        "pearson",
+        "spearman",
+        "sample_count"
+      ]
+    },
+    "workingday_demand": {
+      "relative_path": "outputs/eda/tables/workingday_demand.csv",
+      "kind": "csv",
+      "size_bytes": 251,
+      "sha256": "1977bcdbe32fcbb3fa606f10678c241ef0017d6a1c89cf3456776d62b4c35516",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "group",
+        "count",
+        "percentage",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3",
+        "unique_days"
+      ],
+      "required_columns": [
+        "group",
+        "count",
+        "percentage",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3",
+        "unique_days"
+      ],
+      "numeric_columns": [
+        "group",
+        "count",
+        "percentage",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3",
+        "unique_days"
+      ]
+    },
+    "workingday_hourly_demand": {
+      "relative_path": "outputs/eda/tables/workingday_hourly_demand.csv",
+      "kind": "csv",
+      "size_bytes": 3347,
+      "sha256": "e71d8d4874a48075d0fca86192b437d7ecdf3671986242e86628c7f3d3cdbd9b",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "workingday",
+        "hr",
+        "count",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3"
+      ],
+      "required_columns": [
+        "workingday",
+        "hr",
+        "count",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3"
+      ],
+      "numeric_columns": [
+        "workingday",
+        "hr",
+        "count",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3"
+      ]
+    },
+    "holiday_demand": {
+      "relative_path": "outputs/eda/tables/holiday_demand.csv",
+      "kind": "csv",
+      "size_bytes": 369,
+      "sha256": "a597bbc287ffed1403471d3ac9485ba1af52502d7fc1a8f747b2c2607435ef92",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "group",
+        "count",
+        "percentage",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3",
+        "unique_days",
+        "observed_hours",
+        "expected_hours",
+        "missing_hours",
+        "coverage_rate"
+      ],
+      "required_columns": [
+        "group",
+        "count",
+        "percentage",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3",
+        "unique_days",
+        "observed_hours",
+        "expected_hours",
+        "missing_hours",
+        "coverage_rate"
+      ],
+      "numeric_columns": [
+        "group",
+        "count",
+        "percentage",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3",
+        "unique_days",
+        "observed_hours",
+        "expected_hours",
+        "missing_hours",
+        "coverage_rate"
+      ]
+    },
+    "holiday_hourly_demand": {
+      "relative_path": "outputs/eda/tables/holiday_hourly_demand.csv",
+      "kind": "csv",
+      "size_bytes": 3299,
+      "sha256": "d2b7865da4281ae433ab48532c98745cc1a80e8e7706cb8c90735cfadb73accf",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "holiday",
+        "hr",
+        "count",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3"
+      ],
+      "required_columns": [
+        "holiday",
+        "hr",
+        "count",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3"
+      ],
+      "numeric_columns": [
+        "holiday",
+        "hr",
+        "count",
+        "mean",
+        "median",
+        "std",
+        "min",
+        "max",
+        "q1",
+        "q3"
+      ]
+    },
+    "correlation_pearson": {
+      "relative_path": "outputs/eda/tables/correlation_pearson.csv",
+      "kind": "csv",
+      "size_bytes": 500,
+      "sha256": "3bedaa0af07845b4085efe327ac43a8b42f6fdae8f8858e08575a770d433d2fd",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "Unnamed: 0",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "cnt"
+      ],
+      "required_columns": [
+        "Unnamed: 0",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "cnt"
+      ],
+      "numeric_columns": [
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "cnt"
+      ]
+    },
+    "correlation_spearman": {
+      "relative_path": "outputs/eda/tables/correlation_spearman.csv",
+      "kind": "csv",
+      "size_bytes": 494,
+      "sha256": "4669d1f3dbc37acaf6e25229ec774ab9da7a3a71c1b7394b964cd31ff76d6f92",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "Unnamed: 0",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "cnt"
+      ],
+      "required_columns": [
+        "Unnamed: 0",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "cnt"
+      ],
+      "numeric_columns": [
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "cnt"
+      ]
+    },
+    "correlation_pair_counts": {
+      "relative_path": "outputs/eda/tables/correlation_pair_counts.csv",
+      "kind": "csv",
+      "size_bytes": 218,
+      "sha256": "a76318505baca92c93074f232f53a73aae63ee97c8aa870d124d6a15a8ee264e",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "Unnamed: 0",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "cnt"
+      ],
+      "required_columns": [
+        "Unnamed: 0",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "cnt"
+      ],
+      "numeric_columns": [
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "cnt"
+      ]
+    },
+    "eda_observations": {
+      "relative_path": "outputs/eda/eda_observations.csv",
+      "kind": "csv",
+      "size_bytes": 5815,
+      "sha256": "3d9946d267807665ea39ff98ea3d631897d7b7a94d8a71a8549b999f0a0aaf26",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "figure_id",
+        "figure_name",
+        "figure_path",
+        "source_tables",
+        "research_question",
+        "data_scope",
+        "sample_size",
+        "calculated_evidence",
+        "student_observation",
+        "limitation",
+        "potential_feature",
+        "review_status"
+      ],
+      "required_columns": [
+        "figure_id",
+        "figure_name",
+        "figure_path",
+        "source_tables",
+        "research_question",
+        "data_scope",
+        "sample_size",
+        "calculated_evidence",
+        "student_observation",
+        "limitation",
+        "potential_feature",
+        "review_status"
+      ],
+      "numeric_columns": [
+        "figure_id",
+        "sample_size"
+      ]
+    },
+    "feature_evidence": {
+      "relative_path": "outputs/eda/feature_evidence.csv",
+      "kind": "csv",
+      "size_bytes": 11659,
+      "sha256": "a435594d241e536713c7d010031047625873120ce84e16bd222a1f1fb3f9c956",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "columns": [
+        "candidate_feature",
+        "feature_type",
+        "source_columns",
+        "related_figures",
+        "statistical_evidence",
+        "rationale",
+        "availability_at_prediction_time",
+        "leakage_risk",
+        "limitation",
+        "proposed_action",
+        "student_decision",
+        "review_status"
+      ],
+      "required_columns": [
+        "candidate_feature",
+        "feature_type",
+        "source_columns",
+        "related_figures",
+        "statistical_evidence",
+        "rationale",
+        "availability_at_prediction_time",
+        "leakage_risk",
+        "limitation",
+        "proposed_action",
+        "student_decision",
+        "review_status"
+      ],
+      "numeric_columns": []
+    },
+    "figure_01": {
+      "relative_path": "outputs/eda/figures/01_target_distribution.png",
+      "kind": "png",
+      "size_bytes": 145607,
+      "sha256": "01ffcd442bed18536487ab7c3b421fdc2e8f92f44c8aaedf78fb346c3d11a55c",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "figure_metadata": {
+        "width": 3264,
+        "height": 1713
+      }
+    },
+    "figure_02": {
+      "relative_path": "outputs/eda/figures/02_demand_over_time.png",
+      "kind": "png",
+      "size_bytes": 611009,
+      "sha256": "c1c777ad965f8369e7868fbbc2a629ad571b63a939f022ceeb3b03cbdceaaade",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "figure_metadata": {
+        "width": 4234,
+        "height": 2443
+      }
+    },
+    "figure_03": {
+      "relative_path": "outputs/eda/figures/03_hourly_demand.png",
+      "kind": "png",
+      "size_bytes": 277743,
+      "sha256": "57e7517e53088594b0060a9a1d96ae92db194e1ee62ee77791ce2a4c1a0ebcbc",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "figure_metadata": {
+        "width": 3264,
+        "height": 1713
+      }
+    },
+    "figure_04": {
+      "relative_path": "outputs/eda/figures/04_hour_weekday_heatmap.png",
+      "kind": "png",
+      "size_bytes": 164266,
+      "sha256": "148ed518e0f2a988b4e4f3b794d5bd6c42af93730bde43337dd12f8855ffc181",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "figure_metadata": {
+        "width": 3589,
+        "height": 1974
+      }
+    },
+    "figure_05": {
+      "relative_path": "outputs/eda/figures/05_seasonal_demand.png",
+      "kind": "png",
+      "size_bytes": 135097,
+      "sha256": "eee541fbb3d973a9f8662dd3059e886000c46f20ded9499ce85f8adc1eafbe1f",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "figure_metadata": {
+        "width": 2730,
+        "height": 1713
+      }
+    },
+    "figure_06": {
+      "relative_path": "outputs/eda/figures/06_weather_demand.png",
+      "kind": "png",
+      "size_bytes": 149905,
+      "sha256": "41c58244be081381fdf355593218d4d3efbc8059b72184f5f29e4d0e89bb2910",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "figure_metadata": {
+        "width": 2730,
+        "height": 1713
+      }
+    },
+    "figure_07": {
+      "relative_path": "outputs/eda/figures/07_temperature_vs_demand.png",
+      "kind": "png",
+      "size_bytes": 844713,
+      "sha256": "f4917c6f96847b16fac13c3ab059c6f3c22672473817ba2bb7933086e075a4f3",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "figure_metadata": {
+        "width": 2750,
+        "height": 1714
+      }
+    },
+    "figure_08": {
+      "relative_path": "outputs/eda/figures/08_humidity_vs_demand.png",
+      "kind": "png",
+      "size_bytes": 1090387,
+      "sha256": "beea1987dad7277ded3449600394ffb83d2bcaafdf9d65b8e1af4357df826c2e",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "figure_metadata": {
+        "width": 2730,
+        "height": 1714
+      }
+    },
+    "figure_09": {
+      "relative_path": "outputs/eda/figures/09_windspeed_vs_demand.png",
+      "kind": "png",
+      "size_bytes": 563684,
+      "sha256": "db19ca55489141f551bfbdd9d9f3092adb2f570ead3d5bd3f23d578b0a26aeec",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "figure_metadata": {
+        "width": 2730,
+        "height": 1714
+      }
+    },
+    "figure_10": {
+      "relative_path": "outputs/eda/figures/10_workingday_hourly_demand.png",
+      "kind": "png",
+      "size_bytes": 292993,
+      "sha256": "c372a4bd9807c4f4de992e238dd4391d51fcdee31d6de2b7b77778b345aad183",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "figure_metadata": {
+        "width": 3264,
+        "height": 1713
+      }
+    },
+    "figure_11": {
+      "relative_path": "outputs/eda/figures/11_holiday_demand.png",
+      "kind": "png",
+      "size_bytes": 141693,
+      "sha256": "bd6718b37534cc6b20774fb0d12ce0823e380fcc536154c4e67c0307f5bd213a",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "figure_metadata": {
+        "width": 2514,
+        "height": 1715
+      }
+    },
+    "figure_12": {
+      "relative_path": "outputs/eda/figures/12_correlation_heatmap.png",
+      "kind": "png",
+      "size_bytes": 297526,
+      "sha256": "8d8affa2919ed690dbc86eaa3a88005feb2a35e2b17c92c0e91abf6c7bd1695b",
+      "research_step": "Step 4 EDA",
+      "statistical_scope": "outer-train EDA only",
+      "access_mode": "content",
+      "figure_metadata": {
+        "width": 3913,
+        "height": 1912
+      }
+    }
+  },
+  "required_source_ids": [
+    "eda_scope",
+    "eda_report",
+    "canonical_application_input_contract",
+    "historical_engineered_schema",
+    "target_statistics",
+    "monthly_demand",
+    "hourly_demand",
+    "hour_weekday_mean",
+    "hour_weekday_count",
+    "seasonal_demand",
+    "weather_demand",
+    "temperature_demand",
+    "humidity_demand",
+    "windspeed_demand",
+    "weather_correlations",
+    "workingday_demand",
+    "workingday_hourly_demand",
+    "holiday_demand",
+    "holiday_hourly_demand",
+    "correlation_pearson",
+    "correlation_spearman",
+    "correlation_pair_counts",
+    "eda_observations",
+    "feature_evidence",
+    "figure_01",
+    "figure_02",
+    "figure_03",
+    "figure_04",
+    "figure_05",
+    "figure_06",
+    "figure_07",
+    "figure_08",
+    "figure_09",
+    "figure_10",
+    "figure_11",
+    "figure_12"
+  ],
+  "excluded_sources": [
+    {
+      "relative_path": "outputs/eda/tables/daily_demand.csv",
+      "access_mode": "hash_only_excluded",
+      "reason": "Per-date rows are outside 9D.3 content-access scope."
+    }
+  ]
+}

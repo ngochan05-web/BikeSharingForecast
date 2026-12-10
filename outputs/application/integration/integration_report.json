@@ -1,0 +1,173 @@
+{
+  "step": "9D.4",
+  "status": "TECHNICAL_ACCEPTANCE_WITH_NONBLOCKING_PENDING",
+  "acceptance_counts": {
+    "PASS": 27,
+    "FAIL": 0,
+    "PENDING": 6,
+    "blocking_pending": 0,
+    "mandatory_fail": 0
+  },
+  "source_handoffs": {
+    "dashboard": {
+      "technical_acceptance": true,
+      "source": "outputs/application/dashboard/step9d2_handoff.json"
+    },
+    "dataset": {
+      "technical_acceptance": true,
+      "source": "outputs/application/dataset/step9d3_handoff.json"
+    },
+    "data_analytics": {
+      "technical_acceptance": true,
+      "documented_exception": true,
+      "source": "outputs/application/analytics/remediation/9d3_3/step9d4_final_handoff.json"
+    },
+    "historical_analytics_report_status": "NOT_TECHNICALLY_ACCEPTED",
+    "historical_analytics_fail_count": 1
+  },
+  "incident": {
+    "id": "ANALYTICS-9D3-ACCESS-001",
+    "status": "CLOSED_WITH_DOCUMENTED_EXCEPTION",
+    "exception_id": "EXC-ANALYTICS-9D3-001",
+    "historical_execution_compliance_passed": false,
+    "historical_ANA47_FAIL_preserved": true
+  },
+  "integration": {
+    "pages_accepted": [
+      "Dashboard",
+      "Dataset",
+      "Data Analytics"
+    ],
+    "page_count": 7,
+    "shell_pages_retained": [
+      "model-evaluation",
+      "demand-prediction",
+      "future-scenarios",
+      "bike-operations"
+    ],
+    "dataset_rows": 17379,
+    "outer_train_rows": 10437,
+    "final_test_rows": 3464,
+    "model_id": "random_forest_reference",
+    "feature_schema": {
+      "raw": 11,
+      "parent": 18,
+      "transformed": 114,
+      "historical": 20
+    },
+    "eda": {
+      "tabs": 6,
+      "charts": 7,
+      "figures": 12
+    }
+  },
+  "runtime": {
+    "step": "9D.4",
+    "streamlit": {
+      "startup_attempts": 1,
+      "successful_startups": 1,
+      "address": "127.0.0.1:8501",
+      "url": "http://127.0.0.1:8501",
+      "health_check_status": 200,
+      "server_stopped": true,
+      "startup_exception": false
+    },
+    "apptest": {
+      "route_coverage": "7/7 registered pages",
+      "specific_navigation_sequences": "6/6 passed",
+      "focused_page_suite_run": "83 passed before the sixth integration test was added",
+      "final_integration_module": "6 passed",
+      "full_pytest": "1075 passed"
+    },
+    "browser": {
+      "inventory_attempts": 1,
+      "host_status": "UNAVAILABLE",
+      "error": "Browser access host unavailable",
+      "browser_navigation_verified": false,
+      "screenshots_saved": 0,
+      "viewport_matrix_verified": false
+    },
+    "page_render_assertions": "PASS",
+    "visual_qa": "AppTest only; browser visual inspection pending",
+    "performance_sla": "not defined or measured"
+  },
+  "testing": {
+    "before_node_ids": 1069,
+    "preserved_node_ids": 1069,
+    "new_node_ids": 6,
+    "missing_node_ids": 0,
+    "pytest_passed": 1075,
+    "pytest_failed": 0,
+    "pytest_skipped": 0,
+    "pip_check": "PASS"
+  },
+  "execution_counters": {
+    "actual_model_deserialization": 0,
+    "actual_demo_prediction": 0,
+    "research_fit": 0,
+    "research_predict": 0,
+    "research_refit": 0,
+    "preprocessing_transform": 0,
+    "raw_dataset_access": 0,
+    "raw_dataset_hashing": 0,
+    "processed_dataset_access": 0,
+    "processed_dataset_hashing": 0,
+    "restricted_artifact_access": 0,
+    "restricted_artifact_hashing": 0,
+    "daily_demand_csv_access": 0,
+    "daily_demand_csv_hashing": 0,
+    "research_eda_execution": 0,
+    "figure_regeneration": 0,
+    "research_statistics_recomputation": 0,
+    "external_api_calls": 0
+  },
+  "remaining_limitations": "integration_remaining_limitations.json",
+  "acceptance_checks": "integration_acceptance_checks.csv",
+  "sha256_protection": {
+    "status": "PASS",
+    "baseline_paths": 2061,
+    "unchanged": 2059,
+    "allowed_modifications": [
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md"
+    ],
+    "allowed_modification_count": 2,
+    "unexpected_modifications": [],
+    "missing": [],
+    "newly_created_safe_paths": [
+      "docs/application_dashboard_dataset_analytics_integration.md",
+      "outputs/application/integration/cross_page_consistency_checks.csv",
+      "outputs/application/integration/integration_acceptance_checks.csv",
+      "outputs/application/integration/integration_access_control_checks.csv",
+      "outputs/application/integration/integration_artifact_registry_checks.csv",
+      "outputs/application/integration/integration_data_contract.json",
+      "outputs/application/integration/integration_dependency_consistency_report.json",
+      "outputs/application/integration/integration_error_handling_checks.csv",
+      "outputs/application/integration/integration_execution_log.json",
+      "outputs/application/integration/integration_navigation_checks.csv",
+      "outputs/application/integration/integration_page_registry.json",
+      "outputs/application/integration/integration_remaining_limitations.json",
+      "outputs/application/integration/integration_report.json",
+      "outputs/application/integration/integration_responsive_verification.csv",
+      "outputs/application/integration/integration_runtime_report.json",
+      "outputs/application/integration/integration_session_state_checks.csv",
+      "outputs/application/integration/integration_visual_qa.csv",
+      "outputs/application/integration/step9e_handoff.json",
+      "outputs/verification/application_9d4_protected_sha256_before.json",
+      "outputs/verification/application_9d4_pytest_full.log",
+      "outputs/verification/application_9d4_test_inventory.json",
+      "outputs/verification/application_9d4_test_inventory_before.txt",
+      "tests/test_application_integration_9d4.py"
+    ],
+    "newly_created_safe_path_count": 23,
+    "restricted_paths_not_accessed": [
+      "data/raw/**",
+      "data/processed/**",
+      "outputs/eda/tables/daily_demand.csv",
+      ".venv/**"
+    ],
+    "historical_snapshots_modified": false
+  },
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

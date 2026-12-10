@@ -1,0 +1,8 @@
+﻿check,value,status
+shape_before,"[17379, 17]",PASS
+shape_after,"[17379, 18]",PASS
+rows_added,0,PASS
+rows_removed,0,PASS
+values_modified,0,PASS
+missing_before_after,0/0,PASS
+missing_hours_not_zero_demand,165,PASS

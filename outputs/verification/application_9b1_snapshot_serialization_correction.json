@@ -1,0 +1,8 @@
+{
+  "artifact": "outputs/verification/application_9b1_protected_sha256_after.json",
+  "backup": "outputs/verification/application_9b1_protected_sha256_after_pre_9b2_repair_backup.bin",
+  "backup_sha256": "7b155e424d432d29ade533d4ac5f2a92f328741e008f38cb19c47a33f64939ac",
+  "corrected_sha256": "fa243ccf2fc1dcd1df7d376c740eb6a42ea7a485d5f6f565f8cb297d8c91cd7f",
+  "reason": "Repair trailing literal backslash-n that was accidentally appended during final 9B.1 snapshot update; JSON body and recorded file hashes were preserved.",
+  "change_scope": "snapshot serialization only; no protected source/research artifact changed."
+}

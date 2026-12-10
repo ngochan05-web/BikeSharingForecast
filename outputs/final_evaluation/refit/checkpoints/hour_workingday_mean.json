@@ -1,0 +1,16 @@
+{
+  "method_id": "hour_workingday_mean",
+  "artifact_scope": "research",
+  "configuration_fingerprint": "b6e4cd46ba40718ef54685808abad910038682995465361c55d9c6cda124aef6",
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "development_membership_fingerprint": "02a0ed7de002510673a1750f0c880fcc69dca7c23a3ec79dcc7333a2ef0fa534",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "preprocessing_fingerprint": "not_applicable",
+  "authorization_fingerprint": "60bfafe8adf40155f3a50af66d7c6fcc1b7dccfdd1ff93f0cdfba41bea699879",
+  "attempt_id": "7g3-hour_workingday_mean-8a88d0cd811845fca49f9fda4bfabfec",
+  "fit_runtime_seconds": 0.007117599998309743,
+  "model_artifact": "outputs\\final_evaluation\\refit\\models\\hour_workingday_mean.joblib",
+  "model_sha256": "298cac3353d98c10f61cf6cffc9f2306a56b0da362f855619d11328d22f5f826",
+  "payload_digest": "805bd6059637bd47e7d86de664fb1fff1dffa42fddfda9dde9efff879e5475cf",
+  "completion_status": "COMPLETE"
+}

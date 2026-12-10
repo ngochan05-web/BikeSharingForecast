@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "recomputed_metric_rows": 8,
+  "max_abs_difference_vs_7g4_metrics": 0.0,
+  "method": "src.metrics.calculate_regression_metrics applied to persisted actual/prediction identities",
+  "tolerance": {
+    "rtol": 1e-10,
+    "atol": 1e-10
+  },
+  "research_fit_calls": 0,
+  "research_predict_calls": 0
+}

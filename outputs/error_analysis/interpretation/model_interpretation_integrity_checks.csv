@@ -1,0 +1,27 @@
+check_id,status,evidence
+handoff_residual_analysis_complete,PASS,True expected True
+handoff_grouped_error_analysis_complete,PASS,True expected True
+handoff_grouped_metric_reconciliation_verified,PASS,True expected True
+handoff_canonical_final_test_metrics_preserved,PASS,True expected True
+handoff_ready_for_feature_importance_analysis_preparation,PASS,True expected True
+handoff_feature_importance_analysis_complete,PASS,False expected False
+handoff_research_fit_authorized,PASS,False expected False
+handoff_research_predict_authorized,PASS,False expected False
+handoff_research_dataset_access_authorized,PASS,False expected False
+handoff_metadata_only_access_authorized,PASS,False expected False
+handoff_model_selection_reopened,PASS,False expected False
+handoff_test_evaluation_reopened,PASS,False expected False
+handoff_academic_acceptance,PASS,False expected False
+handoff_operational_readiness,PASS,False expected False
+final_model_lock,PASS,7G.6 acceptance and final-refit configuration agree on locked Random Forest Reference
+configuration_and_preprocessing_fingerprints,PASS,7F configuration lock matches 7G.3 final-refit configuration fingerprints
+8c_metadata_scope_closed,PASS,8C metadata authorization execution log shows closed after completion
+dataset_fingerprint_alignment,PASS,saved final-refit and 8C metadata fingerprints match
+preprocessing_fingerprint_reconciliation,PASS,7G.3 confirmed protocol and final-refit configuration contain the same preprocessing fingerprint; 7F lock did not record this field
+transformed_feature_count,PASS,114 names and importance values align
+importance_sum,PASS,sum=1
+parent_mapping_and_reconciliation,PASS,18 parents; 114 mapped outputs; max diff=1.3877787807814457e-17
+family_partition,PASS,confirmed disjoint family groups reconcile to total importance
+cumulative_thresholds,PASS,cumulative grouped importance is monotone and ends at 1
+saved_test_context_alignment,PASS,Final Test metrics and direction counts were read from canonical saved artifacts; no source data or new prediction
+no_test_or_source_data_access,PASS,"only saved importance, metadata, EDA, and frozen reporting artifacts read"

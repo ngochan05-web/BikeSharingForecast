@@ -1,0 +1,15 @@
+{
+  "step": "8B",
+  "research_fit_calls": 0,
+  "research_predict_calls": 0,
+  "refit_calls": 0,
+  "tuning_runs": 0,
+  "dataset_source_parses": 0,
+  "saved_actual_artifact_rows_read": 3464,
+  "saved_frozen_prediction_rows_read": 13856,
+  "actuals_sha256": "2b100ffd1f4b72b9995ba1d72b2a194fe6b8a44ed4cee13e421e706f247b6075",
+  "predictions_sha256": "070ea4474eda45ad4396b43a32eecdcbe5be7cae95cebb8e4ff06be4e661b527",
+  "confirmation_fingerprint": "692d81026c4eaa1f858ffa3aa3a906bb4fdd6d04eaf2766c7bc5b1e280e943cb",
+  "authorization_scope": "canonical saved artifacts only",
+  "analysis_run_count": 1
+}

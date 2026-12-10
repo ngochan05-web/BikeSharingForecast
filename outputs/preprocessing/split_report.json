@@ -1,0 +1,309 @@
+{
+  "source_dataset": "data/processed/hour_cleaned.csv",
+  "source_shape": [
+    17379,
+    18
+  ],
+  "boundary_source": "outputs/eda/eda_scope.json",
+  "split_method": "Mốc đóng theo timestamp đọc từ outputs/eda/eda_scope.json; không shuffle; không chia ngẫu nhiên.",
+  "temporal_boundaries": {
+    "train": {
+      "start": "2011-01-01 00:00:00",
+      "end": "2012-03-15 23:00:00",
+      "row_count": 10437
+    },
+    "validation": {
+      "start": "2012-03-16 00:00:00",
+      "end": "2012-08-07 23:00:00",
+      "row_count": 3478
+    },
+    "test": {
+      "start": "2012-08-08 00:00:00",
+      "end": "2012-12-31 23:00:00",
+      "row_count": 3464
+    }
+  },
+  "split_sizes": {
+    "train": 10437,
+    "validation": 3478,
+    "test": 3464
+  },
+  "split_percentages": {
+    "train": 60.05523908165027,
+    "validation": 20.01265895621152,
+    "test": 19.932101962138212
+  },
+  "coverage": [
+    {
+      "split_name": "train",
+      "calendar_days": 440,
+      "expected_hours": 10560,
+      "observed_hours": 10437,
+      "missing_hours": 123,
+      "coverage_percentage": 98.83522727272728
+    },
+    {
+      "split_name": "validation",
+      "calendar_days": 145,
+      "expected_hours": 3480,
+      "observed_hours": 3478,
+      "missing_hours": 2,
+      "coverage_percentage": 99.94252873563218
+    },
+    {
+      "split_name": "test",
+      "calendar_days": 146,
+      "expected_hours": 3504,
+      "observed_hours": 3464,
+      "missing_hours": 40,
+      "coverage_percentage": 98.85844748858447
+    }
+  ],
+  "feature_schema": {
+    "dataset_name": "UCI Bike Sharing Dataset — hour.csv",
+    "target_column": "cnt",
+    "raw_feature_columns": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "categorical_features": [
+      "season",
+      "mnth",
+      "hr",
+      "weekday",
+      "weathersit"
+    ],
+    "binary_features": [
+      "holiday",
+      "workingday"
+    ],
+    "numerical_features": [
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "metadata_columns": [
+      "instant",
+      "dteday",
+      "timestamp"
+    ],
+    "excluded_columns": [
+      "cnt",
+      "casual",
+      "registered",
+      "instant",
+      "yr"
+    ],
+    "exclusion_reasons": {
+      "cnt": "Biến mục tiêu; không đưa vào X.",
+      "casual": "Thành phần trực tiếp của cnt; gây rò rỉ mục tiêu.",
+      "registered": "Thành phần trực tiếp của cnt; gây rò rỉ mục tiêu.",
+      "instant": "Mã định danh bản ghi, không phải đặc trưng nghiệp vụ.",
+      "yr": "Mã năm nhị phân 2011–2012; không ngoại suy trực tiếp sang 2026–2028.",
+      "dteday/timestamp": "Metadata quản lý/thứ tự; chỉ dùng dẫn xuất lịch, không đưa datetime thô vào X."
+    },
+    "feature_availability": {
+      "calendar_features": {
+        "columns": [
+          "mnth",
+          "hr",
+          "weekday",
+          "holiday",
+          "workingday",
+          "season"
+        ],
+        "availability": "Có thể biết trước từ timestamp và lịch phù hợp Washington D.C.; cách ánh xạ season còn cần nhóm kiểm tra."
+      },
+      "weather_features": {
+        "columns": [
+          "weathersit",
+          "temp",
+          "atemp",
+          "hum",
+          "windspeed"
+        ],
+        "availability": "Dữ liệu UCI là quan sát lịch sử; dự báo vận hành cần dự báo thời tiết hoặc kịch bản có sẵn tại thời điểm dự đoán."
+      }
+    },
+    "expected_dtypes": {
+      "instant": "int64",
+      "dteday": "datetime64[us]",
+      "season": "int64",
+      "yr": "int64",
+      "mnth": "int64",
+      "hr": "int64",
+      "holiday": "int64",
+      "weekday": "int64",
+      "workingday": "int64",
+      "weathersit": "int64",
+      "temp": "float64",
+      "atemp": "float64",
+      "hum": "float64",
+      "windspeed": "float64",
+      "casual": "int64",
+      "registered": "int64",
+      "cnt": "int64",
+      "timestamp": "datetime64[us]"
+    },
+    "feature_order": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "candidate_engineered_features": [
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "is_morning_rush",
+      "is_evening_rush",
+      "is_rush_hour",
+      "day_period",
+      "hr_workingday_interaction"
+    ],
+    "review_status": "pending_student_review",
+    "student_decision": "",
+    "encoding_or_scaling_applied": false
+  },
+  "target_column": "cnt",
+  "feature_target_shapes": {
+    "train": {
+      "X": [
+        10437,
+        11
+      ],
+      "y": [
+        10437
+      ],
+      "metadata": [
+        10437,
+        3
+      ]
+    },
+    "validation": {
+      "X": [
+        3478,
+        11
+      ],
+      "y": [
+        3478
+      ],
+      "metadata": [
+        3478,
+        3
+      ]
+    },
+    "test": {
+      "X": [
+        3464,
+        11
+      ],
+      "y": [
+        3464
+      ],
+      "metadata": [
+        3464,
+        3
+      ]
+    }
+  },
+  "overlap_checks": {
+    "timestamps_disjoint": true,
+    "instants_disjoint": true,
+    "no_rows_lost_or_added": true,
+    "reconstruction_matches": true,
+    "source_unchanged": true
+  },
+  "reconstruction_check": true,
+  "leakage_checks": {
+    "X_is_explicit_allowlist": true,
+    "forbidden_columns_absent": [
+      "cnt",
+      "casual",
+      "registered",
+      "instant",
+      "yr"
+    ],
+    "metadata_excluded_from_X": [
+      "instant",
+      "dteday",
+      "timestamp"
+    ],
+    "casual_registered_excluded": true
+  },
+  "dataset_integrity": {
+    "input_shape": [
+      17379,
+      18
+    ],
+    "missing_values": 0,
+    "timezone_policy": "Datetime naive; không gắn/chuyển múi giờ.",
+    "source_files_modified": false,
+    "sha256": {
+      "data/processed/hour_cleaned.csv": {
+        "before": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+        "after": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+        "unchanged": true
+      },
+      "outputs/eda/eda_scope.json": {
+        "before": "dcdd1de542c868aef38fbec07ba6f96a2970a880c27efc99e51109b5d3182db3",
+        "after": "dcdd1de542c868aef38fbec07ba6f96a2970a880c27efc99e51109b5d3182db3",
+        "unchanged": true
+      },
+      "data/raw/hour.csv": {
+        "before": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f",
+        "after": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f",
+        "unchanged": true
+      },
+      "data/raw/day.csv": {
+        "before": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be",
+        "after": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be",
+        "unchanged": true
+      },
+      "data/raw/Readme.txt": {
+        "before": "b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175",
+        "after": "b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175",
+        "unchanged": true
+      }
+    }
+  },
+  "limitations": [
+    "hour.csv là dữ liệu Washington D.C. giai đoạn 2011–2012, không đại diện trực tiếp TP.HCM.",
+    "Mã yr chỉ biểu diễn hai năm của dataset và không được dùng để ngoại suy trực tiếp 2026–2028.",
+    "Thời tiết lịch sử chỉ dùng được khi vận hành nếu thay bằng dự báo/kịch bản thời tiết sẵn có tại thời điểm dự đoán.",
+    "Các giờ không xuất hiện được giữ nguyên là giờ thiếu; không thêm dòng hoặc gán cnt=0."
+  ],
+  "technical_validation": {
+    "module_execution": "completed_by_main",
+    "pytest": "not_run_by_module",
+    "notebook": "not_run_by_module"
+  },
+  "student_review": {
+    "feature_schema_decisions": "pending_student_review",
+    "academic_review_complete": false
+  },
+  "status": {
+    "technical_complete": true,
+    "student_review_pending": true,
+    "academic_review_complete": false
+  }
+}

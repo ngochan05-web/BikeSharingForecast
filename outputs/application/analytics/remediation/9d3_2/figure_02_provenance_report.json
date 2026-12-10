@@ -1,0 +1,67 @@
+{
+  "incident_id": "ANALYTICS-9D3-ACCESS-001",
+  "figure_id": "02",
+  "artifact_id": "figure_02",
+  "filename": "outputs/eda/figures/02_demand_over_time.png",
+  "research_step": "Step 4 EDA (per accepted EDA artifact/report)",
+  "original_source_tables": "daily_demand.csv|monthly_demand.csv",
+  "original_calculated_evidence": "440 ngày; 15 tháng; observed=10437; expected=10560; thiếu=123; coverage=98.8352%; 03/2012 chưa đầy đủ",
+  "accepted_figure_metadata": {
+    "path": "outputs/eda/figures/02_demand_over_time.png",
+    "bytes": 611009,
+    "height": 2443,
+    "width": 4234,
+    "technical_check": "passed",
+    "visual_check": "checked_by_codex_12_of_12"
+  },
+  "gallery_integration": {
+    "artifact_registry_rows": [
+      {
+        "artifact_id": "figure_02",
+        "artifact_type": "png",
+        "relative_path": "outputs/eda/figures/02_demand_over_time.png",
+        "source_step": "Step 4 EDA",
+        "statistical_scope": "outer-train EDA only",
+        "rows": "",
+        "columns": "",
+        "sha256": "c1c777ad965f8369e7868fbbc2a629ad571b63a939f022ceeb3b03cbdceaaade",
+        "verification_status": "PASS_SHA256_AND_PNG_METADATA",
+        "intended_component": "Figure gallery ? Nhu cầu theo thời gian",
+        "access_mode": "content",
+        "reuse_policy": "read-only; original PNG unchanged"
+      }
+    ],
+    "implementation": "Analytics service resolves only registered figure_02 PNG through read_figure; view renders the saved bytes in the figure gallery. No daily aggregate is loaded for this gallery item.",
+    "evidence_paths": [
+      "bikeflow_app/services/analytics_service.py",
+      "bikeflow_app/ui/analytics_view.py",
+      "outputs/application/analytics/analytics_artifact_source_registry.csv"
+    ]
+  },
+  "saved_sha256_by_snapshot": {
+    "A_9d3_reference": "c1c777ad965f8369e7868fbbc2a629ad571b63a939f022ceeb3b03cbdceaaade",
+    "B_9d3_1_late_before": "c1c777ad965f8369e7868fbbc2a629ad571b63a939f022ceeb3b03cbdceaaade",
+    "C_9d3_1_after": "c1c777ad965f8369e7868fbbc2a629ad571b63a939f022ceeb3b03cbdceaaade",
+    "D_9d3_2_before": "c1c777ad965f8369e7868fbbc2a629ad571b63a939f022ceeb3b03cbdceaaade"
+  },
+  "current_sha256": "c1c777ad965f8369e7868fbbc2a629ad571b63a939f022ceeb3b03cbdceaaade",
+  "all_four_saved_digests_present_and_identical": true,
+  "current_matches_saved_digests": true,
+  "current_png_integrity": {
+    "format": "PNG",
+    "dimensions": [
+      4234,
+      2443
+    ],
+    "mode": "RGBA",
+    "decode_verify": "PASS"
+  },
+  "figure_regeneration_during_9D3": false,
+  "evidence_for_no_regeneration": "Original 9D.3 execution log research_eda_execution=0; 9D.3 before/after saved digest unchanged; implementation renders accepted saved PNG.",
+  "provenance_conclusion": "Figure 02 has a legitimate Step 4 EDA dependency on both daily and monthly aggregates. The application incident was a separate two-row schema probe during 9D.3. The PNG was already an accepted artifact before 9D.3 and its digest is unchanged across all available snapshots and current state; therefore no alteration/regeneration of this PNG due to the incident is observed. This does not prove no unrelated downstream disclosure outside available logs.",
+  "residual_uncertainty": [
+    "The exact timestamp of the preliminary probe relative to 9D.3 pre-edit snapshot was not recorded.",
+    "No log can prove that every possible unlogged copy or human exposure did not occur; the preserved execution log says the rows were not used for display/analysis."
+  ],
+  "restricted_daily_file_read_or_hash_during_this_review": false
+}

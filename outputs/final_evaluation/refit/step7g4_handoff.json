@@ -1,0 +1,33 @@
+{
+  "step": "7G.4 handoff",
+  "final_model_selected": true,
+  "final_model_configuration_locked": true,
+  "protocol_confirmed": true,
+  "final_refit_complete": true,
+  "final_model_refitted": true,
+  "baseline_refit_complete": true,
+  "research_model_persistence_verified": true,
+  "checkpoint_resume_verified": true,
+  "ready_for_test_authorization_review": true,
+  "ready_for_test_execution": false,
+  "test_evaluation_authorized": false,
+  "test_evaluated": false,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "final_refit_authorization_used_and_closed": true,
+  "additional_fit_authorized": false,
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "development_membership_fingerprint": "02a0ed7de002510673a1750f0c880fcc69dca7c23a3ec79dcc7333a2ef0fa534",
+  "protected_artifacts_for_7g4": [
+    "outputs/final_evaluation/refit/models/",
+    "outputs/final_evaluation/refit/checkpoints/",
+    "outputs/final_evaluation/refit/final_refit_authorization.json",
+    "outputs/final_evaluation/refit/final_refit_protocol_confirmed.json",
+    "outputs/final_evaluation/refit/final_refit_report.json"
+  ],
+  "known_pending": [
+    "academic acceptance",
+    "GB stale .tmp provenance"
+  ]
+}

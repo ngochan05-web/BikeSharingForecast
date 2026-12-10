@@ -1,0 +1,211 @@
+{
+  "step": "8B",
+  "status": "PASS",
+  "check_count": 27,
+  "passed": 25,
+  "failed": 0,
+  "pending": 2,
+  "blocking_failures": [],
+  "checks": [
+    {
+      "check_id": "protocol_confirmation",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "692d81026c4eaa1f858ffa3aa3a906bb4fdd6d04eaf2766c7bc5b1e280e943cb"
+    },
+    {
+      "check_id": "scoped_authorization",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "read canonical saved actual targets, frozen predictions, their evaluation metadata; derive residual/error statistics and reporting; create Step 8B figures, notebook, synthetic tests and handoff"
+    },
+    {
+      "check_id": "execution_prohibitions",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "fit/predict/refit/tuning/reselection/test reopening false"
+    },
+    {
+      "check_id": "four_methods_13856_identities",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "13856 rows; counts {'global_mean': 3464, 'hour_workingday_mean': 3464, 'hourly_mean': 3464, 'random_forest_reference': 3464}"
+    },
+    {
+      "check_id": "identity_unique_aligned",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "all four methods share 3,464 row/timestamp keys"
+    },
+    {
+      "check_id": "finite_values",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "finite records"
+    },
+    {
+      "check_id": "derived_formulas",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "clipping/residual/absolute/squared formulas within tolerance"
+    },
+    {
+      "check_id": "canonical_metric_recomputation",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "8 raw/clipped rows; max difference=0"
+    },
+    {
+      "check_id": "extended_metrics",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "4 methods"
+    },
+    {
+      "check_id": "quantile_interpolation",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "linear"
+    },
+    {
+      "check_id": "quantile_monotonicity",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "ordered quantile values"
+    },
+    {
+      "check_id": "absolute_error_coverage_thresholds",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "[np.int64(25), np.int64(50), np.int64(100), np.int64(150), np.int64(200), np.int64(300)]"
+    },
+    {
+      "check_id": "top20_tie_break_and_direction",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "top-20 tables and direction filters; stable timestamp/row identity ordering"
+    },
+    {
+      "check_id": "concentration_contract",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "fixed top 20 and ceil(n*p) fractions"
+    },
+    {
+      "check_id": "paired_metrics_and_wtl",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "3 paired comparisons; 10,392 rows"
+    },
+    {
+      "check_id": "natural_missing_hours",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "report metadata: observed=3464, missing=40; analyzed rows=3464"
+    },
+    {
+      "check_id": "visual_qa",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "15/15 images opened individually; 300 DPI"
+    },
+    {
+      "check_id": "notebook_execution",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "{'path': 'notebooks/08_error_analysis.ipynb', 'cell_count': 15, 'code_cell_count': 7, 'executed_code_cells': 7, 'error_cells': 0, 'execution_scope': 'read-only saved Step 8B artifacts', 'execution_status': 'PASS'}"
+    },
+    {
+      "check_id": "synthetic_tests",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "21 targeted tests passed"
+    },
+    {
+      "check_id": "pytest_inventory",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "before 827, after 848; added 21, removed 0"
+    },
+    {
+      "check_id": "pip_check",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "No broken requirements found"
+    },
+    {
+      "check_id": "zero_research_execution",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "fit=0 predict=0 dataset source parse=0"
+    },
+    {
+      "check_id": "academic_operational_status",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "both false"
+    },
+    {
+      "check_id": "inherited_provenance_notes",
+      "status": "PASS",
+      "blocking": false,
+      "evidence": "7F historical SHA and Gradient Boosting temporary-file provenance remain pending; nonblocking for 8B"
+    },
+    {
+      "check_id": "inherited_7f_sha_before_digest_limitation",
+      "status": "PENDING",
+      "blocking": false,
+      "evidence": "Preserved as a historical limitation; no new evidence in 8B."
+    },
+    {
+      "check_id": "inherited_gb_tmp_provenance",
+      "status": "PENDING",
+      "blocking": false,
+      "evidence": "Preserved as a non-blocking historical PENDING; no new evidence in 8B."
+    },
+    {
+      "check_id": "protected_sha256_inventory",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "prior=1557; unchanged=1554; changed=3 all allowed; new=48; missing=0; unexpected=0"
+    }
+  ],
+  "notebook": {
+    "path": "notebooks/08_error_analysis.ipynb",
+    "cell_count": 15,
+    "code_cell_count": 7,
+    "executed_code_cells": 7,
+    "error_cells": 0,
+    "execution_scope": "read-only saved Step 8B artifacts",
+    "execution_status": "PASS"
+  },
+  "test_inventory": {
+    "before_count": 827,
+    "after_count": 848,
+    "added_count": 21,
+    "removed_count": 0,
+    "old_node_ids_preserved": true
+  },
+  "research_execution": {
+    "fit": 0,
+    "predict": 0,
+    "refit": 0,
+    "tuning": 0,
+    "dataset_source_parses": 0
+  },
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "inherited_pending": [
+    "7F historical SHA before-digest limitation",
+    "GB temporary-file provenance"
+  ],
+  "sha256_protection": {
+    "before_file_count": 1557,
+    "unchanged_count": 1554,
+    "changed_count": 3,
+    "allowed_changed_count": 3,
+    "unexpected_changed_count": 0,
+    "missing_count": 0,
+    "new_path_count": 48
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "event": "test_target_access_after_prediction_freeze",
+  "authorized": true,
+  "freeze_event_fingerprint": "a501b863aeafeaf6691c7322dab635437283f3e8cb89e21a878343991ed9aaa1",
+  "target_usecols": [
+    "instant",
+    "timestamp",
+    "cnt"
+  ],
+  "skiprows": {
+    "start": 1,
+    "stop_exclusive": 13916
+  },
+  "nrows": 3464,
+  "rows_materialized": 3464,
+  "columns_materialized": [
+    "instant",
+    "cnt",
+    "timestamp"
+  ],
+  "test_target_accessed": true,
+  "casual_or_registered_loaded": false,
+  "dataset_fingerprint_verified_before_parse": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "target_values_finite_nonnegative": true,
+  "timestamp_row_identity_alignment": "PASS",
+  "accessed_at_local": "2026-12-08T03:12:21.397002+07:00"
+}

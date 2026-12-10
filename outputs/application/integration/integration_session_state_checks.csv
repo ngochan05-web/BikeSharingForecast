@@ -1,0 +1,5 @@
+check_id,status,evidence
+ui_state_defaults,PASS,Existing regression test verified UI defaults.
+stale_model_capability_cleanup,PASS,Existing test confirms stale model and prediction authorization keys are removed.
+navigation_state_and_rerun,PASS,AppTest rendered route cycles without exceptions.
+unique_page_navigation_keys,PASS,Navigation uses page-specific keys; all routes rendered without duplicate-key exceptions.

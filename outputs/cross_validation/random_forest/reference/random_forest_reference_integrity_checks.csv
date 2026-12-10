@@ -1,0 +1,30 @@
+check_id,check,status,evidence
+CV-01,OOF row count,PASS,5251
+CV-02,OOF key uniqueness,PASS,0
+CV-03,OOF timestamps unique across folds,PASS,0
+CV-04,timestamp within confirmed folds,PASS,fold IDs match references
+CV-05,prediction finite,PASS,all RF prediction values finite
+CV-06,clipping,PASS,"clipped=max(0,raw)"
+CV-07,residual/error consistency,PASS,"clipped residual, absolute/squared errors recomputed"
+CV-08,Baseline prediction alignment,PASS,all three prediction columns match by fold/timestamp
+CV-09,Linear Regression prediction alignment,PASS,raw/clipped predictions match by fold/timestamp
+CV-10,actual alignment,PASS,actual matches Baseline and Linear OOF
+CV-11,raw metric recomputation fold_1,PASS,MAE 29.972872756410; RMSE 51.938901771336; R2 0.879608274214
+CV-12,raw metric recomputation fold_2,PASS,MAE 43.357804897314; RMSE 63.592569098999; R2 0.810808112234
+CV-13,raw metric recomputation fold_3,PASS,MAE 36.803601895735; RMSE 58.482168298636; R2 0.753209935887
+CV-14,raw metric recomputation fold_4,PASS,MAE 55.640457619048; RMSE 81.447751795403; R2 0.485551271546
+CV-15,raw metric recomputation fold_5,PASS,MAE 75.186169521091; RMSE 107.523207445942; R2 0.491773853264
+CV-16,clipped metric recomputation fold_1,PASS,MAE 29.972872756410; RMSE 51.938901771336; R2 0.879608274214
+CV-17,clipped metric recomputation fold_2,PASS,MAE 43.357804897314; RMSE 63.592569098999; R2 0.810808112234
+CV-18,clipped metric recomputation fold_3,PASS,MAE 36.803601895735; RMSE 58.482168298636; R2 0.753209935887
+CV-19,clipped metric recomputation fold_4,PASS,MAE 55.640457619048; RMSE 81.447751795403; R2 0.485551271546
+CV-20,clipped metric recomputation fold_5,PASS,MAE 75.186169521091; RMSE 107.523207445942; R2 0.491773853264
+CV-21,18-feature engineered schema,PASS,[18]
+CV-22,transformed feature/importance alignment,PASS,"{'fold_1': 109, 'fold_2': 110, 'fold_3': 113, 'fold_4': 114, 'fold_5': 114}"
+CV-23,feature importance finite/nonnegative/sums to one,PASS,"{'fold_1': 1.0000000000000002, 'fold_2': 1.0000000000000002, 'fold_3': 1.0, 'fold_4': 0.9999999999999999, 'fold_5': 1.0}"
+CV-24,grouped importance covers 18 features,PASS,"{'fold_1': 18, 'fold_2': 18, 'fold_3': 18, 'fold_4': 18, 'fold_5': 18}"
+CV-25,tree count and stats,PASS,"{'fold_1': 100, 'fold_2': 100, 'fold_3': 100, 'fold_4': 100, 'fold_5': 100}"
+CV-26,fixed estimator configuration,PASS,"[{'fold_id': 'fold_1', 'n_estimators_fitted': 100, 'n_features_in': 109}, {'fold_id': 'fold_2', 'n_estimators_fitted': 100, 'n_features_in': 110}, {'fold_id': 'fold_3', 'n_estimators_fitted': 100, 'n_features_in': 113}, {'fold_id': 'fold_4', 'n_estimators_fitted': 100, 'n_features_in': 114}, {'fold_id': 'fold_5', 'n_estimators_fitted': 100, 'n_features_in': 114}]"
+CV-27,preprocessing state isolation,PASS,fold-local encoder categories and validation prediction state unchanged
+CV-28,no negative RF predictions,PASS,0
+CV-29,outer validation/test isolation,PASS,"loader read first 10,437 rows; membership constrained to outer-train"

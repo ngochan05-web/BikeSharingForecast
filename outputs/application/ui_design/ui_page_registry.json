@@ -1,0 +1,145 @@
+{
+  "step": "9C",
+  "default_page_id": "dashboard",
+  "navigation_implementation": "Streamlit st.navigation with native button routing",
+  "pages": [
+    {
+      "page_id": "dashboard",
+      "title": "Tổng quan",
+      "navigation_label": "Tổng quan",
+      "icon": "🏠",
+      "route": "/",
+      "module": "bikeflow_app.pages.dashboard",
+      "description": "Tóm tắt ứng dụng và phạm vi nghiên cứu.",
+      "sections": [
+        "Mục tiêu",
+        "Chỉ số nghiên cứu",
+        "So sánh mô hình",
+        "Tầm quan trọng đặc trưng",
+        "Giới hạn nghiên cứu"
+      ],
+      "status": "shell_only",
+      "data_access": false,
+      "model_loading": false,
+      "prediction": false
+    },
+    {
+      "page_id": "dataset",
+      "title": "Dữ liệu",
+      "navigation_label": "Dữ liệu",
+      "icon": "🗂️",
+      "route": "/dataset",
+      "module": "bikeflow_app.pages.dataset",
+      "description": "Nguồn dữ liệu và các nội dung dự kiến tích hợp.",
+      "sections": [
+        "Nguồn dữ liệu",
+        "Tổng quan và từ điển dữ liệu",
+        "Chất lượng và làm sạch",
+        "Giới hạn truy cập"
+      ],
+      "status": "shell_only",
+      "data_access": false,
+      "model_loading": false,
+      "prediction": false
+    },
+    {
+      "page_id": "data-analytics",
+      "title": "Phân tích dữ liệu",
+      "navigation_label": "Phân tích dữ liệu",
+      "icon": "📊",
+      "route": "/data-analytics",
+      "module": "bikeflow_app.pages.data_analytics",
+      "description": "Các phân tích khám phá đã lưu và phạm vi sử dụng.",
+      "sections": [
+        "Phân bố nhu cầu",
+        "Mẫu hình theo giờ",
+        "Ngày và tháng",
+        "Lịch và thời tiết",
+        "Tương quan và quan sát EDA"
+      ],
+      "status": "shell_only",
+      "data_access": false,
+      "model_loading": false,
+      "prediction": false
+    },
+    {
+      "page_id": "model-evaluation",
+      "title": "Đánh giá mô hình",
+      "navigation_label": "Đánh giá mô hình",
+      "icon": "🧪",
+      "route": "/model-evaluation",
+      "module": "bikeflow_app.pages.model_evaluation",
+      "description": "Kết quả đánh giá được lưu và giới hạn diễn giải.",
+      "sections": [
+        "Baseline và Machine Learning",
+        "Temporal cross-validation",
+        "Hyperparameter tuning",
+        "Model selection",
+        "Final Test",
+        "Error analysis và feature importance"
+      ],
+      "status": "shell_only",
+      "data_access": false,
+      "model_loading": false,
+      "prediction": false
+    },
+    {
+      "page_id": "demand-prediction",
+      "title": "Dự đoán nhu cầu",
+      "navigation_label": "Dự đoán nhu cầu",
+      "icon": "🚲",
+      "route": "/demand-prediction",
+      "module": "bikeflow_app.pages.demand_prediction",
+      "description": "Khung nhập liệu demo; runtime prediction hiện tắt.",
+      "sections": [
+        "Một giờ",
+        "Kịch bản fixed-origin 24 giờ",
+        "Weather inputs",
+        "Prediction result placeholder",
+        "CSV placeholder"
+      ],
+      "status": "shell_only",
+      "data_access": false,
+      "model_loading": false,
+      "prediction": false
+    },
+    {
+      "page_id": "future-scenarios",
+      "title": "Kịch bản tương lai",
+      "navigation_label": "Kịch bản tương lai",
+      "icon": "🔭",
+      "route": "/future-scenarios",
+      "module": "bikeflow_app.pages.future_scenarios",
+      "description": "Khu vực dành cho các giả định kịch bản.",
+      "sections": [
+        "Giả định và chân trời",
+        "Thời tiết giả định",
+        "So sánh kịch bản",
+        "Giới hạn"
+      ],
+      "status": "shell_only",
+      "data_access": false,
+      "model_loading": false,
+      "prediction": false
+    },
+    {
+      "page_id": "bike-operations",
+      "title": "Hỗ trợ vận hành",
+      "navigation_label": "Hỗ trợ vận hành",
+      "icon": "🚴",
+      "route": "/bike-operations",
+      "module": "bikeflow_app.pages.bike_operations",
+      "description": "Ngữ cảnh nhu cầu cấp hệ thống, không phải điều phối theo trạm.",
+      "sections": [
+        "Tổng quan nhu cầu",
+        "Giai đoạn cao/thấp",
+        "Lập kế hoạch theo nhu cầu",
+        "Dữ liệu cần cho quyết định theo trạm"
+      ],
+      "status": "shell_only",
+      "data_access": false,
+      "model_loading": false,
+      "prediction": false
+    }
+  ]
+}

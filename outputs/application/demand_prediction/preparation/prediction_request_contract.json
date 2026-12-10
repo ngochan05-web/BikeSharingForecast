@@ -1,0 +1,41 @@
+{
+  "modes": [
+    {
+      "mode": "single_hour",
+      "expected_shape": [
+        1,
+        11
+      ],
+      "metadata_fields": [
+        "timestamp",
+        "forecast_origin",
+        "forecast_hour_index",
+        "weather_source_or_scenario",
+        "assumption_label",
+        "row_identity"
+      ],
+      "weather": "one explicit normalized weather vector"
+    },
+    {
+      "mode": "fixed_origin_24_hour",
+      "expected_shape": [
+        24,
+        11
+      ],
+      "forecast_origin": "00:00 selected date",
+      "hours": "00-23 contiguous",
+      "metadata_fields": [
+        "timestamp",
+        "forecast_origin",
+        "forecast_hour_index",
+        "weather_source_or_scenario",
+        "assumption_label",
+        "row_identity"
+      ],
+      "weather": "five explicit values for each hour; no automatic repetition"
+    }
+  ],
+  "preview_status": "VALIDATED_PREVIEW_ONLY",
+  "prediction_execution_in_9f1": false,
+  "metadata_separate_from_model_features": true
+}

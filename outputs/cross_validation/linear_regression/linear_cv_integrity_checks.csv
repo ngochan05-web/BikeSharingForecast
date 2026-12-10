@@ -1,0 +1,55 @@
+check_id,fold_id,check_name,expected,actual,status,evidence
+fold_1_membership_counts,fold_1,Membership row counts,5186/1040,5186/1040,PASS,Frozen temporal_cv_fold_summary and membership.
+fold_1_chronology,fold_1,Train precedes validation,train_end < validation_start,2011-08-08 23:00:00 < 2011-08-09 00:00:00,PASS,Timestamp metadata from outer-train rows only.
+fold_1_row_map,fold_1,Membership row identifiers map to source rows,exact timestamp match,6226,PASS,"Verified against first 10,437 rows; no later rows parsed."
+fold_1_encoder,fold_1,Encoder categories fit from fold train,categories equal fold train unique values,True,PASS,Fitted OneHotEncoder categories_ compared with engineered fold train; validation categories were not included.
+fold_1_scaler,fold_1,Scaler statistics fit from fold train,population mean/variance match,all features match,PASS,StandardScaler mean_/var_ compared with fold-train transformed features.
+fold_1_state,fold_1,Preprocessor state unchanged after validation prediction,True,True,PASS,"Snapshot of categories_, mean_, var_, scale_ before and after predict."
+fold_1_feature_names,fold_1,Coefficient and transformed feature alignment,109,109,PASS,Fitted ColumnTransformer feature names and estimator coefficient vector.
+fold_1_finite,fold_1,Transformed matrices finite,True,True,PASS,Actual fitted preprocessor outputs.
+fold_1_baseline_actual,fold_1,OOF timestamps and actual match Baseline CV,1040,1040,PASS,Timestamp-indexed outer-train OOF rows; actual compared exactly.
+fold_2_membership_counts,fold_2,Membership row counts,6226/1055,6226/1055,PASS,Frozen temporal_cv_fold_summary and membership.
+fold_2_chronology,fold_2,Train precedes validation,train_end < validation_start,2011-09-21 23:00:00 < 2011-09-22 00:00:00,PASS,Timestamp metadata from outer-train rows only.
+fold_2_row_map,fold_2,Membership row identifiers map to source rows,exact timestamp match,7281,PASS,"Verified against first 10,437 rows; no later rows parsed."
+fold_2_encoder,fold_2,Encoder categories fit from fold train,categories equal fold train unique values,True,PASS,Fitted OneHotEncoder categories_ compared with engineered fold train; validation categories were not included.
+fold_2_scaler,fold_2,Scaler statistics fit from fold train,population mean/variance match,all features match,PASS,StandardScaler mean_/var_ compared with fold-train transformed features.
+fold_2_state,fold_2,Preprocessor state unchanged after validation prediction,True,True,PASS,"Snapshot of categories_, mean_, var_, scale_ before and after predict."
+fold_2_feature_names,fold_2,Coefficient and transformed feature alignment,110,110,PASS,Fitted ColumnTransformer feature names and estimator coefficient vector.
+fold_2_finite,fold_2,Transformed matrices finite,True,True,PASS,Actual fitted preprocessor outputs.
+fold_2_baseline_actual,fold_2,OOF timestamps and actual match Baseline CV,1055,1055,PASS,Timestamp-indexed outer-train OOF rows; actual compared exactly.
+fold_3_membership_counts,fold_3,Membership row counts,7281/1055,7281/1055,PASS,Frozen temporal_cv_fold_summary and membership.
+fold_3_chronology,fold_3,Train precedes validation,train_end < validation_start,2011-11-04 23:00:00 < 2011-11-05 00:00:00,PASS,Timestamp metadata from outer-train rows only.
+fold_3_row_map,fold_3,Membership row identifiers map to source rows,exact timestamp match,8336,PASS,"Verified against first 10,437 rows; no later rows parsed."
+fold_3_encoder,fold_3,Encoder categories fit from fold train,categories equal fold train unique values,True,PASS,Fitted OneHotEncoder categories_ compared with engineered fold train; validation categories were not included.
+fold_3_scaler,fold_3,Scaler statistics fit from fold train,population mean/variance match,all features match,PASS,StandardScaler mean_/var_ compared with fold-train transformed features.
+fold_3_state,fold_3,Preprocessor state unchanged after validation prediction,True,True,PASS,"Snapshot of categories_, mean_, var_, scale_ before and after predict."
+fold_3_feature_names,fold_3,Coefficient and transformed feature alignment,113,113,PASS,Fitted ColumnTransformer feature names and estimator coefficient vector.
+fold_3_finite,fold_3,Transformed matrices finite,True,True,PASS,Actual fitted preprocessor outputs.
+fold_3_baseline_actual,fold_3,OOF timestamps and actual match Baseline CV,1055,1055,PASS,Timestamp-indexed outer-train OOF rows; actual compared exactly.
+fold_4_membership_counts,fold_4,Membership row counts,8336/1050,8336/1050,PASS,Frozen temporal_cv_fold_summary and membership.
+fold_4_chronology,fold_4,Train precedes validation,train_end < validation_start,2011-12-18 23:00:00 < 2011-12-19 00:00:00,PASS,Timestamp metadata from outer-train rows only.
+fold_4_row_map,fold_4,Membership row identifiers map to source rows,exact timestamp match,9386,PASS,"Verified against first 10,437 rows; no later rows parsed."
+fold_4_encoder,fold_4,Encoder categories fit from fold train,categories equal fold train unique values,True,PASS,Fitted OneHotEncoder categories_ compared with engineered fold train; validation categories were not included.
+fold_4_scaler,fold_4,Scaler statistics fit from fold train,population mean/variance match,all features match,PASS,StandardScaler mean_/var_ compared with fold-train transformed features.
+fold_4_state,fold_4,Preprocessor state unchanged after validation prediction,True,True,PASS,"Snapshot of categories_, mean_, var_, scale_ before and after predict."
+fold_4_feature_names,fold_4,Coefficient and transformed feature alignment,114,114,PASS,Fitted ColumnTransformer feature names and estimator coefficient vector.
+fold_4_finite,fold_4,Transformed matrices finite,True,True,PASS,Actual fitted preprocessor outputs.
+fold_4_baseline_actual,fold_4,OOF timestamps and actual match Baseline CV,1050,1050,PASS,Timestamp-indexed outer-train OOF rows; actual compared exactly.
+fold_5_membership_counts,fold_5,Membership row counts,9386/1051,9386/1051,PASS,Frozen temporal_cv_fold_summary and membership.
+fold_5_chronology,fold_5,Train precedes validation,train_end < validation_start,2012-01-31 23:00:00 < 2012-02-01 00:00:00,PASS,Timestamp metadata from outer-train rows only.
+fold_5_row_map,fold_5,Membership row identifiers map to source rows,exact timestamp match,10437,PASS,"Verified against first 10,437 rows; no later rows parsed."
+fold_5_encoder,fold_5,Encoder categories fit from fold train,categories equal fold train unique values,True,PASS,Fitted OneHotEncoder categories_ compared with engineered fold train; validation categories were not included.
+fold_5_scaler,fold_5,Scaler statistics fit from fold train,population mean/variance match,all features match,PASS,StandardScaler mean_/var_ compared with fold-train transformed features.
+fold_5_state,fold_5,Preprocessor state unchanged after validation prediction,True,True,PASS,"Snapshot of categories_, mean_, var_, scale_ before and after predict."
+fold_5_feature_names,fold_5,Coefficient and transformed feature alignment,114,114,PASS,Fitted ColumnTransformer feature names and estimator coefficient vector.
+fold_5_finite,fold_5,Transformed matrices finite,True,True,PASS,Actual fitted preprocessor outputs.
+fold_5_baseline_actual,fold_5,OOF timestamps and actual match Baseline CV,1051,1051,PASS,Timestamp-indexed outer-train OOF rows; actual compared exactly.
+dataset_fingerprint,,Dataset fingerprint matches contract,e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1,e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1,PASS,SHA-256 of processed source file.
+contract_schema,,Confirmed 18-feature schema used,18,18,PASS,Confirmed schema and CV transformer constants.
+oof_count,,OOF observed rows,5251,5251,PASS,Five frozen fold memberships; no imputation.
+oof_unique,,OOF timestamp uniqueness,True,True,PASS,Outer-train fold validation windows do not overlap.
+clipping,,Clipping policy,"max(0, raw_prediction)",True,PASS,Saved predictions compared exactly.
+no_outer_validation_test,,No outer validation/test data loaded,True,True,PASS,"CSV read limited to first 10,437 confirmed outer-train rows; preflight never parses later rows."
+no_tuning,,No tuning or model selection,True,True,PASS,Exactly the fixed 7C.1 LinearRegression configuration.
+metric_recompute,,Fold metrics recompute from saved OOF predictions,True,True,PASS,MAE/RMSE/R2 recalculated from saved rows with rtol=atol=1e-10.
+baseline_target_threshold,,20% Hourly Mean targets match frozen Baseline CV artifact,True,True,PASS,Reference and target MAE checked separately for mean-fold and pooled OOF scopes.

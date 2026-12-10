@@ -1,0 +1,78 @@
+{
+  "step": "9D.1",
+  "status": "PASS",
+  "summary_artifact_ids_read": [
+    "cleaning",
+    "data_quality",
+    "demo_daily",
+    "demo_report",
+    "demo_single",
+    "feature_families",
+    "feature_groups",
+    "limitations",
+    "model_lock",
+    "refit_diagnostics",
+    "refit_report",
+    "split",
+    "test_baselines",
+    "test_metrics",
+    "test_success"
+  ],
+  "summary_artifact_count": 15,
+  "checks": [
+    {
+      "check_id": "source_allowlist_exact",
+      "status": "PASS",
+      "evidence": "15 fixed IDs; no arbitrary path support"
+    },
+    {
+      "check_id": "dataset_summary_finite",
+      "status": "PASS",
+      "evidence": "Integer summary values from saved quality/cleaning reports"
+    },
+    {
+      "check_id": "split_rows_sum_to_dataset",
+      "status": "PASS",
+      "evidence": "Train + Validation + Test equals observed row count"
+    },
+    {
+      "check_id": "split_metadata_complete",
+      "status": "PASS",
+      "evidence": "Date ranges and percentages read from temporal split metadata"
+    },
+    {
+      "check_id": "final_test_scope_isolated",
+      "status": "PASS",
+      "evidence": "Only clipped observed_test_rows summary rows shown"
+    },
+    {
+      "check_id": "baseline_metric_consistency",
+      "status": "PASS",
+      "evidence": "Stored baseline comparison values match stored Final Test metrics"
+    },
+    {
+      "check_id": "selected_method_matches_lock",
+      "status": "PASS",
+      "evidence": "Model lock/refit diagnostics aligned; no deserialization"
+    },
+    {
+      "check_id": "schema_counts_reconciled",
+      "status": "PASS",
+      "evidence": "11 raw + 7 derived parent; 114 is fitted transformed count"
+    },
+    {
+      "check_id": "demo_is_hypothetical",
+      "status": "PASS",
+      "evidence": "Saved 9B.3 outputs only; no ground truth"
+    },
+    {
+      "check_id": "limitations_available",
+      "status": "PASS",
+      "evidence": "Accepted Step 8E limitation register"
+    }
+  ],
+  "dataset_access": 0,
+  "model_deserialization": 0,
+  "prediction_calls": 0,
+  "research_fit_predict_refit": 0
+}

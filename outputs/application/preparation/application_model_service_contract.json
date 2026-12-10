@@ -1,0 +1,29 @@
+{
+  "model_id": "random_forest_reference",
+  "model_family": "RandomForestRegressor",
+  "artifact_path": "outputs/final_evaluation/refit/models/random_forest_reference.joblib",
+  "artifact_size_bytes": 120468067,
+  "artifact_sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "artifact_provenance_status": "PASS",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "environment_compatibility": {
+    "python": true,
+    "scikit-learn": true,
+    "numpy": true,
+    "pandas": true,
+    "joblib": true
+  },
+  "path_policy": "Exact repository-relative path only; no user-supplied path or upload.",
+  "load_protocol": [
+    "Require a future explicit authorization record.",
+    "Resolve the pinned local path under repository root.",
+    "Verify provenance, size, SHA-256, configuration and environment before loading.",
+    "Fail closed on any mismatch; never select a fallback model.",
+    "Load lazily and cache only by model/config/artifact fingerprint."
+  ],
+  "loading_authorized_in_9a": false,
+  "deserialization_performed_in_9a": false,
+  "prediction_performed_in_9a": false
+}

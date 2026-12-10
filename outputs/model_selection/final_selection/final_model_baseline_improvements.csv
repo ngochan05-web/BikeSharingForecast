@@ -1,0 +1,4 @@
+﻿selected_method,reference_method,reference_mae,selected_mae,absolute_mae_reduction,improvement_pct,scope
+random_forest_reference,global_mean,187.74684218016552,90.40283668775157,97.34400549241394,51.84854475421788,outer validation
+random_forest_reference,hourly_mean,134.10333654150375,90.40283668775157,43.70049985375218,32.58718312368557,outer validation
+random_forest_reference,hour_workingday_mean,125.8426423551082,90.40283668775157,35.43980566735662,28.162000577952785,outer validation

@@ -1,0 +1,18 @@
+{
+  "step": "9D.4",
+  "python_runtime": "3.13.7",
+  "installed_versions": {
+    "streamlit": "1.67.0",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "plotly": "7.2.0",
+    "scikit-learn": "1.9.1"
+  },
+  "pandas_requirement_pin": "pandas==3.0.6",
+  "pandas_pin_consistent": false,
+  "pip_check": "PASS",
+  "pip_check_output": "No broken requirements found.",
+  "interpretation": "The Pandas runtime differs from the requirements pin. pip check passed but does not establish exact pin consistency. No package or environment changes were made.",
+  "runtime_tested": "Streamlit application started and rendered through AppTest in current environment.",
+  "blocking": false
+}

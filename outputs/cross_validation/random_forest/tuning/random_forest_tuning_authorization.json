@@ -1,0 +1,18 @@
+{
+  "step": "7D.3",
+  "explicit_user_authorization": true,
+  "authorization_source": "User's explicit Step 7D.3 request in this conversation",
+  "authorization_recorded_at_utc": "2026-12-07T05:09:45.312558+00:00",
+  "candidate_budget": 20,
+  "candidate_fold_budget": 100,
+  "fold_count": 5,
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "contract_fingerprint_sha256": "4c116b78bc6532ea4895d52dac28a84ef757709cd5bac52b7b0ab7f58468604f",
+  "membership_fingerprint_sha256": "c90167b12861146374d3ff2b094849c81e26d817e6c05fcd4bd59d072c3c6945",
+  "candidate_proposal_fingerprint_sha256": "76aef031c36105194af59927f11e3806a8dd5e48167067deca027666b5d53bbc",
+  "outer_train_rows": 10437,
+  "outer_validation_used": false,
+  "test_used": false,
+  "final_model_selection_authorized": false,
+  "academic_acceptance": false
+}

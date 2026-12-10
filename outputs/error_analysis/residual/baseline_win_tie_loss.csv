@@ -1,0 +1,4 @@
+﻿baseline_method,comparison_method,n_samples,win_count,tie_count,loss_count,win_percentage,tie_percentage,loss_percentage,absolute_tolerance,relative_tolerance,count_reconciliation,win_rate_is_accuracy
+global_mean,random_forest_reference,3464,2729,0,735,78.781755196304843,0,21.21824480369515,1e-10,0,PASS,False
+hourly_mean,random_forest_reference,3464,2250,0,1214,64.953810623556592,0,35.046189376443422,1e-10,0,PASS,False
+hour_workingday_mean,random_forest_reference,3464,2140,0,1324,61.778290993071593,0,38.221709006928407,1e-10,0,PASS,False

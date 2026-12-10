@@ -1,0 +1,7 @@
+strategy,split,input_rows,input_features,engineered_features,output_rows,output_features,matrix_type,dtype,finite_check,row_count_preserved,feature_names_unique,fit_scope,validation_status
+linear,train,10437,11,20,10437,116,csr_matrix,float64,True,True,True,train_only,passed
+linear,validation,3478,11,20,3478,116,csr_matrix,float64,True,True,True,train_only,passed
+linear,test,3464,11,20,3464,116,csr_matrix,float64,True,True,True,train_only,passed
+tree,train,10437,11,20,10437,116,csr_matrix,float64,True,True,True,train_only,passed
+tree,validation,3478,11,20,3478,116,csr_matrix,float64,True,True,True,train_only,passed
+tree,test,3464,11,20,3464,116,csr_matrix,float64,True,True,True,train_only,passed

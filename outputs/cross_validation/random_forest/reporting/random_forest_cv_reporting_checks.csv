@@ -1,0 +1,22 @@
+﻿check_id,category,actual,expected,status,evidence
+source_handoff,artifact_validation,True,True,PASS,
+candidate_count,artifact_validation,20,20,PASS,
+candidate_fold_count,artifact_validation,100,100,PASS,
+checkpoint_count,artifact_validation,100,100,PASS,
+tuning_oof_rows,artifact_validation,105020,105020,PASS,
+best_candidate,artifact_validation,rf_cv_017,rf_cv_017,PASS,
+metric_recomputation,artifact_validation,20,20,PASS,All five recomputed metric aggregates per candidate match saved summary at rtol=atol=1e-10
+reference_metric_recomputation,artifact_validation,5251,5251,PASS,Pooled and fold clipped metrics recomputed from saved Reference OOF match its summary at rtol=atol=1e-10
+oof_alignment,artifact_validation,5251,5251,PASS,"RF tuned/reference timestamps, actual, origin and hour index aligned"
+oof_timestamp_recovery,artifact_validation,105020,105020,PASS,Reconstructed from confirmed fold_id + row_identifier membership in memory; original tuning OOF/checkpoint files untouched
+oof_error_consistency,artifact_validation,True,True,PASS,
+rank_preservation,artifact_validation,True,True,PASS,
+student_fields_blank,artifact_validation,True,True,PASS,
+tuned_importance_availability,artifact_validation,False,not available,PASS,No tuned importance artifact; no refit was performed
+no_fit_predict,artifact_validation,True,True,PASS,Reporting code uses read-only artifacts and metric/plot functions only
+execution_audit_rows,artifact_validation,9,9,PASS,"Separates 100 valid evaluations, one failed attempt, two postprocessing failures and unrecorded failed-attempt duration"
+visual_qa,completion_verification,20/20 PNGs inspected on contact sheet; 01_candidate_mae_ranking.png reopened after legend placement change; PNG metadata 300 DPI.,verified before handoff,PASS,20/20 PNGs inspected on contact sheet; 01_candidate_mae_ranking.png reopened after legend placement change; PNG metadata 300 DPI.
+notebook_execution,completion_verification,"Notebook 06: 48 cells, 23 code cells, 23/23 executed without error; old 36 source cells retained; .venv interpreter.",verified before handoff,PASS,"Notebook 06: 48 cells, 23 code cells, 23/23 executed without error; old 36 source cells retained; .venv interpreter."
+full_test_suite,completion_verification,"pytest -v: 524 passed, 0 failed, 0 skipped; 517 previous node IDs retained and 7 added.",verified before handoff,PASS,"pytest -v: 524 passed, 0 failed, 0 skipped; 517 previous node IDs retained and 7 added."
+pip_check,completion_verification,pip check: No broken requirements found.,verified before handoff,PASS,pip check: No broken requirements found.
+protected_sha256,completion_verification,"627 protected paths; 621 unchanged, 6 permitted doc/notebook changes, 0 missing, 0 unexpected",PASS,PASS,Before/after SHA-256 snapshots; comparison case-insensitive; permitted list restricted to 6 docs/Notebook files.

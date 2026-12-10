@@ -1,0 +1,7 @@
+baseline_name,split,n_samples,mae,rmse,r2,r2_status,invalid_prediction_count,fallback_count,fit_scope,evaluation_scope
+global_mean,train,10437,107.08842496388701,134.87730984567995,0.0,defined,0,0,train,train
+hourly_mean,train,10437,65.56836219737791,92.87235871196866,0.5258724836299833,defined,0,0,train,train
+hour_workingday_mean,train,10437,53.050316620645944,77.08920451770774,0.673329935802004,defined,0,0,train,train
+global_mean,validation,3478,187.74684218016552,246.49053941709215,-0.30630802758859743,defined,0,0,train,validation
+hourly_mean,validation,3478,134.10333654150375,187.72719119999326,0.2422962272157584,defined,0,0,train,validation
+hour_workingday_mean,validation,3478,125.8426423551082,169.8010812030036,0.3800937888278436,defined,0,0,train,validation

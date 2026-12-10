@@ -1,0 +1,16 @@
+﻿group,source_requirement,show_sample_count,small_n_rule,student_review
+hour,timestamp-derived,True,n=0 no metric; n=1..29 warning; n>=30 descriptive,PENDING
+weekday,timestamp-derived,True,n=0 no metric; n=1..29 warning; n>=30 descriptive,PENDING
+workingday,scoped metadata-only access required,True,n=0 no metric; n=1..29 warning; n>=30 descriptive,PENDING
+holiday,scoped metadata-only access required,True,n=0 no metric; n=1..29 warning; n>=30 descriptive,PENDING
+month,timestamp-derived,True,n=0 no metric; n=1..29 warning; n>=30 descriptive,PENDING
+season code,scoped metadata-only access required,True,n=0 no metric; n=1..29 warning; n>=30 descriptive,PENDING
+weather category/code,scoped metadata-only access required,True,n=0 no metric; n=1..29 warning; n>=30 descriptive,PENDING
+day_period,timestamp-derived,True,n=0 no metric; n=1..29 warning; n>=30 descriptive,PENDING
+weekend,timestamp-derived,True,n=0 no metric; n=1..29 warning; n>=30 descriptive,PENDING
+hour × workingday,scoped metadata-only access required,True,n=0 no metric; n=1..29 warning; n>=30 descriptive,PENDING
+hour × weekday,scoped metadata-only access required,True,n=0 no metric; n=1..29 warning; n>=30 descriptive,PENDING
+normalized temperature,scoped metadata-only access required,True,n=0 no metric; n=1..29 warning; n>=30 descriptive,PENDING
+normalized humidity,scoped metadata-only access required,True,n=0 no metric; n=1..29 warning; n>=30 descriptive,PENDING
+normalized windspeed,scoped metadata-only access required,True,n=0 no metric; n=1..29 warning; n>=30 descriptive,PENDING
+forecast hour,scoped metadata-only access required,True,n=0 no metric; n=1..29 warning; n>=30 descriptive,PENDING

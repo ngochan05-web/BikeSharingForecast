@@ -1,0 +1,3 @@
+﻿method,mean_fold_mae,population_sd_mae,min_fold_mae,max_fold_mae,mae_range,folds_improved_vs_rf_reference,folds_worsened_vs_rf_reference,folds_meeting_20pct_hourly_target,population_sd_is_confidence_interval
+RF Reference,48.1921813379196,15.9321458696681,29.9728727564103,75.186169521091,45.2132967646808,0,0,,False
+RF Tuned,47.4406372455363,16.2311310920915,30.2468759615385,75.0965033301618,44.8496273686233,4,1,3,False

@@ -1,0 +1,688 @@
+{
+  "step": "9B.3",
+  "technical_acceptance": true,
+  "authorization_records": {
+    "model_reload": "outputs/application/model_service/demo/model_reload_authorization_confirmation.json",
+    "demo_prediction": "outputs/application/model_service/demo/demo_prediction_authorization_confirmation.json",
+    "csv_export_policy_source": "outputs/application/model_service/preparation/application_decision_confirmation_9b1.json"
+  },
+  "model_id": "random_forest_reference",
+  "artifact_path": "outputs/final_evaluation/refit/models/random_forest_reference.joblib",
+  "artifact_sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "runtime_inspection": {
+    "model_id": "random_forest_reference",
+    "object_type": "sklearn.pipeline.Pipeline",
+    "pipeline_steps": [
+      {
+        "name": "preprocessing",
+        "class": "sklearn.pipeline.Pipeline"
+      },
+      {
+        "name": "regressor",
+        "class": "sklearn.ensemble._forest.RandomForestRegressor"
+      }
+    ],
+    "component_paths": [
+      {
+        "path": "pipeline",
+        "class": "sklearn.pipeline.Pipeline"
+      },
+      {
+        "path": "pipeline.preprocessing",
+        "class": "sklearn.pipeline.Pipeline"
+      },
+      {
+        "path": "pipeline.preprocessing.feature_engineering",
+        "class": "src.cv_feature_engineering.CVFeatureEngineer"
+      },
+      {
+        "path": "pipeline.preprocessing.preprocessor",
+        "class": "sklearn.compose._column_transformer.ColumnTransformer"
+      },
+      {
+        "path": "pipeline.preprocessing.preprocessor.categorical",
+        "class": "sklearn.preprocessing._encoders.OneHotEncoder"
+      },
+      {
+        "path": "pipeline.preprocessing.preprocessor.numerical",
+        "class": "sklearn.preprocessing._function_transformer.FunctionTransformer"
+      },
+      {
+        "path": "pipeline.preprocessing.preprocessor.binary",
+        "class": "sklearn.preprocessing._function_transformer.FunctionTransformer"
+      },
+      {
+        "path": "pipeline.regressor",
+        "class": "sklearn.ensemble._forest.RandomForestRegressor"
+      }
+    ],
+    "feature_engineering_path": "pipeline.preprocessing.feature_engineering",
+    "preprocessor_path": "pipeline.preprocessing.preprocessor",
+    "estimator_path": "pipeline.regressor",
+    "estimator_class": "sklearn.ensemble._forest.RandomForestRegressor",
+    "configuration": {
+      "bootstrap": true,
+      "criterion": "squared_error",
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "n_estimators": 100,
+      "n_jobs": 2,
+      "random_state": 42
+    },
+    "fitted_state": {
+      "n_estimators": 100,
+      "n_estimators_fitted": 100,
+      "n_features_in": 114,
+      "fitted": true
+    },
+    "raw_feature_count": 11,
+    "raw_feature_names": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "parent_feature_count": 18,
+    "parent_feature_names": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "day_period",
+      "hour_workingday"
+    ],
+    "transformed_feature_count": 114,
+    "transformed_feature_names": [
+      "categorical__season_1",
+      "categorical__season_2",
+      "categorical__season_3",
+      "categorical__season_4",
+      "categorical__mnth_1",
+      "categorical__mnth_2",
+      "categorical__mnth_3",
+      "categorical__mnth_4",
+      "categorical__mnth_5",
+      "categorical__mnth_6",
+      "categorical__mnth_7",
+      "categorical__mnth_8",
+      "categorical__mnth_9",
+      "categorical__mnth_10",
+      "categorical__mnth_11",
+      "categorical__mnth_12",
+      "categorical__hr_0",
+      "categorical__hr_1",
+      "categorical__hr_2",
+      "categorical__hr_3",
+      "categorical__hr_4",
+      "categorical__hr_5",
+      "categorical__hr_6",
+      "categorical__hr_7",
+      "categorical__hr_8",
+      "categorical__hr_9",
+      "categorical__hr_10",
+      "categorical__hr_11",
+      "categorical__hr_12",
+      "categorical__hr_13",
+      "categorical__hr_14",
+      "categorical__hr_15",
+      "categorical__hr_16",
+      "categorical__hr_17",
+      "categorical__hr_18",
+      "categorical__hr_19",
+      "categorical__hr_20",
+      "categorical__hr_21",
+      "categorical__hr_22",
+      "categorical__hr_23",
+      "categorical__weekday_0",
+      "categorical__weekday_1",
+      "categorical__weekday_2",
+      "categorical__weekday_3",
+      "categorical__weekday_4",
+      "categorical__weekday_5",
+      "categorical__weekday_6",
+      "categorical__weathersit_1",
+      "categorical__weathersit_2",
+      "categorical__weathersit_3",
+      "categorical__weathersit_4",
+      "categorical__day_period_afternoon",
+      "categorical__day_period_evening",
+      "categorical__day_period_morning",
+      "categorical__day_period_night",
+      "categorical__hour_workingday_h00_w0",
+      "categorical__hour_workingday_h00_w1",
+      "categorical__hour_workingday_h01_w0",
+      "categorical__hour_workingday_h01_w1",
+      "categorical__hour_workingday_h02_w0",
+      "categorical__hour_workingday_h02_w1",
+      "categorical__hour_workingday_h03_w0",
+      "categorical__hour_workingday_h03_w1",
+      "categorical__hour_workingday_h04_w0",
+      "categorical__hour_workingday_h04_w1",
+      "categorical__hour_workingday_h05_w0",
+      "categorical__hour_workingday_h05_w1",
+      "categorical__hour_workingday_h06_w0",
+      "categorical__hour_workingday_h06_w1",
+      "categorical__hour_workingday_h07_w0",
+      "categorical__hour_workingday_h07_w1",
+      "categorical__hour_workingday_h08_w0",
+      "categorical__hour_workingday_h08_w1",
+      "categorical__hour_workingday_h09_w0",
+      "categorical__hour_workingday_h09_w1",
+      "categorical__hour_workingday_h10_w0",
+      "categorical__hour_workingday_h10_w1",
+      "categorical__hour_workingday_h11_w0",
+      "categorical__hour_workingday_h11_w1",
+      "categorical__hour_workingday_h12_w0",
+      "categorical__hour_workingday_h12_w1",
+      "categorical__hour_workingday_h13_w0",
+      "categorical__hour_workingday_h13_w1",
+      "categorical__hour_workingday_h14_w0",
+      "categorical__hour_workingday_h14_w1",
+      "categorical__hour_workingday_h15_w0",
+      "categorical__hour_workingday_h15_w1",
+      "categorical__hour_workingday_h16_w0",
+      "categorical__hour_workingday_h16_w1",
+      "categorical__hour_workingday_h17_w0",
+      "categorical__hour_workingday_h17_w1",
+      "categorical__hour_workingday_h18_w0",
+      "categorical__hour_workingday_h18_w1",
+      "categorical__hour_workingday_h19_w0",
+      "categorical__hour_workingday_h19_w1",
+      "categorical__hour_workingday_h20_w0",
+      "categorical__hour_workingday_h20_w1",
+      "categorical__hour_workingday_h21_w0",
+      "categorical__hour_workingday_h21_w1",
+      "categorical__hour_workingday_h22_w0",
+      "categorical__hour_workingday_h22_w1",
+      "categorical__hour_workingday_h23_w0",
+      "categorical__hour_workingday_h23_w1",
+      "numerical__temp",
+      "numerical__atemp",
+      "numerical__hum",
+      "numerical__windspeed",
+      "numerical__hour_sin",
+      "numerical__hour_cos",
+      "numerical__month_sin",
+      "numerical__month_cos",
+      "binary__holiday",
+      "binary__workingday",
+      "binary__is_weekend"
+    ],
+    "preprocessing": {
+      "encoder_name": "categorical",
+      "handle_unknown": "ignore",
+      "drop": null,
+      "categories": {
+        "season": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "mnth": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "hr": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23"
+        ],
+        "weekday": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "weathersit": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "day_period": [
+          "afternoon",
+          "evening",
+          "morning",
+          "night"
+        ],
+        "hour_workingday": [
+          "h00_w0",
+          "h00_w1",
+          "h01_w0",
+          "h01_w1",
+          "h02_w0",
+          "h02_w1",
+          "h03_w0",
+          "h03_w1",
+          "h04_w0",
+          "h04_w1",
+          "h05_w0",
+          "h05_w1",
+          "h06_w0",
+          "h06_w1",
+          "h07_w0",
+          "h07_w1",
+          "h08_w0",
+          "h08_w1",
+          "h09_w0",
+          "h09_w1",
+          "h10_w0",
+          "h10_w1",
+          "h11_w0",
+          "h11_w1",
+          "h12_w0",
+          "h12_w1",
+          "h13_w0",
+          "h13_w1",
+          "h14_w0",
+          "h14_w1",
+          "h15_w0",
+          "h15_w1",
+          "h16_w0",
+          "h16_w1",
+          "h17_w0",
+          "h17_w1",
+          "h18_w0",
+          "h18_w1",
+          "h19_w0",
+          "h19_w1",
+          "h20_w0",
+          "h20_w1",
+          "h21_w0",
+          "h21_w1",
+          "h22_w0",
+          "h22_w1",
+          "h23_w0",
+          "h23_w1"
+        ]
+      },
+      "sparse_output": true,
+      "transformer_groups": {
+        "categorical": [
+          "season",
+          "mnth",
+          "hr",
+          "weekday",
+          "weathersit",
+          "day_period",
+          "hour_workingday"
+        ],
+        "numerical": [
+          "temp",
+          "atemp",
+          "hum",
+          "windspeed",
+          "hour_sin",
+          "hour_cos",
+          "month_sin",
+          "month_cos"
+        ],
+        "binary": [
+          "holiday",
+          "workingday",
+          "is_weekend"
+        ]
+      }
+    },
+    "feature_importance": {
+      "count": 114,
+      "sum": 1.0,
+      "min": 4.067921380531264e-07,
+      "max": 0.26807778857078873,
+      "max_absolute_difference_from_saved": 0.0,
+      "max_parent_difference_from_saved": 0.0,
+      "comparison_tolerance": {
+        "rtol": 1e-10,
+        "atol": 1e-10
+      }
+    },
+    "tree_diagnostics": {
+      "tree_count": 100,
+      "depth_min": 30,
+      "depth_median": 34.5,
+      "depth_mean": 34.79,
+      "depth_max": 44,
+      "node_count_min": 16531,
+      "node_count_mean": 16726.28,
+      "node_count_max": 16925,
+      "leaf_count_min": 8266,
+      "leaf_count_mean": 8363.64,
+      "leaf_count_max": 8463
+    },
+    "model_mutated": false,
+    "predict_called": false,
+    "transform_called": false,
+    "fit_called": false,
+    "fit_transform_called": false,
+    "partial_fit_called": false
+  },
+  "acceptance_checks": [
+    {
+      "check_id": "9b2_technical_handoff",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "9B.2 runtime inspection is accepted; its load grant remains consumed and prediction was not granted there."
+    },
+    {
+      "check_id": "9b2_acceptance_report",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Historical 9B.2 report records exactly one load and no predictions."
+    },
+    {
+      "check_id": "final_model_lineage",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Lock, final refit, acceptance and canonical contract identify the Random Forest Reference."
+    },
+    {
+      "check_id": "fresh_9b3_load_authorization",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "New DEC12 record authorizes only one load; no 9B.3 load attempt was consumed."
+    },
+    {
+      "check_id": "fresh_9b3_prediction_authorization",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "New DEC13 record permits exactly one single-row call and one 24-row batch."
+    },
+    {
+      "check_id": "dec14_export_policy",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Existing DEC14 confirmation allows app-only export; no historical record is replaced."
+    },
+    {
+      "check_id": "trusted_model_bytes",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Registered artifact bytes, canonical contract and final-refit manifest agree."
+    },
+    {
+      "check_id": "environment_compatibility",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Model verifier matched recorded Python/sklearn/NumPy/pandas/joblib versions; SciPy 1.18.1 matches requirements, with no direct historical sidecar comparison."
+    },
+    {
+      "check_id": "fixture_validation",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Both saved synthetic fixtures pass canonical schema, calendar and horizon checks."
+    },
+    {
+      "check_id": "no_research_or_data_scope",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Research, refit, dataset and external capabilities remain denied; load/predict grants are separate."
+    },
+    {
+      "check_id": "single_hour_prediction_and_export",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "one actual pipeline prediction; rows=1; aligned identities/timestamps; finite; clipped; full-precision CSV round-trip"
+    },
+    {
+      "check_id": "daily_scenario_prediction_and_export",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "one actual pipeline prediction; rows=24; aligned identities/timestamps; finite; clipped; full-precision CSV round-trip"
+    },
+    {
+      "check_id": "runtime_model_inspection",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Attribute-only inspection after the fresh 9B.3 load; no standalone transform/predict."
+    },
+    {
+      "check_id": "runtime_configuration_and_schema",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "11 raw, 18 parent, 114 transformed; RF fitted trees=100"
+    },
+    {
+      "check_id": "one_time_load_budget",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "attempts=1; successes=1; failures=0"
+    },
+    {
+      "check_id": "two_call_prediction_budget",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "attempts=2; successes=2; failures=0"
+    },
+    {
+      "check_id": "exact_25_results",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "single=1; daily=24; total=25"
+    },
+    {
+      "check_id": "model_bytes_unchanged",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "sha256 before=0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a; after=0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a"
+    },
+    {
+      "check_id": "research_data_scope",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "No research fit/predict/refit, dataset access, target access, or external API call."
+    },
+    {
+      "check_id": "no_accuracy_metrics_without_ground_truth",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Hypothetical fixture predictions are not compared with actual demand; no MAE/RMSE/R2 computed."
+    },
+    {
+      "check_id": "demo_figure_created",
+      "status": "PASS",
+      "blocking": false,
+      "evidence": "One 300-DPI chart generated from saved 24-row demo prediction output."
+    },
+    {
+      "check_id": "figure_visual_qa",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Opened and inspected rendered PNG; title, both axis labels, 24 hourly points and synthetic-assumption note legible."
+    }
+  ],
+  "single_hour_prediction": [
+    {
+      "timestamp": "2026-06-15T08:00:00",
+      "forecast_origin": "2026-06-15T00:00:00",
+      "forecast_hour_index": 8,
+      "method_id": "random_forest_reference",
+      "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+      "raw_prediction": 606.51,
+      "clipped_prediction": 606.51,
+      "weather_source_or_scenario": "synthetic_hypothetical_june_weekday",
+      "assumption_label": "Synthetic technical assumption only; not observed weather, a weather forecast, or ground-truth demand. Season code is supplied explicitly; no date-to-season inference is made.",
+      "row_identity": "synthetic_single_000"
+    }
+  ],
+  "daily_scenario_prediction_count": 24,
+  "daily_scenario_summary": {
+    "scenario_id": "fixed_origin_24_hour",
+    "scenario_label": "synthetic_hypothetical_june_weekday",
+    "assumption_label": "Synthetic technical assumption only; not observed weather, a weather forecast, or ground-truth demand. Season code is supplied explicitly; no date-to-season inference is made.",
+    "model_id": "random_forest_reference",
+    "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+    "prediction_rows": 24,
+    "predicted_total_rentals_24h": 5749.43,
+    "mean_hourly_prediction": 239.55958333333334,
+    "minimum_hourly_prediction": 6.31,
+    "maximum_hourly_prediction": 691.99,
+    "peak_predicted_hour": 17,
+    "lowest_predicted_hour": 3,
+    "top_three_predicted_hours": [
+      17,
+      18,
+      8
+    ],
+    "tie_policy": "For equal values, choose smaller forecast_hour_index first.",
+    "ground_truth_available": false,
+    "accuracy_metrics_computed": false,
+    "units": "predicted system-wide rentals over 24 hours; not bikes to dispatch"
+  },
+  "execution": {
+    "step": "9B.3",
+    "actual_model_deserialization_attempts": 1,
+    "actual_successful_model_deserializations": 1,
+    "actual_model_loading_failures": 0,
+    "actual_demo_predict_attempts": 2,
+    "actual_successful_demo_predict_calls": 2,
+    "actual_demo_prediction_failures": 0,
+    "single_hour_prediction_rows": 1,
+    "24_hour_prediction_rows": 24,
+    "total_prediction_rows": 25,
+    "automatic_retries": 0,
+    "research_fit_calls": 0,
+    "research_predict_calls": 0,
+    "research_refit_calls": 0,
+    "standalone_research_preprocessing_transform_calls": 0,
+    "dataset_access_calls": 0,
+    "external_api_calls": 0,
+    "pipeline_internal_preprocessing_during_predict": 2,
+    "model_sha256_before": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+    "model_sha256_after": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+    "model_artifact_unchanged": true,
+    "model_reference_released": true,
+    "model_loading_duration_seconds": 0.7271340999996028,
+    "model_reload_ledger": {
+      "step": "9B.3",
+      "status": "succeeded",
+      "model_id": "random_forest_reference",
+      "model_sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+      "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+      "max_deserialization_attempts": 1,
+      "attempt_number": 1,
+      "automatic_retry": false
+    },
+    "prediction_attempt_ledgers": [
+      {
+        "step": "9B.3",
+        "status": "succeeded",
+        "attempt_number": 1,
+        "row_count": 1,
+        "scenario_id": "single_hour",
+        "automatic_retry": false,
+        "prediction_call_authorized": true,
+        "error": null
+      },
+      {
+        "step": "9B.3",
+        "status": "succeeded",
+        "attempt_number": 2,
+        "row_count": 24,
+        "scenario_id": "fixed_origin_24_hour",
+        "automatic_retry": false,
+        "prediction_call_authorized": true,
+        "error": null
+      }
+    ],
+    "prediction_errors": []
+  },
+  "csv_outputs_app_only": true,
+  "visual_qa": "PASS",
+  "inherited_provenance_pending": [
+    "historical_step7_digest_gap",
+    "gradient_boosting_temporary_log_provenance",
+    "dataset_fresh_sha_not_reverified"
+  ],
+  "scipy_sidecar_limitation": "SciPy current version matched requirements.txt; historical sidecar lacks SciPy version.",
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "dataset_access_authorized": false,
+  "model_selection_reopened": false,
+  "test_evaluation_reopened": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "prediction_shapes": {
+    "single_hour": {
+      "input": [
+        1,
+        11
+      ],
+      "output": [
+        1
+      ]
+    },
+    "fixed_origin_24_hour": {
+      "input": [
+        24,
+        11
+      ],
+      "output": [
+        24
+      ]
+    }
+  },
+  "prediction_diagnostics": {
+    "negative_raw_prediction_count": 0,
+    "clipping_changed_prediction_count": 0,
+    "total_prediction_rows": 25,
+    "all_predictions_finite": true,
+    "all_clipped_nonnegative": true
+  }
+}

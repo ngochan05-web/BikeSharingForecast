@@ -1,0 +1,5 @@
+check_id,status,evidence
+missing_or_invalid_artifact_fail_closed,PASS,"Existing summary service tests cover missing, invalid schema, and checksum cases."
+restricted_and_unknown_artifact_rejection,PASS,14 remediation tests retained and relevant negative tests passed.
+page_errors_do_not_leak_to_other_routes,PASS,AppTest navigation across the seven routes completed without exceptions.
+no_hardcoded_research_fallback,PASS,Dashboard/Dataset/Analytics contract tests verify accepted sources and no summary fallback.

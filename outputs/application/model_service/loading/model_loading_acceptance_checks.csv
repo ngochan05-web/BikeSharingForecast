@@ -1,0 +1,18 @@
+check_id,status,blocking,evidence
+9b1_handoff,PASS,True,9B.1 handoff permits only authorization review
+authorization_record,PASS,True,Explicit DEC12 confirmation is scoped to one 9B.2 load
+prediction_remains_denied,PASS,True,DEC13 remains false; prediction permission is independent
+one_time_ledger_unused,PASS,True,No 9B.2 deserialization attempt has been recorded
+trusted_model_lineage,PASS,True,"Lock, refit protocol/report, sidecar and 7G.6 acceptance point to the final RF Reference"
+registered_artifact,PASS,True,Application registry and verified refit manifest agree
+environment_sidecar_versions,PASS,True,Python/sklearn/NumPy/pandas/joblib match saved sidecar
+scipy_requirement,PASS,True,Installed SciPy matches requirements.txt; sidecar has no SciPy field
+custom_transformer_imports,PASS,True,Saved custom transformer module paths import without loading model
+scipy_direct_sidecar_version,PENDING,False,"Current SciPy matches requirements.txt; sidecar does not record a SciPy version, so there is no direct sidecar comparison."
+authorized_model_deserialization,PASS,True,attempts=1; successes=1; failures=0; error=None
+runtime_inspection,PASS,True,Attribute-only runtime inspection completed
+prediction_not_authorized,PASS,True,DEC13 remains denied after model loading
+model_bytes_unchanged,PASS,True,post-load SHA-256=0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a
+saved_runtime_diagnostics,PASS,True,Compared runtime tree/preprocessing/importance values to sidecar and refit diagnostics; tolerance 1e-10
+feature_importance_alignment,PASS,True,"{'count': 114, 'sum': 1.0, 'min': 4.067921380531264e-07, 'max': 0.26807778857078873, 'max_absolute_difference_from_saved': 0.0, 'max_parent_difference_from_saved': 0.0, 'comparison_tolerance': {'rtol': 1e-10, 'atol': 1e-10}}"
+configuration_and_schema_reconciliation,PASS,True,"11 raw, 18 parent, 114 transformed features and locked estimator settings"

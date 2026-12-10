@@ -1,0 +1,28 @@
+{
+  "step": "8B handoff",
+  "step7_technical_acceptance": true,
+  "error_analysis_protocol_prepared": true,
+  "error_metric_contract_prepared": true,
+  "error_analysis_source_registry_prepared": true,
+  "error_analysis_group_registry_prepared": true,
+  "error_analysis_visualization_plan_prepared": true,
+  "ready_for_residual_analysis_protocol_review": true,
+  "protocol_confirmation_pending": true,
+  "ready_for_residual_analysis_execution": false,
+  "residual_analysis_complete": false,
+  "grouped_error_analysis_complete": false,
+  "feature_importance_analysis_complete": false,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "research_dataset_access_authorized": false,
+  "model_selection_reopened": false,
+  "test_evaluation_reopened": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "inherited_nonblocking_pending": [
+    "Student academic interpretation",
+    "Historical 7F SHA before digests",
+    "Gradient Boosting temporary-log provenance"
+  ],
+  "pending_group_protocol_confirmation": true
+}

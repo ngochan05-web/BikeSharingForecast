@@ -1,0 +1,5 @@
+﻿stage,source,rows,student_review_fields,nonblank_student_field_counts
+8B,outputs/error_analysis/residual/residual_analysis_observations.csv,43,"['student_interpretation', 'student_reviewer', 'academic_review_status']","{'student_interpretation': 0, 'student_reviewer': 0, 'academic_review_status': 43}"
+8C,outputs/error_analysis/grouped/grouped_error_analysis_observations.csv,8,"['student_interpretation', 'student_reviewer', 'academic_review_status']","{'student_interpretation': 0, 'student_reviewer': 0, 'academic_review_status': 8}"
+8D,outputs/error_analysis/interpretation/model_interpretation_observations.csv,5,"['student_interpretation', 'student_reviewer', 'academic_review_status']","{'student_interpretation': 0, 'student_reviewer': 0, 'academic_review_status': 5}"
+8E,outputs/error_analysis/limitations/research_limitations_observations.csv,7,"['student_interpretation', 'student_reviewer', 'academic_review_status']","{'student_interpretation': 0, 'student_reviewer': 0, 'academic_review_status': 7}"

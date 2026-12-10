@@ -1,0 +1,68 @@
+{
+  "step": "7E.5.1",
+  "verified": true,
+  "source_file": "src/gradient_boosting_cv_reporting.py",
+  "function": "build_report",
+  "old_expression": "len(s[\"fold\"])",
+  "old_field": "report[\"source_artifact_verification\"][\"logical_evaluations\"]",
+  "input_schema": {
+    "proposal_columns": [
+      "candidate_id",
+      "candidate_role",
+      "configuration_json",
+      "configuration_fingerprint",
+      "generation_seed",
+      "selection_basis"
+    ],
+    "confirmed_fold_id_source": "outputs/cross_validation/temporal_cv_fold_summary.csv",
+    "fold_metric_columns": [
+      "candidate_id",
+      "candidate_role",
+      "configuration_fingerprint",
+      "fold_id",
+      "n_samples",
+      "prediction_type",
+      "mae",
+      "rmse",
+      "r2",
+      "r2_status",
+      "prediction_policy",
+      "evaluation_scope"
+    ],
+    "fold_metric_rows": 300,
+    "candidate_count": 30,
+    "confirmed_fold_count": 5,
+    "unique_candidate_fold_pairs": 150,
+    "prediction_variant_counts": {
+      "clipped": 150,
+      "raw": 150
+    }
+  },
+  "root_cause": "The report used the row count of the fold metrics table. That table contains one raw and one clipped metric row per candidate-fold pair, so len(fold)=300 while the number of unique candidate_id/fold_id identities is 150.",
+  "validated_logic": "Validate the exact proposal candidate set ? confirmed fold set ? {raw, clipped}; reject duplicates, unknown candidates/folds, missing variants/pairs, and execution-log coverage/accounting mismatches; then use unique validated candidate-fold identities for logical_evaluations and retain metric row counts separately.",
+  "execution_accounting": {
+    "logical_evaluations": 150,
+    "successful_tuning_research_fits_total": 145,
+    "successful_tuning_research_predicts_total": 145,
+    "reference_reuse_count": 5,
+    "resume_checkpoint_reuse_count": 145,
+    "raw_metric_rows": 150,
+    "clipped_metric_rows": 150,
+    "total_metric_rows": 300,
+    "oof_rows": 157530
+  },
+  "affected_consumers": [
+    "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_final_report.json",
+    "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_acceptance_checks.csv",
+    "outputs/cross_validation/gradient_boosting/acceptance/step7f_handoff.json",
+    "docs/gradient_boosting_cv_reporting.md",
+    "docs/gradient_boosting_cv_acceptance.md",
+    "docs/project_progress.md",
+    "docs/AI_USAGE.md",
+    "README.md"
+  ],
+  "reporting_implementation_consumer": "src/gradient_boosting_cv_acceptance.py reads the report field and marks a reporting check FAIL when it differs from the execution log count.",
+  "random_forest_linear_helper_review": "Random Forest and Linear Regression reporting modules do not import or call the Gradient Boosting reporting logical-evaluation helper; no shared counter was found.",
+  "research_data_changed": false,
+  "research_fit_predict_during_correction": false
+}

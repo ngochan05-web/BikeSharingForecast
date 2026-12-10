@@ -1,0 +1,123 @@
+{
+  "contract_id": "bikeflow_model_evaluation_data_contract",
+  "contract_version": "1.0",
+  "status": "verified_from_allowlisted_artifacts",
+  "model_identifier": "random_forest_reference",
+  "model_display_name": "Random Forest Reference",
+  "geography": "Washington D.C., Hoa K?",
+  "period": "2011?2012",
+  "research_execution_authorized": false,
+  "model_deserialization_authorized": false,
+  "prediction_authorized": false,
+  "schema_stages": {
+    "raw": 11,
+    "engineered": 7,
+    "parent": 18,
+    "transformed": 114,
+    "historical_candidate": 20
+  },
+  "scopes": [
+    "Initial Train",
+    "Initial Validation",
+    "Temporal CV mean fold",
+    "pooled OOF summary",
+    "Outer Validation",
+    "Final Test",
+    "Final Test aggregate Error Analysis",
+    "final model MDI"
+  ],
+  "metric_definitions": {
+    "MAE": "mean absolute error, lower is better, rentals/hour",
+    "RMSE": "root mean squared error, lower is better, rentals/hour",
+    "R2": "coefficient of determination; may be negative; not accuracy",
+    "Bias": "mean residual using actual minus clipped prediction",
+    "MedianAE": "median absolute error",
+    "WAPE": "sum absolute error / sum actual, percent",
+    "mean_fold_MAE": "mean across accepted folds; SD is not a confidence interval"
+  },
+  "presentation_policy": {
+    "retain_full_precision": true,
+    "round_only_for_display": true,
+    "no_recomputation": true,
+    "keep_scopes_separate": true
+  },
+  "stages": [
+    {
+      "stage": "Step 6 initial comparison",
+      "scope": "initial Train/Validation",
+      "status": "TECHNICAL_SUMMARY_AVAILABLE_ACADEMIC_REVIEW_PENDING",
+      "sources": [
+        "initial_model_metrics",
+        "initial_model_report"
+      ],
+      "initial_comparison_completed": true,
+      "academic_acceptance": "PENDING"
+    },
+    {
+      "stage": "Step 7 CV",
+      "sources": [
+        "baseline_cv_summary",
+        "rf_cv_summary",
+        "gb_reference_summary",
+        "gb_cv_method_comparison"
+      ]
+    },
+    {
+      "stage": "Step 7 tuning",
+      "sources": [
+        "rf_tuning_ranking",
+        "tuning_report",
+        "gb_tuning_ranking",
+        "gb_tuning_report"
+      ]
+    },
+    {
+      "stage": "Step 7 selection",
+      "sources": [
+        "selection_decision",
+        "selection_comparison",
+        "configuration_lock"
+      ]
+    },
+    {
+      "stage": "Step 7 Final Test",
+      "source": "final_test_metrics",
+      "scope": "observed_test_rows"
+    },
+    {
+      "stage": "Step 8 aggregate error analysis",
+      "sources": [
+        "residual_metrics",
+        "residual_statistics",
+        "prediction_direction",
+        "error_concentration",
+        "group summaries"
+      ]
+    },
+    {
+      "stage": "Step 8 MDI",
+      "sources": [
+        "feature_family",
+        "parent_importance",
+        "transformed_importance"
+      ]
+    }
+  ],
+  "provenance_policy": {
+    "allowlist_path": "outputs/application/model_evaluation/model_evaluation_artifact_source_registry.json",
+    "allowlist_sha256": "0f213ea69cd0ae5bf51a2b18d1c46f0e5fc11fc86b167618e740a959967665a5",
+    "checksum_before_parse": true,
+    "authorization_before_content_io": true
+  },
+  "limitations": [
+    "2011?2012 Washington D.C. historical data",
+    "no validation for HCMC or 2026?2028",
+    "observed weather is not forecast weather",
+    "gap=0 depends on label availability assumption",
+    "Outer Validation was used during development; tuning has selection bias",
+    "Final Test remains locked",
+    "MDI is not causal",
+    "hourly aggregate rentals do not support station-level dispatch",
+    "historical ANA-47 FAIL retained with narrow documented exception"
+  ]
+}

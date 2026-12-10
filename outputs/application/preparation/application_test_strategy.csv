@@ -1,0 +1,13 @@
+﻿test_id,test_type,scope,fixture_or_method,planned_step,research_model_load_allowed,research_prediction_allowed
+TEST01,Unit,"Schema order, domains, finite values, forbidden columns",Synthetic DataFrame,9A/9B,False,False
+TEST02,Artifact integrity,"Pinned path, checksum match, path traversal and mismatch",Temporary synthetic files/mocks,9B,False,False
+TEST03,Authorization,Model load/prediction unavailable unless separately authorized,Synthetic handoff,9A/9B,False,False
+TEST04,Model service,Cache key tied to artifact/config fingerprint; no arbitrary upload,Mock loader only; no research artifact,9B,False,False
+TEST05,Prediction contract,"Row/timestamp identity, raw/clipped result consistency",Synthetic values only,9B,False,False
+TEST06,Calendar,Date/hour/weekday agreement and explicit season/holiday policy,Synthetic calendar rows,9B,False,False
+TEST07,Weather,Normalized value input and forecast/scenario provenance labels,Synthetic payloads,9B,False,False
+TEST08,UI smoke/navigation,Seven pages render without loading model by default,Streamlit test client or browser,9C+,False,False
+TEST09,Export,"Schema, timestamps, metadata, safe values, application-only destination",Synthetic outputs,9C+,False,False
+TEST10,Offline/security,"No network calls, path traversal, unsafe artifact upload",Mocks/static checks,9B+,False,False
+TEST11,Integration,Approved artifact service and authorized model service together,Dedicated disposable fixture,After authorization,False,False
+TEST12,Regression,Existing research artifacts and 928 prior pytest node IDs preserved,Protected SHA and pytest inventory,9A,False,False

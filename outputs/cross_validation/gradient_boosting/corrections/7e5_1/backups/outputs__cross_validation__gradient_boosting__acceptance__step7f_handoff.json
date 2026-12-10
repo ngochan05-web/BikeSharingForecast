@@ -1,0 +1,43 @@
+{
+  "step": "7F handoff",
+  "gradient_boosting_cv_technical_acceptance": false,
+  "ready_for_final_model_comparison_preparation": false,
+  "ready_for_outer_validation_execution": false,
+  "ready_for_final_model_selection": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "outer_validation_evaluated": false,
+  "test_evaluated": false,
+  "final_model_selected": false,
+  "final_model_refitted": false,
+  "readiness_blockers": [
+    "7E.4 report's source_artifact_verification.logical_evaluations is 300, while tuning execution log and candidate×fold inventory establish 150. The 300 corresponds to raw/clipped metric rows. The source report was not modified; a corrected 7E.4 reporting artifact is required before technical handoff."
+  ],
+  "evidence": {
+    "baseline_cv": "outputs/cross_validation/baselines/",
+    "linear_regression_cv": "outputs/cross_validation/linear_regression/",
+    "random_forest_reference": "outputs/cross_validation/random_forest/reference/",
+    "random_forest_tuned": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_rf_cv_017_oof_recovered.csv",
+    "gradient_boosting_reference": "outputs/cross_validation/gradient_boosting/reference/",
+    "gradient_boosting_tuned": "outputs/cross_validation/gradient_boosting/tuning/",
+    "confirmed_feature_schema": "outputs/cross_validation/cv_feature_schema_confirmed.json",
+    "confirmed_cv_contract": "outputs/cross_validation/temporal_cv_contract_confirmed.json",
+    "fold_membership": "outputs/cross_validation/temporal_cv_membership.csv",
+    "acceptance_report": "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_final_report.json"
+  },
+  "known_limitations": [
+    "Candidate ranking and scores use the same five folds, so selection bias applies.",
+    "Only five expanding temporal folds; these are not independent inferential samples.",
+    "Observed historical weather is not forecast weather available at forecast origin.",
+    "Gap=0 depends on the group's label availability assumption, not verified vendor publication timing.",
+    "The 18-feature schema is confirmed for CV but is not final feature selection.",
+    "No independent outer validation or test evaluation.",
+    "Tuned feature importance is unavailable without refitting; Reference importance cannot stand in for it.",
+    "Results from Washington, D.C. 2011–2012 do not establish performance in Vietnam or 2026–2028."
+  ],
+  "pending_academic_decisions": [
+    "Student interpretations of metrics, hyperparameters, fold variation, selection bias, weather, gap, and generalization.",
+    "Student feature decisions and final model choice.",
+    "Academic acceptance and operational readiness remain false."
+  ]
+}

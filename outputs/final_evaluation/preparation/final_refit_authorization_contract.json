@@ -1,0 +1,8 @@
+{
+  "authorization_type": "final_refit",
+  "authorized": false,
+  "scope_if_later_authorized": "fit 3 baselines and locked RF Reference on Development only",
+  "does_not_authorize_test_target_access": true,
+  "retry_authorized": false,
+  "requires_explicit_group_confirmation": true
+}

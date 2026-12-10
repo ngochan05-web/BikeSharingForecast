@@ -1,0 +1,18 @@
+{
+  "model_id": "random_forest_reference",
+  "artifact_path": "outputs/final_evaluation/refit/models/random_forest_reference.joblib",
+  "artifact_size_bytes": 120468067,
+  "sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "registered_artifact": {
+    "artifact_id": "final_model_bytes",
+    "relative_path": "outputs/final_evaluation/refit/models/random_forest_reference.joblib",
+    "size_bytes": 120468067,
+    "sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+    "deserialized": false
+  },
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "verified_before_deserialization": true,
+  "verified_payload_bytes_were_deserialized": true
+}

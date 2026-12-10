@@ -1,0 +1,24 @@
+﻿Kiểm tra,Số lượng,Trạng thái,Bằng chứng
+Missing values trong bản ghi,0,PASS,Báo cáo chất lượng Bước 2
+Dòng trùng hoàn toàn,0,PASS,Báo cáo chất lượng Bước 2
+Identifier instant trùng,0,PASS,Báo cáo chất lượng Bước 2
+Timestamp trùng,0,PASS,Báo cáo chất lượng Bước 2
+Timestamp không hợp lệ,0,PASS,Báo cáo chất lượng Bước 2
+Miền giá trị: season,0,PASS,Domain checks đã lưu
+Miền giá trị: yr,0,PASS,Domain checks đã lưu
+Miền giá trị: mnth,0,PASS,Domain checks đã lưu
+Miền giá trị: hr,0,PASS,Domain checks đã lưu
+Miền giá trị: holiday,0,PASS,Domain checks đã lưu
+Miền giá trị: weekday,0,PASS,Domain checks đã lưu
+Miền giá trị: workingday,0,PASS,Domain checks đã lưu
+Miền giá trị: weathersit,0,PASS,Domain checks đã lưu
+Miền giá trị: temp,0,PASS,Domain checks đã lưu
+Miền giá trị: atemp,0,PASS,Domain checks đã lưu
+Miền giá trị: hum,0,PASS,Domain checks đã lưu
+Miền giá trị: windspeed,0,PASS,Domain checks đã lưu
+Miền giá trị: casual,0,PASS,Domain checks đã lưu
+Miền giá trị: registered,0,PASS,Domain checks đã lưu
+Miền giá trị: cnt,0,PASS,Domain checks đã lưu
+cnt = casual + registered sai lệch,0,PASS,Target consistency đã lưu; casual/registered không dùng làm feature
+Timestamp giờ bị thiếu tự nhiên,165,OBSERVED,Naive hourly timeline; không thêm giờ hoặc gán demand bằng 0
+Vấn đề metadata/diễn giải còn mở,5,PENDING,Danh sách unresolved issues từ báo cáo cleaning; không chuyển thành PASS

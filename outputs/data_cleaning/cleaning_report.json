@@ -1,0 +1,796 @@
+{
+  "scope": "Bước 3 - làm sạch có kiểm soát, không tạo đặc trưng/mô hình",
+  "shape_before": [
+    17379,
+    17
+  ],
+  "shape_after": [
+    17379,
+    18
+  ],
+  "rows_removed": 0,
+  "rows_added": 0,
+  "values_modified": 0,
+  "columns_added": [
+    "timestamp"
+  ],
+  "data_types_before": {
+    "instant": "int64",
+    "dteday": "str",
+    "season": "int64",
+    "yr": "int64",
+    "mnth": "int64",
+    "hr": "int64",
+    "holiday": "int64",
+    "weekday": "int64",
+    "workingday": "int64",
+    "weathersit": "int64",
+    "temp": "float64",
+    "atemp": "float64",
+    "hum": "float64",
+    "windspeed": "float64",
+    "casual": "int64",
+    "registered": "int64",
+    "cnt": "int64"
+  },
+  "data_types_after": {
+    "instant": "int64",
+    "dteday": "datetime64[us]",
+    "season": "int64",
+    "yr": "int64",
+    "mnth": "int64",
+    "hr": "int64",
+    "holiday": "int64",
+    "weekday": "int64",
+    "workingday": "int64",
+    "weathersit": "int64",
+    "temp": "float64",
+    "atemp": "float64",
+    "hum": "float64",
+    "windspeed": "float64",
+    "casual": "int64",
+    "registered": "int64",
+    "cnt": "int64",
+    "timestamp": "datetime64[us]"
+  },
+  "missing_before": 0,
+  "missing_after": 0,
+  "duplicates_before": {
+    "counting_convention": "duplicated(keep='first'): bản ghi xuất hiện sau bản đầu tiên được đếm là trùng.",
+    "fully_duplicated_rows": 0,
+    "duplicated_instant": 0,
+    "duplicated_timestamp": 0
+  },
+  "duplicates_after": {
+    "counting_convention": "duplicated(keep='first'): bản ghi xuất hiện sau bản đầu tiên được đếm là trùng.",
+    "fully_duplicated_rows": 0,
+    "duplicated_instant": 0,
+    "duplicated_timestamp": 0
+  },
+  "invalid_timestamps_before": 0,
+  "invalid_timestamps_after": 0,
+  "missing_timestamps": {
+    "time_convention": "Naive calendar-hour grid from dteday + hr; no timezone or DST adjustment.",
+    "expected_hour_count": 17544,
+    "observed_unique_hour_count": 17379,
+    "missing_hour_count": 165,
+    "missing_hour_percentage": 0.9404924760601915,
+    "consecutive_missing_ranges": [
+      {
+        "start": "2011-01-02 05:00:00",
+        "end": "2011-01-02 05:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-01-03 02:00:00",
+        "end": "2011-01-03 03:00:00",
+        "missing_hour_count": 2
+      },
+      {
+        "start": "2011-01-04 03:00:00",
+        "end": "2011-01-04 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-01-05 03:00:00",
+        "end": "2011-01-05 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-01-06 03:00:00",
+        "end": "2011-01-06 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-01-07 03:00:00",
+        "end": "2011-01-07 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-01-11 03:00:00",
+        "end": "2011-01-11 04:00:00",
+        "missing_hour_count": 2
+      },
+      {
+        "start": "2011-01-12 03:00:00",
+        "end": "2011-01-12 04:00:00",
+        "missing_hour_count": 2
+      },
+      {
+        "start": "2011-01-14 04:00:00",
+        "end": "2011-01-14 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-01-18 00:00:00",
+        "end": "2011-01-18 11:00:00",
+        "missing_hour_count": 12
+      },
+      {
+        "start": "2011-01-19 03:00:00",
+        "end": "2011-01-19 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-01-22 05:00:00",
+        "end": "2011-01-22 05:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-01-23 04:00:00",
+        "end": "2011-01-23 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-01-24 02:00:00",
+        "end": "2011-01-24 02:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-01-25 03:00:00",
+        "end": "2011-01-25 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-01-26 03:00:00",
+        "end": "2011-01-26 04:00:00",
+        "missing_hour_count": 2
+      },
+      {
+        "start": "2011-01-26 18:00:00",
+        "end": "2011-01-27 15:00:00",
+        "missing_hour_count": 22
+      },
+      {
+        "start": "2011-01-28 04:00:00",
+        "end": "2011-01-28 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-01-29 05:00:00",
+        "end": "2011-01-29 05:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-01-30 06:00:00",
+        "end": "2011-01-30 06:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-02-01 04:00:00",
+        "end": "2011-02-01 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-02-03 04:00:00",
+        "end": "2011-02-03 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-02-04 04:00:00",
+        "end": "2011-02-04 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-02-09 04:00:00",
+        "end": "2011-02-09 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-02-10 03:00:00",
+        "end": "2011-02-10 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-02-11 03:00:00",
+        "end": "2011-02-11 04:00:00",
+        "missing_hour_count": 2
+      },
+      {
+        "start": "2011-02-13 05:00:00",
+        "end": "2011-02-13 05:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-02-15 03:00:00",
+        "end": "2011-02-15 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-02-16 02:00:00",
+        "end": "2011-02-16 02:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-02-20 05:00:00",
+        "end": "2011-02-20 05:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-02-22 00:00:00",
+        "end": "2011-02-22 05:00:00",
+        "missing_hour_count": 6
+      },
+      {
+        "start": "2011-02-23 04:00:00",
+        "end": "2011-02-23 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-02-24 04:00:00",
+        "end": "2011-02-24 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-02-25 04:00:00",
+        "end": "2011-02-25 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-02-27 05:00:00",
+        "end": "2011-02-27 05:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-02-28 02:00:00",
+        "end": "2011-02-28 02:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-02-28 04:00:00",
+        "end": "2011-02-28 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-03-06 05:00:00",
+        "end": "2011-03-06 05:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-03-07 02:00:00",
+        "end": "2011-03-07 02:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-03-10 03:00:00",
+        "end": "2011-03-10 04:00:00",
+        "missing_hour_count": 2
+      },
+      {
+        "start": "2011-03-11 04:00:00",
+        "end": "2011-03-11 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-03-13 02:00:00",
+        "end": "2011-03-13 02:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-03-14 04:00:00",
+        "end": "2011-03-14 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-03-15 03:00:00",
+        "end": "2011-03-15 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-03-16 02:00:00",
+        "end": "2011-03-16 02:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-03-18 04:00:00",
+        "end": "2011-03-18 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-03-21 04:00:00",
+        "end": "2011-03-21 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-03-23 04:00:00",
+        "end": "2011-03-23 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-03-27 05:00:00",
+        "end": "2011-03-27 05:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-03-28 04:00:00",
+        "end": "2011-03-28 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-04-11 03:00:00",
+        "end": "2011-04-11 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-08-27 18:00:00",
+        "end": "2011-08-28 06:00:00",
+        "missing_hour_count": 13
+      },
+      {
+        "start": "2011-09-06 01:00:00",
+        "end": "2011-09-06 01:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-09-08 02:00:00",
+        "end": "2011-09-08 02:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-09-12 03:00:00",
+        "end": "2011-09-12 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-10-19 03:00:00",
+        "end": "2011-10-19 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-11-28 02:00:00",
+        "end": "2011-11-28 02:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-12-25 04:00:00",
+        "end": "2011-12-25 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-12-26 03:00:00",
+        "end": "2011-12-26 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2011-12-28 04:00:00",
+        "end": "2011-12-28 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2012-01-02 03:00:00",
+        "end": "2012-01-02 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2012-01-10 03:00:00",
+        "end": "2012-01-10 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2012-01-17 03:00:00",
+        "end": "2012-01-17 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2012-02-06 03:00:00",
+        "end": "2012-02-06 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2012-02-20 04:00:00",
+        "end": "2012-02-20 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2012-02-21 03:00:00",
+        "end": "2012-02-21 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2012-02-29 04:00:00",
+        "end": "2012-02-29 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2012-03-11 02:00:00",
+        "end": "2012-03-11 02:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2012-04-02 03:00:00",
+        "end": "2012-04-02 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2012-04-11 04:00:00",
+        "end": "2012-04-11 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2012-10-29 01:00:00",
+        "end": "2012-10-30 12:00:00",
+        "missing_hour_count": 36
+      },
+      {
+        "start": "2012-11-08 03:00:00",
+        "end": "2012-11-08 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2012-11-29 03:00:00",
+        "end": "2012-11-29 03:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2012-12-24 04:00:00",
+        "end": "2012-12-24 04:00:00",
+        "missing_hour_count": 1
+      },
+      {
+        "start": "2012-12-25 03:00:00",
+        "end": "2012-12-25 03:00:00",
+        "missing_hour_count": 1
+      }
+    ],
+    "longest_consecutive_missing_hours": 36,
+    "distribution_by_year": [
+      {
+        "year": 2011,
+        "missing_hour_count": 115
+      },
+      {
+        "year": 2012,
+        "missing_hour_count": 50
+      }
+    ],
+    "distribution_by_month": [
+      {
+        "month": 1,
+        "missing_hour_count": 59
+      },
+      {
+        "month": 2,
+        "missing_hour_count": 27
+      },
+      {
+        "month": 3,
+        "missing_hour_count": 15
+      },
+      {
+        "month": 4,
+        "missing_hour_count": 3
+      },
+      {
+        "month": 8,
+        "missing_hour_count": 13
+      },
+      {
+        "month": 9,
+        "missing_hour_count": 3
+      },
+      {
+        "month": 10,
+        "missing_hour_count": 37
+      },
+      {
+        "month": 11,
+        "missing_hour_count": 3
+      },
+      {
+        "month": 12,
+        "missing_hour_count": 5
+      }
+    ],
+    "distribution_by_hour": [
+      {
+        "hour": 0,
+        "missing_hour_count": 5
+      },
+      {
+        "hour": 1,
+        "missing_hour_count": 7
+      },
+      {
+        "hour": 2,
+        "missing_hour_count": 16
+      },
+      {
+        "hour": 3,
+        "missing_hour_count": 34
+      },
+      {
+        "hour": 4,
+        "missing_hour_count": 34
+      },
+      {
+        "hour": 5,
+        "missing_hour_count": 14
+      },
+      {
+        "hour": 6,
+        "missing_hour_count": 6
+      },
+      {
+        "hour": 7,
+        "missing_hour_count": 4
+      },
+      {
+        "hour": 8,
+        "missing_hour_count": 4
+      },
+      {
+        "hour": 9,
+        "missing_hour_count": 4
+      },
+      {
+        "hour": 10,
+        "missing_hour_count": 4
+      },
+      {
+        "hour": 11,
+        "missing_hour_count": 4
+      },
+      {
+        "hour": 12,
+        "missing_hour_count": 3
+      },
+      {
+        "hour": 13,
+        "missing_hour_count": 2
+      },
+      {
+        "hour": 14,
+        "missing_hour_count": 2
+      },
+      {
+        "hour": 15,
+        "missing_hour_count": 2
+      },
+      {
+        "hour": 16,
+        "missing_hour_count": 1
+      },
+      {
+        "hour": 17,
+        "missing_hour_count": 1
+      },
+      {
+        "hour": 18,
+        "missing_hour_count": 3
+      },
+      {
+        "hour": 19,
+        "missing_hour_count": 3
+      },
+      {
+        "hour": 20,
+        "missing_hour_count": 3
+      },
+      {
+        "hour": 21,
+        "missing_hour_count": 3
+      },
+      {
+        "hour": 22,
+        "missing_hour_count": 3
+      },
+      {
+        "hour": 23,
+        "missing_hour_count": 3
+      }
+    ]
+  },
+  "invalid_domain_values_before": 0,
+  "invalid_domain_values_after": 0,
+  "outlier_analysis": [
+    {
+      "column_name": "cnt",
+      "valid_count": 17379,
+      "q1": 40.0,
+      "q3": 281.0,
+      "iqr": 241.0,
+      "lower_bound": -321.5,
+      "upper_bound": 642.5,
+      "below_lower_count": 0,
+      "above_upper_count": 505,
+      "outlier_count": 505,
+      "outlier_percentage": 2.905805857644283
+    },
+    {
+      "column_name": "temp",
+      "valid_count": 17379,
+      "q1": 0.34,
+      "q3": 0.66,
+      "iqr": 0.32,
+      "lower_bound": -0.13999999999999996,
+      "upper_bound": 1.1400000000000001,
+      "below_lower_count": 0,
+      "above_upper_count": 0,
+      "outlier_count": 0,
+      "outlier_percentage": 0.0
+    },
+    {
+      "column_name": "atemp",
+      "valid_count": 17379,
+      "q1": 0.3333,
+      "q3": 0.6212,
+      "iqr": 0.2879,
+      "lower_bound": -0.09854999999999997,
+      "upper_bound": 1.0530499999999998,
+      "below_lower_count": 0,
+      "above_upper_count": 0,
+      "outlier_count": 0,
+      "outlier_percentage": 0.0
+    },
+    {
+      "column_name": "hum",
+      "valid_count": 17379,
+      "q1": 0.48,
+      "q3": 0.78,
+      "iqr": 0.30000000000000004,
+      "lower_bound": 0.029999999999999916,
+      "upper_bound": 1.23,
+      "below_lower_count": 22,
+      "above_upper_count": 0,
+      "outlier_count": 22,
+      "outlier_percentage": 0.1265895621151965
+    },
+    {
+      "column_name": "windspeed",
+      "valid_count": 17379,
+      "q1": 0.1045,
+      "q3": 0.2537,
+      "iqr": 0.1492,
+      "lower_bound": -0.1193,
+      "upper_bound": 0.4775,
+      "below_lower_count": 0,
+      "above_upper_count": 342,
+      "outlier_count": 342,
+      "outlier_percentage": 1.9678922837907822
+    }
+  ],
+  "target_checks_before": {
+    "identity": "cnt = casual + registered",
+    "identity_match_count": 17379,
+    "identity_mismatch_count": 0,
+    "identity_uncheckable_missing_count": 0,
+    "cnt_negative_count": 0,
+    "cnt_zero_count": 0,
+    "cnt_missing_count": 0,
+    "leakage_warning": "casual và registered là thành phần trực tiếp của cnt, không dùng làm đầu vào."
+  },
+  "target_checks_after": {
+    "identity": "cnt = casual + registered",
+    "identity_match_count": 17379,
+    "identity_mismatch_count": 0,
+    "identity_uncheckable_missing_count": 0,
+    "cnt_negative_count": 0,
+    "cnt_zero_count": 0,
+    "cnt_missing_count": 0,
+    "leakage_warning": "casual và registered là thành phần trực tiếp của cnt, không dùng làm đầu vào."
+  },
+  "decisions": [
+    {
+      "decision_id": "D001",
+      "issue": "Không có null trong bản ghi",
+      "affected_column": "all",
+      "detection_method": "isna",
+      "detected_count": 0,
+      "proposed_action": "Giữ nguyên",
+      "applied_action": "Không fillna/dropna",
+      "reason": "Không có giá trị cần xử lý",
+      "affected_rows": 0,
+      "status": "applied"
+    },
+    {
+      "decision_id": "D002",
+      "issue": "Giờ không xuất hiện trên lưới naive",
+      "affected_column": "timestamp",
+      "detection_method": "date_range difference",
+      "detected_count": 165,
+      "proposed_action": "Giữ nguyên quan sát",
+      "applied_action": "Không thêm/nội suy",
+      "reason": "Vắng bản ghi không đồng nghĩa cnt=0; tránh dùng tương lai",
+      "affected_rows": 0,
+      "status": "applied"
+    },
+    {
+      "decision_id": "D003",
+      "issue": "Không có duplicate",
+      "affected_column": "all",
+      "detection_method": "duplicated",
+      "detected_count": 0,
+      "proposed_action": "Giữ nguyên",
+      "applied_action": "Không xóa",
+      "reason": "Không có bằng chứng trùng",
+      "affected_rows": 0,
+      "status": "applied"
+    },
+    {
+      "decision_id": "D004",
+      "issue": "Ngày đang là chuỗi trong CSV",
+      "affected_column": "dteday,timestamp",
+      "detection_method": "dtype/timestamp validation",
+      "detected_count": 17379,
+      "proposed_action": "Chuẩn hóa kiểu",
+      "applied_action": "Chuyển datetime và thêm timestamp",
+      "reason": "Quản lý thời gian nhất quán; CSV cần parse_dates khi đọc lại",
+      "affected_rows": 17379,
+      "status": "applied"
+    },
+    {
+      "decision_id": "D005",
+      "issue": "Ứng viên ngoại lai IQR",
+      "affected_column": "cnt,temp,atemp,hum,windspeed",
+      "detection_method": "IQR 1.5",
+      "detected_count": 869,
+      "proposed_action": "Giữ lại nếu hợp lệ",
+      "applied_action": "Không xóa/cắt/biến đổi",
+      "reason": "Ngoại lai thống kê không tự động là lỗi dữ liệu",
+      "affected_rows": 0,
+      "status": "applied"
+    },
+    {
+      "decision_id": "D006",
+      "issue": "Leakage",
+      "affected_column": "casual,registered,cnt,instant",
+      "detection_method": "quan hệ/ý nghĩa cột",
+      "detected_count": 4,
+      "proposed_action": "Giữ để đối chiếu",
+      "applied_action": "Không tạo X ở Bước 3",
+      "reason": "Sẽ loại khỏi tập đặc trưng phù hợp ở Bước 5",
+      "affected_rows": 0,
+      "status": "documented"
+    }
+  ],
+  "unresolved_issues": [
+    "Metadata UCI hiện tại khác README cục bộ về 17379/17389 instance.",
+    "Ánh xạ tên season khác nhau giữa nguồn; giữ mã số trung tính.",
+    "Công thức chuyển temp/atemp về Celsius chưa thống nhất; không chuyển đổi.",
+    "weekday được đối chiếu thực nghiệm; README không ghi ánh xạ chi tiết.",
+    "165 giờ vắng mặt chưa rõ nguyên nhân; không thêm hoặc nội suy."
+  ],
+  "leakage_notes": {
+    "exclude_from_X": [
+      "instant",
+      "casual",
+      "registered",
+      "cnt"
+    ],
+    "review_for_long_horizon": [
+      "yr"
+    ],
+    "rule": "Không tạo X/y hoặc đặc trưng từ cnt ở Bước 3."
+  },
+  "raw_checksums_before": {
+    "hour.csv": "E03DE4EE4EF4DC376AC6E04BF829673C6269E8EBA5C60FA121640FA2F829504F",
+    "day.csv": "A6BCF826782D3C0FBFDCBEEAD17CD0884185A0DAFE8FF10CD48A874EE7BA18BE",
+    "Readme.txt": "B92C8628622948BF0828C43A1B315D1517C3D7FD63654730D0DEA379B8E88175"
+  },
+  "raw_checksums_after": {
+    "hour.csv": "E03DE4EE4EF4DC376AC6E04BF829673C6269E8EBA5C60FA121640FA2F829504F",
+    "day.csv": "A6BCF826782D3C0FBFDCBEEAD17CD0884185A0DAFE8FF10CD48A874EE7BA18BE",
+    "Readme.txt": "B92C8628622948BF0828C43A1B315D1517C3D7FD63654730D0DEA379B8E88175"
+  },
+  "raw_checksums_match": true
+}

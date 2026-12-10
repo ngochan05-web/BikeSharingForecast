@@ -1,0 +1,94 @@
+{
+  "step": "9B.3_preparation_only",
+  "authorization_status": {
+    "step9b2_load_authorization_consumed": true,
+    "demo_prediction_authorized": false,
+    "fresh_model_reload_authorization_present": false,
+    "fresh_prediction_authorization_present": false
+  },
+  "input_preparation": {
+    "single_hour_rows": 1,
+    "daily_rows": 24,
+    "daily_timestamps_contiguous": true,
+    "daily_origin": "2026-06-15T00:00:00",
+    "raw_feature_order": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "metadata_separate_from_model_input": true,
+    "all_requests_validated_against_canonical_contract": true
+  },
+  "scenario_assumptions": {
+    "label": "synthetic_hypothetical_june_weekday",
+    "season_code": 2,
+    "season_inferred_from_date": false,
+    "holiday": 0,
+    "workingday": 1,
+    "weather_category": 1,
+    "temp": 0.6,
+    "atemp": 0.6,
+    "hum": 0.5,
+    "windspeed": 0.2,
+    "weather_values_are_synthetic_assumptions": true,
+    "ground_truth_available": false
+  },
+  "fixture_files": [
+    {
+      "path": "outputs/application/model_service/demo/preparation/single_hour_synthetic_raw_input.csv",
+      "size_bytes": 110,
+      "sha256": "0d27e56bb6ce8c8829f21979b26a040f67420029f5cd8a4c07f8d18cae9f6dff",
+      "provenance": "synthetic fixture, authored for 9B.3 prep; no dataset-derived rows"
+    },
+    {
+      "path": "outputs/application/model_service/demo/preparation/single_hour_synthetic_metadata.csv",
+      "size_bytes": 382,
+      "sha256": "49f1ceadfdba6823e76f0dd416623d61c87e1510e7220ae7ff98b6a943d205e1",
+      "provenance": "synthetic fixture, authored for 9B.3 prep; no dataset-derived rows"
+    },
+    {
+      "path": "outputs/application/model_service/demo/preparation/daily_scenario_synthetic_raw_input.csv",
+      "size_bytes": 837,
+      "sha256": "2f84ef169aa72c8a5d77701b3a04362e3ff27eb3fb1fe50cdda64a6d39217fcc",
+      "provenance": "synthetic fixture, authored for 9B.3 prep; no dataset-derived rows"
+    },
+    {
+      "path": "outputs/application/model_service/demo/preparation/daily_scenario_synthetic_metadata.csv",
+      "size_bytes": 6742,
+      "sha256": "85c8354f213ef7f5655c34f8b00d1ddf72bc70a73b971f7d3c620607d502bb91",
+      "provenance": "synthetic fixture, authored for 9B.3 prep; no dataset-derived rows"
+    }
+  ],
+  "confirmed_decisions_used": [
+    "DEC07",
+    "DEC08",
+    "DEC09",
+    "DEC10",
+    "DEC11",
+    "DEC14"
+  ],
+  "decision_status": {
+    "DEC12": "new one-time loading authorization required; 9B.2 grant consumed",
+    "DEC13": "explicit authorization required for exactly two demo predict calls",
+    "DEC01_DEC02_DEC03_DEC16": "not required for service-level prediction; defer to UI/navigation stage"
+  },
+  "execution_counters": {
+    "actual_model_deserialization_attempts": 0,
+    "actual_demo_predict_calls": 0,
+    "research_fit_calls": 0,
+    "research_predict_calls": 0,
+    "dataset_access_calls": 0,
+    "external_api_calls": 0
+  },
+  "research_result_accessed": false,
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

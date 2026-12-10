@@ -1,0 +1,44 @@
+{
+  "step": "8E",
+  "mode": "saved-artifact-only preparation",
+  "research_fit_calls": 0,
+  "research_predict_calls": 0,
+  "refit_calls": 0,
+  "tuning_runs": 0,
+  "model_deserialization_count": 0,
+  "dataset_access_count": 0,
+  "source_dataset_opened": false,
+  "test_predictions_or_metrics_changed": false,
+  "notebook_execution_pending": false,
+  "pytest_pending": false,
+  "pip_check_pending": false,
+  "pytest_collected": 897,
+  "pytest_passed": 897,
+  "pytest_failed": 0,
+  "pytest_skipped": 0,
+  "pip_check_status": "PASS",
+  "protected_sha_status": "PASS",
+  "notebook_execution_attempts": [
+    {
+      "attempt": 1,
+      "status": "FAILED_BEFORE_NOTEBOOK_COMPLETION",
+      "cause": "Notebook first ran from repository root; an existing ../outputs relative path did not resolve.",
+      "resolution": "Ran from notebooks/ using the project .venv and corrected 8E section root handling.",
+      "research_fit": 0,
+      "research_predict": 0,
+      "dataset_access": 0
+    },
+    {
+      "attempt": 2,
+      "status": "COMPLETED",
+      "code_cells_succeeded": 26,
+      "code_cells_failed": 0,
+      "post_run_note": "A wrapper initially compared nbformat list/string source representations; it was a representation mismatch. Source prefix had been checked intact before execution; execution completed with no cell errors.",
+      "research_fit": 0,
+      "research_predict": 0,
+      "dataset_access": 0
+    }
+  ],
+  "execution_status": "COMPLETE",
+  "execution_status_note": "Final recorded evidence: Notebook code cells completed, full pytest completed, pip check passed, protected checksum comparison completed."
+}

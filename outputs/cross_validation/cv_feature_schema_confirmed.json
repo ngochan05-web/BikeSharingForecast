@@ -1,0 +1,97 @@
+{
+  "reference_proposal": "outputs/cross_validation/cv_feature_schema_proposal.json",
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "confirmation_scope": "18 candidate features for CV/tuning only; not final feature selection.",
+  "raw_input_features": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "derived_features": [
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "day_period",
+    "hour_workingday"
+  ],
+  "candidate_features": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "day_period",
+    "hour_workingday"
+  ],
+  "feature_groups": {
+    "categorical": [
+      "season",
+      "mnth",
+      "hr",
+      "weekday",
+      "weathersit",
+      "day_period",
+      "hour_workingday"
+    ],
+    "binary": [
+      "holiday",
+      "workingday",
+      "is_weekend"
+    ],
+    "numerical": [
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos"
+    ]
+  },
+  "excluded_features": [
+    "is_rush_hour",
+    "is_nonworking_peak"
+  ],
+  "exclusion_reasons": {
+    "is_nonworking_peak": "Ranges were examined against cnt over the complete outer-train EDA; retaining them can carry later-window target information into earlier CV folds.",
+    "is_rush_hour": "Ranges were examined against cnt over the complete outer-train EDA; retaining them can carry later-window target information into earlier CV folds."
+  },
+  "day_period_rule": {
+    "night": "00-05",
+    "morning": "06-11",
+    "afternoon": "12-17",
+    "evening": "18-23"
+  },
+  "feature_leakage_evidence_reference": "outputs/cross_validation/feature_leakage_audit.csv",
+  "known_limitations": [
+    "Prior evidence snapshot unavailable; historical feature-choice provenance cannot be fully reconstructed.",
+    "Six evidence-changed flags in the original register remain unchanged.",
+    "Observed future weather in retrospective data is not available operationally without forecast/scenario inputs."
+  ],
+  "cv_feature_policy_confirmed": true,
+  "feature_selection_completed": false,
+  "student_approval": true,
+  "academic_acceptance": false
+}

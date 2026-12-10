@@ -1,0 +1,12 @@
+﻿check_id,status,evidence
+handoff_ready,PASS,7F.4 ready_for_final_model_selection=true
+eight_methods_and_checkpoints,PASS,8 eligible methods; 8 verified checkpoint payloads
+prediction_identity_and_alignment,PASS,"27,824 unique method-row identities; exact actual/timestamp pairing"
+independent_metric_recomputation,PASS,maximum absolute difference=0
+confirmed_selection_policy,PASS,"unique winner=random_forest_reference; MAE primary, RMSE/R² tie-breaks"
+sha_1047_1048_reconciliation,PASS,metadata-only discrepancy reconciled; no historical hash mismatch
+outer_test_isolation,PASS,No outer-test target file loaded or parsed by this module
+no_new_research_fit_predict,PASS,Reporting uses saved artifacts only
+configuration_lock_source,PASS,selected configuration copied from registry and matched to checkpoint fingerprint
+academic_acceptance,PENDING,technical report only; student/academic review remains pending
+visual_qa,PASS,All 20 figures visually reviewed via contact sheet; figures 04 and 20 opened at full resolution

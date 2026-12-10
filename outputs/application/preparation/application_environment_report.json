@@ -1,0 +1,42 @@
+{
+  "current_environment": {
+    "python": "3.13.7",
+    "packages": {
+      "streamlit": "1.67.0",
+      "pandas": "3.1.1",
+      "numpy": "2.5.5",
+      "plotly": "7.2.0",
+      "matplotlib": "3.11.2",
+      "scikit-learn": "1.9.1",
+      "joblib": "1.6.0",
+      "pytest": "9.2.0"
+    }
+  },
+  "model_environment": {
+    "python": "3.13.7",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "joblib": "1.6.0"
+  },
+  "model_dependency_exact_match": {
+    "python": true,
+    "scikit-learn": true,
+    "numpy": true,
+    "pandas": true,
+    "joblib": true
+  },
+  "model_environment_compatible": true,
+  "application_dependencies_present": {
+    "streamlit": true,
+    "pandas": true,
+    "numpy": true,
+    "plotly": true,
+    "matplotlib": true,
+    "scikit-learn": true,
+    "joblib": true,
+    "pytest": true
+  },
+  "dependency_check": "run separately with pip check; see preparation report",
+  "note": "Exact equality is a conservative preparation check, not proof of runtime behavior."
+}

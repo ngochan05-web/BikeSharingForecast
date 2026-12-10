@@ -1,0 +1,392 @@
+{
+  "step": "9D.3",
+  "title": "Data Analytics Page Implementation & EDA Artifact Integration",
+  "status": "NOT_TECHNICALLY_ACCEPTED",
+  "input_handoff": {
+    "path": "outputs/application/dataset/step9d3_handoff.json",
+    "dataset_technical_acceptance": true,
+    "ready_for_data_analytics_page_integration": true,
+    "model_loading_authorized": false,
+    "demo_prediction_authorized": false,
+    "research_dataset_access_authorized": false
+  },
+  "implementation": {
+    "page": "bikeflow_app/pages/data_analytics.py",
+    "view": "bikeflow_app/ui/analytics_view.py",
+    "service": "bikeflow_app/services/analytics_service.py",
+    "contract": "outputs/application/analytics/analytics_data_contract.json",
+    "features": [
+      "Train-scope KPI cards",
+      "target/hourly/calendar/weather/correlation views",
+      "aggregate-only interactive charts",
+      "saved PNG gallery",
+      "feature evidence and observation register",
+      "research question scope map",
+      "limitations and provenance"
+    ]
+  },
+  "eda_inventory": {
+    "tables_in_accepted_report": 19,
+    "aggregate_csv_content_tables_loaded": 18,
+    "daily_per_date_table_content_loaded": false,
+    "verified_figures": 12,
+    "selectable_figures": 12,
+    "observation_entries": 12,
+    "feature_evidence_entries": 24,
+    "allowlisted_content_sources": 36,
+    "content_verification_calls": 36,
+    "daily_per_date_table_rows_read_during_preliminary_probe": 2,
+    "daily_per_date_hash_only_in_final_service": true
+  },
+  "scope": {
+    "rows": 10437,
+    "start": "2011-01-01 00:00:00",
+    "end": "2012-03-15 23:00:00",
+    "calendar_days": 440,
+    "expected_hours": 10560,
+    "observed_hours": 10437,
+    "missing_hours": 123,
+    "coverage": 0.9883522727272728,
+    "chronological": true,
+    "shuffle": false
+  },
+  "schema": {
+    "raw_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "raw_feature_definitions": [
+      {
+        "name": "season",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 1,
+          "maximum": 4,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "mnth",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 1,
+          "maximum": 12,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "hr",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 0,
+          "maximum": 23,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "holiday",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 0,
+          "maximum": 1,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "weekday",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 0,
+          "maximum": 6,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "workingday",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 0,
+          "maximum": 1,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "weathersit",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 1,
+          "maximum": 4,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "temp",
+        "dtype": "float64",
+        "domain": {
+          "kind": "continuous_normalized_source_value",
+          "finite": true,
+          "minimum": null,
+          "maximum": null,
+          "units": "source-normalized; physical conversion not established",
+          "source": "outputs/preprocessing/prediction_input_contract.json"
+        }
+      },
+      {
+        "name": "atemp",
+        "dtype": "float64",
+        "domain": {
+          "kind": "continuous_normalized_source_value",
+          "finite": true,
+          "minimum": null,
+          "maximum": null,
+          "units": "source-normalized; physical conversion not established",
+          "source": "outputs/preprocessing/prediction_input_contract.json"
+        }
+      },
+      {
+        "name": "hum",
+        "dtype": "float64",
+        "domain": {
+          "kind": "continuous_normalized_source_value",
+          "finite": true,
+          "minimum": null,
+          "maximum": null,
+          "units": "source-normalized; physical conversion not established",
+          "source": "outputs/preprocessing/prediction_input_contract.json"
+        }
+      },
+      {
+        "name": "windspeed",
+        "dtype": "float64",
+        "domain": {
+          "kind": "continuous_normalized_source_value",
+          "finite": true,
+          "minimum": null,
+          "maximum": null,
+          "units": "source-normalized; physical conversion not established",
+          "source": "outputs/preprocessing/prediction_input_contract.json"
+        }
+      }
+    ],
+    "parent_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "day_period",
+      "hour_workingday"
+    ],
+    "derived_features": [
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "day_period",
+      "hour_workingday"
+    ],
+    "transformed_feature_count": 114,
+    "historical_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "is_rush_hour",
+      "is_nonworking_peak",
+      "day_period",
+      "hour_workingday"
+    ],
+    "historical_parent_count": 20,
+    "excluded_from_final": [
+      "is_rush_hour",
+      "is_nonworking_peak"
+    ]
+  },
+  "runtime": {
+    "streamlit_startup": "PASS",
+    "local_address": "127.0.0.1:8501",
+    "server_stopped": true,
+    "apptest_tabs": 6,
+    "plotly_charts": 7,
+    "figure_gallery_options": 12,
+    "browser_checks": 0,
+    "browser_access_attempt": "failed: browser access host unavailable",
+    "screenshots_saved": 0,
+    "visual_status": "PENDING_BROWSER_SCREENSHOT_AND_VIEWPORT"
+  },
+  "dependency": {
+    "python": "3.13.7",
+    "pandas_runtime": "3.1.1",
+    "pandas_requirement": "pandas==3.0.6",
+    "pandas_pin_consistent": false,
+    "streamlit": "1.67.0",
+    "plotly": "7.2.0",
+    "pip_check": "PASS",
+    "pip_check_output": "No broken requirements found.",
+    "assessment": "Nonblocking PENDING: pip check does not prove pinned version equality; no environment or requirements changes."
+  },
+  "testing": {
+    "new_tests": 12,
+    "passed": 1044,
+    "failed": 0,
+    "skipped": 0,
+    "before_node_ids": 1032,
+    "after_node_ids": 1044,
+    "old_node_ids_preserved": true,
+    "added_node_ids": [
+      "tests/test_application_analytics_9d3.py::test_accepted_eda_aggregates_and_saved_figures_load_from_pinned_sources",
+      "tests/test_application_analytics_9d3.py::test_daily_per_date_table_is_excluded_from_content_allowlist",
+      "tests/test_application_analytics_9d3.py::test_final_and_historical_feature_schema_are_kept_distinct_and_verified",
+      "tests/test_application_analytics_9d3.py::test_saved_summary_values_and_rare_weather_group_are_preserved",
+      "tests/test_application_analytics_9d3.py::test_weekday_codes_and_saved_correlation_matrices_are_valid",
+      "tests/test_application_analytics_9d3.py::test_student_owned_observation_and_decision_fields_remain_unapproved",
+      "tests/test_application_analytics_9d3.py::test_artifact_service_rejects_traversal_and_data_directory_access",
+      "tests/test_application_analytics_9d3.py::test_artifact_service_rejects_non_allowlisted_ids_and_modified_digest",
+      "tests/test_application_analytics_9d3.py::test_png_dimensions_are_checked_against_accepted_report",
+      "tests/test_application_analytics_9d3.py::test_analytics_page_renders_saved_content_without_model_or_dataset_execution",
+      "tests/test_application_analytics_9d3.py::test_analytics_runtime_modules_have_no_execution_or_dataset_access_path",
+      "tests/test_application_analytics_9d3.py::test_analytics_contract_is_strict_json_and_pins_only_allowlisted_content_sources"
+    ],
+    "removed_node_ids": [],
+    "inventory": "outputs/verification/application_9d3_test_inventory.json"
+  },
+  "acceptance_checks": {
+    "PASS": 40,
+    "FAIL": 1,
+    "PENDING": 6,
+    "blocking_fail": 1,
+    "blocking_pending": 0,
+    "path": "outputs/application/analytics/analytics_acceptance_checks.csv"
+  },
+  "sha256": {
+    "before": "outputs/verification/application_9d3_protected_sha256_before.json",
+    "after": "outputs/verification/application_9d3_protected_sha256_after.json",
+    "baseline_paths": 1973,
+    "unchanged": 1969,
+    "allowed_modified_paths": [
+      "README.md",
+      "bikeflow_app/pages/data_analytics.py",
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md"
+    ],
+    "unexpected_modified_paths": [],
+    "missing_paths": [],
+    "newly_created_paths": [
+      "bikeflow_app/services/analytics_service.py",
+      "bikeflow_app/ui/analytics_view.py",
+      "tests/test_application_analytics_9d3.py",
+      "docs/application_data_analytics.md",
+      "outputs/application/analytics/analytics_data_contract.json",
+      "outputs/application/analytics/analytics_artifact_source_registry.csv",
+      "outputs/application/analytics/analytics_data_validation_report.json",
+      "outputs/application/analytics/analytics_component_inventory.csv",
+      "outputs/application/analytics/analytics_scope_verification.json",
+      "outputs/application/analytics/analytics_figure_inventory.csv",
+      "outputs/application/analytics/analytics_chart_verification.csv",
+      "outputs/application/analytics/analytics_feature_evidence_verification.csv",
+      "outputs/application/analytics/analytics_visual_qa.csv",
+      "outputs/application/analytics/analytics_dependency_consistency_report.json",
+      "outputs/application/analytics/analytics_execution_log.json",
+      "outputs/application/analytics/analytics_acceptance_checks.csv",
+      "outputs/application/analytics/analytics_report.json",
+      "outputs/application/analytics/step9d4_handoff.json",
+      "outputs/application/analytics/analytics_artifact_manifest.csv",
+      "outputs/verification/application_9d3_test_inventory.json",
+      "outputs/verification/application_9d3_protected_sha256_before.json"
+    ],
+    "dataset_files_opened_or_hashed": 0,
+    "raw_processed_paths_not_reverified": true
+  },
+  "execution_counters": {
+    "verified_content_artifact_reads_per_load": 36,
+    "summary_csv_and_json_reads_per_load": 24,
+    "figure_reads_per_load": 12,
+    "interactive_chart_elements": 7,
+    "apptest_page_render_in_full_suite": 1,
+    "browser_checks": 0,
+    "screenshots": 0,
+    "model_deserializations": 0,
+    "actual_demo_predictions": 0,
+    "research_fit": 0,
+    "research_predict": 0,
+    "research_refit": 0,
+    "standalone_preprocessing_transform": 0,
+    "research_dataset_access": 0,
+    "dataset_hashes": 0,
+    "eda_runs": 0,
+    "research_statistics_recomputed": 0,
+    "external_api_calls": 0
+  },
+  "limitations": [
+    "Blocking scope violation: a preliminary generic schema probe read two rows from the per-date daily aggregate before it was excluded; the table was not used in UI/analysis and later content access is zero.",
+    "Train-only historical EDA; descriptive, not predictive or causal.",
+    "The daily per-date aggregate table is excluded from content access; its saved figure can be shown.",
+    "Inherited source count discrepancy 17,379/17,389 remains unresolved; dataset not reopened.",
+    "Pandas runtime 3.1.1 differs from requirements pin 3.0.6; pip check passes and environment was not modified.",
+    "Browser screenshot and viewport matrix remain PENDING because browser host was unavailable.",
+    "Inherited provenance PENDING preserved: historical_step7_digest_gap; gradient_boosting_temporary_log_provenance; dataset_fresh_sha_not_reverified; historical_scipy_version_not_recorded_in_sidecar.",
+    "Student observation/feature decisions remain pending; academic acceptance=false.",
+    "Operational readiness=false."
+  ],
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "actual_model_loading_authorized": false,
+  "actual_demo_prediction_authorized": false,
+  "research_dataset_access_authorized": false,
+  "scope_exception": {
+    "artifact": "outputs/eda/tables/daily_demand.csv",
+    "event": "preliminary generic schema probe read first 2 rows before the file was excluded from content allowlist",
+    "row_count": 2,
+    "used_for_display_or_analysis": false,
+    "subsequent_content_reads": 0,
+    "raw_or_processed_dataset_access": false,
+    "dataset_hashing": false
+  }
+}

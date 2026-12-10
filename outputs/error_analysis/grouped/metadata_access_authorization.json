@@ -1,0 +1,43 @@
+{
+  "step": "8C",
+  "authorization_status": "AUTHORIZED",
+  "confirmation_source": "Explicit user reply in chat, current Step 8C request",
+  "confirmed_scope": "metadata-only access for exactly the 3,464 locked Final Test row identities",
+  "source_path": "data/processed/hour_cleaned.csv",
+  "columns": [
+    "instant",
+    "dteday",
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "row_scope": "exact locked Final Test row_identifier + timestamp identities",
+  "join_keys": [
+    "row_identifier",
+    "timestamp"
+  ],
+  "target_columns_accessed": false,
+  "forbidden_columns": [
+    "cnt",
+    "casual",
+    "registered"
+  ],
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "refit_authorized": false,
+  "tuning_authorized": false,
+  "dataset_fingerprint_before_access": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "physical_csv_scan_may_be_chunked": true,
+  "materialize_only_matched_metadata_rows": true,
+  "final_test_membership_must_remain_locked": true,
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

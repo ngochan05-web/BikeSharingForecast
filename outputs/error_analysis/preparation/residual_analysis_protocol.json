@@ -1,0 +1,24 @@
+{
+  "planned_analyses": [
+    "residual descriptive statistics",
+    "absolute error descriptive statistics",
+    "residual distribution",
+    "residual versus predicted",
+    "actual versus predicted",
+    "absolute-error distribution and ECDF",
+    "error quantiles",
+    "under/overprediction summary",
+    "top 20 absolute errors",
+    "top 20 underpredictions",
+    "top 20 overpredictions",
+    "baseline error comparison",
+    "paired absolute-error differences"
+  ],
+  "top_case_tie_break": [
+    "absolute error descending",
+    "timestamp ascending",
+    "row_identifier ascending"
+  ],
+  "execution_step": "8B",
+  "performed_in_8a": false
+}

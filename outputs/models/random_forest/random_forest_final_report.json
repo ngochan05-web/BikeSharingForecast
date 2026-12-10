@@ -1,0 +1,99 @@
+{
+  "project": "BikeSharingForecast",
+  "stage": "Bước 6C.4 — nghiệm thu kỹ thuật và bàn giao Random Forest",
+  "acceptance_summary": {
+    "check_count": 26,
+    "pass": 22,
+    "fail": 0,
+    "pending": 4,
+    "technical_acceptance": false,
+    "academic_acceptance": false
+  },
+  "artifact_verification": {
+    "pre_acceptance_artifacts": 23,
+    "csv_count": 11,
+    "json_count": 2,
+    "png_count": 10,
+    "all_nonempty_and_readable": true
+  },
+  "test_inventory_reconciliation": {
+    "command": "python -m pytest --collect-only -q --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+    "current_collected_items": 301,
+    "current_rf_model_items": 16,
+    "current_rf_reporting_items": 7,
+    "current_rf_combined_items": 23,
+    "previously_reported_c6c2_total": 296,
+    "previously_reported_c6c2_rf_combined": 22,
+    "previously_reported_c6c3_new_tests": 6,
+    "net_change_from_c6c2_report": 5,
+    "pre_c64_collected_items": 297,
+    "net_change_before_c64_from_c6c2_report": 1,
+    "c6c4_acceptance_test_items": 4,
+    "net_change_in_rf_items_from_c6c2_report": 1,
+    "current_test_items_by_module": {
+      "tests/test_baselines.py": 15,
+      "tests/test_data_cleaning.py": 15,
+      "tests/test_data_inspection.py": 11,
+      "tests/test_data_splitting.py": 14,
+      "tests/test_eda.py": 26,
+      "tests/test_feature_engineering.py": 42,
+      "tests/test_linear_regression_acceptance.py": 5,
+      "tests/test_linear_regression_model.py": 55,
+      "tests/test_linear_regression_reporting.py": 6,
+      "tests/test_metrics.py": 12,
+      "tests/test_preparation_reporting.py": 12,
+      "tests/test_preprocessing.py": 31,
+      "tests/test_preprocessing_pipeline.py": 30,
+      "tests/test_random_forest_acceptance.py": 4,
+      "tests/test_random_forest_model.py": 16,
+      "tests/test_random_forest_reporting.py": 7
+    },
+    "history_evidence_available": false,
+    "history_limitation": "No Git repository or accessible pre-C6.3 pytest collection snapshot/log was found. The user's .pytest_tmp directory returned access denied and was not inspected or used. At C6.4 start, 297 items were collected versus the prior reported 296, and RF model/reporting modules collected 23 versus the prior reported 22. The C6.3 statement 'six new tests' is unsupported by the observed net item change and cannot be traced without the old collection list; checks may have been added within existing test items. C6.4 then added the separately named acceptance test module (4 items). No evidence of a removed/weakened test was found; without the old list this cannot be ruled out conclusively.",
+    "collection_command_return_code": 0
+  },
+  "test_execution": {
+    "collect_only_items_at_c6c4_start": 297,
+    "collect_only_items_after_c6c4_tests": 301,
+    "c6c4_acceptance_test_items_added": 4,
+    "rf_model_items": 16,
+    "rf_reporting_items": 7,
+    "rf_combined_items": 23,
+    "full_suite_command": ".\\.venv\\Scripts\\python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+    "full_suite_result": "301 passed in 42.07s",
+    "failed": 0,
+    "skipped": 0,
+    "focused_c6c4_result": "4 passed in 2.71s",
+    "test_set_used": false
+  },
+  "protected_file_verification": {
+    "expected_prior_scope": 101,
+    "existing_rf_artifacts": 23,
+    "additional_source_notebook_files": 5,
+    "unique_count": 129,
+    "all_unchanged": true,
+    "mismatch_count": 0
+  },
+  "pip_check": "No broken requirements found.",
+  "handoff_status": "pending_historical_test_inventory",
+  "pending_academic_tasks": [
+    "Student interpretations for 15 observations",
+    "Review of six evidence-changed feature decisions",
+    "Academic acceptance by the group"
+  ],
+  "next_recommended_technical_step": "If the original C6.2/C6.3 pytest collection output becomes available, compare exact item IDs and update only the test-history reconciliation. No model refit or test evaluation is needed for that reconciliation.",
+  "limitations": [
+    "No Git repository or accessible pre-C6.3 pytest collection snapshot/log was available.",
+    "The user-owned .pytest_tmp directory was inaccessible and was not inspected or used.",
+    "No refit, test prediction, test metric, cross-validation, tuning, or feature selection was performed in C6.4."
+  ],
+  "technical_acceptance_status": "PENDING",
+  "technical_status_explanation": "22 checks PASS, 0 FAIL, 4 PENDING. Current artifacts/code and execution checks pass; handoff acceptance remains pending because historical attribution of the C6.2/C6.3 test-count discrepancy cannot be verified without an old pytest collection snapshot, and group-owned academic items remain pending.",
+  "created_closeout_artifacts": [
+    "outputs/models/random_forest/random_forest_artifact_manifest.csv",
+    "outputs/models/random_forest/random_forest_acceptance_checks.csv",
+    "outputs/models/random_forest/random_forest_test_inventory.json",
+    "outputs/models/random_forest/random_forest_handoff.json",
+    "outputs/models/random_forest/random_forest_final_report.json"
+  ]
+}

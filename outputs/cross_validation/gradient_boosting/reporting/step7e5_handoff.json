@@ -1,0 +1,32 @@
+{
+  "step": "7E.5 handoff",
+  "ready_for_gradient_boosting_cv_technical_review": true,
+  "gradient_boosting_reporting_completed": true,
+  "reporting_requires_refit": false,
+  "reporting_requires_predict": false,
+  "outer_validation_evaluated": false,
+  "test_evaluated": false,
+  "best_candidate_refitted": false,
+  "final_model_selected": false,
+  "final_model_refitted": false,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "report": "outputs/cross_validation/gradient_boosting/reporting/gradient_boosting_cv_report.json",
+  "figure_manifest": "outputs/cross_validation/gradient_boosting/reporting/gradient_boosting_cv_figure_manifest.csv",
+  "known_limitations": [
+    "Candidate ranking and score use the same five folds; selection bias applies.",
+    "The five folds are not independent inferential samples.",
+    "Historical observed weather is not forecast weather at each origin.",
+    "Gap=0 depends on the group's label availability assumption.",
+    "The 18-feature schema is not final feature selection.",
+    "No independent outer validation/test evaluation, final selection, or refit was performed.",
+    "Reference grouped importance is available; tuned importance is unavailable without refit.",
+    "Washington, D.C. 2011?2012 results do not establish performance in Vietnam or 2026?2028."
+  ],
+  "pending_academic_decisions": [
+    "Student interpretation of comparative metrics, stability, and limitations.",
+    "Academic review and model selection remain the group's responsibility."
+  ],
+  "logical_evaluations": 150,
+  "metric_rows": 300
+}

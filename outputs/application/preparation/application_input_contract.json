@@ -1,0 +1,123 @@
+{
+  "required_raw_feature_order": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "input_feature_types": {
+    "season": "int64",
+    "mnth": "int64",
+    "hr": "int64",
+    "holiday": "int64",
+    "weekday": "int64",
+    "workingday": "int64",
+    "weathersit": "int64",
+    "temp": "float64",
+    "atemp": "float64",
+    "hum": "float64",
+    "windspeed": "float64"
+  },
+  "categorical_integer_domains": {
+    "season": [
+      1,
+      4
+    ],
+    "mnth": [
+      1,
+      12
+    ],
+    "hr": [
+      0,
+      23
+    ],
+    "holiday": [
+      0,
+      1
+    ],
+    "weekday": [
+      0,
+      6
+    ],
+    "workingday": [
+      0,
+      1
+    ],
+    "weathersit": [
+      1,
+      4
+    ]
+  },
+  "continuous_features": {
+    "temp": "finite normalized source value; no physical-unit conversion asserted",
+    "atemp": "finite normalized source value; no physical-unit conversion asserted",
+    "hum": "finite normalized source value; no physical-unit conversion asserted",
+    "windspeed": "finite normalized source value; no physical-unit conversion asserted"
+  },
+  "engineered_feature_order": [
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "day_period",
+    "hour_workingday"
+  ],
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "excluded_features": [
+    "casual",
+    "cnt",
+    "dteday",
+    "instant",
+    "is_nonworking_peak",
+    "is_rush_hour",
+    "registered",
+    "timestamp",
+    "yr"
+  ],
+  "metadata": {
+    "timestamp": "separate metadata, not estimator input"
+  },
+  "missing_values": "reject",
+  "nonfinite_values": "reject",
+  "unknown_categorical_codes": "reject unless verified by the locked contract",
+  "input_clipping": "none; reject invalid values rather than silently clipping",
+  "column_order": "exact order required",
+  "calendar_rules": {
+    "weekday_convention": "must match source dataset convention; user confirmation required for date-to-weekday conversion",
+    "holiday_workingday": "Washington D.C. calendar; do not use Vietnam holiday calendar",
+    "season": "do not derive from month until mapping is confirmed"
+  },
+  "weather_source": "forecast weather for operational future use or explicitly labeled scenario values; observed future weather is retrospective only",
+  "legacy_contract_discrepancy": {
+    "source": "outputs/preprocessing/prediction_input_contract.json",
+    "listed_engineered_features": [
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "is_rush_hour",
+      "is_nonworking_peak",
+      "day_period",
+      "hour_workingday"
+    ],
+    "locked_features": [
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "day_period",
+      "hour_workingday"
+    ],
+    "resolution": "Use locked model schema for this proposal; resolve historical contract provenance before 9B."
+  }
+}

@@ -1,0 +1,10 @@
+check_id,dashboard_or_reference_value,other_page_or_canonical_value,status,evidence
+full_dataset_row_summary,17379,17379,PASS,Dashboard and Dataset use the same accepted summary value.
+split_counts,"[10437, 3478, 3464]","[10437, 3478, 3464]",PASS,Train/validation/test counts agree.
+split_time_boundaries,"[[""2011-01-01 00:00:00"", ""2012-03-15 23:00:00""], [""2012-03-16 00:00:00"", ""2012-08-07 23:00:00""], [""2012-08-08 00:00:00"", ""2012-12-31 23:00:00""]]","[[""2011-01-01 00:00:00"", ""2012-03-15 23:00:00""], [""2012-03-16 00:00:00"", ""2012-08-07 23:00:00""], [""2012-08-08 00:00:00"", ""2012-12-31 23:00:00""]]",PASS,Temporal boundaries agree; no split was recomputed.
+missing_hour_reconciliation,165,165,PASS,Saved full-scope missing-hour count equals split gaps.
+train_only_eda_scope,10437,10437,PASS,Analytics scope equals outer-train rows.
+final_test_metric_scope,observed_test_rows,observed_test_rows,PASS,Dashboard comparison uses Final Test scope only.
+final_model_identifier,random_forest_reference,random_forest_reference,PASS,Locked model identifier agrees.
+feature_schema_stages,11/18/114; historical=20,11/18/114; historical=20,PASS,"Raw, parent, transformed, and historical schemas remain distinct."
+metadata_count_discrepancy,17379/17389,17379 in current Dashboard/Dataset summaries; 17389 remains in saved historical note,PENDING,Preserved as a nonblocking source metadata discrepancy; no dataset access.

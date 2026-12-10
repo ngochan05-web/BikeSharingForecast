@@ -1,0 +1,65 @@
+{
+  "step": "7F.2",
+  "cv_feature_schema_reference": "outputs/cross_validation/cv_feature_schema_confirmed.json",
+  "raw_features": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "confirmed_candidate_feature_count": 18,
+  "excluded_features": [
+    "cnt",
+    "casual",
+    "registered",
+    "instant",
+    "yr",
+    "is_rush_hour",
+    "is_nonworking_peak"
+  ],
+  "candidate_method_ids": [
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean",
+    "linear_regression_cv",
+    "random_forest_reference",
+    "random_forest_tuned",
+    "gradient_boosting_reference",
+    "gradient_boosting_tuned"
+  ],
+  "configuration_fingerprints": {
+    "global_mean": "533afad283bc0068d14ba31565e38342ee56a2e6e2a10f499cadc14430954ecc",
+    "hourly_mean": "3cec78ef2c6ba4b98e7aa643e211139b07d8176e86eb84e7ec9c9e6f8707ed32",
+    "hour_workingday_mean": "e66deef7d18d0d76c7a6a5a5feb02d7121bc91c51a6cafb4ea7284a637549a3f",
+    "linear_regression_cv": "e45629beae2376f7157738ff6f2b8f69d983f4985d7728941986c4199f30bd78",
+    "random_forest_reference": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+    "random_forest_tuned": "3ed23f90653ad2e9fbc9fe8ee5a4d2bac9526c7fd4e87d05e482c967d8a20f4d",
+    "gradient_boosting_reference": "950206c654538b8ed472e359af4b1372e216370322eb61e85b46a260ad919c54",
+    "gradient_boosting_tuned": "d2e18cc13e1d595b465cdd928d8cee8fc5037ae760cec6dad4cb9f527c62400a"
+  },
+  "factory_sources": {
+    "baselines": "src.baselines",
+    "linear": "src.linear_regression_cv",
+    "random_forest": "src.random_forest_cv",
+    "gradient_boosting": "src.gradient_boosting_cv"
+  },
+  "preprocessing": {
+    "linear": "fold/fit-local CV pipeline; OneHotEncoder + StandardScaler numeric + binary passthrough",
+    "tree": "fold/fit-local CV pipeline; OneHotEncoder + numeric/binary passthrough"
+  },
+  "dataset_fingerprint_reference_only": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "outer_split_fingerprint_from_metadata_only": "7dd2e57a4be24a53a44ec26667a99826c91a87c4801bd85d7db95c0c8a3994b7",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "synthetic_environment": {
+    "python": "3.13.7",
+    "scikit_learn": "1.9.1"
+  },
+  "synthetic_only": true
+}

@@ -1,0 +1,8 @@
+page_id,status,screenshot_saved,evidence
+dashboard,PASS,False,Inspected live browser screenshot; screenshot output was not persisted by the available browser control.
+dataset,PENDING,False,Verified through AppTest and browser accessibility tree; no separate screenshot inspection.
+data-analytics,PENDING,False,Verified through AppTest and browser accessibility tree; no separate screenshot inspection.
+model-evaluation,PASS,False,Inspected live browser screenshot; screenshot output was not persisted by the available browser control.
+demand-prediction,PASS,False,Inspected live browser screenshot; screenshot output was not persisted by the available browser control.
+future-scenarios,PENDING,False,Verified through AppTest and browser accessibility tree; no separate screenshot inspection.
+bike-operations,PASS,False,Inspected live browser screenshot; screenshot output was not persisted by the available browser control.

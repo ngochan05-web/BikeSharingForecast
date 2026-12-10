@@ -1,0 +1,2 @@
+timestamp,forecast_origin,forecast_hour_index,method_id,configuration_fingerprint,raw_prediction,clipped_prediction,weather_source_or_scenario,assumption_label,row_identity
+2026-06-15T08:00:00,2026-06-15T00:00:00,8,random_forest_reference,f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210,606.50999999999999,606.50999999999999,synthetic_hypothetical_june_weekday,"Synthetic technical assumption only; not observed weather, a weather forecast, or ground-truth demand. Season code is supplied explicitly; no date-to-season inference is made.",synthetic_single_000

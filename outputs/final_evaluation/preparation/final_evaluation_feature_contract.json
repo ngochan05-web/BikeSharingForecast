@@ -1,0 +1,105 @@
+{
+  "raw": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "derived": [
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "day_period",
+    "hour_workingday"
+  ],
+  "categorical": [
+    "season",
+    "mnth",
+    "hr",
+    "weekday",
+    "weathersit",
+    "day_period",
+    "hour_workingday"
+  ],
+  "numerical": [
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos"
+  ],
+  "binary": [
+    "holiday",
+    "workingday",
+    "is_weekend"
+  ],
+  "count": 18,
+  "fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "forbidden": [
+    "cnt",
+    "casual",
+    "registered",
+    "instant",
+    "yr",
+    "timestamp",
+    "dteday",
+    "is_rush_hour",
+    "is_nonworking_peak"
+  ],
+  "preprocessing": {
+    "contract": {
+      "factory": "src.cv_preprocessing_pipeline.create_cv_tree_preprocessing_pipeline",
+      "feature_engineering_step": "CVFeatureEngineer",
+      "categorical_features": [
+        "season",
+        "mnth",
+        "hr",
+        "weekday",
+        "weathersit",
+        "day_period",
+        "hour_workingday"
+      ],
+      "encoder": {
+        "handle_unknown": "ignore",
+        "drop": null,
+        "sparse_output": true,
+        "dtype": "<class 'float'>"
+      },
+      "numerical_features": [
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "hour_sin",
+        "hour_cos",
+        "month_sin",
+        "month_cos"
+      ],
+      "numerical_transformer": "passthrough",
+      "binary_features": [
+        "holiday",
+        "workingday",
+        "is_weekend"
+      ],
+      "binary_transformer": "passthrough",
+      "remainder": "drop",
+      "sparse_threshold": 1.0,
+      "fit_scope": "fresh pipeline fit only on the future permitted training split"
+    },
+    "fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+    "source_file": "src/cv_preprocessing_pipeline.py",
+    "fingerprint_scope": "computed from actual unfitted factory configuration in 7G.1; not present as a separate field in the 7F.5 model lock"
+  }
+}

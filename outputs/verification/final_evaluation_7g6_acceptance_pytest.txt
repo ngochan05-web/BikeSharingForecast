@@ -1,0 +1,18 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0 -- <redacted-local-profile>\Downloads\BikeSharingForecast\.venv\Scripts\python.exe
+rootdir: <redacted-local-profile>\Downloads\BikeSharingForecast
+plugins: anyio-4.16.0, platformdirs-4.14.8
+collecting ... collected 10 items
+
+tests/test_final_evaluation_acceptance.py::test_valid_saved_prediction_identities_align_and_compute_errors PASSED [ 10%]
+tests/test_final_evaluation_acceptance.py::test_duplicate_prediction_identity_is_rejected PASSED [ 20%]
+tests/test_final_evaluation_acceptance.py::test_actual_identity_mismatch_is_rejected PASSED [ 30%]
+tests/test_final_evaluation_acceptance.py::test_invalid_clipping_or_forecast_identity_is_rejected[clipped_prediction-1.0] PASSED [ 40%]
+tests/test_final_evaluation_acceptance.py::test_invalid_clipping_or_forecast_identity_is_rejected[forecast_origin-2012-08-08T01:00] PASSED [ 50%]
+tests/test_final_evaluation_acceptance.py::test_invalid_clipping_or_forecast_identity_is_rejected[forecast_hour_index-24] PASSED [ 60%]
+tests/test_final_evaluation_acceptance.py::test_readiness_requires_every_blocking_check_to_pass PASSED [ 70%]
+tests/test_final_evaluation_acceptance.py::test_strict_json_rejects_nan PASSED [ 80%]
+tests/test_final_evaluation_acceptance.py::test_strict_json_accepts_valid_json PASSED [ 90%]
+tests/test_final_evaluation_acceptance.py::test_imported_acceptance_logic_has_no_model_execution_api PASSED [100%]
+
+============================= 10 passed in 1.88s ==============================

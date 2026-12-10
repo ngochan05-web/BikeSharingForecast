@@ -1,0 +1,146 @@
+{
+  "step": "7G.4",
+  "authorization_fingerprint": "15c69786ad7430c5586a21cea1f6732635c217cc2c45f26c0388dcfd1de51fa1",
+  "physical_research_fit_calls": 0,
+  "physical_research_predict_calls": 4,
+  "logical_prediction_operations": 4,
+  "failed_attempts": 0,
+  "completed_prediction_checkpoints": 4,
+  "attempts": [
+    {
+      "attempt_id": "7g4-global_mean-ad5f0b03be54432b83b323e64db96f2e",
+      "method_id": "global_mean",
+      "operation": "predict",
+      "scope": "research_test_features_only",
+      "status": "COMPLETE",
+      "started_at_local": "2026-12-08T03:12:20.449775+07:00",
+      "predict_call_number": 1,
+      "completed_at_local": "2026-12-08T03:12:20.521889+07:00",
+      "duration_seconds": 0.0001779000012902543,
+      "checkpoint": "outputs/final_evaluation/test/checkpoints/global_mean_test_predictions.csv",
+      "checkpoint_sha256": "58d6ddb3bb00a5eed2d69945a097a64723b2541269ca2c7c3a65b41e18d2b26f"
+    },
+    {
+      "attempt_id": "7g4-hourly_mean-2ff39aa4759b452cb954f2fa435daa43",
+      "method_id": "hourly_mean",
+      "operation": "predict",
+      "scope": "research_test_features_only",
+      "status": "COMPLETE",
+      "started_at_local": "2026-12-08T03:12:20.529500+07:00",
+      "predict_call_number": 2,
+      "completed_at_local": "2026-12-08T03:12:20.574776+07:00",
+      "duration_seconds": 0.0007591000030515715,
+      "checkpoint": "outputs/final_evaluation/test/checkpoints/hourly_mean_test_predictions.csv",
+      "checkpoint_sha256": "90caa89eb4614dd343b0be64988e861db48bf1e79f32ca816c8d564e656146d8"
+    },
+    {
+      "attempt_id": "7g4-hour_workingday_mean-4f4544af5aa54108babf3e5044dbfc12",
+      "method_id": "hour_workingday_mean",
+      "operation": "predict",
+      "scope": "research_test_features_only",
+      "status": "COMPLETE",
+      "started_at_local": "2026-12-08T03:12:20.577753+07:00",
+      "predict_call_number": 3,
+      "completed_at_local": "2026-12-08T03:12:20.622341+07:00",
+      "duration_seconds": 0.001275599999644328,
+      "checkpoint": "outputs/final_evaluation/test/checkpoints/hour_workingday_mean_test_predictions.csv",
+      "checkpoint_sha256": "e45b46637546e5c9308440cb3c8dc6f20017465441d18b02636fcaff594a5e7c"
+    },
+    {
+      "attempt_id": "7g4-random_forest_reference-0b31ac92a6bb41cebc01a5281f93ad92",
+      "method_id": "random_forest_reference",
+      "operation": "predict",
+      "scope": "research_test_features_only",
+      "status": "COMPLETE",
+      "started_at_local": "2026-12-08T03:12:20.625481+07:00",
+      "predict_call_number": 4,
+      "completed_at_local": "2026-12-08T03:12:20.885524+07:00",
+      "duration_seconds": 0.157822600005602,
+      "checkpoint": "outputs/final_evaluation/test/checkpoints/random_forest_reference_test_predictions.csv",
+      "checkpoint_sha256": "68958333f088f4a2016414dc81f52c05725f3b793407ca72507e72be7ab4c4cc"
+    }
+  ],
+  "test_target_accessed": true,
+  "test_metadata_audit": {
+    "scope": "test_features_only",
+    "dataset_path": "data/processed/hour_cleaned.csv",
+    "dataset_fingerprint_verified_before_parse": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+    "columns_materialized": [
+      "instant",
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "timestamp"
+    ],
+    "usecols": [
+      "instant",
+      "timestamp",
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "skiprows": {
+      "start": 1,
+      "stop_exclusive": 13916
+    },
+    "nrows": 3464,
+    "rows_materialized": 3464,
+    "test_features_accessed": true,
+    "test_target_column_requested": false,
+    "test_target_values_materialized": false,
+    "test_target_accessed": false,
+    "full_dataset_bytes_hashed_for_identity": true,
+    "test_membership_fingerprint": "2eb813b7d972967a0aa01bb94f16bb1f95873f930f3c39d25daef9e07967eb83",
+    "forecast_origin_policy": "daily 00:00; indices 0..23; score observed hours only"
+  },
+  "prediction_identity_count": 13856,
+  "prediction_freeze_status": "PASS",
+  "prediction_freeze_manifest": "outputs/final_evaluation/test/final_test_prediction_freeze_manifest.json",
+  "prediction_freeze_sha256": "460dac2e78c72147fbae41bd992bd48acc4847a0b9ec64aab7441b19a2ac59b2",
+  "test_target_access_event": {
+    "event": "test_target_access_after_prediction_freeze",
+    "authorized": true,
+    "freeze_event_fingerprint": "a501b863aeafeaf6691c7322dab635437283f3e8cb89e21a878343991ed9aaa1",
+    "target_usecols": [
+      "instant",
+      "timestamp",
+      "cnt"
+    ],
+    "skiprows": {
+      "start": 1,
+      "stop_exclusive": 13916
+    },
+    "nrows": 3464,
+    "rows_materialized": 3464,
+    "columns_materialized": [
+      "instant",
+      "cnt",
+      "timestamp"
+    ],
+    "test_target_accessed": true,
+    "casual_or_registered_loaded": false,
+    "dataset_fingerprint_verified_before_parse": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+    "target_values_finite_nonnegative": true,
+    "timestamp_row_identity_alignment": "PASS",
+    "accessed_at_local": "2026-12-08T03:12:21.397002+07:00"
+  },
+  "logical_evaluation_operations": 4,
+  "metric_recomputation_max_abs_difference": 0.0,
+  "finalized_at_local": "2026-12-08T03:12:22.157083+07:00"
+}

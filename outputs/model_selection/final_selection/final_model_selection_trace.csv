@@ -1,0 +1,6 @@
+﻿stage,metric,candidate_count_before,candidate_count_after,remaining_method_ids,decision
+eligibility,all eight confirmed methods,8,8,global_mean;hourly_mean;hour_workingday_mean;linear_regression_cv;random_forest_reference;random_forest_tuned;gradient_boosting_reference;gradient_boosting_tuned,PASS
+primary,clipped MAE ascending,8,1,random_forest_reference,applied at full precision
+secondary,clipped RMSE ascending,1,1,random_forest_reference,not required
+tertiary,clipped R² descending,not reached,not reached,not reached,not required
+final,confirmed policy result,8,1,random_forest_reference,unique policy winner

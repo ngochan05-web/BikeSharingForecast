@@ -1,0 +1,6 @@
+method,mean_fold_mae,population_std_mae,min_fold_mae,max_fold_mae,mae_range,coefficient_of_variation,best_fold_id,worst_fold_id,n_folds,spread_note
+Global Mean,109.2829234807281,10.659826377865304,95.43903665112877,121.68568928179418,26.24665263066541,0.0975433859046162,fold_4,fold_1,5,"population SD (ddof=0), not a confidence interval"
+Hourly Mean,63.06759493880717,5.533182530718018,56.3998927740447,72.30115523503653,15.90126246099183,0.08773416103922656,fold_3,fold_1,5,"population SD (ddof=0), not a confidence interval"
+Hour × Workingday Mean,48.917016725237545,8.64280763693375,35.99294424459076,62.75424519472355,26.761300950132792,0.17668304846715444,fold_3,fold_1,5,"population SD (ddof=0), not a confidence interval"
+Linear Regression Raw,59.59520061507487,15.000071157984063,38.00523060720849,82.34232430718582,44.33709369997733,0.2516993147631041,fold_3,fold_5,5,"population SD (ddof=0), not a confidence interval"
+Linear Regression Clipped,53.5209494168937,10.925864545091011,36.920539715296684,71.1554947914596,34.23495507616292,0.20414182977184445,fold_3,fold_5,5,"population SD (ddof=0), not a confidence interval"

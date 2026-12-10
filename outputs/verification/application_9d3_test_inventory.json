@@ -1,0 +1,25 @@
+{
+  "step": "9D.3",
+  "baseline_inventory": "outputs/verification/application_9d2_test_inventory.json",
+  "before_count": 1032,
+  "after_count": 1044,
+  "added_node_ids": [
+    "tests/test_application_analytics_9d3.py::test_accepted_eda_aggregates_and_saved_figures_load_from_pinned_sources",
+    "tests/test_application_analytics_9d3.py::test_daily_per_date_table_is_excluded_from_content_allowlist",
+    "tests/test_application_analytics_9d3.py::test_final_and_historical_feature_schema_are_kept_distinct_and_verified",
+    "tests/test_application_analytics_9d3.py::test_saved_summary_values_and_rare_weather_group_are_preserved",
+    "tests/test_application_analytics_9d3.py::test_weekday_codes_and_saved_correlation_matrices_are_valid",
+    "tests/test_application_analytics_9d3.py::test_student_owned_observation_and_decision_fields_remain_unapproved",
+    "tests/test_application_analytics_9d3.py::test_artifact_service_rejects_traversal_and_data_directory_access",
+    "tests/test_application_analytics_9d3.py::test_artifact_service_rejects_non_allowlisted_ids_and_modified_digest",
+    "tests/test_application_analytics_9d3.py::test_png_dimensions_are_checked_against_accepted_report",
+    "tests/test_application_analytics_9d3.py::test_analytics_page_renders_saved_content_without_model_or_dataset_execution",
+    "tests/test_application_analytics_9d3.py::test_analytics_runtime_modules_have_no_execution_or_dataset_access_path",
+    "tests/test_application_analytics_9d3.py::test_analytics_contract_is_strict_json_and_pins_only_allowlisted_content_sources"
+  ],
+  "removed_node_ids": [],
+  "old_node_ids_preserved": true,
+  "preserved_old_node_count": 1032,
+  "inventory_status": "PASS",
+  "collection_exit_code": 0
+}

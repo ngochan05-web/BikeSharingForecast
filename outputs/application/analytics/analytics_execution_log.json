@@ -1,0 +1,51 @@
+{
+  "step": "9D.3",
+  "runtime_command": ".\\.venv\\Scripts\\python.exe -m streamlit run app.py --server.address 127.0.0.1 --server.port 8501",
+  "streamlit_startup": "PASS",
+  "server_stopped_after_check": true,
+  "successful_controlled_load": {
+    "content_artifact_reads": 36,
+    "summary_and_metadata_reads": 24,
+    "figure_reads": 12,
+    "sha_schema_verifications": 36
+  },
+  "app_test": {
+    "final_full_suite_page_render_runs": 1,
+    "focused_regression_suite_passed": 12,
+    "tabs": 6,
+    "plotly_charts": 7,
+    "gallery_options": 12,
+    "exceptions": 0
+  },
+  "browser_checks": {
+    "attempts": 1,
+    "successes": 0,
+    "failure": "browser access host unavailable",
+    "screenshots_saved": 0
+  },
+  "actual_model_deserialization": 0,
+  "actual_demo_prediction": 0,
+  "research_fit": 0,
+  "research_predict": 0,
+  "research_refit": 0,
+  "standalone_preprocessing_transform": 0,
+  "research_dataset_access": 0,
+  "dataset_hashes": 0,
+  "research_eda_execution": 0,
+  "research_statistics_recomputation": 0,
+  "external_api_calls": 0,
+  "excluded_daily_table_hash_source": "9D.3 protected pre-edit snapshot only",
+  "scope_exception": {
+    "artifact": "outputs/eda/tables/daily_demand.csv",
+    "event": "preliminary generic schema probe read first 2 rows before the file was excluded from content allowlist",
+    "row_count": 2,
+    "used_for_display_or_analysis": false,
+    "subsequent_content_reads": 0,
+    "raw_or_processed_dataset_access": false,
+    "dataset_hashing": false
+  },
+  "excluded_daily_table_rows_read_during_preliminary_probe": 2,
+  "raw_processed_dataset_reads": 0,
+  "daily_per_date_content_reads_after_allowlist_exclusion": 0,
+  "daily_per_date_rows_read_during_initial_probe": 2
+}

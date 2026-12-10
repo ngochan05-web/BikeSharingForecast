@@ -1,0 +1,33 @@
+{
+  "sha_coverage": [
+    {
+      "path": "outputs/verification/final_model_selection_7f4_protected_sha256_after.json",
+      "exists": true,
+      "current_sha256": "ac0f99d9efa6a7c1deccf6e5ceb976c9ec059a336bd301502de9e7bf73e0a0e5",
+      "historical_digest_available": false,
+      "status": "PENDING_NONBLOCKING"
+    },
+    {
+      "path": "outputs/verification/final_model_selection_7f5_protected_sha256_after.json",
+      "exists": true,
+      "current_sha256": "45d8fa848c5f3fcd527c11758119854112f55ed459932768c3f408566950cdf0",
+      "historical_digest_available": false,
+      "status": "PENDING_NONBLOCKING"
+    }
+  ],
+  "gb_tmp_provenance": {
+    "path": "outputs/cross_validation/gradient_boosting/tuning/.gradient_boosting_tuning_execution_log.json.tmp",
+    "size_bytes": 36548,
+    "sha256": "ca416cf27fae7c0b3b4d5121c6c748bcd0288bc8e7904f8beda8292e3d2b34a6",
+    "prior_audit_sha256": "ca416cf27fae7c0b3b4d5121c6c748bcd0288bc8e7904f8beda8292e3d2b34a6",
+    "checksum_matches_prior_audit": true,
+    "strict_json_valid": true,
+    "historical_status": "RUNNING",
+    "attempt_id": "gb-tuning-20261207T160535",
+    "completed_evaluations_count": 91,
+    "classification": "PENDING_NONBLOCKING_SUPERSEDED_PARTIAL_ATTEMPT_LOG",
+    "relationship_to_permission_error": "The finalized execution log records the Windows replace retry and checkpoint resume. This uniquely named stale .tmp has RUNNING status and is not referenced by source execution code; no evidence connects this exact file to the PermissionError event.",
+    "integrity_impact": "Non-blocking for completed tuning results: the file is retained, incomplete, and not accepted as a checkpoint/evaluation source; its 91 candidate-fold identities are all covered by the final COMPLETE execution log and the full checkpoint/reuse verification.",
+    "status": "PENDING_NONBLOCKING"
+  }
+}

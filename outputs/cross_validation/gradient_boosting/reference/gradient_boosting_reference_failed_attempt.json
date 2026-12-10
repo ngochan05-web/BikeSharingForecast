@@ -1,0 +1,33 @@
+{
+    "step":  "7E.2",
+    "execution_status":  "FAILED",
+    "failed_attempt":  {
+                           "fold_id":  "fold_1",
+                           "attempt_id":  "gb-reference-20261207T152134",
+                           "error_type":  "ValueError",
+                           "error":  "Only declared search parameters may vary; forbidden=[\u0027loss\u0027, \u0027n_iter_no_change\u0027, \u0027random_state\u0027], extra=[\u0027loss\u0027, \u0027n_iter_no_change\u0027, \u0027random_state\u0027]",
+                           "predict_call_count":  0,
+                           "checkpoint_written":  false,
+                           "fit_helper_call_count":  1,
+                           "successful_estimator_fit_call_count":  0,
+                           "execution_stage":  "Parameter validation failed before estimator fit; no predict or checkpoint write occurred."
+                       },
+    "completed_checkpoint_folds":  [
+
+                                   ],
+    "reused_checkpoint_folds":  [
+
+                                ],
+    "authorization":  {
+                          "step":  "7E.2",
+                          "authorized_scope":  "one Gradient Boosting Reference CV run; five confirmed folds only",
+                          "authorization_source":  "user request supplied with Step 7E.2 pasted specification",
+                          "authorization_recorded_at":  "2026-12-07",
+                          "tuning_authorized":  false,
+                          "outer_validation_or_test_authorized":  false,
+                          "final_model_selection_authorized":  false,
+                          "academic_acceptance":  false
+                      },
+    "tuning_started":  false,
+    "outer_validation_or_test_used":  false
+}

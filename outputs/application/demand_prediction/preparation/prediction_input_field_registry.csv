@@ -1,0 +1,12 @@
+﻿order,field,dtype,domain_kind,minimum,maximum,units,input_role
+1,season,int64,integer_code,1,4,,explicit user input; raw model feature
+2,mnth,int64,integer_code,1,12,,explicit user input; raw model feature
+3,hr,int64,integer_code,0,23,,explicit user input; raw model feature
+4,holiday,int64,integer_code,0,1,,explicit user input; raw model feature
+5,weekday,int64,integer_code,0,6,,explicit user input; raw model feature
+6,workingday,int64,integer_code,0,1,,explicit user input; raw model feature
+7,weathersit,int64,integer_code,1,4,,explicit user input; raw model feature
+8,temp,float64,continuous_normalized_source_value,,,source-normalized; physical conversion not established,explicit user input; raw model feature
+9,atemp,float64,continuous_normalized_source_value,,,source-normalized; physical conversion not established,explicit user input; raw model feature
+10,hum,float64,continuous_normalized_source_value,,,source-normalized; physical conversion not established,explicit user input; raw model feature
+11,windspeed,float64,continuous_normalized_source_value,,,source-normalized; physical conversion not established,explicit user input; raw model feature

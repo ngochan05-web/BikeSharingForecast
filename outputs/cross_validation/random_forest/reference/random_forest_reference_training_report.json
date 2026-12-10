@@ -1,0 +1,1933 @@
+{
+  "step": "7D.2",
+  "experiment_type": "reference_configuration_temporal_cv",
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "outer_train_rows": 10437,
+  "fold_count": 5,
+  "fold_validation_rows": 5251,
+  "feature_count_raw": 11,
+  "candidate_feature_count": 18,
+  "model_configuration": {
+    "n_estimators": 100,
+    "criterion": "squared_error",
+    "max_depth": null,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 1.0,
+    "bootstrap": true,
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "fit_calls_successful_attempt": 5,
+  "predict_calls_successful_attempt": 5,
+  "training_diagnostics": [
+    {
+      "fold_id": "fold_1",
+      "n_estimators_requested": 100,
+      "n_estimators_fitted": 100,
+      "n_features_in": 109,
+      "feature_importance_sum": 1.0000000000000002,
+      "min_tree_depth": 26,
+      "mean_tree_depth": 30.84,
+      "max_tree_depth": 41,
+      "fit_warning_count": 0,
+      "fit_seconds": 23.942244699999947,
+      "predict_seconds": 0.16081609999991997
+    },
+    {
+      "fold_id": "fold_2",
+      "n_estimators_requested": 100,
+      "n_estimators_fitted": 100,
+      "n_features_in": 110,
+      "feature_importance_sum": 1.0000000000000002,
+      "min_tree_depth": 28,
+      "mean_tree_depth": 32.18,
+      "max_tree_depth": 39,
+      "fit_warning_count": 0,
+      "fit_seconds": 29.481120500000088,
+      "predict_seconds": 0.10972799999990457
+    },
+    {
+      "fold_id": "fold_3",
+      "n_estimators_requested": 100,
+      "n_estimators_fitted": 100,
+      "n_features_in": 113,
+      "feature_importance_sum": 1.0,
+      "min_tree_depth": 28,
+      "mean_tree_depth": 32.86,
+      "max_tree_depth": 42,
+      "fit_warning_count": 0,
+      "fit_seconds": 29.84703730000001,
+      "predict_seconds": 0.1304010000001199
+    },
+    {
+      "fold_id": "fold_4",
+      "n_estimators_requested": 100,
+      "n_estimators_fitted": 100,
+      "n_features_in": 114,
+      "feature_importance_sum": 0.9999999999999999,
+      "min_tree_depth": 29,
+      "mean_tree_depth": 33.47,
+      "max_tree_depth": 39,
+      "fit_warning_count": 0,
+      "fit_seconds": 45.83022039999992,
+      "predict_seconds": 0.1595346999999947
+    },
+    {
+      "fold_id": "fold_5",
+      "n_estimators_requested": 100,
+      "n_estimators_fitted": 100,
+      "n_features_in": 114,
+      "feature_importance_sum": 1.0,
+      "min_tree_depth": 29,
+      "mean_tree_depth": 33.9,
+      "max_tree_depth": 39,
+      "fit_warning_count": 0,
+      "fit_seconds": 59.70253209999987,
+      "predict_seconds": 0.10733090000007905
+    }
+  ],
+  "metrics": [
+    {
+      "model": "random_forest",
+      "prediction_type": "raw",
+      "n_folds": 5,
+      "total_oof_samples": 5251,
+      "mean_fold_mae": 48.19218133791957,
+      "mean_fold_rmse": 72.59691968206326,
+      "mean_fold_r2": 0.6841902894289369,
+      "std_fold_mae": 15.93214586966809,
+      "std_fold_rmse": 20.026188085117045,
+      "std_fold_r2": 0.16459982852850316,
+      "min_fold_mae": 29.972872756410258,
+      "min_fold_rmse": 51.9389017713361,
+      "min_fold_r2": 0.48555127154624333,
+      "max_fold_mae": 75.18616952109102,
+      "max_fold_rmse": 107.523207445942,
+      "max_fold_r2": 0.8796082742137705,
+      "defined_r2_folds": 5,
+      "undefined_r2_folds": 0,
+      "pooled_oof_mae": 48.21657141496858,
+      "pooled_oof_rmse": 75.32896263151005,
+      "pooled_oof_r2": 0.7040763637717167,
+      "pooled_oof_r2_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective observed weather"
+    },
+    {
+      "model": "random_forest",
+      "prediction_type": "clipped",
+      "n_folds": 5,
+      "total_oof_samples": 5251,
+      "mean_fold_mae": 48.19218133791957,
+      "mean_fold_rmse": 72.59691968206326,
+      "mean_fold_r2": 0.6841902894289369,
+      "std_fold_mae": 15.93214586966809,
+      "std_fold_rmse": 20.026188085117045,
+      "std_fold_r2": 0.16459982852850316,
+      "min_fold_mae": 29.972872756410258,
+      "min_fold_rmse": 51.9389017713361,
+      "min_fold_r2": 0.48555127154624333,
+      "max_fold_mae": 75.18616952109102,
+      "max_fold_rmse": 107.523207445942,
+      "max_fold_r2": 0.8796082742137705,
+      "defined_r2_folds": 5,
+      "undefined_r2_folds": 0,
+      "pooled_oof_mae": 48.21657141496858,
+      "pooled_oof_rmse": 75.32896263151005,
+      "pooled_oof_r2": 0.7040763637717167,
+      "pooled_oof_r2_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective observed weather"
+    }
+  ],
+  "baseline_comparisons": [
+    {
+      "fold_id": "fold_1",
+      "reference_method": "global_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 121.68568928179418,
+      "candidate_mae": 29.972872756410258,
+      "mae_difference_candidate_minus_reference": -91.71281652538393,
+      "improvement_pct": 75.36861324177534,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_1",
+      "reference_method": "hourly_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 72.30115523503653,
+      "candidate_mae": 29.972872756410258,
+      "mae_difference_candidate_minus_reference": -42.32828247862628,
+      "improvement_pct": 58.544406850797245,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_1",
+      "reference_method": "hour_workingday_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 62.75424519472355,
+      "candidate_mae": 29.972872756410258,
+      "mae_difference_candidate_minus_reference": -32.7813724383133,
+      "improvement_pct": 52.23769696630753,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_2",
+      "reference_method": "global_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 115.44054621880724,
+      "candidate_mae": 43.357804897314374,
+      "mae_difference_candidate_minus_reference": -72.08274132149288,
+      "improvement_pct": 62.441441661984584,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_2",
+      "reference_method": "hourly_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 62.36960846397047,
+      "candidate_mae": 43.357804897314374,
+      "mae_difference_candidate_minus_reference": -19.0118035666561,
+      "improvement_pct": 30.48248022534692,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_2",
+      "reference_method": "hour_workingday_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 51.693438321484514,
+      "candidate_mae": 43.357804897314374,
+      "mae_difference_candidate_minus_reference": -8.33563342417014,
+      "improvement_pct": 16.125128633019823,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_3",
+      "reference_method": "global_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 97.60698305203897,
+      "candidate_mae": 36.8036018957346,
+      "mae_difference_candidate_minus_reference": -60.80338115630437,
+      "improvement_pct": 62.294089270116224,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_3",
+      "reference_method": "hourly_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 56.3998927740447,
+      "candidate_mae": 36.8036018957346,
+      "mae_difference_candidate_minus_reference": -19.5962908783101,
+      "improvement_pct": 34.74526264937925,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_3",
+      "reference_method": "hour_workingday_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 35.99294424459076,
+      "candidate_mae": 36.8036018957346,
+      "mae_difference_candidate_minus_reference": 0.8106576511438419,
+      "improvement_pct": -2.25226823800521,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_4",
+      "reference_method": "global_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 95.43903665112877,
+      "candidate_mae": 55.640457619047616,
+      "mae_difference_candidate_minus_reference": -39.79857903208116,
+      "improvement_pct": 41.700524678976265,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_4",
+      "reference_method": "hourly_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 58.88312074683154,
+      "candidate_mae": 55.640457619047616,
+      "mae_difference_candidate_minus_reference": -3.2426631277839206,
+      "improvement_pct": 5.506948488219192,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_4",
+      "reference_method": "hour_workingday_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 46.58485241774503,
+      "candidate_mae": 55.640457619047616,
+      "mae_difference_candidate_minus_reference": 9.055605201302583,
+      "improvement_pct": -19.438947922593687,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_5",
+      "reference_method": "global_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 116.24236219987134,
+      "candidate_mae": 75.18616952109102,
+      "mae_difference_candidate_minus_reference": -41.05619267878032,
+      "improvement_pct": 35.319475535250064,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_5",
+      "reference_method": "hourly_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 65.38419747415259,
+      "candidate_mae": 75.18616952109102,
+      "mae_difference_candidate_minus_reference": 9.801972046938431,
+      "improvement_pct": -14.991347184177503,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_5",
+      "reference_method": "hour_workingday_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 47.559603447643894,
+      "candidate_mae": 75.18616952109102,
+      "mae_difference_candidate_minus_reference": 27.626566073447123,
+      "improvement_pct": -58.08830198481343,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "ALL_MEAN_FOLDS",
+      "reference_method": "global_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 109.2829234807281,
+      "candidate_mae": 48.19218133791957,
+      "mae_difference_candidate_minus_reference": -61.09074214280853,
+      "improvement_pct": 55.90145303312809,
+      "evaluation_scope": "unweighted_mean_fold_mae"
+    },
+    {
+      "fold_id": "POOLED_OOF",
+      "reference_method": "global_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 109.25537447906278,
+      "candidate_mae": 48.21657141496858,
+      "mae_difference_candidate_minus_reference": -61.0388030640942,
+      "improvement_pct": 55.86800956486714,
+      "evaluation_scope": "pooled_oof_mae"
+    },
+    {
+      "fold_id": "ALL_MEAN_FOLDS",
+      "reference_method": "hourly_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 63.06759493880717,
+      "candidate_mae": 48.19218133791957,
+      "mae_difference_candidate_minus_reference": -14.875413600887597,
+      "improvement_pct": 23.586460868407652,
+      "evaluation_scope": "unweighted_mean_fold_mae"
+    },
+    {
+      "fold_id": "POOLED_OOF",
+      "reference_method": "hourly_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 63.043438122272235,
+      "candidate_mae": 48.21657141496858,
+      "mae_difference_candidate_minus_reference": -14.826866707303658,
+      "improvement_pct": 23.518493199160666,
+      "evaluation_scope": "pooled_oof_mae"
+    },
+    {
+      "fold_id": "ALL_MEAN_FOLDS",
+      "reference_method": "hour_workingday_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 48.917016725237545,
+      "candidate_mae": 48.19218133791957,
+      "mae_difference_candidate_minus_reference": -0.7248353873179738,
+      "improvement_pct": 1.4817653157168365,
+      "evaluation_scope": "unweighted_mean_fold_mae"
+    },
+    {
+      "fold_id": "POOLED_OOF",
+      "reference_method": "hour_workingday_mean",
+      "candidate_method": "random_forest",
+      "reference_mae": 48.88074402434355,
+      "candidate_mae": 48.21657141496858,
+      "mae_difference_candidate_minus_reference": -0.6641726093749725,
+      "improvement_pct": 1.3587612517604104,
+      "evaluation_scope": "pooled_oof_mae"
+    }
+  ],
+  "linear_regression_comparison": [
+    {
+      "fold_id": "fold_1",
+      "linear_mae": 50.82121673837982,
+      "random_forest_mae": 29.972872756410258,
+      "mae_difference_rf_minus_linear": -20.84834398196956,
+      "mae_improvement_pct_rf_vs_linear": 41.022913893017915,
+      "evaluation_scope": "fold_validation_outer_train_only",
+      "linear_rmse": null,
+      "random_forest_rmse": null,
+      "rmse_difference_rf_minus_linear": null,
+      "linear_r2": null,
+      "random_forest_r2": null,
+      "r2_difference_rf_minus_linear": null,
+      "linear_std_fold_mae": null,
+      "random_forest_std_fold_mae": null,
+      "std_mae_difference_rf_minus_linear": null
+    },
+    {
+      "fold_id": "fold_2",
+      "linear_mae": 55.26097562868091,
+      "random_forest_mae": 43.357804897314374,
+      "mae_difference_rf_minus_linear": -11.903170731366536,
+      "mae_improvement_pct_rf_vs_linear": 21.53992142909017,
+      "evaluation_scope": "fold_validation_outer_train_only",
+      "linear_rmse": null,
+      "random_forest_rmse": null,
+      "rmse_difference_rf_minus_linear": null,
+      "linear_r2": null,
+      "random_forest_r2": null,
+      "r2_difference_rf_minus_linear": null,
+      "linear_std_fold_mae": null,
+      "random_forest_std_fold_mae": null,
+      "std_mae_difference_rf_minus_linear": null
+    },
+    {
+      "fold_id": "fold_3",
+      "linear_mae": 36.920539715296684,
+      "random_forest_mae": 36.8036018957346,
+      "mae_difference_rf_minus_linear": -0.11693781956208227,
+      "mae_improvement_pct_rf_vs_linear": 0.3167283589671722,
+      "evaluation_scope": "fold_validation_outer_train_only",
+      "linear_rmse": null,
+      "random_forest_rmse": null,
+      "rmse_difference_rf_minus_linear": null,
+      "linear_r2": null,
+      "random_forest_r2": null,
+      "r2_difference_rf_minus_linear": null,
+      "linear_std_fold_mae": null,
+      "random_forest_std_fold_mae": null,
+      "std_mae_difference_rf_minus_linear": null
+    },
+    {
+      "fold_id": "fold_4",
+      "linear_mae": 53.44652021065149,
+      "random_forest_mae": 55.640457619047616,
+      "mae_difference_rf_minus_linear": 2.193937408396124,
+      "mae_improvement_pct_rf_vs_linear": -4.104920956030527,
+      "evaluation_scope": "fold_validation_outer_train_only",
+      "linear_rmse": null,
+      "random_forest_rmse": null,
+      "rmse_difference_rf_minus_linear": null,
+      "linear_r2": null,
+      "random_forest_r2": null,
+      "r2_difference_rf_minus_linear": null,
+      "linear_std_fold_mae": null,
+      "random_forest_std_fold_mae": null,
+      "std_mae_difference_rf_minus_linear": null
+    },
+    {
+      "fold_id": "fold_5",
+      "linear_mae": 71.1554947914596,
+      "random_forest_mae": 75.18616952109102,
+      "mae_difference_rf_minus_linear": 4.030674729631414,
+      "mae_improvement_pct_rf_vs_linear": -5.664600803415667,
+      "evaluation_scope": "fold_validation_outer_train_only",
+      "linear_rmse": null,
+      "random_forest_rmse": null,
+      "rmse_difference_rf_minus_linear": null,
+      "linear_r2": null,
+      "random_forest_r2": null,
+      "r2_difference_rf_minus_linear": null,
+      "linear_std_fold_mae": null,
+      "random_forest_std_fold_mae": null,
+      "std_mae_difference_rf_minus_linear": null
+    },
+    {
+      "fold_id": "ALL",
+      "linear_mae": 53.5209494168937,
+      "random_forest_mae": 48.19218133791957,
+      "mae_difference_rf_minus_linear": -5.328768078974129,
+      "mae_improvement_pct_rf_vs_linear": 9.95641545419245,
+      "evaluation_scope": "unweighted_mean_fold_mae",
+      "linear_rmse": null,
+      "random_forest_rmse": null,
+      "rmse_difference_rf_minus_linear": null,
+      "linear_r2": null,
+      "random_forest_r2": null,
+      "r2_difference_rf_minus_linear": null,
+      "linear_std_fold_mae": null,
+      "random_forest_std_fold_mae": null,
+      "std_mae_difference_rf_minus_linear": null
+    },
+    {
+      "fold_id": "POOLED_OOF",
+      "linear_mae": 53.51529905595496,
+      "random_forest_mae": 48.21657141496858,
+      "mae_difference_rf_minus_linear": -5.298727640986385,
+      "mae_improvement_pct_rf_vs_linear": 9.90133239365083,
+      "evaluation_scope": "pooled_oof_mae",
+      "linear_rmse": null,
+      "random_forest_rmse": null,
+      "rmse_difference_rf_minus_linear": null,
+      "linear_r2": null,
+      "random_forest_r2": null,
+      "r2_difference_rf_minus_linear": null,
+      "linear_std_fold_mae": null,
+      "random_forest_std_fold_mae": null,
+      "std_mae_difference_rf_minus_linear": null
+    },
+    {
+      "fold_id": "ALL_MEAN_FOLDS",
+      "linear_mae": 53.5209494168937,
+      "random_forest_mae": 48.19218133791957,
+      "mae_difference_rf_minus_linear": -5.328768078974129,
+      "mae_improvement_pct_rf_vs_linear": 9.95641545419245,
+      "evaluation_scope": "unweighted_mean_fold_metrics",
+      "linear_rmse": 73.27587439026922,
+      "random_forest_rmse": 72.59691968206326,
+      "rmse_difference_rf_minus_linear": -0.6789547082059642,
+      "linear_r2": 0.7015314933819998,
+      "random_forest_r2": 0.6841902894289369,
+      "r2_difference_rf_minus_linear": -0.017341203953062934,
+      "linear_std_fold_mae": 10.925864545091011,
+      "random_forest_std_fold_mae": 15.93214586966809,
+      "std_mae_difference_rf_minus_linear": 5.006281324577079
+    },
+    {
+      "fold_id": "POOLED_OOF",
+      "linear_mae": 53.51529905595496,
+      "random_forest_mae": 48.21657141496858,
+      "mae_difference_rf_minus_linear": -5.298727640986385,
+      "mae_improvement_pct_rf_vs_linear": 9.90133239365083,
+      "evaluation_scope": "pooled_oof_metrics",
+      "linear_rmse": 74.40954301690547,
+      "random_forest_rmse": 75.32896263151005,
+      "rmse_difference_rf_minus_linear": 0.9194196146045783,
+      "linear_r2": 0.7112560082711701,
+      "random_forest_r2": 0.7040763637717167,
+      "r2_difference_rf_minus_linear": -0.007179644499453408,
+      "linear_std_fold_mae": null,
+      "random_forest_std_fold_mae": null,
+      "std_mae_difference_rf_minus_linear": null
+    }
+  ],
+  "linear_summary_reference": {
+    "mean_fold_mae": 53.5209494168937,
+    "pooled_oof_mae": 53.51529905595496
+  },
+  "target_20_percent_vs_hourly": {
+    "threshold_mean_fold_mae": 50.45407595104574,
+    "random_forest_mean_fold_mae": 48.19218133791957,
+    "achieved": true
+  },
+  "integrity_checks": [
+    {
+      "check_id": "CV-01",
+      "check": "OOF row count",
+      "status": "PASS",
+      "evidence": "5251"
+    },
+    {
+      "check_id": "CV-02",
+      "check": "OOF key uniqueness",
+      "status": "PASS",
+      "evidence": "0"
+    },
+    {
+      "check_id": "CV-03",
+      "check": "OOF timestamps unique across folds",
+      "status": "PASS",
+      "evidence": "0"
+    },
+    {
+      "check_id": "CV-04",
+      "check": "timestamp within confirmed folds",
+      "status": "PASS",
+      "evidence": "fold IDs match references"
+    },
+    {
+      "check_id": "CV-05",
+      "check": "prediction finite",
+      "status": "PASS",
+      "evidence": "all RF prediction values finite"
+    },
+    {
+      "check_id": "CV-06",
+      "check": "clipping",
+      "status": "PASS",
+      "evidence": "clipped=max(0,raw)"
+    },
+    {
+      "check_id": "CV-07",
+      "check": "residual/error consistency",
+      "status": "PASS",
+      "evidence": "clipped residual, absolute/squared errors recomputed"
+    },
+    {
+      "check_id": "CV-08",
+      "check": "Baseline prediction alignment",
+      "status": "PASS",
+      "evidence": "all three prediction columns match by fold/timestamp"
+    },
+    {
+      "check_id": "CV-09",
+      "check": "Linear Regression prediction alignment",
+      "status": "PASS",
+      "evidence": "raw/clipped predictions match by fold/timestamp"
+    },
+    {
+      "check_id": "CV-10",
+      "check": "actual alignment",
+      "status": "PASS",
+      "evidence": "actual matches Baseline and Linear OOF"
+    },
+    {
+      "check_id": "CV-11",
+      "check": "raw metric recomputation fold_1",
+      "status": "PASS",
+      "evidence": "MAE 29.972872756410; RMSE 51.938901771336; R2 0.879608274214"
+    },
+    {
+      "check_id": "CV-12",
+      "check": "raw metric recomputation fold_2",
+      "status": "PASS",
+      "evidence": "MAE 43.357804897314; RMSE 63.592569098999; R2 0.810808112234"
+    },
+    {
+      "check_id": "CV-13",
+      "check": "raw metric recomputation fold_3",
+      "status": "PASS",
+      "evidence": "MAE 36.803601895735; RMSE 58.482168298636; R2 0.753209935887"
+    },
+    {
+      "check_id": "CV-14",
+      "check": "raw metric recomputation fold_4",
+      "status": "PASS",
+      "evidence": "MAE 55.640457619048; RMSE 81.447751795403; R2 0.485551271546"
+    },
+    {
+      "check_id": "CV-15",
+      "check": "raw metric recomputation fold_5",
+      "status": "PASS",
+      "evidence": "MAE 75.186169521091; RMSE 107.523207445942; R2 0.491773853264"
+    },
+    {
+      "check_id": "CV-16",
+      "check": "clipped metric recomputation fold_1",
+      "status": "PASS",
+      "evidence": "MAE 29.972872756410; RMSE 51.938901771336; R2 0.879608274214"
+    },
+    {
+      "check_id": "CV-17",
+      "check": "clipped metric recomputation fold_2",
+      "status": "PASS",
+      "evidence": "MAE 43.357804897314; RMSE 63.592569098999; R2 0.810808112234"
+    },
+    {
+      "check_id": "CV-18",
+      "check": "clipped metric recomputation fold_3",
+      "status": "PASS",
+      "evidence": "MAE 36.803601895735; RMSE 58.482168298636; R2 0.753209935887"
+    },
+    {
+      "check_id": "CV-19",
+      "check": "clipped metric recomputation fold_4",
+      "status": "PASS",
+      "evidence": "MAE 55.640457619048; RMSE 81.447751795403; R2 0.485551271546"
+    },
+    {
+      "check_id": "CV-20",
+      "check": "clipped metric recomputation fold_5",
+      "status": "PASS",
+      "evidence": "MAE 75.186169521091; RMSE 107.523207445942; R2 0.491773853264"
+    },
+    {
+      "check_id": "CV-21",
+      "check": "18-feature engineered schema",
+      "status": "PASS",
+      "evidence": "[18]"
+    },
+    {
+      "check_id": "CV-22",
+      "check": "transformed feature/importance alignment",
+      "status": "PASS",
+      "evidence": "{'fold_1': 109, 'fold_2': 110, 'fold_3': 113, 'fold_4': 114, 'fold_5': 114}"
+    },
+    {
+      "check_id": "CV-23",
+      "check": "feature importance finite/nonnegative/sums to one",
+      "status": "PASS",
+      "evidence": "{'fold_1': 1.0000000000000002, 'fold_2': 1.0000000000000002, 'fold_3': 1.0, 'fold_4': 0.9999999999999999, 'fold_5': 1.0}"
+    },
+    {
+      "check_id": "CV-24",
+      "check": "grouped importance covers 18 features",
+      "status": "PASS",
+      "evidence": "{'fold_1': 18, 'fold_2': 18, 'fold_3': 18, 'fold_4': 18, 'fold_5': 18}"
+    },
+    {
+      "check_id": "CV-25",
+      "check": "tree count and stats",
+      "status": "PASS",
+      "evidence": "{'fold_1': 100, 'fold_2': 100, 'fold_3': 100, 'fold_4': 100, 'fold_5': 100}"
+    },
+    {
+      "check_id": "CV-26",
+      "check": "fixed estimator configuration",
+      "status": "PASS",
+      "evidence": "[{'fold_id': 'fold_1', 'n_estimators_fitted': 100, 'n_features_in': 109}, {'fold_id': 'fold_2', 'n_estimators_fitted': 100, 'n_features_in': 110}, {'fold_id': 'fold_3', 'n_estimators_fitted': 100, 'n_features_in': 113}, {'fold_id': 'fold_4', 'n_estimators_fitted': 100, 'n_features_in': 114}, {'fold_id': 'fold_5', 'n_estimators_fitted': 100, 'n_features_in': 114}]"
+    },
+    {
+      "check_id": "CV-27",
+      "check": "preprocessing state isolation",
+      "status": "PASS",
+      "evidence": "fold-local encoder categories and validation prediction state unchanged"
+    },
+    {
+      "check_id": "CV-28",
+      "check": "no negative RF predictions",
+      "status": "PASS",
+      "evidence": "0"
+    },
+    {
+      "check_id": "CV-29",
+      "check": "outer validation/test isolation",
+      "status": "PASS",
+      "evidence": "loader read first 10,437 rows; membership constrained to outer-train"
+    }
+  ],
+  "artifact_files": [
+    "random_forest_reference_baseline_comparison.csv",
+    "random_forest_reference_execution_log.json",
+    "random_forest_reference_feature_importance.csv",
+    "random_forest_reference_feature_names.csv",
+    "random_forest_reference_fold_metrics.csv",
+    "random_forest_reference_grouped_importance.csv",
+    "random_forest_reference_integrity_checks.csv",
+    "random_forest_reference_linear_comparison.csv",
+    "random_forest_reference_model_diagnostics.csv",
+    "random_forest_reference_oof_predictions.csv",
+    "random_forest_reference_prediction_diagnostics.csv",
+    "random_forest_reference_preprocessing_diagnostics.csv",
+    "random_forest_reference_runtime.csv",
+    "random_forest_reference_summary_metrics.csv",
+    "random_forest_reference_training_report.json",
+    "random_forest_reference_tree_diagnostics.csv",
+    "random_forest_reference_unknown_categories.csv",
+    "step7d3_handoff.json"
+  ],
+  "retrospective_cv_completed": true,
+  "tuning_started": false,
+  "tuning_completed": false,
+  "best_parameters_selected": false,
+  "outer_validation_evaluated": false,
+  "test_evaluated": false,
+  "final_model_selected": false,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "limitations": [
+    "Retrospective CV uses observed historical weather; it does not validate operational forecast-weather availability.",
+    "Gap=0 follows the group's label-availability assumption, not vendor verification.",
+    "Importance is impurity-based and descriptive; it does not establish causality or feature selection."
+  ],
+  "integrity_summary": {
+    "pass": 29,
+    "fail": 0,
+    "pending": 0
+  },
+  "execution_authorization": {
+    "authorized_for_this_step": true,
+    "source": "explicit user request for Step 7D.2",
+    "historical_preparation_handoff_modified": false
+  },
+  "expected_validation_hours": 5280,
+  "missing_validation_hours": 29,
+  "negative_prediction_total": 0,
+  "clipping_changed_prediction_total": 0,
+  "retrospective_random_forest_reference_cv_completed": true,
+  "tuning_plan_approved": false,
+  "best_hyperparameters_selected": false,
+  "baseline_cv_references": [
+    {
+      "method": "hour_workingday_mean",
+      "n_folds": 5,
+      "total_oof_samples": 5251,
+      "mean_fold_mae": 48.917016725237545,
+      "std_fold_mae": 8.64280763693375,
+      "min_fold_mae": 35.99294424459076,
+      "max_fold_mae": 62.75424519472355,
+      "mean_fold_rmse": 72.97068162974382,
+      "std_fold_rmse": 9.863127322982098,
+      "mean_fold_r2": 0.7066027544020398,
+      "std_fold_r2": 0.054544674412621015,
+      "defined_r2_folds": 5,
+      "undefined_r2_folds": 0,
+      "pooled_oof_mae": 48.88074402434355,
+      "pooled_oof_rmse": 73.59302055360439,
+      "pooled_oof_r2": 0.7175582209689177,
+      "pooled_oof_r2_status": "defined",
+      "mean_mae_rank": 1,
+      "evaluation_scope": "outer-train temporal folds; observed validation targets only"
+    },
+    {
+      "method": "hourly_mean",
+      "n_folds": 5,
+      "total_oof_samples": 5251,
+      "mean_fold_mae": 63.06759493880717,
+      "std_fold_mae": 5.533182530718018,
+      "min_fold_mae": 56.3998927740447,
+      "max_fold_mae": 72.30115523503653,
+      "mean_fold_rmse": 92.25063912813926,
+      "std_fold_rmse": 8.673455985147847,
+      "mean_fold_r2": 0.5316224312324141,
+      "std_fold_r2": 0.05001975104108827,
+      "defined_r2_folds": 5,
+      "undefined_r2_folds": 0,
+      "pooled_oof_mae": 63.043438122272235,
+      "pooled_oof_rmse": 92.62601668452807,
+      "pooled_oof_r2": 0.5525735468842152,
+      "pooled_oof_r2_status": "defined",
+      "mean_mae_rank": 2,
+      "evaluation_scope": "outer-train temporal folds; observed validation targets only"
+    },
+    {
+      "method": "global_mean",
+      "n_folds": 5,
+      "total_oof_samples": 5251,
+      "mean_fold_mae": 109.2829234807281,
+      "std_fold_mae": 10.659826377865304,
+      "min_fold_mae": 95.43903665112877,
+      "max_fold_mae": 121.68568928179418,
+      "mean_fold_rmse": 138.54632000979564,
+      "std_fold_rmse": 17.56179561987781,
+      "mean_fold_r2": -0.04290566883060944,
+      "std_fold_r2": 0.030874834060664998,
+      "defined_r2_folds": 5,
+      "undefined_r2_folds": 0,
+      "pooled_oof_mae": 109.25537447906278,
+      "pooled_oof_rmse": 139.61285271419436,
+      "pooled_oof_r2": -0.016497895067388413,
+      "pooled_oof_r2_status": "defined",
+      "mean_mae_rank": 3,
+      "evaluation_scope": "outer-train temporal folds; observed validation targets only"
+    }
+  ],
+  "linear_regression_cv_reference": {
+    "n_folds": 5.0,
+    "total_oof_samples": 5251.0,
+    "mean_fold_mae": 53.5209494168937,
+    "std_fold_mae": 10.925864545091011,
+    "mean_fold_rmse": 73.27587439026922,
+    "std_fold_rmse": 12.982808449761798,
+    "mean_fold_r2": 0.7015314933819998,
+    "std_fold_r2": 0.08329331506644223,
+    "pooled_oof_mae": 53.51529905595496,
+    "pooled_oof_rmse": 74.40954301690547,
+    "pooled_oof_r2": 0.7112560082711701
+  },
+  "success_criteria": {
+    "hourly_mean_mean_fold_mae": 63.06759493880717,
+    "mean_fold_mae_target_20pct": 50.45407595104574,
+    "random_forest_mean_fold_mae": 48.19218133791957,
+    "mean_fold_target_achieved": true,
+    "mean_fold_improvement_vs_hourly_pct": 23.586460868407652,
+    "hourly_mean_pooled_oof_mae": 63.043438122272235,
+    "pooled_oof_mae_target_20pct": 50.43475049781779,
+    "random_forest_pooled_oof_mae": 48.21657141496858,
+    "pooled_target_achieved": true,
+    "pooled_improvement_vs_hourly_pct": 23.518493199160666,
+    "strongest_baseline_name": "hour_workingday_mean",
+    "strongest_baseline_mean_fold_mae": 48.917016725237545,
+    "beats_strongest_baseline": true,
+    "linear_mean_fold_mae": 53.5209494168937,
+    "mean_fold_improvement_vs_linear_pct": 9.95641545419245,
+    "beats_linear_regression": true
+  },
+  "runtime": [
+    {
+      "attempt_id": "e53dc953-997c-4728-ac8b-3094c9f0d275",
+      "fit_calls": 5,
+      "predict_calls": 5,
+      "successful_folds": 5,
+      "total_fit_seconds": 188.80315499999983,
+      "total_predict_seconds": 0.6678107000000182,
+      "total_seconds": 192.41876279999997,
+      "python_version": "3.13.7",
+      "sklearn_version": "1.9.1",
+      "execution_scope": "five reference fits; outer-train only"
+    }
+  ],
+  "fold_metrics": [
+    {
+      "fold_id": "fold_1",
+      "prediction_type": "raw",
+      "train_rows": 5186,
+      "validation_rows": 1040,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-08-08 23:00:00",
+      "validation_start": "2011-08-09 00:00:00",
+      "validation_end": "2011-09-21 23:00:00",
+      "mae": 29.972872756410258,
+      "rmse": 51.9389017713361,
+      "r2": 0.8796082742137705,
+      "r2_defined": true,
+      "r2_undefined_reason": null,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_1",
+      "prediction_type": "clipped",
+      "train_rows": 5186,
+      "validation_rows": 1040,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-08-08 23:00:00",
+      "validation_start": "2011-08-09 00:00:00",
+      "validation_end": "2011-09-21 23:00:00",
+      "mae": 29.972872756410258,
+      "rmse": 51.9389017713361,
+      "r2": 0.8796082742137705,
+      "r2_defined": true,
+      "r2_undefined_reason": null,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_2",
+      "prediction_type": "raw",
+      "train_rows": 6226,
+      "validation_rows": 1055,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-09-21 23:00:00",
+      "validation_start": "2011-09-22 00:00:00",
+      "validation_end": "2011-11-04 23:00:00",
+      "mae": 43.357804897314374,
+      "rmse": 63.592569098999135,
+      "r2": 0.8108081122338562,
+      "r2_defined": true,
+      "r2_undefined_reason": null,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_2",
+      "prediction_type": "clipped",
+      "train_rows": 6226,
+      "validation_rows": 1055,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-09-21 23:00:00",
+      "validation_start": "2011-09-22 00:00:00",
+      "validation_end": "2011-11-04 23:00:00",
+      "mae": 43.357804897314374,
+      "rmse": 63.592569098999135,
+      "r2": 0.8108081122338562,
+      "r2_defined": true,
+      "r2_undefined_reason": null,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_3",
+      "prediction_type": "raw",
+      "train_rows": 7281,
+      "validation_rows": 1055,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-11-04 23:00:00",
+      "validation_start": "2011-11-05 00:00:00",
+      "validation_end": "2011-12-18 23:00:00",
+      "mae": 36.8036018957346,
+      "rmse": 58.48216829863572,
+      "r2": 0.7532099358865336,
+      "r2_defined": true,
+      "r2_undefined_reason": null,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_3",
+      "prediction_type": "clipped",
+      "train_rows": 7281,
+      "validation_rows": 1055,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-11-04 23:00:00",
+      "validation_start": "2011-11-05 00:00:00",
+      "validation_end": "2011-12-18 23:00:00",
+      "mae": 36.8036018957346,
+      "rmse": 58.48216829863572,
+      "r2": 0.7532099358865336,
+      "r2_defined": true,
+      "r2_undefined_reason": null,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_4",
+      "prediction_type": "raw",
+      "train_rows": 8336,
+      "validation_rows": 1050,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-12-18 23:00:00",
+      "validation_start": "2011-12-19 00:00:00",
+      "validation_end": "2012-01-31 23:00:00",
+      "mae": 55.640457619047616,
+      "rmse": 81.44775179540338,
+      "r2": 0.48555127154624333,
+      "r2_defined": true,
+      "r2_undefined_reason": null,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_4",
+      "prediction_type": "clipped",
+      "train_rows": 8336,
+      "validation_rows": 1050,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-12-18 23:00:00",
+      "validation_start": "2011-12-19 00:00:00",
+      "validation_end": "2012-01-31 23:00:00",
+      "mae": 55.640457619047616,
+      "rmse": 81.44775179540338,
+      "r2": 0.48555127154624333,
+      "r2_defined": true,
+      "r2_undefined_reason": null,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_5",
+      "prediction_type": "raw",
+      "train_rows": 9386,
+      "validation_rows": 1051,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2012-01-31 23:00:00",
+      "validation_start": "2012-02-01 00:00:00",
+      "validation_end": "2012-03-15 23:00:00",
+      "mae": 75.18616952109102,
+      "rmse": 107.523207445942,
+      "r2": 0.491773853264281,
+      "r2_defined": true,
+      "r2_undefined_reason": null,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    },
+    {
+      "fold_id": "fold_5",
+      "prediction_type": "clipped",
+      "train_rows": 9386,
+      "validation_rows": 1051,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2012-01-31 23:00:00",
+      "validation_start": "2012-02-01 00:00:00",
+      "validation_end": "2012-03-15 23:00:00",
+      "mae": 75.18616952109102,
+      "rmse": 107.523207445942,
+      "r2": 0.491773853264281,
+      "r2_defined": true,
+      "r2_undefined_reason": null,
+      "evaluation_scope": "fold_validation_outer_train_only"
+    }
+  ],
+  "baseline_reference_summary": [
+    {
+      "method": "hour_workingday_mean",
+      "n_folds": 5,
+      "total_oof_samples": 5251,
+      "mean_fold_mae": 48.917016725237545,
+      "std_fold_mae": 8.64280763693375,
+      "min_fold_mae": 35.99294424459076,
+      "max_fold_mae": 62.75424519472355,
+      "mean_fold_rmse": 72.97068162974382,
+      "std_fold_rmse": 9.863127322982098,
+      "mean_fold_r2": 0.7066027544020398,
+      "std_fold_r2": 0.054544674412621015,
+      "defined_r2_folds": 5,
+      "undefined_r2_folds": 0,
+      "pooled_oof_mae": 48.88074402434355,
+      "pooled_oof_rmse": 73.59302055360439,
+      "pooled_oof_r2": 0.7175582209689177,
+      "pooled_oof_r2_status": "defined",
+      "mean_mae_rank": 1,
+      "evaluation_scope": "outer-train temporal folds; observed validation targets only"
+    },
+    {
+      "method": "hourly_mean",
+      "n_folds": 5,
+      "total_oof_samples": 5251,
+      "mean_fold_mae": 63.06759493880717,
+      "std_fold_mae": 5.533182530718018,
+      "min_fold_mae": 56.3998927740447,
+      "max_fold_mae": 72.30115523503653,
+      "mean_fold_rmse": 92.25063912813926,
+      "std_fold_rmse": 8.673455985147847,
+      "mean_fold_r2": 0.5316224312324141,
+      "std_fold_r2": 0.05001975104108827,
+      "defined_r2_folds": 5,
+      "undefined_r2_folds": 0,
+      "pooled_oof_mae": 63.043438122272235,
+      "pooled_oof_rmse": 92.62601668452807,
+      "pooled_oof_r2": 0.5525735468842152,
+      "pooled_oof_r2_status": "defined",
+      "mean_mae_rank": 2,
+      "evaluation_scope": "outer-train temporal folds; observed validation targets only"
+    },
+    {
+      "method": "global_mean",
+      "n_folds": 5,
+      "total_oof_samples": 5251,
+      "mean_fold_mae": 109.2829234807281,
+      "std_fold_mae": 10.659826377865304,
+      "min_fold_mae": 95.43903665112877,
+      "max_fold_mae": 121.68568928179418,
+      "mean_fold_rmse": 138.54632000979564,
+      "std_fold_rmse": 17.56179561987781,
+      "mean_fold_r2": -0.04290566883060944,
+      "std_fold_r2": 0.030874834060664998,
+      "defined_r2_folds": 5,
+      "undefined_r2_folds": 0,
+      "pooled_oof_mae": 109.25537447906278,
+      "pooled_oof_rmse": 139.61285271419436,
+      "pooled_oof_r2": -0.016497895067388413,
+      "pooled_oof_r2_status": "defined",
+      "mean_mae_rank": 3,
+      "evaluation_scope": "outer-train temporal folds; observed validation targets only"
+    }
+  ],
+  "feature_importance_summary": {
+    "rows": 560,
+    "folds": 5,
+    "rows_per_fold": {
+      "fold_1": 109,
+      "fold_2": 110,
+      "fold_3": 113,
+      "fold_4": 114,
+      "fold_5": 114
+    },
+    "importance_sum_by_fold": {
+      "fold_1": 1.0000000000000002,
+      "fold_2": 1.0000000000000002,
+      "fold_3": 1.0,
+      "fold_4": 0.9999999999999999,
+      "fold_5": 1.0
+    },
+    "grouped_rows": 90,
+    "grouped_features_per_fold": {
+      "fold_1": 18,
+      "fold_2": 18,
+      "fold_3": 18,
+      "fold_4": 18,
+      "fold_5": 18
+    },
+    "limitations": [
+      "Impurity importance may favor high-cardinality features.",
+      "Correlated features can share or mask importance.",
+      "Grouped one-hot importance does not remove these biases.",
+      "Importance does not imply causation or justify feature selection."
+    ]
+  },
+  "tree_summary": {
+    "rows": 500,
+    "trees_per_fold": {
+      "fold_1": 100,
+      "fold_2": 100,
+      "fold_3": 100,
+      "fold_4": 100,
+      "fold_5": 100
+    },
+    "max_depth_by_fold": {
+      "min": {
+        "fold_1": 26,
+        "fold_2": 28,
+        "fold_3": 28,
+        "fold_4": 29,
+        "fold_5": 29
+      },
+      "mean": {
+        "fold_1": 30.84,
+        "fold_2": 32.18,
+        "fold_3": 32.86,
+        "fold_4": 33.47,
+        "fold_5": 33.9
+      },
+      "max": {
+        "fold_1": 41,
+        "fold_2": 39,
+        "fold_3": 42,
+        "fold_4": 39,
+        "fold_5": 39
+      }
+    },
+    "node_count_by_fold": {
+      "min": {
+        "fold_1": 6013,
+        "fold_2": 7209,
+        "fold_3": 8483,
+        "fold_4": 9699,
+        "fold_5": 10989
+      },
+      "mean": {
+        "fold_1": 6121.68,
+        "fold_2": 7368.12,
+        "fold_3": 8623.26,
+        "fold_4": 9876.32,
+        "fold_5": 11157.78
+      },
+      "max": {
+        "fold_1": 6265,
+        "fold_2": 7525,
+        "fold_3": 8801,
+        "fold_4": 10039,
+        "fold_5": 11375
+      }
+    },
+    "leaf_count_by_fold": {
+      "min": {
+        "fold_1": 3007,
+        "fold_2": 3605,
+        "fold_3": 4242,
+        "fold_4": 4850,
+        "fold_5": 5495
+      },
+      "mean": {
+        "fold_1": 3061.34,
+        "fold_2": 3684.56,
+        "fold_3": 4312.13,
+        "fold_4": 4938.66,
+        "fold_5": 5579.39
+      },
+      "max": {
+        "fold_1": 3133,
+        "fold_2": 3763,
+        "fold_3": 4401,
+        "fold_4": 5020,
+        "fold_5": 5688
+      }
+    }
+  },
+  "execution_history": {
+    "experiment": "Random Forest reference temporal CV",
+    "attempts": [
+      {
+        "attempt_id": "e53dc953-997c-4728-ac8b-3094c9f0d275",
+        "started_at_utc": "2026-12-07T04:00:14.110563+00:00",
+        "status": "completed",
+        "preflight": {
+          "status": "PASS",
+          "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+          "outer_train_rows": 10437,
+          "fold_count": 5,
+          "feature_count": 18,
+          "synthetic_check_count": 32,
+          "reference_configuration": {
+            "n_estimators": 100,
+            "criterion": "squared_error",
+            "max_depth": null,
+            "min_samples_split": 2,
+            "min_samples_leaf": 1,
+            "max_features": 1.0,
+            "bootstrap": true,
+            "random_state": 42,
+            "n_jobs": 2
+          },
+          "outer_validation_or_test_loaded": false,
+          "tuning_authorized": false,
+          "academic_acceptance": false
+        },
+        "folds": [
+          "fold_1",
+          "fold_2",
+          "fold_3",
+          "fold_4",
+          "fold_5"
+        ],
+        "fit_calls": 5,
+        "predict_calls": 5,
+        "fit_events": [
+          {
+            "fold_id": "fold_1",
+            "rows": 5186,
+            "fit_started_at": "2026-12-07T04:00:14.512798+00:00",
+            "fit_completed_at": "2026-12-07T04:00:38.455081+00:00",
+            "fit_seconds": 23.942244699999947,
+            "status": "completed"
+          },
+          {
+            "fold_id": "fold_2",
+            "rows": 6226,
+            "fit_started_at": "2026-12-07T04:00:39.177643+00:00",
+            "fit_completed_at": "2026-12-07T04:01:08.658850+00:00",
+            "fit_seconds": 29.481120500000088,
+            "status": "completed"
+          },
+          {
+            "fold_id": "fold_3",
+            "rows": 7281,
+            "fit_started_at": "2026-12-07T04:01:09.265354+00:00",
+            "fit_completed_at": "2026-12-07T04:01:39.112427+00:00",
+            "fit_seconds": 29.84703730000001,
+            "status": "completed"
+          },
+          {
+            "fold_id": "fold_4",
+            "rows": 8336,
+            "fit_started_at": "2026-12-07T04:01:39.863042+00:00",
+            "fit_completed_at": "2026-12-07T04:02:25.693358+00:00",
+            "fit_seconds": 45.83022039999992,
+            "status": "completed"
+          },
+          {
+            "fold_id": "fold_5",
+            "rows": 9386,
+            "fit_started_at": "2026-12-07T04:02:26.576721+00:00",
+            "fit_completed_at": "2026-12-07T04:03:26.281087+00:00",
+            "fit_seconds": 59.70253209999987,
+            "status": "completed"
+          }
+        ],
+        "predict_events": [
+          {
+            "fold_id": "fold_1",
+            "rows": 1040,
+            "predict_started_at": "2026-12-07T04:00:38.602500+00:00",
+            "predict_completed_at": "2026-12-07T04:00:38.763436+00:00",
+            "predict_seconds": 0.16081609999991997,
+            "status": "completed"
+          },
+          {
+            "fold_id": "fold_2",
+            "rows": 1055,
+            "predict_started_at": "2026-12-07T04:01:08.767943+00:00",
+            "predict_completed_at": "2026-12-07T04:01:08.877713+00:00",
+            "predict_seconds": 0.10972799999990457,
+            "status": "completed"
+          },
+          {
+            "fold_id": "fold_3",
+            "rows": 1055,
+            "predict_started_at": "2026-12-07T04:01:39.258789+00:00",
+            "predict_completed_at": "2026-12-07T04:01:39.389275+00:00",
+            "predict_seconds": 0.1304010000001199,
+            "status": "completed"
+          },
+          {
+            "fold_id": "fold_4",
+            "rows": 1050,
+            "predict_started_at": "2026-12-07T04:02:25.877834+00:00",
+            "predict_completed_at": "2026-12-07T04:02:26.037402+00:00",
+            "predict_seconds": 0.1595346999999947,
+            "status": "completed"
+          },
+          {
+            "fold_id": "fold_5",
+            "rows": 1051,
+            "predict_started_at": "2026-12-07T04:03:26.383731+00:00",
+            "predict_completed_at": "2026-12-07T04:03:26.491089+00:00",
+            "predict_seconds": 0.10733090000007905,
+            "status": "completed"
+          }
+        ],
+        "failure": null,
+        "contract_fingerprint_sha256": "4c116b78bc6532ea4895d52dac28a84ef757709cd5bac52b7b0ab7f58468604f",
+        "configuration_fingerprint_sha256": "2e6943d63785ebe3b2bd92c172d6eef3d2147e1ef846b016f4d2c0a7a939f346",
+        "research_authorization_source": "explicit user request for Step 7D.2 in current task",
+        "completed_at_utc": "2026-12-07T04:03:27.361127+00:00",
+        "duration_seconds": 192.41876279999997
+      }
+    ]
+  },
+  "test_results": {
+    "test_items_before": 495,
+    "test_items_after": 500,
+    "new_test_items": 5,
+    "removed_test_items": 0,
+    "old_node_ids_preserved": true,
+    "full_suite_passed": 500,
+    "failed": 0,
+    "skipped": 0,
+    "targeted_new_items_passed": 5,
+    "full_suite_duration_seconds": 19.14,
+    "python_version": "3.13.7",
+    "pytest_version": "9.2.0"
+  },
+  "pip_check": "No broken requirements found.",
+  "protected_sha256": {
+    "before_snapshot": "outputs/verification/random_forest_cv_7d2_protected_sha256_before.json",
+    "after_snapshot": "outputs/verification/random_forest_cv_7d2_protected_sha256_after.json",
+    "protected_paths": 454,
+    "unchanged": 449,
+    "permitted_document_changes": [
+      "README.md",
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md",
+      "docs/random_forest_cv.md",
+      "docs/temporal_cross_validation.md"
+    ],
+    "unexpected_changes": [],
+    "missing_paths": [],
+    "status": "PASS"
+  },
+  "research_artifact_sha256": {
+    "random_forest_reference_baseline_comparison.csv": "49bd259130b28154b384fb588c22ee318b54fd82e2e3503cb16e8b20f154b1cd",
+    "random_forest_reference_execution_log.json": "a15d6c12cfc57d03df886f2ebba4920fdb29232572616a2f0e7c505a90a74d11",
+    "random_forest_reference_feature_importance.csv": "b1be1cdb7ee13ddcaeebe125c40a47329be7a6d609c978c589a08c3d37501828",
+    "random_forest_reference_feature_names.csv": "b072914cf642eccda2d4a9d69e05abfd50bd2a6b02072c25fc0e6fc9ad4f3358",
+    "random_forest_reference_fold_metrics.csv": "1d2d1989cfad8a0a2cf4803985a91407f51a2b0d492e0187691803d2e57320c2",
+    "random_forest_reference_grouped_importance.csv": "bc2e9d9727418df0ddc0477f46a9821a8abf6fec93c01e820a69eab52191e997",
+    "random_forest_reference_integrity_checks.csv": "40e8fcd6270111db9dac4071a25cacaf0536b70d40ed0389fca0fd16a76a59f1",
+    "random_forest_reference_linear_comparison.csv": "21db595aa824f423bb85becdd6cc7a610469d109c3923987150a8f5f96851a2e",
+    "random_forest_reference_model_diagnostics.csv": "9b3a65259c9823d46572e483a385fe6740e911e343882618f81e5bf28feb2ce7",
+    "random_forest_reference_oof_predictions.csv": "158f1251120e3f8da66d27101635ea15cd665eca6afb2d290867bcce22989abf",
+    "random_forest_reference_prediction_diagnostics.csv": "d7b25d7299ed978abaff45550ceb6f1048a1b00f5f231c228e272cdd82eecc46",
+    "random_forest_reference_preprocessing_diagnostics.csv": "fc03d709ceac7af0a91b9ab6770f6287937c07e6d4da1baf80f2a0b7096f16fb",
+    "random_forest_reference_runtime.csv": "dfcb7f96a21e5b59ffc8aa5489c1dfd317db0303549163ff96f024ad4f0231a2",
+    "random_forest_reference_summary_metrics.csv": "eacc4c9adf4339c5694e327aa17e5b7e69e09188eb16dec9d80a33054dbaacd1",
+    "random_forest_reference_tree_diagnostics.csv": "cd8c190be5af76811472c6b13498934fc74bdfacb553a47e28bc534e53ea1858",
+    "random_forest_reference_unknown_categories.csv": "b183f17da9d56ba46808ae781a939c0f39a612c6ad4d8f85f21acdb5ff8cfd8e"
+  },
+  "test_inventory": {
+    "path": "outputs/verification/random_forest_cv_7d2_test_inventory.json",
+    "status": "PASS",
+    "added_node_ids": [
+      "tests/test_random_forest_cv_experiment.py::test_default_entrypoint_does_not_run_research",
+      "tests/test_random_forest_cv_experiment.py::test_preflight_verifies_reference_configuration_and_scope",
+      "tests/test_random_forest_cv_experiment.py::test_reference_configuration_has_fixed_resource_policy",
+      "tests/test_random_forest_cv_experiment.py::test_strict_json_reader_rejects_nonstandard_constants",
+      "tests/test_random_forest_cv_experiment.py::test_summary_uses_population_sd_and_pooled_oof_values"
+    ],
+    "removed_node_ids": []
+  },
+  "preprocessing_diagnostics": [
+    {
+      "fold_id": "fold_1",
+      "raw_feature_count": 11,
+      "engineered_feature_count": 18,
+      "transformed_feature_count": 109,
+      "train_matrix_shape": "5186x109",
+      "validation_matrix_shape": "1040x109",
+      "matrix_type": "csr_matrix",
+      "matrix_dtype": "float64",
+      "encoder_isolation_pass": true,
+      "fitted_state_unchanged_after_predict": true,
+      "finite_values_pass": true,
+      "unknown_category_rows": 501,
+      "fit_warning_count": 0
+    },
+    {
+      "fold_id": "fold_2",
+      "raw_feature_count": 11,
+      "engineered_feature_count": 18,
+      "transformed_feature_count": 110,
+      "train_matrix_shape": "6226x110",
+      "validation_matrix_shape": "1055x110",
+      "matrix_type": "csr_matrix",
+      "matrix_dtype": "float64",
+      "encoder_isolation_pass": true,
+      "fitted_state_unchanged_after_predict": true,
+      "finite_values_pass": true,
+      "unknown_category_rows": 1870,
+      "fit_warning_count": 0
+    },
+    {
+      "fold_id": "fold_3",
+      "raw_feature_count": 11,
+      "engineered_feature_count": 18,
+      "transformed_feature_count": 113,
+      "train_matrix_shape": "7281x113",
+      "validation_matrix_shape": "1055x113",
+      "matrix_type": "csr_matrix",
+      "matrix_dtype": "float64",
+      "encoder_isolation_pass": true,
+      "fitted_state_unchanged_after_predict": true,
+      "finite_values_pass": true,
+      "unknown_category_rows": 432,
+      "fit_warning_count": 0
+    },
+    {
+      "fold_id": "fold_4",
+      "raw_feature_count": 11,
+      "engineered_feature_count": 18,
+      "transformed_feature_count": 114,
+      "train_matrix_shape": "8336x114",
+      "validation_matrix_shape": "1050x114",
+      "matrix_type": "csr_matrix",
+      "matrix_dtype": "float64",
+      "encoder_isolation_pass": true,
+      "fitted_state_unchanged_after_predict": true,
+      "finite_values_pass": true,
+      "unknown_category_rows": 0,
+      "fit_warning_count": 0
+    },
+    {
+      "fold_id": "fold_5",
+      "raw_feature_count": 11,
+      "engineered_feature_count": 18,
+      "transformed_feature_count": 114,
+      "train_matrix_shape": "9386x114",
+      "validation_matrix_shape": "1051x114",
+      "matrix_type": "csr_matrix",
+      "matrix_dtype": "float64",
+      "encoder_isolation_pass": true,
+      "fitted_state_unchanged_after_predict": true,
+      "finite_values_pass": true,
+      "unknown_category_rows": 0,
+      "fit_warning_count": 0
+    }
+  ],
+  "prediction_diagnostics": [
+    {
+      "fold_id": "fold_1",
+      "n_samples": 1040,
+      "negative_prediction_count": 0,
+      "negative_prediction_pct": 0.0,
+      "changed_prediction_count": 0,
+      "raw_prediction_min": 3.48,
+      "raw_prediction_max": 573.52,
+      "raw_prediction_mean": 185.4663875,
+      "clipped_prediction_min": 3.48,
+      "clipped_prediction_max": 573.52,
+      "clipped_prediction_mean": 185.4663875
+    },
+    {
+      "fold_id": "fold_2",
+      "n_samples": 1055,
+      "negative_prediction_count": 0,
+      "negative_prediction_pct": 0.0,
+      "changed_prediction_count": 0,
+      "raw_prediction_min": 3.08,
+      "raw_prediction_max": 568.93,
+      "raw_prediction_mean": 138.4987132701422,
+      "clipped_prediction_min": 3.08,
+      "clipped_prediction_max": 568.93,
+      "clipped_prediction_mean": 138.4987132701422
+    },
+    {
+      "fold_id": "fold_3",
+      "n_samples": 1055,
+      "negative_prediction_count": 0,
+      "negative_prediction_pct": 0.0,
+      "changed_prediction_count": 0,
+      "raw_prediction_min": 3.07,
+      "raw_prediction_max": 472.96,
+      "raw_prediction_mean": 138.89351658767774,
+      "clipped_prediction_min": 3.07,
+      "clipped_prediction_max": 472.96,
+      "clipped_prediction_mean": 138.89351658767774
+    },
+    {
+      "fold_id": "fold_4",
+      "n_samples": 1050,
+      "negative_prediction_count": 0,
+      "negative_prediction_pct": 0.0,
+      "changed_prediction_count": 0,
+      "raw_prediction_min": 1.36,
+      "raw_prediction_max": 418.28,
+      "raw_prediction_mean": 83.86120682539682,
+      "clipped_prediction_min": 1.36,
+      "clipped_prediction_max": 418.28,
+      "clipped_prediction_mean": 83.86120682539682
+    },
+    {
+      "fold_id": "fold_5",
+      "n_samples": 1051,
+      "negative_prediction_count": 0,
+      "negative_prediction_pct": 0.0,
+      "changed_prediction_count": 0,
+      "raw_prediction_min": 1.75,
+      "raw_prediction_max": 375.78,
+      "raw_prediction_mean": 92.11880669203934,
+      "clipped_prediction_min": 1.75,
+      "clipped_prediction_max": 375.78,
+      "clipped_prediction_mean": 92.11880669203934
+    }
+  ],
+  "unknown_category_diagnostics": [
+    {
+      "fold_id": "fold_1",
+      "feature_name": "season",
+      "training_category_count": 3,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_1",
+      "feature_name": "mnth",
+      "training_category_count": 8,
+      "unseen_validation_category_count": 1,
+      "unseen_categories": "9",
+      "validation_rows_affected": 501,
+      "validation_unique_rows_affected": 501,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_1",
+      "feature_name": "hr",
+      "training_category_count": 24,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_1",
+      "feature_name": "weekday",
+      "training_category_count": 7,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_1",
+      "feature_name": "weathersit",
+      "training_category_count": 4,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_1",
+      "feature_name": "day_period",
+      "training_category_count": 4,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_1",
+      "feature_name": "hour_workingday",
+      "training_category_count": 48,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_2",
+      "feature_name": "season",
+      "training_category_count": 3,
+      "unseen_validation_category_count": 1,
+      "unseen_categories": "4",
+      "validation_rows_affected": 1031,
+      "validation_unique_rows_affected": 1031,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_2",
+      "feature_name": "mnth",
+      "training_category_count": 9,
+      "unseen_validation_category_count": 2,
+      "unseen_categories": "10|11",
+      "validation_rows_affected": 839,
+      "validation_unique_rows_affected": 839,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_2",
+      "feature_name": "hr",
+      "training_category_count": 24,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_2",
+      "feature_name": "weekday",
+      "training_category_count": 7,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_2",
+      "feature_name": "weathersit",
+      "training_category_count": 4,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_2",
+      "feature_name": "day_period",
+      "training_category_count": 4,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_2",
+      "feature_name": "hour_workingday",
+      "training_category_count": 48,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_3",
+      "feature_name": "season",
+      "training_category_count": 4,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_3",
+      "feature_name": "mnth",
+      "training_category_count": 11,
+      "unseen_validation_category_count": 1,
+      "unseen_categories": "12",
+      "validation_rows_affected": 432,
+      "validation_unique_rows_affected": 432,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_3",
+      "feature_name": "hr",
+      "training_category_count": 24,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_3",
+      "feature_name": "weekday",
+      "training_category_count": 7,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_3",
+      "feature_name": "weathersit",
+      "training_category_count": 4,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_3",
+      "feature_name": "day_period",
+      "training_category_count": 4,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_3",
+      "feature_name": "hour_workingday",
+      "training_category_count": 48,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_4",
+      "feature_name": "season",
+      "training_category_count": 4,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_4",
+      "feature_name": "mnth",
+      "training_category_count": 12,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_4",
+      "feature_name": "hr",
+      "training_category_count": 24,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_4",
+      "feature_name": "weekday",
+      "training_category_count": 7,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_4",
+      "feature_name": "weathersit",
+      "training_category_count": 4,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_4",
+      "feature_name": "day_period",
+      "training_category_count": 4,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_4",
+      "feature_name": "hour_workingday",
+      "training_category_count": 48,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_5",
+      "feature_name": "season",
+      "training_category_count": 4,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_5",
+      "feature_name": "mnth",
+      "training_category_count": 12,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_5",
+      "feature_name": "hr",
+      "training_category_count": 24,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_5",
+      "feature_name": "weekday",
+      "training_category_count": 7,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_5",
+      "feature_name": "weathersit",
+      "training_category_count": 4,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_5",
+      "feature_name": "day_period",
+      "training_category_count": 4,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    },
+    {
+      "fold_id": "fold_5",
+      "feature_name": "hour_workingday",
+      "training_category_count": 48,
+      "unseen_validation_category_count": 0,
+      "unseen_categories": null,
+      "validation_rows_affected": 0,
+      "validation_unique_rows_affected": 0,
+      "handling": "OneHotEncoder(handle_unknown='ignore')"
+    }
+  ],
+  "fold_boundaries": [
+    {
+      "fold_id": "fold_1",
+      "train_rows": 5186,
+      "validation_rows": 1040,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-08-08 23:00:00",
+      "validation_start": "2011-08-09 00:00:00",
+      "validation_end": "2011-09-21 23:00:00"
+    },
+    {
+      "fold_id": "fold_2",
+      "train_rows": 6226,
+      "validation_rows": 1055,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-09-21 23:00:00",
+      "validation_start": "2011-09-22 00:00:00",
+      "validation_end": "2011-11-04 23:00:00"
+    },
+    {
+      "fold_id": "fold_3",
+      "train_rows": 7281,
+      "validation_rows": 1055,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-11-04 23:00:00",
+      "validation_start": "2011-11-05 00:00:00",
+      "validation_end": "2011-12-18 23:00:00"
+    },
+    {
+      "fold_id": "fold_4",
+      "train_rows": 8336,
+      "validation_rows": 1050,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-12-18 23:00:00",
+      "validation_start": "2011-12-19 00:00:00",
+      "validation_end": "2012-01-31 23:00:00"
+    },
+    {
+      "fold_id": "fold_5",
+      "train_rows": 9386,
+      "validation_rows": 1051,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2012-01-31 23:00:00",
+      "validation_start": "2012-02-01 00:00:00",
+      "validation_end": "2012-03-15 23:00:00"
+    }
+  ],
+  "research_fit_calls": 5,
+  "research_predict_calls": 5,
+  "successful_research_attempts": 1,
+  "outer_validation_or_test_loaded": false,
+  "artifact_sha256_scope": "SHA-256 covers all 15 CSV results and the execution log; JSON report/handoff are excluded to avoid self-referential checksums."
+}

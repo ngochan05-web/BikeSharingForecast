@@ -1,0 +1,25 @@
+{
+  "authorization_type": "7G.3 final refit research execution",
+  "authorization_source": "explicit user authorization in the current 7G.3 request",
+  "authorized": true,
+  "research_execution_authorized": true,
+  "final_refit_authorized": true,
+  "scope": "fit three baselines and the locked Random Forest Reference on Development rows only",
+  "method_ids": [
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean",
+    "random_forest_reference"
+  ],
+  "max_research_fit_calls": 4,
+  "max_research_predict_calls": 0,
+  "test_feature_or_target_access": false,
+  "test_evaluation_authorized": false,
+  "retry_authorized": false,
+  "academic_acceptance": false,
+  "protocol_fingerprint": "48e8d836d5c4339488da6099f7fc3904672b0c248fc7eb22bdb1fa20b384f0fd",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "authorization_fingerprint": "60bfafe8adf40155f3a50af66d7c6fcc1b7dccfdd1ff93f0cdfba41bea699879"
+}

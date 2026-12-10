@@ -1,0 +1,34 @@
+check_id,status,mandatory,blocking,evidence
+input_handoffs_valid,PASS,true,false,"Dashboard, Dataset, and 9D.3.3 final handoffs validated."
+incident_exception_and_historical_FAIL_preserved,PASS,true,false,Incident closed with documented exception; original ANA-47 FAIL preserved.
+application_architecture_and_seven_pages,PASS,true,false,Single app.py entry point and seven unique registered routes verified.
+dashboard_dataset_analytics_handoffs,PASS,true,false,Current technical handoffs all accepted; Analytics acceptance includes documented exception.
+navigation_routes_all_pages,PASS,true,false,All seven pages rendered and navigation controls completed without exceptions.
+specified_navigation_sequences,PASS,true,false,All six requested route sequences passed AppTest.
+shared_design_system,PASS,true,false,"Shared theme, local assets, sidebar/layout styles and page components verified by existing regressions."
+cross_page_dataset_summary,PASS,true,false,Dashboard and Dataset summary row counts agree.
+temporal_split_consistency,PASS,true,false,"Counts, date boundaries, development count and observed-hour gaps agree across accepted summaries."
+research_scope_separation,PASS,true,false,"Full Dataset, outer-train EDA and Final Test scopes remain distinct."
+final_test_metrics_canonical,PASS,true,false,All four Dashboard metric rows match the saved canonical Final Test metric file at full precision.
+final_model_and_authorization,PASS,true,false,Random Forest Reference/100 trees metadata agrees; model not loaded and prediction unauthorized.
+feature_schema_stages,PASS,true,false,"11 raw, 18 parent, 114 transformed and historical 20 are distinct."
+eda_gallery_and_analysis,PASS,true,false,"6 tabs, 7 charts, 12 accepted figures and Train-only scope retained."
+artifact_registries_and_provenance,PASS,true,false,Accepted page registries/contracts and checksummed canonical source tests passed.
+access_control_and_exception_scope,PASS,true,false,Current fail-closed access controls verified; exception not expanded.
+session_state_and_rerun,PASS,true,false,Stale runtime capability cleanup and route reruns verified.
+error_handling,PASS,true,false,Missing/invalid artifact and denied-access regression cases passed.
+streamlit_runtime_startup,PASS,true,false,One localhost startup succeeded; health endpoint returned 200; process stopped after check.
+apptest_rendering,PASS,true,false,Page render and route-cycle tests passed without exceptions.
+full_pytest,PASS,true,false,"1,075 passed; 0 failed; 0 skipped."
+old_node_ids_preserved,PASS,true,false,"Exact collection comparison: all 1,069 prior node IDs retained; 6 added; 0 removed."
+pip_check,PASS,true,false,No broken requirements found.
+execution_boundaries,PASS,true,false,All prohibited model/research/dataset/restricted/API counters stayed zero.
+historical_exception_limits_retained,PASS,true,false,Historical compliance remains false; exact pre-patch and byte-scope flags remain false.
+academic_acceptance_false,PASS,true,false,Academic acceptance remains false.
+operational_readiness_false,PASS,true,false,Operational readiness remains false.
+metadata_count_discrepancy,PENDING,false,false,"17,379/17,389 historical discrepancy remains unresolved; dataset not reopened."
+pandas_pin_consistency,PENDING,false,false,Runtime Pandas 3.1.1 differs from requirements pin 3.0.6.
+browser_navigation,PENDING,false,false,Browser host unavailable; AppTest evidence is not browser evidence.
+screenshot_evidence,PENDING,false,false,No real browser screenshots available.
+responsive_viewport_matrix,PENDING,false,false,Four requested viewports were not visually inspected.
+inherited_step7_provenance,PENDING,false,false,Four inherited provenance limitations remain preserved.

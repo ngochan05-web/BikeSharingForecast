@@ -1,0 +1,27 @@
+﻿check,status,evidence,blocking
+9D.1 handoff readiness,PASS,Canonical flags verified,
+17 saved sources allowlisted,PASS,Exact allowlist,
+Source checksums and schemas,PASS,All accepted sources verified,
+Dictionary integration,PASS,18 saved fields,
+Data quality summary,PASS,Saved statuses preserved,
+Cleaning and IQR summary,PASS,Saved summaries only,
+Feature schema layers,PASS,"11 raw, 18 parent, 114 transformed; historical 20 separate",
+Temporal split consistency,PASS,Saved split sums to observed rows,
+Dataset page implementation,PASS,Page route uses summary service,
+Navigation preservation,PASS,Dataset to Dashboard verified,
+Runtime rendering,PASS,Local browser render observed,
+KPI visual layout,PASS,Five cards fit 3 plus 2,
+Missing/corrupt artifact guards,PASS,Synthetic rejection tests,
+No model/research execution,PASS,No load/predict/fit/refit/transform,
+No dataset read/hash,PASS,No raw/processed dataset access,
+No external API,PASS,No request sent,
+New regression tests,PASS,15 passed,
+Full pytest suite,PASS,1032 passed; 0 failed; 0 skipped,
+Previous node IDs,PASS,1017 preserved; 15 added,
+pip check,PASS,No broken requirements,
+SHA protected inventory,PASS,Before and after inventories verified,
+UCI count discrepancy,PENDING_NONBLOCKING,Saved metadata discrepancy retained; no source reload,False
+Pandas runtime/pin mismatch,PENDING_NONBLOCKING,3.1.1 runtime; pandas==3.0.6 requirement,False
+Full viewport matrix,PENDING_NONBLOCKING,Only observed viewport inspected,False
+Persistent screenshot,PENDING_NONBLOCKING,No screenshot persisted,False
+Inherited provenance items,PENDING_NONBLOCKING,Four 9D.1 PENDING items retained,False

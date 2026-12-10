@@ -1,0 +1,277 @@
+{
+  "step": "9D.3",
+  "status": "NOT_TECHNICALLY_ACCEPTED",
+  "input_handoff": {
+    "path": "outputs/application/dataset/step9d3_handoff.json",
+    "dataset_technical_acceptance": true,
+    "ready_for_data_analytics_page_integration": true,
+    "research_dataset_access_authorized": false
+  },
+  "source_counts": {
+    "allowlisted_content_sources": 36,
+    "verified_content_sources": 36,
+    "csv_tables_loaded": 18,
+    "accepted_eda_tables_in_report": 19,
+    "daily_per_date_table_content_loaded": false,
+    "daily_per_date_table_hash_only": true,
+    "figures_verified": 12,
+    "observations": 12,
+    "feature_evidence": 24
+  },
+  "scope": {
+    "name": "outer_train",
+    "rows": 10437,
+    "start": "2011-01-01 00:00:00",
+    "end": "2012-03-15 23:00:00",
+    "calendar_days": 440,
+    "expected_hours": 10560,
+    "observed_hours": 10437,
+    "missing_hours": 123,
+    "coverage": 0.9883522727272728,
+    "chronological": true,
+    "shuffle": false
+  },
+  "target_summary": {
+    "count": 10437.0,
+    "mean": 145.01207243460766,
+    "median": 111.0,
+    "std": 134.88377180806697,
+    "min": 1.0,
+    "max": 782.0,
+    "q1": 32.0,
+    "q3": 213.0,
+    "iqr": 181.0,
+    "skewness": 1.1575374905166869
+  },
+  "highest_hourly_mean": {
+    "hour": 17,
+    "mean": 353.2522727272727,
+    "count": 440
+  },
+  "small_weather_group": {
+    "category": 4,
+    "count": 3,
+    "warning_threshold": 30,
+    "warning_visible": true
+  },
+  "schema": {
+    "raw_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "raw_feature_definitions": [
+      {
+        "name": "season",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 1,
+          "maximum": 4,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "mnth",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 1,
+          "maximum": 12,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "hr",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 0,
+          "maximum": 23,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "holiday",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 0,
+          "maximum": 1,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "weekday",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 0,
+          "maximum": 6,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "workingday",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 0,
+          "maximum": 1,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "weathersit",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 1,
+          "maximum": 4,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "temp",
+        "dtype": "float64",
+        "domain": {
+          "kind": "continuous_normalized_source_value",
+          "finite": true,
+          "minimum": null,
+          "maximum": null,
+          "units": "source-normalized; physical conversion not established",
+          "source": "outputs/preprocessing/prediction_input_contract.json"
+        }
+      },
+      {
+        "name": "atemp",
+        "dtype": "float64",
+        "domain": {
+          "kind": "continuous_normalized_source_value",
+          "finite": true,
+          "minimum": null,
+          "maximum": null,
+          "units": "source-normalized; physical conversion not established",
+          "source": "outputs/preprocessing/prediction_input_contract.json"
+        }
+      },
+      {
+        "name": "hum",
+        "dtype": "float64",
+        "domain": {
+          "kind": "continuous_normalized_source_value",
+          "finite": true,
+          "minimum": null,
+          "maximum": null,
+          "units": "source-normalized; physical conversion not established",
+          "source": "outputs/preprocessing/prediction_input_contract.json"
+        }
+      },
+      {
+        "name": "windspeed",
+        "dtype": "float64",
+        "domain": {
+          "kind": "continuous_normalized_source_value",
+          "finite": true,
+          "minimum": null,
+          "maximum": null,
+          "units": "source-normalized; physical conversion not established",
+          "source": "outputs/preprocessing/prediction_input_contract.json"
+        }
+      }
+    ],
+    "parent_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "day_period",
+      "hour_workingday"
+    ],
+    "derived_features": [
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "day_period",
+      "hour_workingday"
+    ],
+    "transformed_feature_count": 114,
+    "historical_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "is_rush_hour",
+      "is_nonworking_peak",
+      "day_period",
+      "hour_workingday"
+    ],
+    "historical_parent_count": 20,
+    "excluded_from_final": [
+      "is_rush_hour",
+      "is_nonworking_peak"
+    ]
+  },
+  "correlations": {
+    "pearson": "validated symmetric finite matrix in [-1,1]",
+    "spearman": "validated symmetric finite matrix in [-1,1]",
+    "recomputed": false
+  },
+  "student_review": {
+    "observations_required": 12,
+    "observations_entered": 0,
+    "observations_approved": 0,
+    "feature_decisions_pending": 24
+  },
+  "errors": [],
+  "scope_exception": {
+    "artifact": "outputs/eda/tables/daily_demand.csv",
+    "preliminary_probe_rows_read": 2,
+    "used_for_page_or_analysis": false,
+    "later_reads": 0,
+    "raw_or_processed_dataset_access": false
+  },
+  "artifact_integrity_status": "PASS",
+  "access_scope_compliance": "FAIL"
+}

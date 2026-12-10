@@ -1,0 +1,55 @@
+﻿check_id,category,check_name,expected_result,actual_result,status,evidence_source,notes
+input handoff_001,Input handoff,7E.4 technical review handoff,True,True,PASS,reporting/step7e5_handoff.json,
+candidate proposal_002,Candidate proposal,candidate proposal fingerprint,1a38b2bacb91048603be396228ec5ce200558180914f9b2501c822cf845b6ac3,1a38b2bacb91048603be396228ec5ce200558180914f9b2501c822cf845b6ac3,PASS,"7E.4 handoff, 7E.1 proposal and checkpoint envelopes",
+candidate proposal_003,Candidate proposal,30 unique candidate configurations,30,30,PASS,preparation proposal and tuning candidate CSV,
+candidate proposal_004,Candidate proposal,reference candidate included,True,True,PASS,frozen candidate proposal,
+tuning_005,Tuning,150 candidate-fold logical evaluations,150,150,PASS,30 candidates × 5 confirmed folds,
+checkpoints_006,Checkpoints,145 candidate checkpoints,145,145,PASS,tuning/checkpoints filesystem,
+checkpoint reuse_007,Checkpoint reuse,5 explicit Reference reuse records,5,5,PASS,tuning/checkpoints filesystem,
+reference_008,Reference,5 source Reference checkpoints,5,5,PASS,reference/checkpoints filesystem,
+execution accounting_009,Execution accounting,tuning cumulative successful research fits,145,145,PASS,tuning execution log,
+execution accounting_010,Execution accounting,tuning cumulative successful research predicts,145,145,PASS,tuning execution log,
+execution accounting_011,Execution accounting,failed research fit attempts,0,0,PASS,tuning execution log,
+execution accounting_012,Execution accounting,post-processing deviations recorded,2,2,PASS,tuning execution log,The recorded aggregation and Windows log-replace errors report zero additional fit/predict calls.
+execution accounting_013,Execution accounting,reporting fit and predict calls,"(0, 0)","(0, 0)",PASS,7E.4 reporting report,
+oof_014,OOF,"157,530 candidate OOF rows",157530,157530,PASS,tuning OOF CSV,
+oof_015,OOF,"30 candidates × 5,251 observed rows","(30, 5251)","(30, 5251)",PASS,tuning OOF CSV,
+oof_016,OOF,"150 fold candidates each have 5,251 rows",150,150,PASS,tuning OOF CSV,
+reporting_017,Reporting,source reporting checks all pass,True,True,PASS,reporting/gradient_boosting_cv_reporting_checks.csv,"9 PASS, 0 FAIL, 0 PENDING."
+confirmed contract_018,Confirmed contract,dataset fingerprint agreement,e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1,e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1,PASS,confirmed contract and Gradient Boosting handoff,
+confirmed contract_019,Confirmed contract,18 candidate features,18,18,PASS,confirmed CV schema,
+confirmed contract_020,Confirmed contract,5 temporal folds,5,5,PASS,confirmed fold summary,
+confirmed contract_021,Confirmed contract,29 naturally missing validation hours,29,29,PASS,confirmed fold summary,
+confirmed contract_022,Confirmed contract,gap=0,0,0,PASS,confirmed contract,
+scope_023,Scope,outer validation/test excluded,True,True,PASS,"CV contract, outer-train fold membership, report flags",
+preprocessing_024,Preprocessing,tree preprocessing schema remains per-fold and sparse,True,True,PASS,saved preprocessing diagnostics; no estimator reconstruction,
+checkpoints_025,Checkpoints,"all 145 checkpoint envelopes, provenance and OOF rows",True,True,PASS,checkpoint embedded SHA + identity-keyed OOF comparison,Verified 145 candidate checkpoint files; 0 errors.
+checkpoint reuse_026,Checkpoint reuse,all 5 reuse records map to Reference checkpoints,True,True,PASS,reuse record/source checkpoint hashes and identity-keyed OOF,Verified 5 reuse records; 0 errors.
+checkpoints_027,Checkpoints,150 candidate-fold evaluations covered by checkpoints or verified reuse,150,150,PASS,145 verified candidate checkpoints + verified Reference reuse records,Expected 150 candidate-fold pairs; observed 150 including reuse.
+metrics_028,Metrics,Reference raw/clipped fold and pooled metrics recomputed,True,True,PASS,"Reference OOF, fold metrics, summary metrics and src.metrics",Reference maximum absolute difference: 0
+metrics_029,Metrics,raw/clipped fold metrics and pooled metrics are finite/recomputed,True,True,PASS,src.metrics.calculate_regression_metrics over saved OOF,
+metrics_030,Metrics,fold metrics match saved artifacts within 1e-10,True,True,PASS,OOF recomputation and tuning fold metrics,Maximum absolute difference: 0
+ranking_031,Ranking,frozen four-key ranking reproduced for all 30 candidates,True,True,PASS,recomputed metrics and persisted rank table,
+ranking_032,Ranking,best searched candidate and frozen config,gb_cv_023,gb_cv_023,PASS,tuning best-parameters artifact,
+timestamp alignment_033,Timestamp alignment,"best candidate 5,251 rows identity/time aligned",True,True,PASS,"GB OOF joined to GB Reference by (fold_id,row_identifier)",
+timestamp alignment_034,Timestamp alignment,daily origin and hour index match timestamp,True,True,PASS,persisted OOF timestamp/origin/hour columns,
+prediction policy_035,Prediction policy,"clipping equals max(raw, 0)",True,True,PASS,"157,530 saved OOF rows",
+prediction policy_036,Prediction policy,"residual, absolute error and squared error reconcile",True,True,PASS,"157,530 saved OOF rows",
+cross-model comparison_037,Cross-model comparison,"eight methods share the same 5,251 OOF actuals/timestamps",8,8,PASS,independent identity-key alignment across Baseline/LR/RF/GB artifacts,
+success criteria_038,Success criteria,GB Tuned reaches the 20% Hourly Mean threshold on both aggregation scopes,"(True, True)","(np.True_, np.True_)",PASS,recomputed GB/Hourly OOF metrics,
+reporting_039,Reporting,report labels 150 logical evaluations,150,300,FAIL,7E.4 report vs tuning execution log,The 300 in the 7E.4 report equals the 300 raw/clipped fold-metric rows; execution log and 30×5 design confirm 150 logical evaluations. Source report was not modified.
+reporting_040,Reporting,300 raw/clipped fold metric rows are complete,300,300,PASS,tuning fold-metrics CSV; 30 candidates × 5 folds × 2 prediction types,
+figure provenance_041,Figure provenance,18 figure hashes/metadata and visual evidence match current files,True,True,PASS,"7E.4 figure manifest, visual-review SHA evidence, direct PNG reads",
+figure provenance_042,Figure provenance,all figures are listed in 7E.4 protected snapshot,True,True,PASS,7E.4 protected SHA snapshot,A missing path in a prior snapshot is not described as a matching checksum; final report manifest and visual evidence are used instead.
+reporting coverage_043,Reporting coverage,18 figures cover required technical topics,True,True,PASS,figure manifest and saved CSV analysis tables,The 18 figures consolidate several proposed views; no new images were generated during acceptance.
+notebook_044,Notebook,notebook hash and 7E.4 execution evidence unchanged,True,True,PASS,7E.4 protected snapshot and report execution evidence; notebook not run,
+notebook_045,Notebook,48 old source cells remain protected,48,48,PASS,7E.4 notebook source snapshot; SHA was checked in 7E.4,
+scope_046,Scope,acceptance adds no research fit/predict,"(0, 0)","(0, 0)",PASS,acceptance implementation is artifact-only,
+academic boundary_047,Academic boundary,student observations preserved and pending,True,True,PASS,7E.4 observation register,
+academic boundary_048,Academic boundary,academic acceptance remains false,False,False,PASS,7E.4 report and all confirmed contracts,
+protected sha-256_049,Protected SHA-256,all historical protected paths preserved,990,990,PASS,7E.5 before/after SHA snapshots,Missing=0; changed=5; allowed document changes=5.
+protected sha-256_050,Protected SHA-256,no changes outside allowed documents,0,0,PASS,7E.5 before/after SHA snapshots,New acceptance module/tests/artifacts are listed separately as in-scope additions.
+tests_051,Tests,571 old pytest node IDs preserved,571,571,PASS,7E.4 and 7E.5 node-ID inventories,
+tests_052,Tests,full pytest run passed,True,True,PASS,7E.5 pytest execution record,Collected=585; passed=585; failed=0; skipped=0.
+dependencies_053,Dependencies,pip check clean,True,True,PASS,7E.5 pip-check execution record,
+artifact inventory_054,Artifact inventory,physical file inventory by group,"{'preparation': 11, 'reference': 26, 'tuning': 172, 'reporting': 40}","{'preparation': 11, 'reference': 26, 'tuning': 172, 'reporting': 40}",PASS,filesystem walk; includes the retained temporary log as PENDING,Counts are compared with the input inventory; the .tmp file is explicitly PENDING and not treated as a completed artifact.

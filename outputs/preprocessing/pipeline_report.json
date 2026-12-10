@@ -1,0 +1,790 @@
+{
+  "source_dataset": "data/processed/hour_cleaned.csv",
+  "boundary_source": "outputs/eda/eda_scope.json",
+  "split_sizes": {
+    "train": 10437,
+    "validation": 3478,
+    "test": 3464
+  },
+  "environment": {
+    "python_version": "3.13.7",
+    "scikit_learn_version": "1.9.1"
+  },
+  "raw_feature_schema": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "engineered_feature_schema": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "is_rush_hour",
+    "is_nonworking_peak",
+    "day_period",
+    "hour_workingday"
+  ],
+  "pipeline_architecture": [
+    "11 raw features",
+    "BikeFeatureEngineer",
+    "20 engineered features",
+    "ColumnTransformer",
+    "numeric matrix; no regression estimator"
+  ],
+  "linear_pipeline": {
+    "steps": [
+      "feature_engineering",
+      "column_transformer"
+    ],
+    "numerical_transform": "StandardScaler",
+    "categorical_transform": "OneHotEncoder",
+    "binary_transform": "passthrough"
+  },
+  "tree_pipeline": {
+    "steps": [
+      "feature_engineering",
+      "column_transformer"
+    ],
+    "numerical_transform": "passthrough",
+    "categorical_transform": "OneHotEncoder",
+    "binary_transform": "passthrough"
+  },
+  "fit_scope": "Each pipeline fitted on X_train only; X_val and X_test transformed only; y not passed.",
+  "actual_output_shapes": {
+    "linear": {
+      "train": [
+        10437,
+        116
+      ],
+      "validation": [
+        3478,
+        116
+      ],
+      "test": [
+        3464,
+        116
+      ]
+    },
+    "tree": {
+      "train": [
+        10437,
+        116
+      ],
+      "validation": [
+        3478,
+        116
+      ],
+      "test": [
+        3464,
+        116
+      ]
+    }
+  },
+  "actual_output_feature_counts": {
+    "linear": 116,
+    "tree": 116
+  },
+  "matrix_types": {
+    "linear": {
+      "train": "csr_matrix",
+      "validation": "csr_matrix",
+      "test": "csr_matrix"
+    },
+    "tree": {
+      "train": "csr_matrix",
+      "validation": "csr_matrix",
+      "test": "csr_matrix"
+    }
+  },
+  "feature_name_checks": {
+    "linear": {
+      "count": 116,
+      "unique": 116,
+      "names": [
+        "categorical__season_1",
+        "categorical__season_2",
+        "categorical__season_3",
+        "categorical__season_4",
+        "categorical__mnth_1",
+        "categorical__mnth_2",
+        "categorical__mnth_3",
+        "categorical__mnth_4",
+        "categorical__mnth_5",
+        "categorical__mnth_6",
+        "categorical__mnth_7",
+        "categorical__mnth_8",
+        "categorical__mnth_9",
+        "categorical__mnth_10",
+        "categorical__mnth_11",
+        "categorical__mnth_12",
+        "categorical__hr_0",
+        "categorical__hr_1",
+        "categorical__hr_2",
+        "categorical__hr_3",
+        "categorical__hr_4",
+        "categorical__hr_5",
+        "categorical__hr_6",
+        "categorical__hr_7",
+        "categorical__hr_8",
+        "categorical__hr_9",
+        "categorical__hr_10",
+        "categorical__hr_11",
+        "categorical__hr_12",
+        "categorical__hr_13",
+        "categorical__hr_14",
+        "categorical__hr_15",
+        "categorical__hr_16",
+        "categorical__hr_17",
+        "categorical__hr_18",
+        "categorical__hr_19",
+        "categorical__hr_20",
+        "categorical__hr_21",
+        "categorical__hr_22",
+        "categorical__hr_23",
+        "categorical__weekday_0",
+        "categorical__weekday_1",
+        "categorical__weekday_2",
+        "categorical__weekday_3",
+        "categorical__weekday_4",
+        "categorical__weekday_5",
+        "categorical__weekday_6",
+        "categorical__weathersit_1",
+        "categorical__weathersit_2",
+        "categorical__weathersit_3",
+        "categorical__weathersit_4",
+        "categorical__day_period_afternoon",
+        "categorical__day_period_evening",
+        "categorical__day_period_morning",
+        "categorical__day_period_night",
+        "categorical__hour_workingday_h00_w0",
+        "categorical__hour_workingday_h00_w1",
+        "categorical__hour_workingday_h01_w0",
+        "categorical__hour_workingday_h01_w1",
+        "categorical__hour_workingday_h02_w0",
+        "categorical__hour_workingday_h02_w1",
+        "categorical__hour_workingday_h03_w0",
+        "categorical__hour_workingday_h03_w1",
+        "categorical__hour_workingday_h04_w0",
+        "categorical__hour_workingday_h04_w1",
+        "categorical__hour_workingday_h05_w0",
+        "categorical__hour_workingday_h05_w1",
+        "categorical__hour_workingday_h06_w0",
+        "categorical__hour_workingday_h06_w1",
+        "categorical__hour_workingday_h07_w0",
+        "categorical__hour_workingday_h07_w1",
+        "categorical__hour_workingday_h08_w0",
+        "categorical__hour_workingday_h08_w1",
+        "categorical__hour_workingday_h09_w0",
+        "categorical__hour_workingday_h09_w1",
+        "categorical__hour_workingday_h10_w0",
+        "categorical__hour_workingday_h10_w1",
+        "categorical__hour_workingday_h11_w0",
+        "categorical__hour_workingday_h11_w1",
+        "categorical__hour_workingday_h12_w0",
+        "categorical__hour_workingday_h12_w1",
+        "categorical__hour_workingday_h13_w0",
+        "categorical__hour_workingday_h13_w1",
+        "categorical__hour_workingday_h14_w0",
+        "categorical__hour_workingday_h14_w1",
+        "categorical__hour_workingday_h15_w0",
+        "categorical__hour_workingday_h15_w1",
+        "categorical__hour_workingday_h16_w0",
+        "categorical__hour_workingday_h16_w1",
+        "categorical__hour_workingday_h17_w0",
+        "categorical__hour_workingday_h17_w1",
+        "categorical__hour_workingday_h18_w0",
+        "categorical__hour_workingday_h18_w1",
+        "categorical__hour_workingday_h19_w0",
+        "categorical__hour_workingday_h19_w1",
+        "categorical__hour_workingday_h20_w0",
+        "categorical__hour_workingday_h20_w1",
+        "categorical__hour_workingday_h21_w0",
+        "categorical__hour_workingday_h21_w1",
+        "categorical__hour_workingday_h22_w0",
+        "categorical__hour_workingday_h22_w1",
+        "categorical__hour_workingday_h23_w0",
+        "categorical__hour_workingday_h23_w1",
+        "numerical__temp",
+        "numerical__atemp",
+        "numerical__hum",
+        "numerical__windspeed",
+        "numerical__hour_sin",
+        "numerical__hour_cos",
+        "numerical__month_sin",
+        "numerical__month_cos",
+        "binary__holiday",
+        "binary__workingday",
+        "binary__is_weekend",
+        "binary__is_rush_hour",
+        "binary__is_nonworking_peak"
+      ]
+    },
+    "tree": {
+      "count": 116,
+      "unique": 116,
+      "names": [
+        "categorical__season_1",
+        "categorical__season_2",
+        "categorical__season_3",
+        "categorical__season_4",
+        "categorical__mnth_1",
+        "categorical__mnth_2",
+        "categorical__mnth_3",
+        "categorical__mnth_4",
+        "categorical__mnth_5",
+        "categorical__mnth_6",
+        "categorical__mnth_7",
+        "categorical__mnth_8",
+        "categorical__mnth_9",
+        "categorical__mnth_10",
+        "categorical__mnth_11",
+        "categorical__mnth_12",
+        "categorical__hr_0",
+        "categorical__hr_1",
+        "categorical__hr_2",
+        "categorical__hr_3",
+        "categorical__hr_4",
+        "categorical__hr_5",
+        "categorical__hr_6",
+        "categorical__hr_7",
+        "categorical__hr_8",
+        "categorical__hr_9",
+        "categorical__hr_10",
+        "categorical__hr_11",
+        "categorical__hr_12",
+        "categorical__hr_13",
+        "categorical__hr_14",
+        "categorical__hr_15",
+        "categorical__hr_16",
+        "categorical__hr_17",
+        "categorical__hr_18",
+        "categorical__hr_19",
+        "categorical__hr_20",
+        "categorical__hr_21",
+        "categorical__hr_22",
+        "categorical__hr_23",
+        "categorical__weekday_0",
+        "categorical__weekday_1",
+        "categorical__weekday_2",
+        "categorical__weekday_3",
+        "categorical__weekday_4",
+        "categorical__weekday_5",
+        "categorical__weekday_6",
+        "categorical__weathersit_1",
+        "categorical__weathersit_2",
+        "categorical__weathersit_3",
+        "categorical__weathersit_4",
+        "categorical__day_period_afternoon",
+        "categorical__day_period_evening",
+        "categorical__day_period_morning",
+        "categorical__day_period_night",
+        "categorical__hour_workingday_h00_w0",
+        "categorical__hour_workingday_h00_w1",
+        "categorical__hour_workingday_h01_w0",
+        "categorical__hour_workingday_h01_w1",
+        "categorical__hour_workingday_h02_w0",
+        "categorical__hour_workingday_h02_w1",
+        "categorical__hour_workingday_h03_w0",
+        "categorical__hour_workingday_h03_w1",
+        "categorical__hour_workingday_h04_w0",
+        "categorical__hour_workingday_h04_w1",
+        "categorical__hour_workingday_h05_w0",
+        "categorical__hour_workingday_h05_w1",
+        "categorical__hour_workingday_h06_w0",
+        "categorical__hour_workingday_h06_w1",
+        "categorical__hour_workingday_h07_w0",
+        "categorical__hour_workingday_h07_w1",
+        "categorical__hour_workingday_h08_w0",
+        "categorical__hour_workingday_h08_w1",
+        "categorical__hour_workingday_h09_w0",
+        "categorical__hour_workingday_h09_w1",
+        "categorical__hour_workingday_h10_w0",
+        "categorical__hour_workingday_h10_w1",
+        "categorical__hour_workingday_h11_w0",
+        "categorical__hour_workingday_h11_w1",
+        "categorical__hour_workingday_h12_w0",
+        "categorical__hour_workingday_h12_w1",
+        "categorical__hour_workingday_h13_w0",
+        "categorical__hour_workingday_h13_w1",
+        "categorical__hour_workingday_h14_w0",
+        "categorical__hour_workingday_h14_w1",
+        "categorical__hour_workingday_h15_w0",
+        "categorical__hour_workingday_h15_w1",
+        "categorical__hour_workingday_h16_w0",
+        "categorical__hour_workingday_h16_w1",
+        "categorical__hour_workingday_h17_w0",
+        "categorical__hour_workingday_h17_w1",
+        "categorical__hour_workingday_h18_w0",
+        "categorical__hour_workingday_h18_w1",
+        "categorical__hour_workingday_h19_w0",
+        "categorical__hour_workingday_h19_w1",
+        "categorical__hour_workingday_h20_w0",
+        "categorical__hour_workingday_h20_w1",
+        "categorical__hour_workingday_h21_w0",
+        "categorical__hour_workingday_h21_w1",
+        "categorical__hour_workingday_h22_w0",
+        "categorical__hour_workingday_h22_w1",
+        "categorical__hour_workingday_h23_w0",
+        "categorical__hour_workingday_h23_w1",
+        "numerical__temp",
+        "numerical__atemp",
+        "numerical__hum",
+        "numerical__windspeed",
+        "numerical__hour_sin",
+        "numerical__hour_cos",
+        "numerical__month_sin",
+        "numerical__month_cos",
+        "binary__holiday",
+        "binary__workingday",
+        "binary__is_weekend",
+        "binary__is_rush_hour",
+        "binary__is_nonworking_peak"
+      ]
+    }
+  },
+  "scaler_checks": {
+    "fit_scope": "linear train only",
+    "mean": [
+      0.4598371179457698,
+      0.4427910989748011,
+      0.6305451758168056,
+      0.19561647025007184,
+      -0.006342726003779726,
+      -0.005300349256263449,
+      0.05885906728968305,
+      0.1346135891336572
+    ],
+    "variance": [
+      0.038953427527115815,
+      0.031431282031531546,
+      0.03910832595090566,
+      0.015792005838724157,
+      0.49930363528517646,
+      0.5006280408394262,
+      0.4561504420460208,
+      0.5222643497723228
+    ],
+    "scale": [
+      0.19736622691614647,
+      0.17728869685214438,
+      0.19775825128399993,
+      0.12566624781031763,
+      0.7066142054085641,
+      0.7075507337565458,
+      0.6753891041807092,
+      0.7226785936862409
+    ],
+    "tree_numerical_passthrough": true
+  },
+  "encoder_checks": {
+    "fit_scope": "train_only",
+    "categories": {
+      "season": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mnth": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "hr": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "weekday": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "weathersit": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "day_period": [
+        "afternoon",
+        "evening",
+        "morning",
+        "night"
+      ],
+      "hour_workingday": [
+        "h00_w0",
+        "h00_w1",
+        "h01_w0",
+        "h01_w1",
+        "h02_w0",
+        "h02_w1",
+        "h03_w0",
+        "h03_w1",
+        "h04_w0",
+        "h04_w1",
+        "h05_w0",
+        "h05_w1",
+        "h06_w0",
+        "h06_w1",
+        "h07_w0",
+        "h07_w1",
+        "h08_w0",
+        "h08_w1",
+        "h09_w0",
+        "h09_w1",
+        "h10_w0",
+        "h10_w1",
+        "h11_w0",
+        "h11_w1",
+        "h12_w0",
+        "h12_w1",
+        "h13_w0",
+        "h13_w1",
+        "h14_w0",
+        "h14_w1",
+        "h15_w0",
+        "h15_w1",
+        "h16_w0",
+        "h16_w1",
+        "h17_w0",
+        "h17_w1",
+        "h18_w0",
+        "h18_w1",
+        "h19_w0",
+        "h19_w1",
+        "h20_w0",
+        "h20_w1",
+        "h21_w0",
+        "h21_w1",
+        "h22_w0",
+        "h22_w1",
+        "h23_w0",
+        "h23_w1"
+      ]
+    },
+    "category_counts": {
+      "season": 4,
+      "mnth": 12,
+      "hr": 24,
+      "weekday": 7,
+      "weathersit": 4,
+      "day_period": 4,
+      "hour_workingday": 48
+    }
+  },
+  "binary_checks": {
+    "binary_passthrough_both_strategies": true,
+    "binary_columns": [
+      "holiday",
+      "workingday",
+      "is_weekend",
+      "is_rush_hour",
+      "is_nonworking_peak"
+    ]
+  },
+  "preprocessing_equivalence_checks": {
+    "steps": {
+      "linear": {
+        "categories_equal": true,
+        "scaler_mean_equal": true,
+        "scaler_variance_equal": true,
+        "scaler_scale_equal": true,
+        "fit_state_unchanged_after_transform": true
+      },
+      "tree": {
+        "categories_equal": true,
+        "numerical_passthrough": true,
+        "fit_state_unchanged_after_transform": true
+      }
+    },
+    "outputs": {
+      "linear": {
+        "train": {
+          "equal_shape": true,
+          "max_absolute_difference": 0.0,
+          "equivalent": true
+        },
+        "validation": {
+          "equal_shape": true,
+          "max_absolute_difference": 0.0,
+          "equivalent": true
+        },
+        "test": {
+          "equal_shape": true,
+          "max_absolute_difference": 0.0,
+          "equivalent": true
+        }
+      },
+      "tree": {
+        "train": {
+          "equal_shape": true,
+          "max_absolute_difference": 0.0,
+          "equivalent": true
+        },
+        "validation": {
+          "equal_shape": true,
+          "max_absolute_difference": 0.0,
+          "equivalent": true
+        },
+        "test": {
+          "equal_shape": true,
+          "max_absolute_difference": 0.0,
+          "equivalent": true
+        }
+      }
+    }
+  },
+  "unknown_category_checks": {
+    "linear": {
+      "valid_unseen_category_all_zero": true,
+      "output_width_stable": true,
+      "encoder_categories_unchanged": true,
+      "invalid_domain_rejected": true
+    },
+    "tree": {
+      "valid_unseen_category_all_zero": true,
+      "output_width_stable": true,
+      "encoder_categories_unchanged": true,
+      "invalid_domain_rejected": true
+    }
+  },
+  "clone_checks": {
+    "linear": {
+      "configuration_preserved": true,
+      "clone_unfitted": true,
+      "clone_fit_independent": true
+    },
+    "tree": {
+      "configuration_preserved": true,
+      "clone_unfitted": true,
+      "clone_fit_independent": true
+    }
+  },
+  "independent_fitted_state_checks": {
+    "linear_and_tree_pipeline_objects_independent": true,
+    "linear_and_tree_encoder_objects_independent": true,
+    "transform_did_not_refit": true
+  },
+  "synthetic_fold_checks": {
+    "model_cross_validation_run": false,
+    "folds": [
+      {
+        "fold": 1,
+        "train_rows": 4,
+        "validation_rows": 4,
+        "scaler_temp_mean": 0.19545454545454546,
+        "train_temp_mean": 0.19545454545454546,
+        "mean_matches_train": true,
+        "finite_validation_transform": true,
+        "fitted_state_independent": true
+      },
+      {
+        "fold": 2,
+        "train_rows": 8,
+        "validation_rows": 4,
+        "scaler_temp_mean": 0.32272727272727275,
+        "train_temp_mean": 0.32272727272727275,
+        "mean_matches_train": true,
+        "finite_validation_transform": true,
+        "fitted_state_independent": true
+      }
+    ],
+    "fit_scope": "each synthetic fold train only",
+    "feature_selection_caveat": "Earlier folds can still be affected by feature rules proposed after EDA over the full train interval."
+  },
+  "leakage_checks": {
+    "target_passed_to_pipeline": false,
+    "forbidden_columns_rejected": true,
+    "metadata_rejected": true,
+    "preprocessing_fit_scope": "train_only",
+    "validation_test_target_statistics_used": false,
+    "full_train_eda_feature_selection_caveat": true
+  },
+  "dataset_integrity": {
+    "sha256_before_after": {
+      "data/raw/hour.csv": {
+        "before": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f",
+        "after": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f",
+        "unchanged": true
+      },
+      "data/raw/day.csv": {
+        "before": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be",
+        "after": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be",
+        "unchanged": true
+      },
+      "data/raw/Readme.txt": {
+        "before": "b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175",
+        "after": "b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175",
+        "unchanged": true
+      },
+      "data/processed/hour_cleaned.csv": {
+        "before": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+        "after": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+        "unchanged": true
+      },
+      "outputs/eda/eda_scope.json": {
+        "before": "dcdd1de542c868aef38fbec07ba6f96a2970a880c27efc99e51109b5d3182db3",
+        "after": "dcdd1de542c868aef38fbec07ba6f96a2970a880c27efc99e51109b5d3182db3",
+        "unchanged": true
+      },
+      "outputs/eda/feature_evidence.csv": {
+        "before": "a435594d241e536713c7d010031047625873120ce84e16bd222a1f1fb3f9c956",
+        "after": "a435594d241e536713c7d010031047625873120ce84e16bd222a1f1fb3f9c956",
+        "unchanged": true
+      },
+      "outputs/eda/eda_report.json": {
+        "before": "ff4c0488aac4ba411b6b2c25d777ae17f787fda418f3d854cf92aeda9bf886d8",
+        "after": "ff4c0488aac4ba411b6b2c25d777ae17f787fda418f3d854cf92aeda9bf886d8",
+        "unchanged": true
+      },
+      "outputs/preprocessing/feature_schema.json": {
+        "before": "b9ca2088b3c413412c60867bce2a95dca872c7e814c8217b6e67270207c7e5a5",
+        "after": "b9ca2088b3c413412c60867bce2a95dca872c7e814c8217b6e67270207c7e5a5",
+        "unchanged": true
+      },
+      "outputs/preprocessing/split_summary.csv": {
+        "before": "5cda6199741aeabc3a74187a24bc993d374cc7991cdabc84f973a171d6d319a8",
+        "after": "5cda6199741aeabc3a74187a24bc993d374cc7991cdabc84f973a171d6d319a8",
+        "unchanged": true
+      },
+      "outputs/preprocessing/split_report.json": {
+        "before": "469694f7d832fb9776c735e5ca4490b8075c1e9ca1ef64638a486d4409b5bba8",
+        "after": "469694f7d832fb9776c735e5ca4490b8075c1e9ca1ef64638a486d4409b5bba8",
+        "unchanged": true
+      },
+      "outputs/preprocessing/engineered_feature_schema.json": {
+        "before": "cef3fff0f7556512d21817cef7d262de1fc946188ed9a6aff0ee515b43a5e60f",
+        "after": "cef3fff0f7556512d21817cef7d262de1fc946188ed9a6aff0ee515b43a5e60f",
+        "unchanged": true
+      },
+      "outputs/preprocessing/feature_engineering_summary.csv": {
+        "before": "6585a391068872d8852fdb7e2183c401a8fc7c713748e8297ffcad151fdcbc4b",
+        "after": "6585a391068872d8852fdb7e2183c401a8fc7c713748e8297ffcad151fdcbc4b",
+        "unchanged": true
+      },
+      "outputs/preprocessing/feature_engineering_report.json": {
+        "before": "0d8ef9d08d2c7b22581cb5b2ca904ce32a2327dba553c0c483a153d64ed5c1fa",
+        "after": "0d8ef9d08d2c7b22581cb5b2ca904ce32a2327dba553c0c483a153d64ed5c1fa",
+        "unchanged": true
+      },
+      "outputs/preprocessing/peak_window_evidence.csv": {
+        "before": "cd0c9e051d31cbcd865998248b9dda1533970ca6294861e959d3fcbf09e723b9",
+        "after": "cd0c9e051d31cbcd865998248b9dda1533970ca6294861e959d3fcbf09e723b9",
+        "unchanged": true
+      },
+      "outputs/preprocessing/encoding_summary.csv": {
+        "before": "f22eff54cd108da3528d58a1fba4f00d0bec3cba218271bd82da0a44280e5adf",
+        "after": "f22eff54cd108da3528d58a1fba4f00d0bec3cba218271bd82da0a44280e5adf",
+        "unchanged": true
+      },
+      "outputs/preprocessing/scaling_summary.csv": {
+        "before": "588ef790e251810ed4052e22e638b989147fd96b304686c34abc140546a5ce4c",
+        "after": "588ef790e251810ed4052e22e638b989147fd96b304686c34abc140546a5ce4c",
+        "unchanged": true
+      },
+      "outputs/preprocessing/transformed_feature_names.csv": {
+        "before": "6bf6532109b8e018e120314790b97df38ea64f15b11e71899689a1aaf8f73e19",
+        "after": "6bf6532109b8e018e120314790b97df38ea64f15b11e71899689a1aaf8f73e19",
+        "unchanged": true
+      },
+      "outputs/preprocessing/preprocessing_report.json": {
+        "before": "f662428f8adaf4e55543e8498893eeb9eb32bc5c94c50a09c03b4c21506e6e97",
+        "after": "f662428f8adaf4e55543e8498893eeb9eb32bc5c94c50a09c03b4c21506e6e97",
+        "unchanged": true
+      }
+    },
+    "all_protected_inputs_unchanged": true
+  },
+  "artifact_manifest": {
+    "pipeline_configuration": "outputs/preprocessing/pipeline_configuration.json",
+    "pipeline_output_summary": "outputs/preprocessing/pipeline_output_summary.csv",
+    "pipeline_feature_names": "outputs/preprocessing/pipeline_feature_names.csv",
+    "pipeline_memory_summary": "outputs/preprocessing/pipeline_memory_summary.csv",
+    "pipeline_report": "outputs/preprocessing/pipeline_report.json",
+    "figures": [
+      "outputs/preprocessing/figures/05_preprocessing_pipeline_architecture.png",
+      "outputs/preprocessing/figures/06_pipeline_memory_comparison.png"
+    ],
+    "transformed_matrices_saved": false
+  },
+  "technical_validation": {
+    "output_rows": 6,
+    "memory_rows_train_only": 2,
+    "module_execution": "completed",
+    "pytest": "not_run_by_module",
+    "notebook": "not_run_by_module",
+    "figure_visual_review": "pending_manual_check"
+  },
+  "limitations": [
+    "One-hot all-zero representation for valid unseen categories requires monitoring.",
+    "Feature definitions selected after EDA on all train may bias earlier TimeSeriesSplit folds.",
+    "Weather features at deployment require forecasts/scenarios.",
+    "No model is trained and no prediction metrics are computed.",
+    "Multicollinearity and redundant calendar features remain for later group review."
+  ],
+  "student_review": {
+    "pipeline_strategy_decision": "pending_student_review",
+    "academic_review_complete": false
+  },
+  "status": {
+    "technical_complete": true,
+    "student_review_pending": true,
+    "academic_review_complete": false
+  }
+}

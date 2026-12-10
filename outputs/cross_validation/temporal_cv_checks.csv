@@ -1,0 +1,25 @@
+check_id,fold_id,check_name,expected,actual,status,evidence,notes
+fold_1_nonempty,fold_1,train_and_validation_nonempty,both nonempty,5186 / 1040,PASS,temporal_cv_fold_summary.csv,
+fold_1_chronology,fold_1,train_precedes_validation,train_end < validation_start,2011-08-08 23:00:00 < 2011-08-09 00:00:00,PASS,timestamp-only fold indices,
+fold_1_calendar,fold_1,whole_calendar_days,no shared calendar date,none,PASS,timestamp-only fold indices,
+fold_1_outer_train,fold_1,outer_train_isolation,all timestamps within outer train,true,PASS,eda_scope.json + timestamp-only source,No validation/test membership generated.
+fold_2_nonempty,fold_2,train_and_validation_nonempty,both nonempty,6226 / 1055,PASS,temporal_cv_fold_summary.csv,
+fold_2_chronology,fold_2,train_precedes_validation,train_end < validation_start,2011-09-21 23:00:00 < 2011-09-22 00:00:00,PASS,timestamp-only fold indices,
+fold_2_calendar,fold_2,whole_calendar_days,no shared calendar date,none,PASS,timestamp-only fold indices,
+fold_2_outer_train,fold_2,outer_train_isolation,all timestamps within outer train,true,PASS,eda_scope.json + timestamp-only source,No validation/test membership generated.
+fold_3_nonempty,fold_3,train_and_validation_nonempty,both nonempty,7281 / 1055,PASS,temporal_cv_fold_summary.csv,
+fold_3_chronology,fold_3,train_precedes_validation,train_end < validation_start,2011-11-04 23:00:00 < 2011-11-05 00:00:00,PASS,timestamp-only fold indices,
+fold_3_calendar,fold_3,whole_calendar_days,no shared calendar date,none,PASS,timestamp-only fold indices,
+fold_3_outer_train,fold_3,outer_train_isolation,all timestamps within outer train,true,PASS,eda_scope.json + timestamp-only source,No validation/test membership generated.
+fold_4_nonempty,fold_4,train_and_validation_nonempty,both nonempty,8336 / 1050,PASS,temporal_cv_fold_summary.csv,
+fold_4_chronology,fold_4,train_precedes_validation,train_end < validation_start,2011-12-18 23:00:00 < 2011-12-19 00:00:00,PASS,timestamp-only fold indices,
+fold_4_calendar,fold_4,whole_calendar_days,no shared calendar date,none,PASS,timestamp-only fold indices,
+fold_4_outer_train,fold_4,outer_train_isolation,all timestamps within outer train,true,PASS,eda_scope.json + timestamp-only source,No validation/test membership generated.
+fold_5_nonempty,fold_5,train_and_validation_nonempty,both nonempty,9386 / 1051,PASS,temporal_cv_fold_summary.csv,
+fold_5_chronology,fold_5,train_precedes_validation,train_end < validation_start,2012-01-31 23:00:00 < 2012-02-01 00:00:00,PASS,timestamp-only fold indices,
+fold_5_calendar,fold_5,whole_calendar_days,no shared calendar date,none,PASS,timestamp-only fold indices,
+fold_5_outer_train,fold_5,outer_train_isolation,all timestamps within outer train,true,PASS,eda_scope.json + timestamp-only source,No validation/test membership generated.
+all_validation_windows_disjoint,all,validation_windows_do_not_overlap,pairwise disjoint,true,PASS,temporal_cv_fold_summary.csv,Checked using timestamp row positions.
+all_train_windows_expand,all,expanding_train_windows,strictly increasing train rows,true,PASS,temporal_cv_fold_summary.csv,Train starts at the first outer-train timestamp in every fold.
+design_gap_approval,all,forecast_horizon_gap_approval,group confirms gap policy,provisional gap_hours=0; horizon is 24 hourly forecasts,PENDING,docs/problem_definition.md; prediction_input_contract.json,The contract does not state label publication delay or rolling-origin update policy; 24-hour horizon alone does not determine a 24-hour purge.
+design_features_approval,all,cv_feature_schema_approval,student review,18 candidate features proposed; two target-informed peak features excluded provisionally,PENDING,cv_feature_schema_proposal.json,Not final feature selection.

@@ -1,0 +1,7 @@
+split,reference_baseline,candidate_baseline,reference_mae,candidate_mae,improvement_pct,status
+train,global_mean,hourly_mean,107.08842496388701,65.56836219737791,38.77175593955251,defined
+train,global_mean,hour_workingday_mean,107.08842496388701,53.050316620645944,50.46120377759231,defined
+train,hourly_mean,hour_workingday_mean,65.56836219737791,53.050316620645944,19.091594112186876,defined
+validation,global_mean,hourly_mean,187.74684218016552,134.10333654150375,28.57225454007073,defined
+validation,global_mean,hour_workingday_mean,187.74684218016552,125.8426423551082,32.97216565999701,defined
+validation,hourly_mean,hour_workingday_mean,134.10333654150375,125.8426423551082,6.159946798817303,defined

@@ -1,0 +1,27 @@
+{
+  "schema": "src.cv_artifact_serialization CHECKPOINT_SCHEMA_VERSION",
+  "atomic_write": true,
+  "overwrite_existing": false,
+  "strict_json": true,
+  "identity_fields": [
+    "method_id",
+    "row_identifier",
+    "timestamp",
+    "forecast_origin",
+    "forecast_hour_index"
+  ],
+  "fingerprints": [
+    "configuration",
+    "dataset",
+    "split",
+    "feature_schema",
+    "metric_policy",
+    "execution_policy"
+  ],
+  "complete_only_after_validation": true,
+  "resume_requires_all_fingerprints_match": true,
+  "resume_reuse_does_not_fit_or_predict": true,
+  "no_fitted_estimator_export": true,
+  "synthetic_checkpoints_are_in_separate_subdirectory": "synthetic_checkpoints/",
+  "research_checkpoint_written_in_7f2": false
+}

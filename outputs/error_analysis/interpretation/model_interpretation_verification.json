@@ -1,0 +1,82 @@
+{
+  "step": "8D",
+  "technical_status": "PASS",
+  "acceptance_check_count": 35,
+  "acceptance_check_status_counts": {
+    "PASS": 35
+  },
+  "integrity_check_status_counts": {
+    "PASS": 26
+  },
+  "visual_qa": {
+    "figure_count": 11,
+    "new_count": 9,
+    "reused_count": 2,
+    "all_visual_reviews_pass": true,
+    "new_figures_opened_individually": 9,
+    "reused_figures_verified_by_7g6_manifest": true
+  },
+  "notebook": {
+    "step": "8D",
+    "notebook": "notebooks/08_error_analysis.ipynb",
+    "total_cells": 41,
+    "code_cells": 20,
+    "code_cells_succeeded": 20,
+    "code_cells_failed": 0,
+    "prior_8b_8c_cell_count": 27,
+    "prior_8b_8c_source_prefix_preserved": true,
+    "step8d_appended_cell_count": 14,
+    "notebook_reads_saved_interpretation_artifacts_only": true,
+    "research_fit_count": 0,
+    "research_predict_count": 0,
+    "model_deserialization_count": 0,
+    "dataset_access_count": 0,
+    "academic_acceptance": false
+  },
+  "test_inventory": {
+    "before_count": 862,
+    "after_count": 881,
+    "old_node_ids_preserved": true,
+    "pytest_summary": "============================ 881 passed in 44.52s ============================="
+  },
+  "pip_check_pass": true,
+  "protected_sha256": {
+    "before_count": 1677,
+    "unchanged_count": 1673,
+    "allowed_changed_count": 4,
+    "unexpected_changed_count": 0,
+    "missing_count": 0,
+    "new_path_count": 46,
+    "unexpected_new_count": 0,
+    "not_reverified_data_paths": [
+      {
+        "path": "data/processed/hour_cleaned.csv",
+        "status": "NOT_ACCESSED; data access prohibited in 8D"
+      },
+      {
+        "path": "data/raw/day.csv",
+        "status": "NOT_ACCESSED; data access prohibited in 8D"
+      },
+      {
+        "path": "data/raw/hour.csv",
+        "status": "NOT_ACCESSED; data access prohibited in 8D"
+      },
+      {
+        "path": "data/raw/Readme.txt",
+        "status": "NOT_ACCESSED; data access prohibited in 8D"
+      }
+    ],
+    "data_accessed": false
+  },
+  "research_fit_count": 0,
+  "research_predict_count": 0,
+  "model_deserialization_count": 0,
+  "dataset_access_count": 0,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "historical_provenance_pending": [
+    "Historical Step 7 SHA before-digest limitation",
+    "Gradient Boosting temporary-log provenance remains PENDING"
+  ],
+  "mandatory_checks_pass": true
+}

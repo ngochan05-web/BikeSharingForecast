@@ -1,0 +1,75 @@
+{
+  "step": "7F.3 planned outer validation evaluation",
+  "execution_authorized": false,
+  "scope": "Retrospective evaluation of the eight locked methods",
+  "outer_train": {
+    "start": "2011-01-01 00:00:00",
+    "end": "2012-03-15 23:00:00",
+    "start_date": "2011-01-01",
+    "end_date": "2012-03-15",
+    "row_count": 10437,
+    "actual_ratio": 0.6005523908165027
+  },
+  "outer_validation": {
+    "start": "2012-03-16 00:00:00",
+    "end": "2012-08-07 23:00:00",
+    "start_date": "2012-03-16",
+    "end_date": "2012-08-07",
+    "row_count": 3478,
+    "actual_ratio": 0.2001265895621152
+  },
+  "outer_test": {
+    "start": "2012-08-08 00:00:00",
+    "end": "2012-12-31 23:00:00",
+    "row_count": 3464,
+    "target_access": "prohibited before 7G"
+  },
+  "methods": [
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean",
+    "linear_regression_cv",
+    "random_forest_reference",
+    "random_forest_tuned",
+    "gradient_boosting_reference",
+    "gradient_boosting_tuned"
+  ],
+  "expected_fit_operations": {
+    "baselines": 3,
+    "machine_learning": 5,
+    "total": 8
+  },
+  "expected_validation_predict_calls": 8,
+  "fresh_fit_each_method": true,
+  "fit_only_on_outer_train": true,
+  "fresh_estimator_or_baseline": true,
+  "preprocessing_fit_only_on_outer_train": true,
+  "reuse_cv_fold_estimator": false,
+  "tune_or_early_stop_on_outer_validation": false,
+  "common_outer_validation_rows": 3478,
+  "forecast_contract": {
+    "mode": "fixed-origin 24-hour operational target; each origin issues 24 consecutive hourly predictions.",
+    "origin_schedule": {
+      "origin_time": "00:00 on each validation calendar day",
+      "issued_predictions_per_origin": 24,
+      "missing_actual_hours": "Do not impute or score missing actuals; score only observed target timestamps.",
+      "confirmation_source": "group follow-up response for Step 7A.1"
+    },
+    "horizon": 24,
+    "gap_hours": 0,
+    "gap_assumption": {
+      "assumption": "Targets for completed hours are available at the forecast origin with no additional publication delay.",
+      "gap_hours": 0,
+      "verified_from_vendor": false,
+      "status": "research assumption confirmed by group; operational publication timing unverified"
+    },
+    "weather": {
+      "retrospective_cv": "historical observed weather may be used as retrospective input",
+      "operational_forecast": "must use weather forecast or explicit scenario available at forecast origin",
+      "observed_weather_is_forecast": false,
+      "operational_weather_source_verified": false
+    }
+  },
+  "outer_validation_prior_use": "Baseline and initial ML evaluations were performed on this validation split in Step 6; it is not an untouched independent holdout. The locked Step 7 configurations have not been evaluated here.",
+  "no_research_execution_in_7f1": true
+}

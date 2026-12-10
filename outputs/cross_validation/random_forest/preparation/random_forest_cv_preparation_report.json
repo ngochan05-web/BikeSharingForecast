@@ -1,0 +1,557 @@
+{
+  "step": "7D.1",
+  "preparation_completed": true,
+  "saved_contract_verification": {
+    "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+    "feature_schema_count": 18,
+    "raw_feature_count": 11,
+    "fold_count": 5,
+    "gap_hours": 0,
+    "outer_train_rows": 10437,
+    "fold_membership_rows": 41666,
+    "fold_train_rows": [
+      5186,
+      6226,
+      7281,
+      8336,
+      9386
+    ],
+    "fold_validation_rows": [
+      1040,
+      1055,
+      1055,
+      1050,
+      1051
+    ],
+    "confirmed_baseline_methods": [
+      "global_mean",
+      "hour_workingday_mean",
+      "hourly_mean"
+    ],
+    "baseline_cv_reference_metrics": {
+      "hour_workingday_mean": {
+        "mean_fold_mae": 48.917016725237545,
+        "std_fold_mae": 8.64280763693375,
+        "pooled_oof_mae": 48.88074402434355,
+        "mean_fold_rmse": 72.97068162974382,
+        "mean_fold_r2": 0.7066027544020398,
+        "total_oof_samples": 5251
+      },
+      "hourly_mean": {
+        "mean_fold_mae": 63.06759493880717,
+        "std_fold_mae": 5.533182530718018,
+        "pooled_oof_mae": 63.043438122272235,
+        "mean_fold_rmse": 92.25063912813926,
+        "mean_fold_r2": 0.5316224312324141,
+        "total_oof_samples": 5251
+      },
+      "global_mean": {
+        "mean_fold_mae": 109.2829234807281,
+        "std_fold_mae": 10.659826377865304,
+        "pooled_oof_mae": 109.25537447906278,
+        "mean_fold_rmse": 138.54632000979564,
+        "mean_fold_r2": -0.04290566883060944,
+        "total_oof_samples": 5251
+      }
+    },
+    "linear_regression_cv_clipped_reference_metrics": {
+      "total_oof_samples": 5251.0,
+      "mean_fold_mae": 53.5209494168937,
+      "std_fold_mae": 10.925864545091011,
+      "mean_fold_rmse": 73.27587439026922,
+      "mean_fold_r2": 0.7015314933819998,
+      "pooled_oof_mae": 53.51529905595496
+    },
+    "linear_cv_metric_rows": 2,
+    "research_targets_loaded": false
+  },
+  "random_forest_cv_preparation_completed": true,
+  "pipeline_configuration": {
+    "step": "7D.1",
+    "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+    "confirmed_contract_reference": "outputs/cross_validation/temporal_cv_contract_confirmed.json",
+    "confirmed_feature_schema_reference": "outputs/cross_validation/cv_feature_schema_confirmed.json",
+    "raw_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "categorical_features": [
+      "season",
+      "mnth",
+      "hr",
+      "weekday",
+      "weathersit",
+      "day_period",
+      "hour_workingday"
+    ],
+    "numerical_features": [
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos"
+    ],
+    "binary_features": [
+      "holiday",
+      "workingday",
+      "is_weekend"
+    ],
+    "candidate_feature_count": 18,
+    "excluded_features": [
+      "is_rush_hour",
+      "is_nonworking_peak"
+    ],
+    "pipeline_steps": [
+      "preprocessing",
+      "regressor"
+    ],
+    "preprocessing": {
+      "factory": "create_cv_tree_preprocessing_pipeline",
+      "one_hot_handle_unknown": "ignore",
+      "numeric": "passthrough",
+      "binary": "passthrough",
+      "standard_scaler": false,
+      "fit_policy": "fresh preprocessing and estimator per fold; fit only on fold train"
+    },
+    "reference_estimator_configuration": {
+      "n_estimators": 100,
+      "criterion": "squared_error",
+      "max_depth": null,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "max_features": 1.0,
+      "bootstrap": true,
+      "random_state": 42,
+      "n_jobs": 2
+    },
+    "known_limitations": [
+      "Observed weather supports retrospective evaluation only, not operational 24-hour forecast verification.",
+      "Gap=0 depends on the group's label-availability assumption and is not vendor-verified.",
+      "Confirmed Random Forest CV readiness is technical only; separate authorization is required before research execution."
+    ],
+    "allowed_override_parameters": [
+      "max_depth",
+      "max_features",
+      "min_samples_leaf",
+      "min_samples_split",
+      "n_estimators"
+    ],
+    "fixed_parameters": {
+      "criterion": "squared_error",
+      "bootstrap": true,
+      "random_state": 42,
+      "n_jobs": 2
+    },
+    "metric_policy": "unweighted mean fold MAE primary; RMSE/R2 secondary; pooled OOF MAE supplementary; population SD ddof=0",
+    "prediction_policy": "clipped=max(0,raw); retain raw; do not round before metrics",
+    "scikit_learn_version": "1.9.1",
+    "python_version": "3.13.7",
+    "contract_fingerprint_sha256": "023684eaf46af0a501471a9ab9438729a05e9278c0068975cef8efc9ae666033",
+    "research_data_loaded": false,
+    "research_model_fit": false,
+    "research_prediction": false
+  },
+  "reference_configuration": {
+    "model": "Random Forest",
+    "configuration": {
+      "n_estimators": 100,
+      "criterion": "squared_error",
+      "max_depth": null,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "max_features": 1.0,
+      "bootstrap": true,
+      "random_state": 42,
+      "n_jobs": 2
+    },
+    "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+    "fold_count": 5,
+    "schema_feature_count": 18,
+    "status": "REFERENCE_CONFIGURATION_FOR_7D2; not fitted in 7D.1"
+  },
+  "synthetic_checks": [
+    {
+      "check_id": "fold_a_pipeline_unfitted",
+      "fixture_id": "fold_a",
+      "status": "PASS",
+      "actual": "False",
+      "expected": "False",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_a_clone",
+      "fixture_id": "fold_a",
+      "status": "PASS",
+      "actual": "unfitted=True; regressor parameters match=True",
+      "expected": "unfitted clone with matching estimator parameters",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_a_input_immutability",
+      "fixture_id": "fold_a",
+      "status": "PASS",
+      "actual": "unchanged",
+      "expected": "unchanged",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_a_tree_numeric_passthrough",
+      "fixture_id": "fold_a",
+      "status": "PASS",
+      "actual": "FunctionTransformer",
+      "expected": "passthrough; no StandardScaler",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_a_unknown_category_handling",
+      "fixture_id": "fold_a",
+      "status": "PASS",
+      "actual": "87",
+      "expected": "87",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_a_sparse_or_dense_finite",
+      "fixture_id": "fold_a",
+      "status": "PASS",
+      "actual": "csr_matrix",
+      "expected": "finite transformed matrix",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_a_feature_name_alignment",
+      "fixture_id": "fold_a",
+      "status": "PASS",
+      "actual": "87",
+      "expected": "87",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_a_prediction_index",
+      "fixture_id": "fold_a",
+      "status": "PASS",
+      "actual": "[100, 101, 102, 103, 104, 105]",
+      "expected": "[100, 101, 102, 103, 104, 105]",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_a_clip_policy",
+      "fixture_id": "fold_a",
+      "status": "PASS",
+      "actual": "max(raw,0)",
+      "expected": "max(raw,0)",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_a_predict_no_refit",
+      "fixture_id": "fold_a",
+      "status": "PASS",
+      "actual": "tree state unchanged",
+      "expected": "tree state unchanged",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_a_metric_finite",
+      "fixture_id": "fold_a",
+      "status": "PASS",
+      "actual": "{'n_samples': 6, 'mae': 12.67741935483871, 'rmse': 12.950295866296921, 'r2': -3.4367767995933107, 'r2_status': 'defined'}",
+      "expected": "finite MAE/RMSE; R2 defined or null",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "same_fixture_seed_reproducibility",
+      "fixture_id": "fold_a",
+      "status": "PASS",
+      "actual": "0.0",
+      "expected": "max absolute difference <= 1e-12",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_b_pipeline_unfitted",
+      "fixture_id": "fold_b",
+      "status": "PASS",
+      "actual": "False",
+      "expected": "False",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_b_clone",
+      "fixture_id": "fold_b",
+      "status": "PASS",
+      "actual": "unfitted=True; regressor parameters match=True",
+      "expected": "unfitted clone with matching estimator parameters",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_b_input_immutability",
+      "fixture_id": "fold_b",
+      "status": "PASS",
+      "actual": "unchanged",
+      "expected": "unchanged",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_b_tree_numeric_passthrough",
+      "fixture_id": "fold_b",
+      "status": "PASS",
+      "actual": "FunctionTransformer",
+      "expected": "passthrough; no StandardScaler",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_b_unknown_category_handling",
+      "fixture_id": "fold_b",
+      "status": "PASS",
+      "actual": "79",
+      "expected": "79",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_b_sparse_or_dense_finite",
+      "fixture_id": "fold_b",
+      "status": "PASS",
+      "actual": "csr_matrix",
+      "expected": "finite transformed matrix",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_b_feature_name_alignment",
+      "fixture_id": "fold_b",
+      "status": "PASS",
+      "actual": "79",
+      "expected": "79",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_b_prediction_index",
+      "fixture_id": "fold_b",
+      "status": "PASS",
+      "actual": "[300, 301, 302, 303, 304]",
+      "expected": "[300, 301, 302, 303, 304]",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_b_clip_policy",
+      "fixture_id": "fold_b",
+      "status": "PASS",
+      "actual": "max(raw,0)",
+      "expected": "max(raw,0)",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_b_predict_no_refit",
+      "fixture_id": "fold_b",
+      "status": "PASS",
+      "actual": "tree state unchanged",
+      "expected": "tree state unchanged",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "fold_b_metric_finite",
+      "fixture_id": "fold_b",
+      "status": "PASS",
+      "actual": "{'n_samples': 5, 'mae': 10.737777777777781, 'rmse': 10.960219877041084, 'r2': -2.7539506172839525, 'r2_status': 'defined'}",
+      "expected": "finite MAE/RMSE; R2 defined or null",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "independent_fold_states",
+      "fixture_id": "both",
+      "status": "PASS",
+      "actual": "2",
+      "expected": "2",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "synthetic_fit_call_count",
+      "fixture_id": "both",
+      "status": "PASS",
+      "actual": "3",
+      "expected": "3",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "synthetic_predict_call_count",
+      "fixture_id": "both",
+      "status": "PASS",
+      "actual": "3",
+      "expected": "3",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "clipped_scorer_sign",
+      "fixture_id": "synthetic_scorer",
+      "status": "PASS",
+      "actual": "greater_is_better=False; score is negative clipped MAE",
+      "expected": "negative score for sklearn maximization",
+      "scope": "synthetic_only"
+    },
+    {
+      "check_id": "search_cardinality",
+      "fixture_id": "configuration",
+      "status": "PASS",
+      "actual": "324",
+      "expected": "324",
+      "scope": "proposal_only"
+    },
+    {
+      "check_id": "candidate_uniqueness",
+      "fixture_id": "configuration",
+      "status": "PASS",
+      "actual": "20 unique candidates",
+      "expected": "20 unique and reproducible candidates",
+      "scope": "proposal_only"
+    },
+    {
+      "check_id": "candidate_search_space_membership",
+      "fixture_id": "configuration",
+      "status": "PASS",
+      "actual": "True",
+      "expected": "every candidate value is declared in the finite grid",
+      "scope": "proposal_only"
+    },
+    {
+      "check_id": "candidate_reference_exclusion",
+      "fixture_id": "configuration",
+      "status": "PASS",
+      "actual": "reference omitted",
+      "expected": "reference CV remains separate",
+      "scope": "proposal_only"
+    },
+    {
+      "check_id": "confirmed_membership_positional_adapter",
+      "fixture_id": "metadata_only",
+      "status": "PASS",
+      "actual": "[[5186, 1040], [6226, 1055], [7281, 1055], [8336, 1050], [9386, 1051]]",
+      "expected": "[[5186, 1040], [6226, 1055], [7281, 1055], [8336, 1050], [9386, 1051]]",
+      "scope": "metadata_only_no_target"
+    }
+  ],
+  "synthetic_diagnostics": [
+    {
+      "fixture_id": "fold_a",
+      "synthetic_train_rows": 24,
+      "synthetic_validation_rows": 6,
+      "raw_feature_count": 11,
+      "engineered_feature_count": 18,
+      "transformed_feature_count": 87,
+      "train_matrix_type": "csr_matrix",
+      "validation_matrix_type": "csr_matrix",
+      "matrix_dtype": "float64",
+      "validation_unknown_category_counts": "{\"day_period\": 0, \"hour_workingday\": 0, \"hr\": 0, \"mnth\": 0, \"season\": 6, \"weathersit\": 0, \"weekday\": 0}",
+      "validation_rows_with_unknown_category": 6,
+      "encoder_isolation_status": "PASS; fit on synthetic fold train only",
+      "fitted_state_unchanged_after_validation_transform": true,
+      "prediction_diagnostics": "{\"changed_prediction_count\": 0, \"clipped_prediction_max\": 41.90322580645161, \"clipped_prediction_mean\": 34.67741935483871, \"clipped_prediction_min\": 25.645161290322584, \"n_samples\": 6, \"negative_prediction_count\": 0, \"negative_prediction_pct\": 0.0, \"raw_prediction_max\": 41.90322580645161, \"raw_prediction_mean\": 34.67741935483871, \"raw_prediction_min\": 25.645161290322584}",
+      "same_seed_prediction_max_abs_difference": 0.0,
+      "synthetic_clipped_mae": 12.67741935483871,
+      "research_result": false
+    },
+    {
+      "fixture_id": "fold_b",
+      "synthetic_train_rows": 20,
+      "synthetic_validation_rows": 5,
+      "raw_feature_count": 11,
+      "engineered_feature_count": 18,
+      "transformed_feature_count": 79,
+      "train_matrix_type": "csr_matrix",
+      "validation_matrix_type": "csr_matrix",
+      "matrix_dtype": "float64",
+      "validation_unknown_category_counts": "{\"day_period\": 0, \"hour_workingday\": 0, \"hr\": 0, \"mnth\": 0, \"season\": 5, \"weathersit\": 0, \"weekday\": 0}",
+      "validation_rows_with_unknown_category": 5,
+      "encoder_isolation_status": "PASS; fit on synthetic fold train only",
+      "fitted_state_unchanged_after_validation_transform": true,
+      "prediction_diagnostics": "{\"changed_prediction_count\": 0, \"clipped_prediction_max\": 36.88148148148149, \"clipped_prediction_mean\": 31.737777777777787, \"clipped_prediction_min\": 23.103703703703708, \"n_samples\": 5, \"negative_prediction_count\": 0, \"negative_prediction_pct\": 0.0, \"raw_prediction_max\": 36.88148148148149, \"raw_prediction_mean\": 31.737777777777787, \"raw_prediction_min\": 23.103703703703708}",
+      "same_seed_prediction_max_abs_difference": null,
+      "synthetic_clipped_mae": 10.737777777777781,
+      "research_result": false
+    }
+  ],
+  "synthetic_feature_names": {
+    "fixture_count": 166,
+    "scope": "synthetic only"
+  },
+  "scorer_verification": {
+    "greater_is_better": false,
+    "sklearn_sign": -1,
+    "example_clipped_mae": 1.5
+  },
+  "tuning_proposal_reference": "random_forest_cv_tuning_proposal.json",
+  "candidate_count": 20,
+  "grid_combinations": 324,
+  "proposed_fit_count": 100,
+  "environment": {
+    "python": "3.13.7",
+    "scikit_learn": "1.9.1",
+    "visible_cpu_count": 12,
+    "ram_measured": false
+  },
+  "research_fit_performed": false,
+  "research_predict_performed": false,
+  "research_fit_calls": 0,
+  "research_predict_calls": 0,
+  "synthetic_fit_calls": 3,
+  "synthetic_predict_calls": 3,
+  "tuning_started": false,
+  "tuning_completed": false,
+  "tuning_plan_approved": false,
+  "outer_validation_evaluated": false,
+  "test_evaluated": false,
+  "final_model_selected": false,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "known_limitations": [
+    "Readiness is technical preparation only; a separate request is required to execute research CV.",
+    "Retrospective CV uses observed historical weather and does not verify operational weather forecasts.",
+    "Gap=0 relies on the group's label-availability assumption, not vendor verification."
+  ],
+  "test_results": {
+    "collected_before": 484,
+    "collected_after": 495,
+    "added_items": 11,
+    "removed_items": 0,
+    "old_node_ids_preserved": true,
+    "targeted_new_module_items": 11,
+    "targeted_new_module_passed": 11,
+    "full_suite_passed": 495,
+    "full_suite_failed": 0,
+    "full_suite_skipped": 0,
+    "full_suite_duration_seconds": 54.86,
+    "python_version": "3.13.7",
+    "pytest_version": "9.2.0"
+  },
+  "checksum_verification": {
+    "protected_count_before": 438,
+    "protected_count_after_checked": 438,
+    "matched_count": 438,
+    "missing_paths": [],
+    "changed_paths": [],
+    "status": "PASS",
+    "sha256_case_insensitive": true
+  },
+  "environment_verification": {
+    "pip_check": "No broken requirements found.",
+    "protected_sha256": {
+      "protected_count_before": 438,
+      "protected_count_after_checked": 438,
+      "matched_count": 438,
+      "missing_paths": [],
+      "changed_paths": [],
+      "status": "PASS",
+      "sha256_case_insensitive": true
+    }
+  },
+  "full_grid_candidate_fold_fit_count": 1620
+}

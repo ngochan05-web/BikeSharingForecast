@@ -1,0 +1,15 @@
+check_id,status,evidence
+8B_handoff,PASS,saved 8B handoff metadata
+identity_count,PASS,3464 unique locked identities
+metadata_exact_match,PASS,one-to-one row_identifier + timestamp
+target_columns_excluded,PASS,target columns absent from parser usecols
+method_membership,PASS,"four methods share 3,464 rows"
+timestamp_scope,PASS,2012-08-08 00:00:00 .. 2012-12-31 23:00:00
+calendar_mapping,PASS,timestamp-derived hour/month/weekday match scoped source metadata
+forecast_identity,PASS,forecast origin is midnight and hour index equals target hour
+peak_groups_mutually_exclusive,PASS,each method/identity maps to exactly one peak group
+group_partitions,PASS,52 grouped partition checks
+canonical_metric_recomputation,PASS,maximum difference=0
+daily_coverage,PASS,daily aggregates contain only observed rows
+missing_hours_not_imputed,PASS,"3,504 expected vs observed hours"
+academic_acceptance_false,PASS,never changed by 8C

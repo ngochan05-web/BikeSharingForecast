@@ -1,0 +1,21 @@
+{
+  "checkpoint_types": [
+    "synthetic",
+    "research_refit",
+    "research_test_prediction"
+  ],
+  "required_identity": [
+    "method_id",
+    "configuration_fingerprint",
+    "dataset_fingerprint",
+    "development_or_test_membership_fingerprint",
+    "feature_schema_fingerprint",
+    "metric_policy_fingerprint",
+    "authorization_fingerprint",
+    "attempt_id"
+  ],
+  "completion": "atomic write; validate payload before complete",
+  "resume": "reuse only if all fingerprints and provenance match; no silent overwrite",
+  "synthetic_is_research_evidence": false,
+  "retry_authorized": false
+}

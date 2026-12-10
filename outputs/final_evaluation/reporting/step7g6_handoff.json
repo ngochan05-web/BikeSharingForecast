@@ -1,0 +1,50 @@
+{
+  "step": "7G.6 handoff",
+  "reporting_complete": true,
+  "visualization_complete": true,
+  "reporting_notebook_verified": true,
+  "ready_for_step7g6_technical_acceptance": true,
+  "ready_for_additional_research_execution": false,
+  "reporting_research_fit_calls": 0,
+  "reporting_research_predict_calls": 0,
+  "selected_method_id": "random_forest_reference",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "test_evaluated": true,
+  "final_model_selected": true,
+  "final_model_refitted": true,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "technical_checks": {
+    "fail_count": 0,
+    "blocking_failures": 0,
+    "nonblocking_pending_count": 2,
+    "figures_passed": 28,
+    "notebook_code_cells_passed": 7,
+    "pytest_passed": 801,
+    "pip_check": "PASS"
+  },
+  "pending_items": [
+    "Student team must write and review its own academic interpretation.",
+    "Historical SHA coverage limitation remains documented; forward protection starts with the 7G.5 before inventory.",
+    "Gradient Boosting .tmp provenance remains a non-blocking PENDING item."
+  ],
+  "references": [
+    "outputs/final_evaluation/reporting/final_evaluation_reporting_report.json",
+    "outputs/final_evaluation/reporting/final_reporting_integrity_checks.csv",
+    "outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv",
+    "notebooks/07_final_test_evaluation.ipynb"
+  ],
+  "scope_note": "This handoff authorizes only the next technical acceptance review; it does not authorize further research fit/predict, model changes, or academic acceptance.",
+  "protected_sha256_verification": {
+    "before_count": 1432,
+    "tracked_after_count": 1432,
+    "unchanged_count": 1429,
+    "changed_allowed_count": 3,
+    "changed_outside_scope_count": 0,
+    "missing_count": 0,
+    "new_allowed_count": 65,
+    "new_outside_scope_count": 0,
+    "after_snapshot": "outputs/verification/final_evaluation_7g5_protected_sha256_after.json",
+    "status": "PASS"
+  }
+}

@@ -1,0 +1,16 @@
+method,fold_id,validation_rows,direct_prediction_count,hourly_fallback_count,global_fallback_count,fallback_count,fallback_pct
+global_mean,fold_1,1040,1040,0,0,0,0.0
+global_mean,fold_2,1055,1055,0,0,0,0.0
+global_mean,fold_3,1055,1055,0,0,0,0.0
+global_mean,fold_4,1050,1050,0,0,0,0.0
+global_mean,fold_5,1051,1051,0,0,0,0.0
+hour_workingday_mean,fold_1,1040,1040,0,0,0,0.0
+hour_workingday_mean,fold_2,1055,1055,0,0,0,0.0
+hour_workingday_mean,fold_3,1055,1055,0,0,0,0.0
+hour_workingday_mean,fold_4,1050,1050,0,0,0,0.0
+hour_workingday_mean,fold_5,1051,1051,0,0,0,0.0
+hourly_mean,fold_1,1040,1040,0,0,0,0.0
+hourly_mean,fold_2,1055,1055,0,0,0,0.0
+hourly_mean,fold_3,1055,1055,0,0,0,0.0
+hourly_mean,fold_4,1050,1050,0,0,0,0.0
+hourly_mean,fold_5,1051,1051,0,0,0,0.0

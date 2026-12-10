@@ -1,0 +1,133 @@
+{
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "confirmed_contract_reference": "outputs/cross_validation/temporal_cv_contract_confirmed.json",
+  "fold_membership_reference": "outputs/cross_validation/temporal_cv_membership.csv",
+  "confirmed_feature_schema_reference": "outputs/cross_validation/cv_feature_schema_confirmed.json",
+  "candidate_features": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "day_period",
+    "hour_workingday"
+  ],
+  "excluded_features": [
+    "is_rush_hour",
+    "is_nonworking_peak"
+  ],
+  "pipeline_apis": {
+    "feature_engineering": "src.cv_feature_engineering.CVFeatureEngineer",
+    "linear_preprocessing": "src.cv_preprocessing_pipeline.create_cv_linear_preprocessing_pipeline",
+    "tree_preprocessing": "src.cv_preprocessing_pipeline.create_cv_tree_preprocessing_pipeline",
+    "linear_model": "src.linear_regression_cv.build_linear_regression_cv_pipeline",
+    "fit": "src.linear_regression_cv.fit_linear_regression_cv",
+    "predict": "src.linear_regression_cv.predict_linear_regression_cv_with_diagnostics",
+    "evaluate": "src.linear_regression_cv.evaluate_linear_regression_cv_fold"
+  },
+  "baseline_cv_reference": {
+    "summary": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+    "strongest_baseline_method": "hour_workingday_mean",
+    "strongest_baseline_mean_fold_mae": 48.917016725237545,
+    "strongest_baseline_pooled_oof_mae": 48.88074402434355,
+    "hourly_mean_thresholds": [
+      {
+        "reference_method": "hourly_mean",
+        "aggregation_scope": "mean_fold_mae",
+        "reference_mae": 63.06759493880717,
+        "target_reduction_pct": 20.0,
+        "target_mae": 50.45407595104574,
+        "evaluation_scope": "outer-train temporal CV; future ML CV only"
+      },
+      {
+        "reference_method": "hourly_mean",
+        "aggregation_scope": "pooled_oof_mae",
+        "reference_mae": 63.043438122272235,
+        "target_reduction_pct": 20.0,
+        "target_mae": 50.43475049781779,
+        "evaluation_scope": "outer-train temporal CV; future ML CV only"
+      }
+    ]
+  },
+  "synthetic_verification_artifacts": [
+    "cv_pipeline_synthetic_checks.csv",
+    "cv_pipeline_synthetic_feature_names.csv",
+    "cv_pipeline_synthetic_diagnostics.csv",
+    "cv_pipeline_report.json"
+  ],
+  "preprocessing_fit_per_fold": "Create/clone a new unfitted complete Pipeline and fit only on that fold's training rows; transform validation with the fitted fold pipeline.",
+  "prediction_policy": "Preserve raw prediction; primary prediction=max(0, raw_prediction); do not round before metrics.",
+  "metric_policy": {
+    "primary": "MAE",
+    "secondary": [
+      "RMSE",
+      "R2"
+    ],
+    "tuning_primary_aggregation": "unweighted_mean_fold_mae",
+    "standard_deviation": "population",
+    "standard_deviation_ddof": 0,
+    "pooled_oof_mae": "additional_summary",
+    "clipping": "max(0, raw_prediction)",
+    "round_before_metrics": false,
+    "raw_predictions_for_diagnostics": true,
+    "random_state": 42,
+    "undefined_r2": "null with reason; preserve metrics module contract"
+  },
+  "scope": "Retrospective outer-train temporal CV; not operational forecast readiness.",
+  "forecast_policy": {
+    "mode": "fixed-origin 24-hour operational target; each origin issues 24 consecutive hourly predictions.",
+    "origin_schedule": {
+      "origin_time": "00:00 on each validation calendar day",
+      "issued_predictions_per_origin": 24,
+      "missing_actual_hours": "Do not impute or score missing actuals; score only observed target timestamps.",
+      "confirmation_source": "group follow-up response for Step 7A.1"
+    },
+    "horizon_hours": 24,
+    "weather_policy": {
+      "retrospective_cv": "historical observed weather may be used as retrospective input",
+      "operational_forecast": "must use weather forecast or explicit scenario available at forecast origin",
+      "observed_weather_is_forecast": false,
+      "operational_weather_source_verified": false
+    },
+    "label_availability_assumption": {
+      "assumption": "Targets for completed hours are available at the forecast origin with no additional publication delay.",
+      "gap_hours": 0,
+      "verified_from_vendor": false,
+      "status": "research assumption confirmed by group; operational publication timing unverified"
+    }
+  },
+  "ready_for_retrospective_linear_cv": true,
+  "readiness_basis": "Confirmed 7A.1 contract, verified 7B baseline handoff, and all synthetic pipeline checks PASS. Step 7C.2 must still perform its own preflight; no research CV was run here.",
+  "ready_for_operational_forecast": false,
+  "existing_step7b_ready_for_ml_cv": false,
+  "baseline_cv_completed": true,
+  "research_cv_executed": false,
+  "ml_cv_completed": false,
+  "tuning_completed": false,
+  "test_evaluated": false,
+  "final_model_selected": false,
+  "feature_selection_completed": false,
+  "academic_acceptance": false,
+  "known_limitations": [
+    "Synthetic fit/predict checks do not establish research CV performance.",
+    "Operational weather forecasts and label publication delay remain unverified.",
+    "Confirmed 18-feature CV policy is not final feature selection.",
+    "Original 7B ready_for_ml_cv=false state is preserved."
+  ],
+  "pending_items": [
+    "Group must review final feature choices and academic interpretation.",
+    "Step 7C.2 must run actual Linear Regression CV only after its own preflight.",
+    "Weather forecast source and operational label availability remain unverified."
+  ]
+}

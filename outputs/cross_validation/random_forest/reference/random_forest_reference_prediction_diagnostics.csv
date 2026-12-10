@@ -1,0 +1,6 @@
+fold_id,n_samples,negative_prediction_count,negative_prediction_pct,changed_prediction_count,raw_prediction_min,raw_prediction_max,raw_prediction_mean,clipped_prediction_min,clipped_prediction_max,clipped_prediction_mean
+fold_1,1040,0,0.0,0,3.48,573.52,185.4663875,3.48,573.52,185.4663875
+fold_2,1055,0,0.0,0,3.08,568.93,138.4987132701422,3.08,568.93,138.4987132701422
+fold_3,1055,0,0.0,0,3.07,472.96,138.89351658767774,3.07,472.96,138.89351658767774
+fold_4,1050,0,0.0,0,1.36,418.28,83.86120682539682,1.36,418.28,83.86120682539682
+fold_5,1051,0,0.0,0,1.75,375.78,92.11880669203934,1.75,375.78,92.11880669203934

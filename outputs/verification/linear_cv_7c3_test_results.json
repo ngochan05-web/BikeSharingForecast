@@ -1,0 +1,16 @@
+{
+  "pytest_command": ".\\.venv\\Scripts\\python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+  "before_count": 471,
+  "after_count": 477,
+  "added_test_items": 6,
+  "removed_test_items": 0,
+  "old_node_ids_preserved": 471,
+  "passed": 477,
+  "failed": 0,
+  "skipped": 0,
+  "pip_check": "No broken requirements found.",
+  "notebook_code_cells": 17,
+  "notebook_code_cells_executed": 17,
+  "notebook_error_outputs": 0,
+  "note": "Pytest completed successfully; logs were kept outside --basetemp."
+}

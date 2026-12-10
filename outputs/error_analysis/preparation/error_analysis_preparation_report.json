@@ -1,0 +1,387 @@
+{
+  "step": "8A",
+  "input_handoff_status": {
+    "step": "Step 8 handoff",
+    "technical_acceptance": true,
+    "step7_technical_acceptance": true,
+    "step7g_technical_acceptance": true,
+    "final_model_selected": true,
+    "final_model_configuration_locked": true,
+    "final_model_refitted": true,
+    "test_evaluated": true,
+    "final_test_evaluation_complete": true,
+    "prediction_freeze_verified": true,
+    "metric_recomputation_verified": true,
+    "research_success_criterion_achieved": true,
+    "final_evaluation_reporting_complete": true,
+    "final_evaluation_visualization_complete": true,
+    "reporting_notebook_verified": true,
+    "ready_for_error_analysis_preparation": true,
+    "research_fit_authorized": false,
+    "research_predict_authorized": false,
+    "model_selection_reopened": false,
+    "test_evaluation_reopened": false,
+    "operational_readiness": false,
+    "academic_acceptance": false,
+    "blocking_issues": [],
+    "pending_items": [
+      "Student academic interpretation",
+      "Historical 7F SHA before digests",
+      "Gradient Boosting temporary-log provenance"
+    ],
+    "scope": "Handoff only; Step 8 work not performed."
+  },
+  "selected_model": {
+    "schema_version": "1.0",
+    "lock_scope": "configuration only; no fitted estimator/model file",
+    "selected_method_id": "random_forest_reference",
+    "model_family": "random_forest",
+    "candidate_id": null,
+    "reference_or_tuned": "reference",
+    "estimator_configuration": {
+      "bootstrap": true,
+      "criterion": "squared_error",
+      "estimator": "RandomForestRegressor",
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "n_estimators": 100,
+      "n_jobs": 2,
+      "random_state": 42
+    },
+    "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+    "raw_feature_schema": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "engineered_feature_schema": [
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "day_period",
+      "hour_workingday"
+    ],
+    "preprocessing_strategy": "tree: OHE + numeric/binary passthrough",
+    "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+    "metric_policy_fingerprint": "43a648cc856fdc3a3191321dbd501f77b0073aeb5c15e88ca83a9661a05fd9ba",
+    "selection_policy_fingerprint": "6e5c1d28fc9ef966c5d16bb2498133dcc359cc1bd967719a740058cae66c34ab",
+    "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+    "temporal_split_fingerprint": "03d20253e0445e9b828be14112e4b5ae089fb4d9cb8307d299786694f5cb0871",
+    "random_seed": 42,
+    "clipping_policy": "max(0, raw_prediction)",
+    "selection_evidence_fingerprint": "4de8531cdb58c658659694f82c4f19d35f7c54e24148ea95549426e8f3cdb995",
+    "source_checkpoint": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\outputs\\model_selection\\outer_validation\\checkpoints\\random_forest_reference.json",
+    "source_checkpoint_sha256": "19cc62e9fb503caa3da6d1d4dfad36bcfebf6595f859fbeab6c8151ed43897eb",
+    "known_limitations": [
+      "Outer validation was used in Step 6 and is not untouched.",
+      "CV tuning ranking has selection bias.",
+      "Observed weather is retrospective, not forecast weather.",
+      "Gap=0 relies on the label availability assumption.",
+      "The 18-feature CV schema is not final academic feature selection."
+    ],
+    "final_model_refitted": false,
+    "test_evaluated": false,
+    "academic_acceptance": false
+  },
+  "metric_reconciliation": {
+    "canonical_full_precision": {
+      "outputs/final_evaluation/test/final_test_metrics.csv": {
+        "mae": 86.25909276366437,
+        "rmse": 123.08346027901418,
+        "r2": 0.6877159934807124
+      },
+      "outputs/final_evaluation/acceptance/final_evaluation_recomputed_metrics.csv": {
+        "mae": 86.25909276366437,
+        "rmse": 123.08346027901418,
+        "r2": 0.6877159934807124
+      },
+      "outputs/final_evaluation/test/final_test_evaluation_report.json": {
+        "mae": 86.25909276366437,
+        "rmse": 123.08346027901418,
+        "r2": 0.6877159934807124
+      }
+    },
+    "all_method_clipped_metrics": {
+      "global_mean": {
+        "mae": 174.72225691450654,
+        "rmse": 232.14297767635645,
+        "r2": -0.1108654249861476
+      },
+      "hourly_mean": {
+        "mae": 113.45093701671273,
+        "rmse": 166.9904176394208,
+        "r2": 0.42517790923842724
+      },
+      "hour_workingday_mean": {
+        "mae": 101.18190972166344,
+        "rmse": 144.51637084369344,
+        "r2": 0.5694888123250357
+      },
+      "random_forest_reference": {
+        "mae": 86.25909276366437,
+        "rmse": 123.08346027901418,
+        "r2": 0.6877159934807124
+      }
+    },
+    "maximum_cross_source_difference": 0.0,
+    "tolerance": 1e-10,
+    "r2_display_reconciliation": {
+      "historical_7g4_document_value": "0.687715",
+      "canonical_full_precision": 0.6877159934807124,
+      "standard_rounding_to_six_decimals": "0.687716",
+      "classification": "historical document truncation; canonical artifacts agree",
+      "historical_document": "docs/final_test_research.md",
+      "later_display_value": "0.687716",
+      "historical_artifacts_modified": false
+    }
+  },
+  "preparation_checks": [
+    {
+      "check_id": "handoff_step7_technical_acceptance",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True"
+    },
+    {
+      "check_id": "handoff_final_model_selected",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True"
+    },
+    {
+      "check_id": "handoff_final_model_configuration_locked",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True"
+    },
+    {
+      "check_id": "handoff_final_model_refitted",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True"
+    },
+    {
+      "check_id": "handoff_test_evaluated",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True"
+    },
+    {
+      "check_id": "handoff_prediction_freeze_verified",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True"
+    },
+    {
+      "check_id": "handoff_metric_recomputation_verified",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True"
+    },
+    {
+      "check_id": "handoff_research_success_criterion_achieved",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True"
+    },
+    {
+      "check_id": "handoff_ready_for_error_analysis_preparation",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True"
+    },
+    {
+      "check_id": "handoff_research_fit_authorized",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "handoff_research_predict_authorized",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "handoff_model_selection_reopened",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "handoff_test_evaluation_reopened",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "handoff_academic_acceptance",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "handoff_operational_readiness",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "locked_model_is_random_forest_reference",
+      "status": "PASS",
+      "evidence": "random_forest_reference"
+    },
+    {
+      "check_id": "configuration_fingerprint_present",
+      "status": "PASS",
+      "evidence": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210"
+    },
+    {
+      "check_id": "source_schema_final_test_frozen_predictions",
+      "status": "PASS",
+      "evidence": "header_columns=['method_id', 'row_identifier', 'timestamp', 'forecast_origin', 'forecast_hour_index', 'raw_prediction', 'clipped_prediction', 'clipping_applied']; missing=[]"
+    },
+    {
+      "check_id": "source_schema_final_test_actual_targets",
+      "status": "PASS",
+      "evidence": "header_columns=['row_identifier', 'timestamp', 'actual']; missing=[]"
+    },
+    {
+      "check_id": "source_schema_final_test_metrics",
+      "status": "PASS",
+      "evidence": "header_columns=['method_id', 'prediction_type', 'evaluation_scope', 'primary_metric', 'n_samples', 'mae', 'rmse', 'r2', 'r2_status']; missing=[]"
+    },
+    {
+      "check_id": "source_schema_recomputed_metrics",
+      "status": "PASS",
+      "evidence": "header_columns=['method_id', 'display_name', 'prediction_type', 'n_samples', 'mae', 'rmse', 'r2', 'r2_status', 'max_abs_difference', 'status']; missing=[]"
+    },
+    {
+      "check_id": "source_schema_transformed_feature_names_and_importance",
+      "status": "PASS",
+      "evidence": "header_columns=['transformed_feature_index', 'transformed_feature_name', 'source_feature', 'importance', 'scope']; missing=[]"
+    },
+    {
+      "check_id": "source_schema_grouped_feature_importance",
+      "status": "PASS",
+      "evidence": "header_columns=['source_feature_group', 'importance_sum', 'scope']; missing=[]"
+    },
+    {
+      "check_id": "metric_sources_reconciled",
+      "status": "PASS",
+      "evidence": "8A scope controls"
+    },
+    {
+      "check_id": "r2_display_reconciled",
+      "status": "PASS",
+      "evidence": "8A scope controls"
+    },
+    {
+      "check_id": "research_dataset_not_parsed",
+      "status": "PASS",
+      "evidence": "8A scope controls"
+    },
+    {
+      "check_id": "research_fit_predict_zero",
+      "status": "PASS",
+      "evidence": "8A scope controls"
+    },
+    {
+      "check_id": "actual_prediction_rows_not_read",
+      "status": "PASS",
+      "evidence": "8A scope controls"
+    }
+  ],
+  "research_fit_count": 0,
+  "research_predict_count": 0,
+  "research_dataset_row_access_count": 0,
+  "protocol_confirmation_pending": true,
+  "ready_for_residual_analysis_protocol_review": true,
+  "ready_for_residual_analysis_execution": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "known_limitations": [
+    "Capital Bikeshare, Washington D.C., 2011–2012; not direct evidence for Ho Chi Minh City.",
+    "40 naturally missing Test hours; summarize observed coverage without imputation.",
+    "Observed historical weather is not forecast weather known at forecast origin.",
+    "One historical test period does not validate 2026–2028 performance.",
+    "CV tuning has selection bias; outer validation was used in Step 6.",
+    "Step 8 findings cannot reopen model selection or change the locked Test evaluation.",
+    "Impurity importance is not causal evidence.",
+    "System-wide demand does not determine station-level dispatch requirements.",
+    "Do not translate MAE directly into a number of bikes to dispatch.",
+    "R² is not accuracy."
+  ],
+  "pending_student_decisions": [
+    "Protocol review and confirmation",
+    "daily/monthly observed-hour coverage",
+    "feature-importance interpretation",
+    "group definitions",
+    "linear quantile interpolation",
+    "low sample threshold n=30",
+    "metadata-only access scope",
+    "metric extensions",
+    "near-exact tolerance 1e-8",
+    "peak-hour post-hoc groups",
+    "population residual SD",
+    "post-hoc restrictions",
+    "top error case count 20",
+    "visualization plan"
+  ],
+  "verification": {
+    "full_suite_passed": 827,
+    "failed": 0,
+    "skipped": 0,
+    "new_pytest_items": 16,
+    "old_node_ids_preserved": true,
+    "pip_check": "No broken requirements found",
+    "strict_json_validated": true,
+    "csv_artifact_count": 7,
+    "json_artifact_count": 9
+  },
+  "sha256_protection": {
+    "before_file_count": 1535,
+    "after_file_count": 1555,
+    "unchanged": 1531,
+    "allowed_modifications": 3,
+    "allowed_new_paths": 21,
+    "unexpected_modifications": 0,
+    "unexpected_new_paths": 0,
+    "missing": 0,
+    "temporary_collection_transcript_removed": [
+      ".pytest_collect_8a_before.txt"
+    ],
+    "changed_paths": [
+      "README.md",
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md"
+    ],
+    "new_paths": [
+      "docs/error_analysis_protocol.md",
+      "outputs/error_analysis/preparation/error_analysis_data_access_contract.json",
+      "outputs/error_analysis/preparation/error_analysis_decision_register.csv",
+      "outputs/error_analysis/preparation/error_analysis_group_registry.csv",
+      "outputs/error_analysis/preparation/error_analysis_limitations_registry.csv",
+      "outputs/error_analysis/preparation/error_analysis_metric_registry.csv",
+      "outputs/error_analysis/preparation/error_analysis_preparation_checks.csv",
+      "outputs/error_analysis/preparation/error_analysis_preparation_report.json",
+      "outputs/error_analysis/preparation/error_analysis_protocol.json",
+      "outputs/error_analysis/preparation/error_analysis_source_registry.csv",
+      "outputs/error_analysis/preparation/error_analysis_visualization_registry.csv",
+      "outputs/error_analysis/preparation/error_metric_contract.json",
+      "outputs/error_analysis/preparation/feature_importance_interpretation_contract.json",
+      "outputs/error_analysis/preparation/grouped_error_analysis_protocol.json",
+      "outputs/error_analysis/preparation/metric_precision_reconciliation.json",
+      "outputs/error_analysis/preparation/residual_analysis_protocol.json",
+      "outputs/error_analysis/preparation/step8b_handoff.json",
+      "outputs/verification/error_analysis_8a_protected_sha256_before.json",
+      "outputs/verification/error_analysis_8a_test_inventory.json",
+      "src/error_analysis_protocol.py",
+      "tests/test_error_analysis_protocol.py"
+    ],
+    "missing_paths": [],
+    "status": "PASS"
+  },
+  "inherited_nonblocking_pending": [
+    "Student academic interpretation",
+    "Historical 7F SHA before digests",
+    "Gradient Boosting temporary-log provenance"
+  ]
+}

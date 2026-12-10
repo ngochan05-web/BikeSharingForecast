@@ -1,0 +1,598 @@
+{
+  "project": "BikeSharingForecast",
+  "dataset": {
+    "name": "UCI Bike Sharing hour.csv",
+    "path": "data\\processed\\hour_cleaned.csv"
+  },
+  "environment": {
+    "python": "3.13.7",
+    "scikit_learn": "1.9.1"
+  },
+  "temporal_split": {
+    "boundary_source": "outputs\\eda\\eda_scope.json",
+    "method": "fixed chronological boundaries; no shuffle",
+    "boundaries": {
+      "train": {
+        "start": "2011-01-01 00:00:00",
+        "end": "2012-03-15 23:00:00"
+      },
+      "validation": {
+        "start": "2012-03-16 00:00:00",
+        "end": "2012-08-07 23:00:00"
+      },
+      "test": {
+        "start": "2012-08-08 00:00:00",
+        "end": "2012-12-31 23:00:00"
+      }
+    },
+    "row_counts": {
+      "train": 10437,
+      "validation": 3478,
+      "test": 3464
+    },
+    "test_usage": "boundaries and row count verified only; no X_test/y_test, fit, predict, or metric"
+  },
+  "target": {
+    "column": "cnt",
+    "unit": "bike rentals per hour"
+  },
+  "feature_contract": {
+    "raw_feature_count": 11,
+    "engineered_feature_count": 9,
+    "total_feature_count": 20,
+    "feature_order": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "is_rush_hour",
+      "is_nonworking_peak",
+      "day_period",
+      "hour_workingday"
+    ],
+    "feature_register_rows": 20,
+    "feature_decisions_pending": 20,
+    "review_status_counts": {
+      "pending_student_review": 14,
+      "pending_student_review_evidence_changed": 6
+    },
+    "leakage_checks": {
+      "target_passed_to_feature_functions": false,
+      "target_and_components_absent_from_X": true,
+      "metadata_datetime_absent_from_X": true,
+      "yr_used": false,
+      "feature_generation_uses_future_or_target": false
+    },
+    "schema_matches_handoff": true,
+    "student_review_remains_pending": true
+  },
+  "changed_feature_evidence_review": [
+    {
+      "candidate_feature": "hr",
+      "previous_evidence": "Prior numeric evidence snapshot is not retained in the current workspace; the register contains the current signature only.",
+      "current_evidence": "Top mean giờ=[17, 18, 8]; thấp=[4, 3, 5] | weekday UCI 0=Chủ nhật, 6=Thứ bảy; cao nhất=(2, '17'), mean=427.5238, n=63; thấp nhất=(3, '3'), mean=3.6034, n=58 | workingday 0/1 count=[3307, 7130]; peaks={0: [13, 14, 15], 1: [17, 18, 8]}; workingday=1, 07-09h: mean=260.3913 so với mean nhóm=147.9050; workingday=1, 16-19h: mean=315.2970 so với mean nhóm=147.9050; workingday=0, 12-16h: mean=280.2604 so với mean nhóm=138.7747",
+      "change_reason": "The stored review status records an evidence-signature change; the source files do not preserve a prior evidence payload for exact delta reconstruction.",
+      "technical_effect_and_limitation": "Known calendar value; can be redundant with cyclical time, day-period, and hour-workingday representations.",
+      "target_leakage": "No direct target column is used by the feature transform; is_rush_hour rule selection was informed by train EDA and should be treated as a fixed, train-informed hypothesis.",
+      "initial_experiment_action": "Retain only in the group's confirmed fixed 20-feature candidate schema for this initial experiment; this is not final feature selection.",
+      "student_decision_preserved": "",
+      "review_status_preserved": "pending_student_review_evidence_changed",
+      "group_review_still_needed": true
+    },
+    {
+      "candidate_feature": "weekday",
+      "previous_evidence": "Prior numeric evidence snapshot is not retained in the current workspace; the register contains the current signature only.",
+      "current_evidence": "weekday UCI 0=Chủ nhật, 6=Thứ bảy; cao nhất=(2, '17'), mean=427.5238, n=63; thấp nhất=(3, '3'), mean=3.6034, n=58",
+      "change_reason": "The stored review status records an evidence-signature change; the source files do not preserve a prior evidence payload for exact delta reconstruction.",
+      "technical_effect_and_limitation": "Known calendar value; overlaps information represented by weekend and workingday-derived fields.",
+      "target_leakage": "No direct target column is used by the feature transform; is_rush_hour rule selection was informed by train EDA and should be treated as a fixed, train-informed hypothesis.",
+      "initial_experiment_action": "Retain only in the group's confirmed fixed 20-feature candidate schema for this initial experiment; this is not final feature selection.",
+      "student_decision_preserved": "",
+      "review_status_preserved": "pending_student_review_evidence_changed",
+      "group_review_still_needed": true
+    },
+    {
+      "candidate_feature": "workingday",
+      "previous_evidence": "Prior numeric evidence snapshot is not retained in the current workspace; the register contains the current signature only.",
+      "current_evidence": "workingday 0/1 count=[3307, 7130]; peaks={0: [13, 14, 15], 1: [17, 18, 8]}; workingday=1, 07-09h: mean=260.3913 so với mean nhóm=147.9050; workingday=1, 16-19h: mean=315.2970 so với mean nhóm=147.9050; workingday=0, 12-16h: mean=280.2604 so với mean nhóm=138.7747",
+      "change_reason": "The stored review status records an evidence-signature change; the source files do not preserve a prior evidence payload for exact delta reconstruction.",
+      "technical_effect_and_limitation": "Calendar flag; nonworking also includes holidays, so it is not synonymous with weekend.",
+      "target_leakage": "No direct target column is used by the feature transform; is_rush_hour rule selection was informed by train EDA and should be treated as a fixed, train-informed hypothesis.",
+      "initial_experiment_action": "Retain only in the group's confirmed fixed 20-feature candidate schema for this initial experiment; this is not final feature selection.",
+      "student_decision_preserved": "",
+      "review_status_preserved": "pending_student_review_evidence_changed",
+      "group_review_still_needed": true
+    },
+    {
+      "candidate_feature": "is_weekend",
+      "previous_evidence": "Prior numeric evidence snapshot is not retained in the current workspace; the register contains the current signature only.",
+      "current_evidence": "weekday UCI 0=Chủ nhật, 6=Thứ bảy; cao nhất=(2, '17'), mean=427.5238, n=63; thấp nhất=(3, '3'), mean=3.6034, n=58 | workingday 0/1 count=[3307, 7130]; peaks={0: [13, 14, 15], 1: [17, 18, 8]}; workingday=1, 07-09h: mean=260.3913 so với mean nhóm=147.9050; workingday=1, 16-19h: mean=315.2970 so với mean nhóm=147.9050; workingday=0, 12-16h: mean=280.2604 so với mean nhóm=138.7747",
+      "change_reason": "The stored review status records an evidence-signature change; the source files do not preserve a prior evidence payload for exact delta reconstruction.",
+      "technical_effect_and_limitation": "Deterministic from weekday codes; overlaps calendar information but does not use current-row target.",
+      "target_leakage": "No direct target column is used by the feature transform; is_rush_hour rule selection was informed by train EDA and should be treated as a fixed, train-informed hypothesis.",
+      "initial_experiment_action": "Retain only in the group's confirmed fixed 20-feature candidate schema for this initial experiment; this is not final feature selection.",
+      "student_decision_preserved": "",
+      "review_status_preserved": "pending_student_review_evidence_changed",
+      "group_review_still_needed": true
+    },
+    {
+      "candidate_feature": "is_rush_hour",
+      "previous_evidence": "Prior numeric evidence snapshot is not retained in the current workspace; the register contains the current signature only.",
+      "current_evidence": "Top mean giờ=[17, 18, 8]; thấp=[4, 3, 5] | workingday 0/1 count=[3307, 7130]; peaks={0: [13, 14, 15], 1: [17, 18, 8]}; workingday=1, 07-09h: mean=260.3913 so với mean nhóm=147.9050; workingday=1, 16-19h: mean=315.2970 so với mean nhóm=147.9050; workingday=0, 12-16h: mean=280.2604 so với mean nhóm=138.7747",
+      "change_reason": "The stored review status records an evidence-signature change; the source files do not preserve a prior evidence payload for exact delta reconstruction.",
+      "technical_effect_and_limitation": "Fixed clock-window hypothesis informed by train EDA; the transform uses only hr and workingday, though hypothesis selection is train-target-informed.",
+      "target_leakage": "No direct target column is used by the feature transform; is_rush_hour rule selection was informed by train EDA and should be treated as a fixed, train-informed hypothesis.",
+      "initial_experiment_action": "Retain only in the group's confirmed fixed 20-feature candidate schema for this initial experiment; this is not final feature selection.",
+      "student_decision_preserved": "",
+      "review_status_preserved": "pending_student_review_evidence_changed",
+      "group_review_still_needed": true
+    },
+    {
+      "candidate_feature": "day_period",
+      "previous_evidence": "Prior numeric evidence snapshot is not retained in the current workspace; the register contains the current signature only.",
+      "current_evidence": "Top mean giờ=[17, 18, 8]; thấp=[4, 3, 5] | workingday 0/1 count=[3307, 7130]; peaks={0: [13, 14, 15], 1: [17, 18, 8]}; workingday=1, 07-09h: mean=260.3913 so với mean nhóm=147.9050; workingday=1, 16-19h: mean=315.2970 so với mean nhóm=147.9050; workingday=0, 12-16h: mean=280.2604 so với mean nhóm=138.7747",
+      "change_reason": "The stored review status records an evidence-signature change; the source files do not preserve a prior evidence payload for exact delta reconstruction.",
+      "technical_effect_and_limitation": "Fixed time bins informed by train hourly patterns; redundant with hr and cyclical representations is possible.",
+      "target_leakage": "No direct target column is used by the feature transform; is_rush_hour rule selection was informed by train EDA and should be treated as a fixed, train-informed hypothesis.",
+      "initial_experiment_action": "Retain only in the group's confirmed fixed 20-feature candidate schema for this initial experiment; this is not final feature selection.",
+      "student_decision_preserved": "",
+      "review_status_preserved": "pending_student_review_evidence_changed",
+      "group_review_still_needed": true
+    }
+  ],
+  "model": {
+    "estimator": "sklearn.linear_model.LinearRegression",
+    "fit_intercept": true,
+    "positive": false,
+    "fit_scope": "train only",
+    "fit_seconds": 0.1817516999981308,
+    "transformed_matrix_type": "csr_matrix",
+    "transformed_shapes": {
+      "train": [
+        10437,
+        116
+      ],
+      "validation": [
+        3478,
+        116
+      ]
+    },
+    "transformed_feature_count": 116,
+    "transformed_feature_names": [
+      "categorical__season_1",
+      "categorical__season_2",
+      "categorical__season_3",
+      "categorical__season_4",
+      "categorical__mnth_1",
+      "categorical__mnth_2",
+      "categorical__mnth_3",
+      "categorical__mnth_4",
+      "categorical__mnth_5",
+      "categorical__mnth_6",
+      "categorical__mnth_7",
+      "categorical__mnth_8",
+      "categorical__mnth_9",
+      "categorical__mnth_10",
+      "categorical__mnth_11",
+      "categorical__mnth_12",
+      "categorical__hr_0",
+      "categorical__hr_1",
+      "categorical__hr_2",
+      "categorical__hr_3",
+      "categorical__hr_4",
+      "categorical__hr_5",
+      "categorical__hr_6",
+      "categorical__hr_7",
+      "categorical__hr_8",
+      "categorical__hr_9",
+      "categorical__hr_10",
+      "categorical__hr_11",
+      "categorical__hr_12",
+      "categorical__hr_13",
+      "categorical__hr_14",
+      "categorical__hr_15",
+      "categorical__hr_16",
+      "categorical__hr_17",
+      "categorical__hr_18",
+      "categorical__hr_19",
+      "categorical__hr_20",
+      "categorical__hr_21",
+      "categorical__hr_22",
+      "categorical__hr_23",
+      "categorical__weekday_0",
+      "categorical__weekday_1",
+      "categorical__weekday_2",
+      "categorical__weekday_3",
+      "categorical__weekday_4",
+      "categorical__weekday_5",
+      "categorical__weekday_6",
+      "categorical__weathersit_1",
+      "categorical__weathersit_2",
+      "categorical__weathersit_3",
+      "categorical__weathersit_4",
+      "categorical__day_period_afternoon",
+      "categorical__day_period_evening",
+      "categorical__day_period_morning",
+      "categorical__day_period_night",
+      "categorical__hour_workingday_h00_w0",
+      "categorical__hour_workingday_h00_w1",
+      "categorical__hour_workingday_h01_w0",
+      "categorical__hour_workingday_h01_w1",
+      "categorical__hour_workingday_h02_w0",
+      "categorical__hour_workingday_h02_w1",
+      "categorical__hour_workingday_h03_w0",
+      "categorical__hour_workingday_h03_w1",
+      "categorical__hour_workingday_h04_w0",
+      "categorical__hour_workingday_h04_w1",
+      "categorical__hour_workingday_h05_w0",
+      "categorical__hour_workingday_h05_w1",
+      "categorical__hour_workingday_h06_w0",
+      "categorical__hour_workingday_h06_w1",
+      "categorical__hour_workingday_h07_w0",
+      "categorical__hour_workingday_h07_w1",
+      "categorical__hour_workingday_h08_w0",
+      "categorical__hour_workingday_h08_w1",
+      "categorical__hour_workingday_h09_w0",
+      "categorical__hour_workingday_h09_w1",
+      "categorical__hour_workingday_h10_w0",
+      "categorical__hour_workingday_h10_w1",
+      "categorical__hour_workingday_h11_w0",
+      "categorical__hour_workingday_h11_w1",
+      "categorical__hour_workingday_h12_w0",
+      "categorical__hour_workingday_h12_w1",
+      "categorical__hour_workingday_h13_w0",
+      "categorical__hour_workingday_h13_w1",
+      "categorical__hour_workingday_h14_w0",
+      "categorical__hour_workingday_h14_w1",
+      "categorical__hour_workingday_h15_w0",
+      "categorical__hour_workingday_h15_w1",
+      "categorical__hour_workingday_h16_w0",
+      "categorical__hour_workingday_h16_w1",
+      "categorical__hour_workingday_h17_w0",
+      "categorical__hour_workingday_h17_w1",
+      "categorical__hour_workingday_h18_w0",
+      "categorical__hour_workingday_h18_w1",
+      "categorical__hour_workingday_h19_w0",
+      "categorical__hour_workingday_h19_w1",
+      "categorical__hour_workingday_h20_w0",
+      "categorical__hour_workingday_h20_w1",
+      "categorical__hour_workingday_h21_w0",
+      "categorical__hour_workingday_h21_w1",
+      "categorical__hour_workingday_h22_w0",
+      "categorical__hour_workingday_h22_w1",
+      "categorical__hour_workingday_h23_w0",
+      "categorical__hour_workingday_h23_w1",
+      "numerical__temp",
+      "numerical__atemp",
+      "numerical__hum",
+      "numerical__windspeed",
+      "numerical__hour_sin",
+      "numerical__hour_cos",
+      "numerical__month_sin",
+      "numerical__month_cos",
+      "binary__holiday",
+      "binary__workingday",
+      "binary__is_weekend",
+      "binary__is_rush_hour",
+      "binary__is_nonworking_peak"
+    ],
+    "coefficient_count": 116,
+    "coefficient_finite": true,
+    "fit_warnings": []
+  },
+  "evaluation_policy": {
+    "group_confirmed_before_fit": true,
+    "prediction_policy": "clipped_prediction = max(0, raw_prediction)",
+    "primary_prediction": "clipped",
+    "primary_metric": "MAE",
+    "supplementary_metrics": [
+      "RMSE",
+      "R2"
+    ],
+    "raw_predictions_and_metrics_retained": true,
+    "rounding_before_metric": false,
+    "policy_applies_to_following_models": true
+  },
+  "metrics": {
+    "train": {
+      "split": "train",
+      "n_samples": 10437,
+      "raw_metrics": {
+        "n_samples": 10437,
+        "mae": 44.33005292556373,
+        "rmse": 60.07456094409264,
+        "r2": 0.8016174719449489,
+        "r2_status": "defined"
+      },
+      "clipped_metrics": {
+        "n_samples": 10437,
+        "mae": 41.33700526178824,
+        "rmse": 58.49457331799899,
+        "r2": 0.8119153452413772,
+        "r2_status": "defined"
+      },
+      "clipping_policy_status": "group_confirmed_primary_for_initial_experiment"
+    },
+    "validation": {
+      "split": "validation",
+      "n_samples": 3478,
+      "raw_metrics": {
+        "n_samples": 3478,
+        "mae": 104.07526478547847,
+        "rmse": 142.50799847214736,
+        "r2": 0.5633599519142013,
+        "r2_status": "defined"
+      },
+      "clipped_metrics": {
+        "n_samples": 3478,
+        "mae": 103.49065022977514,
+        "rmse": 142.39452400857797,
+        "r2": 0.5640550394774899,
+        "r2_status": "defined"
+      },
+      "clipping_policy_status": "group_confirmed_primary_for_initial_experiment"
+    }
+  },
+  "prediction_diagnostics": {
+    "train": {
+      "n_samples": 10437,
+      "negative_prediction_count": 1057,
+      "negative_prediction_pct": 10.127431254191817,
+      "raw_prediction_min": -115.68845103498316,
+      "raw_prediction_max": 504.8958813136137,
+      "raw_prediction_mean": 145.0120724346076,
+      "clipped_prediction_min": 0.0,
+      "clipped_prediction_max": 504.8958813136137,
+      "clipped_prediction_mean": 148.00512009838306,
+      "changed_prediction_count": 1057
+    },
+    "validation": {
+      "n_samples": 3478,
+      "negative_prediction_count": 107,
+      "negative_prediction_pct": 3.076480736055204,
+      "raw_prediction_min": -91.03622275402338,
+      "raw_prediction_max": 547.7272117369812,
+      "raw_prediction_mean": 176.76114776101767,
+      "clipped_prediction_min": 0.0,
+      "clipped_prediction_max": 547.7272117369812,
+      "clipped_prediction_mean": 177.34576231672102,
+      "changed_prediction_count": 107
+    }
+  },
+  "baseline_comparison": {
+    "reference_baseline": "hourly_mean",
+    "comparisons": [
+      {
+        "split": "train",
+        "prediction_type": "raw",
+        "primary_for_initial_experiment": false,
+        "baseline_name": "global_mean",
+        "baseline_n_samples": 10437,
+        "model_n_samples": 10437,
+        "baseline_mae": 107.08842496388701,
+        "linear_regression_mae": 44.33005292556373,
+        "improvement_pct": 58.60425350310926,
+        "improvement_status": "defined",
+        "fit_scope": "train"
+      },
+      {
+        "split": "train",
+        "prediction_type": "raw",
+        "primary_for_initial_experiment": false,
+        "baseline_name": "hourly_mean",
+        "baseline_n_samples": 10437,
+        "model_n_samples": 10437,
+        "baseline_mae": 65.56836219737791,
+        "linear_regression_mae": 44.33005292556373,
+        "improvement_pct": 32.39109314318592,
+        "improvement_status": "defined",
+        "fit_scope": "train"
+      },
+      {
+        "split": "train",
+        "prediction_type": "raw",
+        "primary_for_initial_experiment": false,
+        "baseline_name": "hour_workingday_mean",
+        "baseline_n_samples": 10437,
+        "model_n_samples": 10437,
+        "baseline_mae": 53.050316620645944,
+        "linear_regression_mae": 44.33005292556373,
+        "improvement_pct": 16.437722242902684,
+        "improvement_status": "defined",
+        "fit_scope": "train"
+      },
+      {
+        "split": "train",
+        "prediction_type": "clipped",
+        "primary_for_initial_experiment": true,
+        "baseline_name": "global_mean",
+        "baseline_n_samples": 10437,
+        "model_n_samples": 10437,
+        "baseline_mae": 107.08842496388701,
+        "linear_regression_mae": 41.33700526178824,
+        "improvement_pct": 61.39918457505733,
+        "improvement_status": "defined",
+        "fit_scope": "train"
+      },
+      {
+        "split": "train",
+        "prediction_type": "clipped",
+        "primary_for_initial_experiment": true,
+        "baseline_name": "hourly_mean",
+        "baseline_n_samples": 10437,
+        "model_n_samples": 10437,
+        "baseline_mae": 65.56836219737791,
+        "linear_regression_mae": 41.33700526178824,
+        "improvement_pct": 36.95586731699497,
+        "improvement_status": "defined",
+        "fit_scope": "train"
+      },
+      {
+        "split": "train",
+        "prediction_type": "clipped",
+        "primary_for_initial_experiment": true,
+        "baseline_name": "hour_workingday_mean",
+        "baseline_n_samples": 10437,
+        "model_n_samples": 10437,
+        "baseline_mae": 53.050316620645944,
+        "linear_regression_mae": 41.33700526178824,
+        "improvement_pct": 22.079625730827694,
+        "improvement_status": "defined",
+        "fit_scope": "train"
+      },
+      {
+        "split": "validation",
+        "prediction_type": "raw",
+        "primary_for_initial_experiment": false,
+        "baseline_name": "global_mean",
+        "baseline_n_samples": 3478,
+        "model_n_samples": 3478,
+        "baseline_mae": 187.74684218016552,
+        "linear_regression_mae": 104.07526478547847,
+        "improvement_pct": 44.566170287111504,
+        "improvement_status": "defined",
+        "fit_scope": "train"
+      },
+      {
+        "split": "validation",
+        "prediction_type": "raw",
+        "primary_for_initial_experiment": false,
+        "baseline_name": "hourly_mean",
+        "baseline_n_samples": 3478,
+        "model_n_samples": 3478,
+        "baseline_mae": 134.10333654150375,
+        "linear_regression_mae": 104.07526478547847,
+        "improvement_pct": 22.391740974119514,
+        "improvement_status": "defined",
+        "fit_scope": "train"
+      },
+      {
+        "split": "validation",
+        "prediction_type": "raw",
+        "primary_for_initial_experiment": false,
+        "baseline_name": "hour_workingday_mean",
+        "baseline_n_samples": 3478,
+        "model_n_samples": 3478,
+        "baseline_mae": 125.8426423551082,
+        "linear_regression_mae": 104.07526478547847,
+        "improvement_pct": 17.297298564508527,
+        "improvement_status": "defined",
+        "fit_scope": "train"
+      },
+      {
+        "split": "validation",
+        "prediction_type": "clipped",
+        "primary_for_initial_experiment": true,
+        "baseline_name": "global_mean",
+        "baseline_n_samples": 3478,
+        "model_n_samples": 3478,
+        "baseline_mae": 187.74684218016552,
+        "linear_regression_mae": 103.49065022977514,
+        "improvement_pct": 44.87755478173982,
+        "improvement_status": "defined",
+        "fit_scope": "train"
+      },
+      {
+        "split": "validation",
+        "prediction_type": "clipped",
+        "primary_for_initial_experiment": true,
+        "baseline_name": "hourly_mean",
+        "baseline_n_samples": 3478,
+        "model_n_samples": 3478,
+        "baseline_mae": 134.10333654150375,
+        "linear_regression_mae": 103.49065022977514,
+        "improvement_pct": 22.82768430765648,
+        "improvement_status": "defined",
+        "fit_scope": "train"
+      },
+      {
+        "split": "validation",
+        "prediction_type": "clipped",
+        "primary_for_initial_experiment": true,
+        "baseline_name": "hour_workingday_mean",
+        "baseline_n_samples": 3478,
+        "model_n_samples": 3478,
+        "baseline_mae": 125.8426423551082,
+        "linear_regression_mae": 103.49065022977514,
+        "improvement_pct": 17.76185854573781,
+        "improvement_status": "defined",
+        "fit_scope": "train"
+      }
+    ],
+    "validation_hourly_mean_target_mae_20pct": 107.28266923320301,
+    "validation_clipped_mae": 103.49065022977514,
+    "target_reduction_at_least_20pct_met": true
+  },
+  "checks": {
+    "feature_leakage_passed": true,
+    "preprocessing_fit_scope": "train only",
+    "validation_used_only_for_evaluation": true,
+    "prediction_alignment": true,
+    "prediction_finite": true,
+    "validation_timestamp_and_actual_match_baseline_artifact": true,
+    "input_frames_unchanged": true,
+    "test_metrics_created": false,
+    "hyperparameter_tuning_or_cross_validation": false
+  },
+  "limitations": [
+    "The 20-feature schema is the group's fixed initial candidate experiment, not a final feature-selection decision.",
+    "Six feature-register items remain pending review because their evidence signature changed; prior evidence snapshots were not retained, so exact old-versus-new numeric deltas cannot be reconstructed.",
+    "Some predictors are deterministically related; coefficient interpretation may be limited by redundancy/multicollinearity.",
+    "Rush-hour hypotheses were informed by train EDA; this is not an independent discovery within each future CV fold.",
+    "Historical weather observations are not future-known inputs in operation; operational use requires forecast/scenario weather.",
+    "No test evaluation, cross-validation, hyperparameter tuning, or second model is included in this phase."
+  ],
+  "generated_artifacts": [
+    "outputs\\models\\linear_regression\\linear_regression_metrics.csv",
+    "outputs\\models\\linear_regression\\linear_regression_baseline_comparison.csv",
+    "outputs\\models\\linear_regression\\linear_regression_validation_predictions.csv",
+    "outputs\\models\\linear_regression\\linear_regression_prediction_diagnostics.csv",
+    "outputs\\models\\linear_regression\\linear_regression_training_report.json"
+  ],
+  "technical_validation": {
+    "module_run": {
+      "status": "passed",
+      "command": ".\\.venv\\Scripts\\python.exe -m src.linear_regression_model"
+    },
+    "focused_pytest": {
+      "status": "passed",
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest tests/test_linear_regression_model.py -v --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+      "passed": 55,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "full_pytest": {
+      "status": "passed",
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+      "passed": 263,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "pip_check": {
+      "status": "passed",
+      "output": "No broken requirements found."
+    },
+    "json_strict": "passed: UTF-8, json.loads, no NaN/Infinity constants"
+  },
+  "student_review": {
+    "initial_20_feature_schema_confirmed_for_this_experiment": true,
+    "feature_decision_register_statuses_overwritten": false,
+    "academic_review_complete": false,
+    "group_must_review_interpretation_and_explain_code": true
+  },
+  "status": "technical_experiment_complete; academic_review_pending"
+}

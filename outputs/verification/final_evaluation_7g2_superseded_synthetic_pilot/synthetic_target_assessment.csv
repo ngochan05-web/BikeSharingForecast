@@ -1,0 +1,5 @@
+﻿scope,method_id,hourly_mean_reference_mae,target_mae,improvement_pct,criterion_met,assessment_status
+synthetic,global_mean,12.00367236452903,9.602937891623226,-169.80285212607387,False,defined
+synthetic,hourly_mean,12.00367236452903,9.602937891623226,0.0,False,defined
+synthetic,hour_workingday_mean,12.00367236452903,9.602937891623226,9.461329880858937,False,defined
+synthetic,random_forest_reference,12.00367236452903,9.602937891623226,2.8841367225320225,False,defined

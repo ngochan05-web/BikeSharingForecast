@@ -1,0 +1,505 @@
+{
+  "step": "8E",
+  "input_artifacts": {
+    "handoff8d": "outputs/error_analysis/interpretation/step8e_handoff.json",
+    "interp": "outputs/error_analysis/interpretation/model_interpretation_report.json",
+    "grouped": "outputs/error_analysis/grouped/grouped_error_analysis_report.json",
+    "grouped_verify": "outputs/error_analysis/grouped/grouped_error_analysis_verification.json",
+    "residual": "outputs/error_analysis/residual/residual_analysis_report.json",
+    "test": "outputs/final_evaluation/test/final_test_evaluation_report.json",
+    "acceptance": "outputs/final_evaluation/acceptance/final_evaluation_acceptance_report.json",
+    "refit": "outputs/final_evaluation/refit/final_refit_report.json",
+    "lock": "outputs/model_selection/final_selection/final_model_selection_report.json",
+    "cv": "outputs/cross_validation/temporal_cv_contract_confirmed.json",
+    "quality": "outputs/data_understanding/data_quality_report.json",
+    "eda": "outputs/eda/eda_scope.json"
+  },
+  "checks": [
+    {
+      "check_id": "8d_handoff_residual_analysis_complete",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True"
+    },
+    {
+      "check_id": "8d_handoff_grouped_error_analysis_complete",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True"
+    },
+    {
+      "check_id": "8d_handoff_feature_importance_analysis_complete",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True"
+    },
+    {
+      "check_id": "8d_handoff_model_interpretation_complete",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True"
+    },
+    {
+      "check_id": "8d_handoff_canonical_final_test_metrics_preserved",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True"
+    },
+    {
+      "check_id": "8d_handoff_ready_for_limitations_and_practical_applications_preparation",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True"
+    },
+    {
+      "check_id": "8d_handoff_limitations_and_practical_applications_complete",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "8d_handoff_research_fit_authorized",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "8d_handoff_research_predict_authorized",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "8d_handoff_research_dataset_access_authorized",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "8d_handoff_metadata_only_access_authorized",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "8d_handoff_research_model_deserialization_authorized",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "8d_handoff_model_selection_reopened",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "8d_handoff_test_evaluation_reopened",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "8d_handoff_academic_acceptance",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "8d_handoff_operational_readiness",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False"
+    },
+    {
+      "check_id": "8d_technical_acceptance",
+      "status": "PASS",
+      "evidence": "technical_acceptance='PASS'"
+    },
+    {
+      "check_id": "saved_source_artifacts_present",
+      "status": "PASS",
+      "evidence": "12 canonical saved report sources parsed; no dataset or model opened"
+    },
+    {
+      "check_id": "configuration_lock_is_random_forest_reference",
+      "status": "PASS",
+      "evidence": "method=random_forest_reference; fingerprint=f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210"
+    },
+    {
+      "check_id": "dataset_fingerprint_consistency",
+      "status": "PASS",
+      "evidence": "same saved fingerprint across test/refit/CV metadata: e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1"
+    },
+    {
+      "check_id": "canonical_metrics_recomputation_preserved",
+      "status": "PASS",
+      "evidence": "status=PASS; max difference=0.0"
+    },
+    {
+      "check_id": "test_success_criterion_reconciled",
+      "status": "PASS",
+      "evidence": "saved criterion_met=True; improvement=23.967932718830397"
+    },
+    {
+      "check_id": "objective_matrix_has_bounded_statuses",
+      "status": "PASS",
+      "evidence": "8 objectives; statuses from documented evidence only"
+    },
+    {
+      "check_id": "limitation_register_observed_and_unverified_separated",
+      "status": "PASS",
+      "evidence": "20 limitations with evidence_status field"
+    },
+    {
+      "check_id": "claims_have_provenance_and_qualification",
+      "status": "PASS",
+      "evidence": "8 claims; errors=[]"
+    },
+    {
+      "check_id": "application_proposals_not_research_results",
+      "status": "PASS",
+      "evidence": "Use cases are labeled feasibility categories and qualified as proposals"
+    },
+    {
+      "check_id": "station_level_requirements_documented",
+      "status": "PASS",
+      "evidence": "Station IDs/inventory/capacity/trip flows/fleet/cost requirements listed"
+    },
+    {
+      "check_id": "geographic_and_future_claims_qualified",
+      "status": "PASS",
+      "evidence": "No HCMC or 2026–2028 validation claimed"
+    },
+    {
+      "check_id": "operational_readiness_false",
+      "status": "PASS",
+      "evidence": "Report and handoff preserve operational_readiness=false"
+    },
+    {
+      "check_id": "academic_acceptance_false",
+      "status": "PASS",
+      "evidence": "Report and handoff preserve academic_acceptance=false"
+    },
+    {
+      "check_id": "research_execution_and_dataset_access_zero",
+      "status": "PASS",
+      "evidence": "This preparation parsed saved reports only; fit/predict/model load/dataset access all zero"
+    },
+    {
+      "check_id": "inherited_provenance_limits_retained",
+      "status": "PASS",
+      "evidence": "Historical Step 7 SHA gap and Gradient Boosting temporary-log PENDING retained"
+    },
+    {
+      "check_id": "student_interpretation_fields_unfilled",
+      "status": "PASS",
+      "evidence": "Student observation and review fields intentionally blank/PENDING"
+    },
+    {
+      "check_id": "future_experiments_not_executed",
+      "status": "PASS",
+      "evidence": "8 roadmap rows; no experiment executed"
+    }
+  ],
+  "source_dataset_opened": false,
+  "fitted_model_loaded": false,
+  "research_fit_calls": 0,
+  "research_predict_calls": 0,
+  "model_deserialization_count": 0,
+  "dataset_access_count": 0,
+  "canonical_metric_difference": 0.0,
+  "canonical_metric_verification": "PASS",
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "acceptance_checks": [
+    {
+      "check_id": "8d_handoff_residual_analysis_complete",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_handoff_grouped_error_analysis_complete",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_handoff_feature_importance_analysis_complete",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_handoff_model_interpretation_complete",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_handoff_canonical_final_test_metrics_preserved",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_handoff_ready_for_limitations_and_practical_applications_preparation",
+      "status": "PASS",
+      "evidence": "actual=True; expected=True",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_handoff_limitations_and_practical_applications_complete",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_handoff_research_fit_authorized",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_handoff_research_predict_authorized",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_handoff_research_dataset_access_authorized",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_handoff_metadata_only_access_authorized",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_handoff_research_model_deserialization_authorized",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_handoff_model_selection_reopened",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_handoff_test_evaluation_reopened",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_handoff_academic_acceptance",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_handoff_operational_readiness",
+      "status": "PASS",
+      "evidence": "actual=False; expected=False",
+      "blocking": null
+    },
+    {
+      "check_id": "8d_technical_acceptance",
+      "status": "PASS",
+      "evidence": "technical_acceptance='PASS'",
+      "blocking": null
+    },
+    {
+      "check_id": "saved_source_artifacts_present",
+      "status": "PASS",
+      "evidence": "12 canonical saved report sources parsed; no dataset or model opened",
+      "blocking": null
+    },
+    {
+      "check_id": "configuration_lock_is_random_forest_reference",
+      "status": "PASS",
+      "evidence": "method=random_forest_reference; fingerprint=f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+      "blocking": null
+    },
+    {
+      "check_id": "dataset_fingerprint_consistency",
+      "status": "PASS",
+      "evidence": "same saved fingerprint across test/refit/CV metadata: e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+      "blocking": null
+    },
+    {
+      "check_id": "canonical_metrics_recomputation_preserved",
+      "status": "PASS",
+      "evidence": "status=PASS; max difference=0.0",
+      "blocking": null
+    },
+    {
+      "check_id": "test_success_criterion_reconciled",
+      "status": "PASS",
+      "evidence": "saved criterion_met=True; improvement=23.967932718830397",
+      "blocking": null
+    },
+    {
+      "check_id": "objective_matrix_has_bounded_statuses",
+      "status": "PASS",
+      "evidence": "8 objectives; statuses from documented evidence only",
+      "blocking": null
+    },
+    {
+      "check_id": "limitation_register_observed_and_unverified_separated",
+      "status": "PASS",
+      "evidence": "20 limitations with evidence_status field",
+      "blocking": null
+    },
+    {
+      "check_id": "claims_have_provenance_and_qualification",
+      "status": "PASS",
+      "evidence": "8 claims; errors=[]",
+      "blocking": null
+    },
+    {
+      "check_id": "application_proposals_not_research_results",
+      "status": "PASS",
+      "evidence": "Use cases are labeled feasibility categories and qualified as proposals",
+      "blocking": null
+    },
+    {
+      "check_id": "station_level_requirements_documented",
+      "status": "PASS",
+      "evidence": "Station IDs/inventory/capacity/trip flows/fleet/cost requirements listed",
+      "blocking": null
+    },
+    {
+      "check_id": "geographic_and_future_claims_qualified",
+      "status": "PASS",
+      "evidence": "No HCMC or 2026–2028 validation claimed",
+      "blocking": null
+    },
+    {
+      "check_id": "operational_readiness_false",
+      "status": "PASS",
+      "evidence": "Report and handoff preserve operational_readiness=false",
+      "blocking": null
+    },
+    {
+      "check_id": "academic_acceptance_false",
+      "status": "PASS",
+      "evidence": "Report and handoff preserve academic_acceptance=false",
+      "blocking": null
+    },
+    {
+      "check_id": "research_execution_and_dataset_access_zero",
+      "status": "PASS",
+      "evidence": "This preparation parsed saved reports only; fit/predict/model load/dataset access all zero",
+      "blocking": null
+    },
+    {
+      "check_id": "inherited_provenance_limits_retained",
+      "status": "PASS",
+      "evidence": "Historical Step 7 SHA gap and Gradient Boosting temporary-log PENDING retained",
+      "blocking": null
+    },
+    {
+      "check_id": "student_interpretation_fields_unfilled",
+      "status": "PASS",
+      "evidence": "Student observation and review fields intentionally blank/PENDING",
+      "blocking": null
+    },
+    {
+      "check_id": "future_experiments_not_executed",
+      "status": "PASS",
+      "evidence": "8 roadmap rows; no experiment executed",
+      "blocking": null
+    },
+    {
+      "check_id": "notebook_08_all_code_cells_executed",
+      "status": "PASS",
+      "evidence": "58 cells; 26/26 code cells; 0 cell errors; old 41-cell prefix preserved",
+      "blocking": null
+    },
+    {
+      "check_id": "pytest_full_suite",
+      "status": "PASS",
+      "evidence": "897 passed; 0 failed; 0 skipped; final module version",
+      "blocking": null
+    },
+    {
+      "check_id": "old_pytest_node_ids_preserved",
+      "status": "PASS",
+      "evidence": "881 preserved; 897 total; 16 added; 0 removed",
+      "blocking": null
+    },
+    {
+      "check_id": "pip_check",
+      "status": "PASS",
+      "evidence": "No broken requirements found.",
+      "blocking": null
+    },
+    {
+      "check_id": "protected_sha256",
+      "status": "PASS",
+      "evidence": "unchanged=1719; allowed=4; unexpected=0; missing=0; new=22",
+      "blocking": null
+    },
+    {
+      "check_id": "csv_json_artifact_schema",
+      "status": "PASS",
+      "evidence": "All non-empty 8E CSV tables and strict JSON reports parse successfully",
+      "blocking": null
+    },
+    {
+      "check_id": "no_research_execution_or_dataset_access",
+      "status": "PASS",
+      "evidence": "fit=0; predict=0; model load=0; source dataset access=0",
+      "blocking": null
+    },
+    {
+      "check_id": "canonical_test_evidence_preserved",
+      "status": "PASS",
+      "evidence": "Final metrics/predictions remain read-only; source artifacts protected by checksum inventory",
+      "blocking": null
+    },
+    {
+      "check_id": "documentation_updated",
+      "status": "PASS",
+      "evidence": "README, project progress, AI usage, and evidence-based 8E notes updated",
+      "blocking": null
+    },
+    {
+      "check_id": "artifact_manifest_scope",
+      "status": "PASS",
+      "evidence": "Completed 8E outputs are covered; manifest does not checksum itself",
+      "blocking": null
+    },
+    {
+      "check_id": "historical_step7_digest_gap",
+      "status": "PENDING",
+      "evidence": "Inherited historical before digests remain unavailable; no reconstruction attempted",
+      "blocking": false
+    },
+    {
+      "check_id": "gradient_boosting_temporary_log_provenance",
+      "status": "PENDING",
+      "evidence": "Inherited temporary-log provenance remains unresolved; file left untouched",
+      "blocking": false
+    },
+    {
+      "check_id": "dataset_fresh_sha_not_reverified",
+      "status": "PENDING",
+      "evidence": "Dataset not opened or hashed in 8D/8E by scope; only inherited fingerprint used",
+      "blocking": false
+    }
+  ],
+  "check_counts": {
+    "PASS": 44,
+    "FAIL": 0,
+    "PENDING": 3
+  },
+  "upstream_completion_flags": {
+    "residual_analysis_complete": true,
+    "grouped_error_analysis_complete": true,
+    "feature_importance_analysis_complete": true,
+    "model_interpretation_complete": true,
+    "canonical_final_test_metrics_preserved": true
+  },
+  "test_inventory": "outputs/verification/error_analysis_8e_test_inventory.json",
+  "pytest_passed": 897,
+  "pytest_failed": 0,
+  "pytest_skipped": 0,
+  "pip_check": {
+    "status": "PASS",
+    "output": "No broken requirements found."
+  },
+  "protected_sha256_after": "outputs/verification/research_limitations_8e_protected_sha256_after.json",
+  "sha_status": "PASS"
+}

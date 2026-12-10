@@ -1,0 +1,991 @@
+{
+  "step": "7F.1",
+  "preparation_complete": true,
+  "input_handoff": {
+    "path": "outputs/cross_validation/gradient_boosting/acceptance/step7f_handoff.json",
+    "technical_acceptance": true,
+    "preparation_ready": true,
+    "outer_validation_execution_ready": false
+  },
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "source_manifests": {
+    "random_forest": {
+      "manifest": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+      "entries": 186,
+      "verified": true,
+      "checksum_mismatches": [],
+      "missing_paths": []
+    },
+    "gradient_boosting": {
+      "manifest": "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_artifact_manifest.csv",
+      "entries": 249,
+      "verified": true,
+      "checksum_mismatches": [],
+      "missing_paths": []
+    },
+    "linear_regression_source_artifacts": {
+      "count": 17,
+      "verified": true,
+      "paths": [
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_fold_metrics.csv",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_summary_metrics.csv",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_oof_predictions.csv",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_prediction_diagnostics.csv",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_preprocessing_diagnostics.csv",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_encoder_categories.csv",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_unknown_category_diagnostics.csv",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_scaler_statistics.csv",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_transformed_feature_names.csv",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_baseline_comparison.csv",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_target_assessment.csv",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_coefficients.csv",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_training_diagnostics.csv",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_integrity_checks.csv",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_execution_log.json",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/linear_cv_training_report.json",
+          "matches": true
+        },
+        {
+          "path": "outputs/cross_validation/linear_regression/step7c3_handoff.json",
+          "matches": true
+        }
+      ]
+    }
+  },
+  "confirmed_feature_schema": {
+    "path": "outputs/cross_validation/cv_feature_schema_confirmed.json",
+    "raw_features": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "derived_features": [
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "day_period",
+      "hour_workingday"
+    ],
+    "feature_count": 18,
+    "excluded": [
+      "is_rush_hour",
+      "is_nonworking_peak",
+      "cnt",
+      "casual",
+      "registered",
+      "instant",
+      "yr",
+      "timestamp",
+      "dteday"
+    ],
+    "scope": "consistent CV candidate schema; not final academic feature selection"
+  },
+  "outer_split_metadata": {
+    "train": {
+      "start": "2011-01-01 00:00:00",
+      "end": "2012-03-15 23:00:00",
+      "start_date": "2011-01-01",
+      "end_date": "2012-03-15",
+      "row_count": 10437,
+      "actual_ratio": 0.6005523908165027
+    },
+    "validation": {
+      "start": "2012-03-16 00:00:00",
+      "end": "2012-08-07 23:00:00",
+      "start_date": "2012-03-16",
+      "end_date": "2012-08-07",
+      "row_count": 3478,
+      "actual_ratio": 0.2001265895621152
+    },
+    "test": {
+      "start": "2012-08-08 00:00:00",
+      "end": "2012-12-31 23:00:00",
+      "start_date": "2012-08-08",
+      "end_date": "2012-12-31",
+      "row_count": 3464,
+      "actual_ratio": 0.19932101962138213
+    }
+  },
+  "cv_comparison": [
+    {
+      "method_id": "global_mean",
+      "display_name": "Global Mean",
+      "mean_fold_raw_mae": 109.2829234807281,
+      "mean_fold_clipped_mae": 109.2829234807281,
+      "mean_fold_rmse": 138.54632000979564,
+      "mean_fold_r2": -0.04290566883060944,
+      "population_sd_mae_ddof0": 10.659826377865304,
+      "pooled_oof_mae": 109.25537447906278,
+      "pooled_oof_rmse": 139.61285271419436,
+      "pooled_oof_r2": -0.016497895067388413,
+      "improvement_vs_hourly_mean_fold_pct": -73.27904066543596,
+      "improvement_vs_hour_workingday_mean_fold_pct": -123.40471843277032,
+      "pooled_improvement_vs_hourly_pct": -73.30173882198949,
+      "pooled_improvement_vs_hour_workingday_pct": -123.51413968791371,
+      "cv_mean_fold_target_mae": 50.45407595104574,
+      "cv_pooled_oof_target_mae": 50.43475049781779,
+      "mean_fold_20pct_target_met": false,
+      "pooled_20pct_target_met": false,
+      "success_criterion": "at least 20% lower MAE than Hourly Mean; CV-only criterion",
+      "negative_prediction_count": 0,
+      "runtime_seconds": "unavailable in comparison summary",
+      "complexity": "not comparable across baselines and ML; see model-specific diagnostics",
+      "source_provenance": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "evaluation_scope": "outer-train temporal CV; retrospective observed fold-validation timestamps",
+      "saved_cv_runtime_seconds": "shared baseline CV run only; not separable by baseline",
+      "complexity_summary": "one scalar mean per fold"
+    },
+    {
+      "method_id": "hourly_mean",
+      "display_name": "Hourly Mean",
+      "mean_fold_raw_mae": 63.06759493880717,
+      "mean_fold_clipped_mae": 63.06759493880717,
+      "mean_fold_rmse": 92.25063912813926,
+      "mean_fold_r2": 0.5316224312324141,
+      "population_sd_mae_ddof0": 5.533182530718018,
+      "pooled_oof_mae": 63.043438122272235,
+      "pooled_oof_rmse": 92.62601668452807,
+      "pooled_oof_r2": 0.5525735468842152,
+      "improvement_vs_hourly_mean_fold_pct": 0.0,
+      "improvement_vs_hour_workingday_mean_fold_pct": -28.927721191691106,
+      "pooled_improvement_vs_hourly_pct": 0.0,
+      "pooled_improvement_vs_hour_workingday_pct": -28.973974068143054,
+      "cv_mean_fold_target_mae": 50.45407595104574,
+      "cv_pooled_oof_target_mae": 50.43475049781779,
+      "mean_fold_20pct_target_met": false,
+      "pooled_20pct_target_met": false,
+      "success_criterion": "at least 20% lower MAE than Hourly Mean; CV-only criterion",
+      "negative_prediction_count": 0,
+      "runtime_seconds": "unavailable in comparison summary",
+      "complexity": "not comparable across baselines and ML; see model-specific diagnostics",
+      "source_provenance": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "evaluation_scope": "outer-train temporal CV; retrospective observed fold-validation timestamps",
+      "saved_cv_runtime_seconds": "shared baseline CV run only; not separable by baseline",
+      "complexity_summary": "up to 24 means plus fold Global Mean fallback"
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "display_name": "Hour × Workingday Mean",
+      "mean_fold_raw_mae": 48.917016725237545,
+      "mean_fold_clipped_mae": 48.917016725237545,
+      "mean_fold_rmse": 72.97068162974382,
+      "mean_fold_r2": 0.7066027544020398,
+      "population_sd_mae_ddof0": 8.64280763693375,
+      "pooled_oof_mae": 48.88074402434355,
+      "pooled_oof_rmse": 73.59302055360439,
+      "pooled_oof_r2": 0.7175582209689177,
+      "improvement_vs_hourly_mean_fold_pct": 22.437161631578878,
+      "improvement_vs_hour_workingday_mean_fold_pct": 0.0,
+      "pooled_improvement_vs_hourly_pct": 22.4649773549156,
+      "pooled_improvement_vs_hour_workingday_pct": 0.0,
+      "cv_mean_fold_target_mae": 50.45407595104574,
+      "cv_pooled_oof_target_mae": 50.43475049781779,
+      "mean_fold_20pct_target_met": true,
+      "pooled_20pct_target_met": true,
+      "success_criterion": "at least 20% lower MAE than Hourly Mean; CV-only criterion",
+      "negative_prediction_count": 0,
+      "runtime_seconds": "unavailable in comparison summary",
+      "complexity": "not comparable across baselines and ML; see model-specific diagnostics",
+      "source_provenance": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "evaluation_scope": "outer-train temporal CV; retrospective observed fold-validation timestamps",
+      "saved_cv_runtime_seconds": "shared baseline CV run only; not separable by baseline",
+      "complexity_summary": "hour × workingday group means with hierarchical fold fallback"
+    },
+    {
+      "method_id": "linear_regression_cv",
+      "display_name": "Linear Regression CV",
+      "mean_fold_raw_mae": 59.59520061507487,
+      "mean_fold_clipped_mae": 53.5209494168937,
+      "mean_fold_rmse": 73.27587439026922,
+      "mean_fold_r2": 0.7015314933819998,
+      "population_sd_mae_ddof0": 10.925864545091011,
+      "pooled_oof_mae": 53.51529905595496,
+      "pooled_oof_rmse": 74.40954301690547,
+      "pooled_oof_r2": 0.7112560082711701,
+      "improvement_vs_hourly_mean_fold_pct": 15.137164388742471,
+      "improvement_vs_hour_workingday_mean_fold_pct": -9.411720092245258,
+      "pooled_improvement_vs_hourly_pct": 15.113609520847396,
+      "pooled_improvement_vs_hour_workingday_pct": -9.481351243964935,
+      "cv_mean_fold_target_mae": 50.45407595104574,
+      "cv_pooled_oof_target_mae": 50.43475049781779,
+      "mean_fold_20pct_target_met": false,
+      "pooled_20pct_target_met": false,
+      "success_criterion": "at least 20% lower MAE than Hourly Mean; CV-only criterion",
+      "negative_prediction_count": 858,
+      "runtime_seconds": "unavailable in comparison summary",
+      "complexity": "not comparable across baselines and ML; see model-specific diagnostics",
+      "source_provenance": "outputs/cross_validation/linear_regression/linear_cv_summary_metrics.csv (clipped row; raw MAE retained)",
+      "evaluation_scope": "outer-train temporal CV; retrospective observed fold-validation timestamps",
+      "saved_cv_runtime_seconds": 0.3744539000035729,
+      "complexity_summary": "109–114 transformed columns across folds; 18 candidate inputs before fold-local one-hot expansion"
+    },
+    {
+      "method_id": "random_forest_reference",
+      "display_name": "Random Forest Reference",
+      "mean_fold_raw_mae": 48.19218133791957,
+      "mean_fold_clipped_mae": 48.19218133791957,
+      "mean_fold_rmse": 72.59691968206326,
+      "mean_fold_r2": 0.6841902894289369,
+      "population_sd_mae_ddof0": 15.93214586966809,
+      "pooled_oof_mae": 48.21657141496858,
+      "pooled_oof_rmse": 75.32896263151005,
+      "pooled_oof_r2": 0.7040763637717167,
+      "improvement_vs_hourly_mean_fold_pct": 23.586460868407652,
+      "improvement_vs_hour_workingday_mean_fold_pct": 1.4817653157168365,
+      "pooled_improvement_vs_hourly_pct": 23.518493199160666,
+      "pooled_improvement_vs_hour_workingday_pct": 1.3587612517604104,
+      "cv_mean_fold_target_mae": 50.45407595104574,
+      "cv_pooled_oof_target_mae": 50.43475049781779,
+      "mean_fold_20pct_target_met": true,
+      "pooled_20pct_target_met": true,
+      "success_criterion": "at least 20% lower MAE than Hourly Mean; CV-only criterion",
+      "negative_prediction_count": 0,
+      "runtime_seconds": "unavailable in comparison summary",
+      "complexity": "not comparable across baselines and ML; see model-specific diagnostics",
+      "source_provenance": "outputs/cross_validation/random_forest/reference/random_forest_reference_summary_metrics.csv",
+      "evaluation_scope": "outer-train temporal CV; retrospective observed fold-validation timestamps",
+      "saved_cv_runtime_seconds": 192.41876279999997,
+      "complexity_summary": "100 trees per fold; see saved tree diagnostics"
+    },
+    {
+      "method_id": "random_forest_tuned",
+      "display_name": "Random Forest Tuned (rf_cv_017)",
+      "mean_fold_raw_mae": 47.44063724553631,
+      "mean_fold_clipped_mae": 47.44063724553631,
+      "mean_fold_rmse": 71.52862163394146,
+      "mean_fold_r2": 0.6926068449611235,
+      "population_sd_mae_ddof0": 16.231131092091523,
+      "pooled_oof_mae": 47.46103396178506,
+      "pooled_oof_rmse": 74.33718792447802,
+      "pooled_oof_r2": 0.7118172787676551,
+      "improvement_vs_hourly_mean_fold_pct": 24.778109437078246,
+      "improvement_vs_hour_workingday_mean_fold_pct": 3.018130659917236,
+      "pooled_improvement_vs_hourly_pct": 24.716932681027366,
+      "pooled_improvement_vs_hour_workingday_pct": 2.9044362783255586,
+      "cv_mean_fold_target_mae": 50.45407595104574,
+      "cv_pooled_oof_target_mae": 50.43475049781779,
+      "mean_fold_20pct_target_met": true,
+      "pooled_20pct_target_met": true,
+      "success_criterion": "at least 20% lower MAE than Hourly Mean; CV-only criterion",
+      "negative_prediction_count": 0,
+      "runtime_seconds": "unavailable in comparison summary",
+      "complexity": "not comparable across baselines and ML; see model-specific diagnostics",
+      "source_provenance": "outputs/cross_validation/random_forest/tuning/random_forest_tuning_candidate_ranking.csv + acceptance recovered OOF provenance",
+      "evaluation_scope": "outer-train temporal CV; retrospective observed fold-validation timestamps",
+      "saved_cv_runtime_seconds": 43.571719500001564,
+      "complexity_summary": "mean depth=31.788; mean nodes/tree=8775.372"
+    },
+    {
+      "method_id": "gradient_boosting_reference",
+      "display_name": "Gradient Boosting Reference",
+      "mean_fold_raw_mae": 50.49720968382942,
+      "mean_fold_clipped_mae": 50.17568635571298,
+      "mean_fold_rmse": 72.36768634166688,
+      "mean_fold_r2": 0.6959852536193353,
+      "population_sd_mae_ddof0": 11.600467487355353,
+      "pooled_oof_mae": 50.18949039468824,
+      "pooled_oof_rmse": 74.11965411187356,
+      "pooled_oof_r2": 0.7135014361409238,
+      "improvement_vs_hourly_mean_fold_pct": 20.441414637109382,
+      "improvement_vs_hour_workingday_mean_fold_pct": -2.5730711207211834,
+      "pooled_improvement_vs_hourly_pct": 20.389033514723398,
+      "pooled_improvement_vs_hour_workingday_pct": -2.6774272701187036,
+      "cv_mean_fold_target_mae": 50.45407595104574,
+      "cv_pooled_oof_target_mae": 50.43475049781779,
+      "mean_fold_20pct_target_met": true,
+      "pooled_20pct_target_met": true,
+      "success_criterion": "at least 20% lower MAE than Hourly Mean; CV-only criterion",
+      "negative_prediction_count": 276,
+      "runtime_seconds": "unavailable in comparison summary",
+      "complexity": "not comparable across baselines and ML; see model-specific diagnostics",
+      "source_provenance": "outputs/cross_validation/gradient_boosting/reference/gradient_boosting_reference_summary_metrics.csv",
+      "evaluation_scope": "outer-train temporal CV; retrospective observed fold-validation timestamps",
+      "saved_cv_runtime_seconds": null,
+      "complexity_summary": "100 boosting stages per fold; saved tree diagnostics"
+    },
+    {
+      "method_id": "gradient_boosting_tuned",
+      "display_name": "Gradient Boosting Tuned (gb_cv_023)",
+      "mean_fold_raw_mae": 47.771578992165686,
+      "mean_fold_clipped_mae": 47.47656404095655,
+      "mean_fold_rmse": 69.13051392261967,
+      "mean_fold_r2": 0.7059557138107714,
+      "population_sd_mae_ddof0": 18.429064559926108,
+      "pooled_oof_mae": 47.49467184753703,
+      "pooled_oof_rmse": 72.67021412704905,
+      "pooled_oof_r2": 0.7245970670011554,
+      "improvement_vs_hourly_mean_fold_pct": 24.721143898032235,
+      "improvement_vs_hour_workingday_mean_fold_pct": 2.9446862885606535,
+      "pooled_improvement_vs_hourly_pct": 24.663576000690988,
+      "pooled_improvement_vs_hour_workingday_pct": 2.835620047264893,
+      "cv_mean_fold_target_mae": 50.45407595104574,
+      "cv_pooled_oof_target_mae": 50.43475049781779,
+      "mean_fold_20pct_target_met": true,
+      "pooled_20pct_target_met": true,
+      "success_criterion": "at least 20% lower MAE than Hourly Mean; CV-only criterion",
+      "negative_prediction_count": 320,
+      "runtime_seconds": "unavailable in comparison summary",
+      "complexity": "not comparable across baselines and ML; see model-specific diagnostics",
+      "source_provenance": "outputs/cross_validation/gradient_boosting/reporting/gradient_boosting_cv_candidate_analysis.csv (canonical corrected reporting)",
+      "evaluation_scope": "outer-train temporal CV; retrospective observed fold-validation timestamps",
+      "saved_cv_runtime_seconds": 11.901827899997443,
+      "complexity_summary": "300 boosting stages; see saved candidate-fold complexity diagnostics"
+    }
+  ],
+  "candidate_registry": [
+    {
+      "method_id": "global_mean",
+      "display_name": "Global Mean",
+      "method_family": "baseline",
+      "configuration_source": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "hyperparameters_json": "{\"estimator\": \"GlobalMeanBaseline\", \"fit_scope\": \"each CV fold train\"}",
+      "configuration_fingerprint": "533afad283bc0068d14ba31565e38342ee56a2e6e2a10f499cadc14430954ecc",
+      "cv_feature_count": 0,
+      "preprocessing_strategy": "not applicable",
+      "clipping_policy": "max(0, raw_prediction) for ML; baseline means checked nonnegative",
+      "cv_metrics_source": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "acceptance_status": "technical CV evidence available; academic acceptance false",
+      "eligible_for_future_outer_evaluation_proposal": true,
+      "eligibility_approved": false,
+      "eligible_for_final_selection_proposal": "pending group policy confirmation",
+      "known_limitations": "retrospective observed weather; CV only"
+    },
+    {
+      "method_id": "hourly_mean",
+      "display_name": "Hourly Mean",
+      "method_family": "baseline",
+      "configuration_source": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "hyperparameters_json": "{\"estimator\": \"HourlyMeanBaseline\", \"fallback\": \"fold Global Mean\", \"fit_scope\": \"each CV fold train\"}",
+      "configuration_fingerprint": "3cec78ef2c6ba4b98e7aa643e211139b07d8176e86eb84e7ec9c9e6f8707ed32",
+      "cv_feature_count": 0,
+      "preprocessing_strategy": "not applicable",
+      "clipping_policy": "max(0, raw_prediction) for ML; baseline means checked nonnegative",
+      "cv_metrics_source": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "acceptance_status": "technical CV evidence available; academic acceptance false",
+      "eligible_for_future_outer_evaluation_proposal": true,
+      "eligibility_approved": false,
+      "eligible_for_final_selection_proposal": "pending group policy confirmation",
+      "known_limitations": "retrospective observed weather; CV only"
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "display_name": "Hour × Workingday Mean",
+      "method_family": "baseline",
+      "configuration_source": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "hyperparameters_json": "{\"estimator\": \"HourWorkingdayMeanBaseline\", \"fallback\": [\"fold Hourly Mean\", \"fold Global Mean\"], \"fit_scope\": \"each CV fold train\"}",
+      "configuration_fingerprint": "e66deef7d18d0d76c7a6a5a5feb02d7121bc91c51a6cafb4ea7284a637549a3f",
+      "cv_feature_count": 0,
+      "preprocessing_strategy": "not applicable",
+      "clipping_policy": "max(0, raw_prediction) for ML; baseline means checked nonnegative",
+      "cv_metrics_source": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "acceptance_status": "technical CV evidence available; academic acceptance false",
+      "eligible_for_future_outer_evaluation_proposal": true,
+      "eligibility_approved": false,
+      "eligible_for_final_selection_proposal": "pending group policy confirmation",
+      "known_limitations": "retrospective observed weather; CV only"
+    },
+    {
+      "method_id": "linear_regression_cv",
+      "display_name": "Linear Regression CV",
+      "method_family": "linear_regression",
+      "configuration_source": "outputs/cross_validation/linear_regression/linear_cv_summary_metrics.csv (clipped row; raw MAE retained)",
+      "hyperparameters_json": "{\"estimator\": \"LinearRegression\", \"fit_intercept\": true, \"positive\": false}",
+      "configuration_fingerprint": "e45629beae2376f7157738ff6f2b8f69d983f4985d7728941986c4199f30bd78",
+      "cv_feature_count": 18,
+      "preprocessing_strategy": "linear: OHE + StandardScaler numeric + binary passthrough",
+      "clipping_policy": "max(0, raw_prediction) for ML; baseline means checked nonnegative",
+      "cv_metrics_source": "outputs/cross_validation/linear_regression/linear_cv_summary_metrics.csv (clipped row; raw MAE retained)",
+      "acceptance_status": "technical CV evidence available; academic acceptance false",
+      "eligible_for_future_outer_evaluation_proposal": true,
+      "eligibility_approved": false,
+      "eligible_for_final_selection_proposal": "pending group policy confirmation",
+      "known_limitations": "retrospective observed weather; CV only"
+    },
+    {
+      "method_id": "random_forest_reference",
+      "display_name": "Random Forest Reference",
+      "method_family": "random_forest",
+      "configuration_source": "outputs/cross_validation/random_forest/reference/random_forest_reference_summary_metrics.csv",
+      "hyperparameters_json": "{\"bootstrap\": true, \"criterion\": \"squared_error\", \"estimator\": \"RandomForestRegressor\", \"max_depth\": null, \"max_features\": 1.0, \"min_samples_leaf\": 1, \"min_samples_split\": 2, \"n_estimators\": 100, \"n_jobs\": 2, \"random_state\": 42}",
+      "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+      "cv_feature_count": 18,
+      "preprocessing_strategy": "tree: OHE + numeric/binary passthrough",
+      "clipping_policy": "max(0, raw_prediction) for ML; baseline means checked nonnegative",
+      "cv_metrics_source": "outputs/cross_validation/random_forest/reference/random_forest_reference_summary_metrics.csv",
+      "acceptance_status": "technical CV evidence available; academic acceptance false",
+      "eligible_for_future_outer_evaluation_proposal": true,
+      "eligibility_approved": false,
+      "eligible_for_final_selection_proposal": "pending group policy confirmation",
+      "known_limitations": "retrospective observed weather; CV only"
+    },
+    {
+      "method_id": "random_forest_tuned",
+      "display_name": "Random Forest Tuned (rf_cv_017)",
+      "method_family": "random_forest",
+      "configuration_source": "outputs/cross_validation/random_forest/tuning/random_forest_tuning_candidate_ranking.csv + acceptance recovered OOF provenance",
+      "hyperparameters_json": "{\"bootstrap\": true, \"candidate_id\": \"rf_cv_017\", \"criterion\": \"squared_error\", \"estimator\": \"RandomForestRegressor\", \"max_depth\": null, \"max_features\": 0.5, \"min_samples_leaf\": 1, \"min_samples_split\": 2, \"n_estimators\": 100, \"n_jobs\": 2, \"random_state\": 42}",
+      "configuration_fingerprint": "3ed23f90653ad2e9fbc9fe8ee5a4d2bac9526c7fd4e87d05e482c967d8a20f4d",
+      "cv_feature_count": 18,
+      "preprocessing_strategy": "tree: OHE + numeric/binary passthrough",
+      "clipping_policy": "max(0, raw_prediction) for ML; baseline means checked nonnegative",
+      "cv_metrics_source": "outputs/cross_validation/random_forest/tuning/random_forest_tuning_candidate_ranking.csv + acceptance recovered OOF provenance",
+      "acceptance_status": "technical CV evidence available; academic acceptance false",
+      "eligible_for_future_outer_evaluation_proposal": true,
+      "eligibility_approved": false,
+      "eligible_for_final_selection_proposal": "pending group policy confirmation",
+      "known_limitations": "same five folds used during tuning; selection bias applies"
+    },
+    {
+      "method_id": "gradient_boosting_reference",
+      "display_name": "Gradient Boosting Reference",
+      "method_family": "gradient_boosting",
+      "configuration_source": "outputs/cross_validation/gradient_boosting/reference/gradient_boosting_reference_summary_metrics.csv",
+      "hyperparameters_json": "{\"estimator\": \"GradientBoostingRegressor\", \"learning_rate\": 0.1, \"loss\": \"squared_error\", \"max_depth\": 3, \"max_features\": null, \"min_samples_leaf\": 1, \"min_samples_split\": 2, \"n_estimators\": 100, \"n_iter_no_change\": null, \"random_state\": 42, \"subsample\": 1.0, \"warm_start\": false}",
+      "configuration_fingerprint": "950206c654538b8ed472e359af4b1372e216370322eb61e85b46a260ad919c54",
+      "cv_feature_count": 18,
+      "preprocessing_strategy": "tree: OHE + numeric/binary passthrough",
+      "clipping_policy": "max(0, raw_prediction) for ML; baseline means checked nonnegative",
+      "cv_metrics_source": "outputs/cross_validation/gradient_boosting/reference/gradient_boosting_reference_summary_metrics.csv",
+      "acceptance_status": "technical CV evidence available; academic acceptance false",
+      "eligible_for_future_outer_evaluation_proposal": true,
+      "eligibility_approved": false,
+      "eligible_for_final_selection_proposal": "pending group policy confirmation",
+      "known_limitations": "retrospective observed weather; CV only"
+    },
+    {
+      "method_id": "gradient_boosting_tuned",
+      "display_name": "Gradient Boosting Tuned (gb_cv_023)",
+      "method_family": "gradient_boosting",
+      "configuration_source": "outputs/cross_validation/gradient_boosting/reporting/gradient_boosting_cv_candidate_analysis.csv (canonical corrected reporting)",
+      "hyperparameters_json": "{\"estimator\": \"GradientBoostingRegressor\", \"learning_rate\": 0.1, \"loss\": \"squared_error\", \"max_depth\": 4, \"max_features\": null, \"min_samples_leaf\": 1, \"min_samples_split\": 2, \"n_estimators\": 300, \"n_iter_no_change\": null, \"random_state\": 42, \"subsample\": 0.8, \"warm_start\": false}",
+      "configuration_fingerprint": "d2e18cc13e1d595b465cdd928d8cee8fc5037ae760cec6dad4cb9f527c62400a",
+      "cv_feature_count": 18,
+      "preprocessing_strategy": "tree: OHE + numeric/binary passthrough",
+      "clipping_policy": "max(0, raw_prediction) for ML; baseline means checked nonnegative",
+      "cv_metrics_source": "outputs/cross_validation/gradient_boosting/reporting/gradient_boosting_cv_candidate_analysis.csv (canonical corrected reporting)",
+      "acceptance_status": "technical CV evidence available; academic acceptance false",
+      "eligible_for_future_outer_evaluation_proposal": true,
+      "eligibility_approved": false,
+      "eligible_for_final_selection_proposal": "pending group policy confirmation",
+      "known_limitations": "same five folds used during tuning; selection bias applies"
+    }
+  ],
+  "configuration_verification": [
+    {
+      "method_id": "global_mean",
+      "source": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "fingerprint": "533afad283bc0068d14ba31565e38342ee56a2e6e2a10f499cadc14430954ecc",
+      "fingerprint_matches_source": true,
+      "status": "PASS",
+      "notes": "Canonical local fingerprint for configs without a persisted config fingerprint; tuned artifact fingerprint retained."
+    },
+    {
+      "method_id": "hourly_mean",
+      "source": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "fingerprint": "3cec78ef2c6ba4b98e7aa643e211139b07d8176e86eb84e7ec9c9e6f8707ed32",
+      "fingerprint_matches_source": true,
+      "status": "PASS",
+      "notes": "Canonical local fingerprint for configs without a persisted config fingerprint; tuned artifact fingerprint retained."
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "source": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "fingerprint": "e66deef7d18d0d76c7a6a5a5feb02d7121bc91c51a6cafb4ea7284a637549a3f",
+      "fingerprint_matches_source": true,
+      "status": "PASS",
+      "notes": "Canonical local fingerprint for configs without a persisted config fingerprint; tuned artifact fingerprint retained."
+    },
+    {
+      "method_id": "linear_regression_cv",
+      "source": "outputs/cross_validation/linear_regression/linear_cv_summary_metrics.csv (clipped row; raw MAE retained)",
+      "fingerprint": "e45629beae2376f7157738ff6f2b8f69d983f4985d7728941986c4199f30bd78",
+      "fingerprint_matches_source": true,
+      "status": "PASS",
+      "notes": "Canonical local fingerprint for configs without a persisted config fingerprint; tuned artifact fingerprint retained."
+    },
+    {
+      "method_id": "random_forest_reference",
+      "source": "outputs/cross_validation/random_forest/reference/random_forest_reference_summary_metrics.csv",
+      "fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+      "fingerprint_matches_source": true,
+      "status": "PASS",
+      "notes": "Canonical local fingerprint for configs without a persisted config fingerprint; tuned artifact fingerprint retained."
+    },
+    {
+      "method_id": "random_forest_tuned",
+      "source": "outputs/cross_validation/random_forest/tuning/random_forest_tuning_candidate_ranking.csv + acceptance recovered OOF provenance",
+      "fingerprint": "3ed23f90653ad2e9fbc9fe8ee5a4d2bac9526c7fd4e87d05e482c967d8a20f4d",
+      "fingerprint_matches_source": true,
+      "status": "PASS_SOURCE_CONFIG_READ",
+      "notes": "Canonical local fingerprint for configs without a persisted config fingerprint; tuned artifact fingerprint retained."
+    },
+    {
+      "method_id": "gradient_boosting_reference",
+      "source": "outputs/cross_validation/gradient_boosting/reference/gradient_boosting_reference_summary_metrics.csv",
+      "fingerprint": "950206c654538b8ed472e359af4b1372e216370322eb61e85b46a260ad919c54",
+      "fingerprint_matches_source": true,
+      "status": "PASS",
+      "notes": "Canonical local fingerprint for configs without a persisted config fingerprint; tuned artifact fingerprint retained."
+    },
+    {
+      "method_id": "gradient_boosting_tuned",
+      "source": "outputs/cross_validation/gradient_boosting/reporting/gradient_boosting_cv_candidate_analysis.csv (canonical corrected reporting)",
+      "fingerprint": "d2e18cc13e1d595b465cdd928d8cee8fc5037ae760cec6dad4cb9f527c62400a",
+      "fingerprint_matches_source": true,
+      "status": "PASS",
+      "notes": "Canonical local fingerprint for configs without a persisted config fingerprint; tuned artifact fingerprint retained."
+    }
+  ],
+  "selection_policy": {
+    "status": "proposal_only",
+    "student_approval": false,
+    "candidate_eligibility": {
+      "proposal": "Evaluate all five ML configurations and retain the three baselines as controls and potential simple alternatives",
+      "approval_required": true
+    },
+    "primary_metric": "outer-validation clipped MAE",
+    "secondary_metric": "outer-validation clipped RMSE",
+    "tertiary_metric": "outer-validation R2; higher is better; undefined represented null with reason",
+    "additional_evidence": [
+      "population SD of clipped fold MAE (ddof=0)",
+      "runtime",
+      "model complexity",
+      "interpretability"
+    ],
+    "tie_breaking_proposal": [
+      "lower primary MAE",
+      "if numerically tied within rtol=1e-10 and atol=1e-10, compare RMSE",
+      "if still tied, compare R2 descending when defined",
+      "if still tied, present complexity/runtime/interpretability evidence for group decision"
+    ],
+    "numerical_tolerance": {
+      "rtol": 1e-10,
+      "atol": 1e-10,
+      "meaning": "floating-point equivalence check only; not practical or statistical equivalence"
+    },
+    "success_criterion": {
+      "definition": "at least 20% MAE reduction versus Hourly Mean fitted on the same eligible training data",
+      "outer_validation_threshold": "calculate from the fold-safe Hourly Mean fitted on outer-train during a future authorized evaluation; do not reuse CV threshold",
+      "cv_thresholds_are_not_outer_thresholds": true
+    },
+    "selection_bias": "Tuned candidates were ranked on the same five temporal folds used to estimate their CV scores; CV ranking has selection bias and is not an independent comparison.",
+    "no_weighted_composite_score": true,
+    "final_model_selected": false
+  },
+  "evaluation_plan": {
+    "step": "7F.3 planned outer validation evaluation",
+    "execution_authorized": false,
+    "scope": "Retrospective evaluation of the eight locked methods",
+    "outer_train": {
+      "start": "2011-01-01 00:00:00",
+      "end": "2012-03-15 23:00:00",
+      "start_date": "2011-01-01",
+      "end_date": "2012-03-15",
+      "row_count": 10437,
+      "actual_ratio": 0.6005523908165027
+    },
+    "outer_validation": {
+      "start": "2012-03-16 00:00:00",
+      "end": "2012-08-07 23:00:00",
+      "start_date": "2012-03-16",
+      "end_date": "2012-08-07",
+      "row_count": 3478,
+      "actual_ratio": 0.2001265895621152
+    },
+    "outer_test": {
+      "start": "2012-08-08 00:00:00",
+      "end": "2012-12-31 23:00:00",
+      "row_count": 3464,
+      "target_access": "prohibited before 7G"
+    },
+    "methods": [
+      "global_mean",
+      "hourly_mean",
+      "hour_workingday_mean",
+      "linear_regression_cv",
+      "random_forest_reference",
+      "random_forest_tuned",
+      "gradient_boosting_reference",
+      "gradient_boosting_tuned"
+    ],
+    "expected_fit_operations": {
+      "baselines": 3,
+      "machine_learning": 5,
+      "total": 8
+    },
+    "expected_validation_predict_calls": 8,
+    "fresh_fit_each_method": true,
+    "fit_only_on_outer_train": true,
+    "fresh_estimator_or_baseline": true,
+    "preprocessing_fit_only_on_outer_train": true,
+    "reuse_cv_fold_estimator": false,
+    "tune_or_early_stop_on_outer_validation": false,
+    "common_outer_validation_rows": 3478,
+    "forecast_contract": {
+      "mode": "fixed-origin 24-hour operational target; each origin issues 24 consecutive hourly predictions.",
+      "origin_schedule": {
+        "origin_time": "00:00 on each validation calendar day",
+        "issued_predictions_per_origin": 24,
+        "missing_actual_hours": "Do not impute or score missing actuals; score only observed target timestamps.",
+        "confirmation_source": "group follow-up response for Step 7A.1"
+      },
+      "horizon": 24,
+      "gap_hours": 0,
+      "gap_assumption": {
+        "assumption": "Targets for completed hours are available at the forecast origin with no additional publication delay.",
+        "gap_hours": 0,
+        "verified_from_vendor": false,
+        "status": "research assumption confirmed by group; operational publication timing unverified"
+      },
+      "weather": {
+        "retrospective_cv": "historical observed weather may be used as retrospective input",
+        "operational_forecast": "must use weather forecast or explicit scenario available at forecast origin",
+        "observed_weather_is_forecast": false,
+        "operational_weather_source_verified": false
+      }
+    },
+    "outer_validation_prior_use": "Baseline and initial ML evaluations were performed on this validation split in Step 6; it is not an untouched independent holdout. The locked Step 7 configurations have not been evaluated here.",
+    "no_research_execution_in_7f1": true
+  },
+  "prediction_contract": {
+    "schema": [
+      "method_id",
+      "row_identifier",
+      "timestamp",
+      "forecast_origin",
+      "forecast_hour_index",
+      "actual",
+      "raw_prediction",
+      "clipped_prediction",
+      "residual",
+      "absolute_error",
+      "squared_error"
+    ],
+    "identity_join": "join by stable row_identifier and timestamp; never row order alone",
+    "timestamp_source": "typed temporal metadata, never integer row positions",
+    "prediction_policy": "clipped_prediction = max(0, raw_prediction)",
+    "preserve_raw": true,
+    "round_before_metrics": false,
+    "metrics": [
+      "MAE",
+      "RMSE",
+      "R2"
+    ],
+    "undefined_r2": "null plus reason",
+    "same_rows_for_all_methods": true
+  },
+  "test_protection": {
+    "outer_test_protection": true,
+    "prohibited_until_7g": [
+      "load or analyze test target",
+      "compute test metrics",
+      "use test to choose features/hyperparameters/family/policy",
+      "inspect test predictions before final model lock"
+    ],
+    "training_after_selection": "Step 7G may refit the approved locked configuration on train+validation and evaluate test only per separately confirmed handoff",
+    "academic_acceptance": false
+  },
+  "preparation_checks": [
+    {
+      "check_id": "handoff",
+      "status": "PASS",
+      "evidence": "7E.5.1 canonical handoff: preparation readiness true; evaluation readiness false"
+    },
+    {
+      "check_id": "dataset_fingerprint",
+      "status": "PASS",
+      "evidence": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1"
+    },
+    {
+      "check_id": "feature_schema_18",
+      "status": "PASS",
+      "evidence": "confirmed schema has 11 raw + 7 derived; excludes target/leakage columns and peak flags"
+    },
+    {
+      "check_id": "cv_provenance_eight_methods",
+      "status": "PASS",
+      "evidence": "persisted baseline, LR, RF, GB CV summary and acceptance artifacts"
+    },
+    {
+      "check_id": "rf_recovered_oof",
+      "status": "PASS",
+      "evidence": "accepted recovered OOF is the designated RF tuned provenance"
+    },
+    {
+      "check_id": "gb_corrected_metadata",
+      "status": "PASS",
+      "evidence": "canonical post-7E.5.1 reporting and acceptance metadata"
+    },
+    {
+      "check_id": "source_artifact_checksums",
+      "status": "PASS",
+      "evidence": {
+        "random_forest": {
+          "manifest": "outputs/cross_validation/random_forest/acceptance/random_forest_cv_artifact_manifest.csv",
+          "entries": 186,
+          "verified": true,
+          "checksum_mismatches": [],
+          "missing_paths": []
+        },
+        "gradient_boosting": {
+          "manifest": "outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_artifact_manifest.csv",
+          "entries": 249,
+          "verified": true,
+          "checksum_mismatches": [],
+          "missing_paths": []
+        },
+        "linear_regression_source_artifacts": {
+          "count": 17,
+          "verified": true,
+          "paths": [
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_fold_metrics.csv",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_summary_metrics.csv",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_oof_predictions.csv",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_prediction_diagnostics.csv",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_preprocessing_diagnostics.csv",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_encoder_categories.csv",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_unknown_category_diagnostics.csv",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_scaler_statistics.csv",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_transformed_feature_names.csv",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_baseline_comparison.csv",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_target_assessment.csv",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_coefficients.csv",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_training_diagnostics.csv",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_integrity_checks.csv",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_execution_log.json",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/linear_cv_training_report.json",
+              "matches": true
+            },
+            {
+              "path": "outputs/cross_validation/linear_regression/step7c3_handoff.json",
+              "matches": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "check_id": "outer_split_metadata",
+      "status": "PASS",
+      "evidence": "EDA scope metadata only; no outer validation/test targets loaded"
+    },
+    {
+      "check_id": "selection_policy_approval",
+      "status": "PENDING",
+      "evidence": "proposal awaits student/group confirmation"
+    },
+    {
+      "check_id": "candidate_eligibility_approval",
+      "status": "PENDING",
+      "evidence": "proposal awaits student/group confirmation"
+    },
+    {
+      "check_id": "academic_acceptance",
+      "status": "PENDING",
+      "evidence": "academic acceptance remains false"
+    }
+  ],
+  "pending_group_decisions": [
+    "Candidate eligibility",
+    "Baseline eligibility",
+    "Confirmed CV schema 18",
+    "Primary metric",
+    "Tie-breaking policy",
+    "Numerical tolerance",
+    "Clipping policy",
+    "Success criterion",
+    "Training budget",
+    "Outer validation limitations",
+    "Observed weather limitation",
+    "Gap assumption",
+    "Test protection",
+    "Final model refit protocol",
+    "Academic acceptance"
+  ],
+  "important_limits": [
+    "CV tuning ranking has selection bias because candidates and scores use the same folds.",
+    "Outer validation was already used for B6 baseline and initial model evaluation and is not untouched.",
+    "Observed weather is retrospective and not weather forecast known at forecast origin.",
+    "Gap=0 depends on an unverified operational label-availability assumption.",
+    "Results concern Washington, D.C. Capital Bikeshare, 2011–2012; they do not establish accuracy for Vietnam or 2026–2028."
+  ],
+  "research_fit_predict_calls_in_7f1": 0,
+  "research_cv_or_tuning_rerun": false,
+  "outer_validation_targets_read": false,
+  "test_targets_read": false,
+  "final_model_selected": false,
+  "academic_acceptance": false,
+  "artifacts": [
+    "outputs/model_selection/preparation/final_model_candidate_registry.csv",
+    "outputs/model_selection/preparation/final_model_configuration_verification.csv",
+    "outputs/model_selection/preparation/final_model_cv_comparison.csv",
+    "outputs/model_selection/preparation/final_model_selection_decision_register.csv",
+    "outputs/model_selection/preparation/final_model_selection_policy_proposal.json",
+    "outputs/model_selection/preparation/final_model_selection_preparation_checks.csv",
+    "outputs/model_selection/preparation/final_model_selection_preparation_report.json",
+    "outputs/model_selection/preparation/outer_validation_evaluation_plan.json",
+    "outputs/model_selection/preparation/outer_validation_prediction_contract.json",
+    "outputs/model_selection/preparation/step7f2_handoff.json",
+    "outputs/model_selection/preparation/test_set_protection_contract.json"
+  ],
+  "test_inventory": {
+    "path": "outputs/verification/final_model_selection_7f1_test_inventory.json",
+    "before_count": 595,
+    "after_count": 610,
+    "new_items": 15,
+    "preserved_old_node_ids": 595,
+    "removed_node_ids": 0,
+    "status": "PASS"
+  },
+  "pytest": {
+    "command": ".venv\\Scripts\\python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+    "collected": 610,
+    "passed": 610,
+    "failed": 0,
+    "skipped": 0,
+    "status": "PASS"
+  },
+  "pip_check": {
+    "command": ".venv\\Scripts\\python.exe -m pip check",
+    "status": "PASS",
+    "output": "No broken requirements found."
+  },
+  "protected_sha256": {
+    "baseline_source": "outputs/verification/gradient_boosting_cv_7e5_1_protected_sha256_after.json",
+    "baseline_is_prior_step_snapshot": true,
+    "baseline_count": 1002,
+    "baseline_paths_present": 1002,
+    "unchanged": 998,
+    "changed_in_scope": [
+      "README.md",
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md",
+      "docs/temporal_cross_validation.md"
+    ],
+    "out_of_scope_changes": [],
+    "missing_paths": [],
+    "before_snapshot": "outputs/verification/final_model_selection_7f1_protected_sha256_before.json",
+    "after_snapshot": "outputs/verification/final_model_selection_7f1_protected_sha256_after.json",
+    "status": "PASS",
+    "note": "Before hashes are carried forward from the immediately preceding accepted 7E.5.1 snapshot; no contemporaneous new 7F.1 hash map was recorded before the first source edit.",
+    "protected_count_after": 1018,
+    "unchanged_count": 998,
+    "new_in_scope_paths": 16,
+    "after_status": "PASS"
+  },
+  "counts": {
+    "candidate_methods": 8,
+    "preparation_checks_pass": 8,
+    "preparation_checks_pending": 3,
+    "preparation_checks_fail": 0,
+    "cv_methods_meeting_mean_fold_20pct_target": 5,
+    "cv_methods_meeting_pooled_20pct_target": 5
+  },
+  "known_pending": [
+    "Group confirmation of candidate eligibility and selection policy.",
+    "Academic interpretation and acceptance remain with the student group.",
+    "The GB .tmp attempt provenance remains the non-blocking PENDING carried from 7E.5.1; this preparation does not alter it."
+  ]
+}

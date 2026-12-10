@@ -1,0 +1,305 @@
+{
+  "contract_id": "bikeflow_demand_prediction_ui_preparation",
+  "version": "1.0.0",
+  "status": "TECHNICAL_PREPARATION",
+  "model": {
+    "method_id": "random_forest_reference",
+    "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+    "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4"
+  },
+  "raw_input_count": 11,
+  "raw_feature_order": [
+    {
+      "name": "season",
+      "dtype": "int64",
+      "domain": {
+        "kind": "integer_code",
+        "minimum": 1,
+        "maximum": 4,
+        "inclusive": true,
+        "source": "saved 9A categorical domain registry"
+      }
+    },
+    {
+      "name": "mnth",
+      "dtype": "int64",
+      "domain": {
+        "kind": "integer_code",
+        "minimum": 1,
+        "maximum": 12,
+        "inclusive": true,
+        "source": "saved 9A categorical domain registry"
+      }
+    },
+    {
+      "name": "hr",
+      "dtype": "int64",
+      "domain": {
+        "kind": "integer_code",
+        "minimum": 0,
+        "maximum": 23,
+        "inclusive": true,
+        "source": "saved 9A categorical domain registry"
+      }
+    },
+    {
+      "name": "holiday",
+      "dtype": "int64",
+      "domain": {
+        "kind": "integer_code",
+        "minimum": 0,
+        "maximum": 1,
+        "inclusive": true,
+        "source": "saved 9A categorical domain registry"
+      }
+    },
+    {
+      "name": "weekday",
+      "dtype": "int64",
+      "domain": {
+        "kind": "integer_code",
+        "minimum": 0,
+        "maximum": 6,
+        "inclusive": true,
+        "source": "saved 9A categorical domain registry"
+      }
+    },
+    {
+      "name": "workingday",
+      "dtype": "int64",
+      "domain": {
+        "kind": "integer_code",
+        "minimum": 0,
+        "maximum": 1,
+        "inclusive": true,
+        "source": "saved 9A categorical domain registry"
+      }
+    },
+    {
+      "name": "weathersit",
+      "dtype": "int64",
+      "domain": {
+        "kind": "integer_code",
+        "minimum": 1,
+        "maximum": 4,
+        "inclusive": true,
+        "source": "saved 9A categorical domain registry"
+      }
+    },
+    {
+      "name": "temp",
+      "dtype": "float64",
+      "domain": {
+        "kind": "continuous_normalized_source_value",
+        "finite": true,
+        "minimum": null,
+        "maximum": null,
+        "units": "source-normalized; physical conversion not established",
+        "source": "outputs/preprocessing/prediction_input_contract.json"
+      }
+    },
+    {
+      "name": "atemp",
+      "dtype": "float64",
+      "domain": {
+        "kind": "continuous_normalized_source_value",
+        "finite": true,
+        "minimum": null,
+        "maximum": null,
+        "units": "source-normalized; physical conversion not established",
+        "source": "outputs/preprocessing/prediction_input_contract.json"
+      }
+    },
+    {
+      "name": "hum",
+      "dtype": "float64",
+      "domain": {
+        "kind": "continuous_normalized_source_value",
+        "finite": true,
+        "minimum": null,
+        "maximum": null,
+        "units": "source-normalized; physical conversion not established",
+        "source": "outputs/preprocessing/prediction_input_contract.json"
+      }
+    },
+    {
+      "name": "windspeed",
+      "dtype": "float64",
+      "domain": {
+        "kind": "continuous_normalized_source_value",
+        "finite": true,
+        "minimum": null,
+        "maximum": null,
+        "units": "source-normalized; physical conversion not established",
+        "source": "outputs/preprocessing/prediction_input_contract.json"
+      }
+    }
+  ],
+  "parent_feature_count": 18,
+  "transformed_feature_count": 114,
+  "input_policy": {
+    "raw_input_count": 11,
+    "ordered_raw_features": [
+      {
+        "name": "season",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 1,
+          "maximum": 4,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "mnth",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 1,
+          "maximum": 12,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "hr",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 0,
+          "maximum": 23,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "holiday",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 0,
+          "maximum": 1,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "weekday",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 0,
+          "maximum": 6,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "workingday",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 0,
+          "maximum": 1,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "weathersit",
+        "dtype": "int64",
+        "domain": {
+          "kind": "integer_code",
+          "minimum": 1,
+          "maximum": 4,
+          "inclusive": true,
+          "source": "saved 9A categorical domain registry"
+        }
+      },
+      {
+        "name": "temp",
+        "dtype": "float64",
+        "domain": {
+          "kind": "continuous_normalized_source_value",
+          "finite": true,
+          "minimum": null,
+          "maximum": null,
+          "units": "source-normalized; physical conversion not established",
+          "source": "outputs/preprocessing/prediction_input_contract.json"
+        }
+      },
+      {
+        "name": "atemp",
+        "dtype": "float64",
+        "domain": {
+          "kind": "continuous_normalized_source_value",
+          "finite": true,
+          "minimum": null,
+          "maximum": null,
+          "units": "source-normalized; physical conversion not established",
+          "source": "outputs/preprocessing/prediction_input_contract.json"
+        }
+      },
+      {
+        "name": "hum",
+        "dtype": "float64",
+        "domain": {
+          "kind": "continuous_normalized_source_value",
+          "finite": true,
+          "minimum": null,
+          "maximum": null,
+          "units": "source-normalized; physical conversion not established",
+          "source": "outputs/preprocessing/prediction_input_contract.json"
+        }
+      },
+      {
+        "name": "windspeed",
+        "dtype": "float64",
+        "domain": {
+          "kind": "continuous_normalized_source_value",
+          "finite": true,
+          "minimum": null,
+          "maximum": null,
+          "units": "source-normalized; physical conversion not established",
+          "source": "outputs/preprocessing/prediction_input_contract.json"
+        }
+      }
+    ],
+    "required_order": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "missing_values": "reject",
+    "nonfinite_values": "reject",
+    "unknown_categorical_codes": "reject unless covered by the verified domains",
+    "unexpected_columns": "reject",
+    "input_clipping": "none"
+  },
+  "timestamp_policy": {
+    "timestamp_is_model_input": false,
+    "timestamp_is_separate_metadata": true,
+    "date_to_calendar_conversion": "requires group-confirmed calendar convention",
+    "join_by_row_position": false
+  },
+  "authorization": {
+    "model_loading_authorized": false,
+    "actual_demo_prediction_authorized": false,
+    "interactive_prediction_implemented": false
+  },
+  "source_references": [
+    "outputs/application/preparation/reconciliation/canonical_application_input_contract.json",
+    "outputs/application/model_evaluation/preparation/model_evaluation_source_allowlist.json",
+    "outputs/application/model_evaluation/step9f_handoff.json"
+  ],
+  "research_scope": "Washington D.C. UCI Bike Sharing 2011-2012; no transfer/operational validation"
+}

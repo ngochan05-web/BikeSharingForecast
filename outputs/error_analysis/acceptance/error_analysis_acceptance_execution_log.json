@@ -1,0 +1,38 @@
+{
+  "step": "8F",
+  "mode": "saved-artifact technical acceptance",
+  "research_fit": 0,
+  "research_predict": 0,
+  "model_deserialization": 0,
+  "dataset_access": 0,
+  "notebook_rerun": false,
+  "acceptance_check_counts": {
+    "PASS": 31,
+    "FAIL": 0,
+    "PENDING": 3
+  },
+  "technical_acceptance": "PASS",
+  "scope_note": "8C metadata-only access was authorized and closed before 8F; this step did not access the dataset.",
+  "full_pytest": {
+    "pytest_collected": 928,
+    "pytest_passed": 928,
+    "pytest_failed": 0,
+    "pytest_skipped": 0
+  },
+  "pip_check": {
+    "step": "8F",
+    "command": ".venv/Scripts/python.exe -m pip check",
+    "status": "PASS",
+    "exit_code": 0,
+    "output": "No broken requirements found."
+  },
+  "protected_sha256": {
+    "baseline_file_count": 1723,
+    "unchanged_count": 1720,
+    "allowed_changed_count": 3,
+    "unexpected_changed_count": 0,
+    "missing_count": 0,
+    "new_path_count": 22,
+    "status": "PASS"
+  }
+}

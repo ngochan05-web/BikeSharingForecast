@@ -1,0 +1,11 @@
+﻿check_id,status,evidence
+synthetic_input_schema,PASS,11 ordered raw columns; metadata separate; finite nonnegative target
+synthetic_train_validation_isolation,PASS,"unique row IDs/timestamps, train ends before validation, sets disjoint"
+eight_factory_freshness_cloneability,PASS,8 fresh cloneable factories; no fitted state shared
+unknown_category_handling,PASS,validation season/weather category unseen in synthetic train; encoder fitted on train only
+prediction_metrics_and_clipping,PASS,384 aligned rows; metrics recomputed unrounded
+checkpoint_round_trip,PASS,8 synthetic method checkpoints validated
+resume_without_refit,PASS,verified existing checkpoint branch skips fit/predict; covered by regression tests
+research_execution_guard,PASS,"Research execution denied; required authorization evidence missing/false: ['pipeline_handoff_valid', 'selection_policy_approved', 'candidate_eligibility_approved', 'evaluation_plan_confirmed', 'explicit_research_execution_authorized']"
+selection_helper_synthetic_only,PASS,synthetic_a
+academic_status,PASS,academic_acceptance remains false

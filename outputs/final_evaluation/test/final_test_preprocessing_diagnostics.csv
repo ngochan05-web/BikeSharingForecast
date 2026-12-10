@@ -1,0 +1,2 @@
+﻿method_id,scope,input_rows,raw_feature_count,engineered_feature_count,transformed_feature_count,matrix_type,matrix_dtype,matrix_finite,unknown_category_counts,feature_names_count,feature_name_alignment
+random_forest_reference,test_features_transform_only_no_fit_no_predict,3464,11,18,114,csr_matrix,float64,True,"{'season': 0, 'mnth': 0, 'hr': 0, 'weekday': 0, 'weathersit': 0, 'day_period': 0, 'hour_workingday': 0}",114,True

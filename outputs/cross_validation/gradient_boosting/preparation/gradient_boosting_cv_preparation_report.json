@@ -1,0 +1,333 @@
+{
+  "step": "7E.1",
+  "technical_preparation_status": "PASS",
+  "source_preflight": {
+    "handoff_ready": true,
+    "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+    "outer_train_rows": 10437,
+    "fold_count": 5,
+    "fold_validation_rows": [
+      1040,
+      1055,
+      1055,
+      1050,
+      1051
+    ],
+    "schema_candidate_count": 18,
+    "research_data_loaded": false,
+    "research_fit_calls": 0,
+    "research_predict_calls": 0
+  },
+  "random_forest_handoff": {
+    "ready_for_gradient_boosting_cv_preparation": true,
+    "execution_authorized": false
+  },
+  "random_forest_figure_provenance": {
+    "figure_count_expected": 20,
+    "figure_count_current": 20,
+    "missing_paths": [],
+    "tracked_path_count_in_7d4_snapshot": 0,
+    "paths_absent_from_7d4_snapshot": [
+      "outputs/cross_validation/random_forest/reporting/figures/01_candidate_mae_ranking.png",
+      "outputs/cross_validation/random_forest/reporting/figures/02_top5_candidate_comparison.png",
+      "outputs/cross_validation/random_forest/reporting/figures/03_reference_vs_tuned_metrics.png",
+      "outputs/cross_validation/random_forest/reporting/figures/04_cv_method_mae_comparison.png",
+      "outputs/cross_validation/random_forest/reporting/figures/05_cv_baseline_improvements.png",
+      "outputs/cross_validation/random_forest/reporting/figures/06_fold_mae_comparison.png",
+      "outputs/cross_validation/random_forest/reporting/figures/07_fold_rmse_comparison.png",
+      "outputs/cross_validation/random_forest/reporting/figures/08_fold_r2_comparison.png",
+      "outputs/cross_validation/random_forest/reporting/figures/09_fold_mae_improvements.png",
+      "outputs/cross_validation/random_forest/reporting/figures/10_cv_stability_comparison.png",
+      "outputs/cross_validation/random_forest/reporting/figures/11_hyperparameter_mae_summary.png",
+      "outputs/cross_validation/random_forest/reporting/figures/12_candidate_mae_vs_runtime.png",
+      "outputs/cross_validation/random_forest/reporting/figures/13_candidate_mae_vs_complexity.png",
+      "outputs/cross_validation/random_forest/reporting/figures/14_candidate_runtime_comparison.png",
+      "outputs/cross_validation/random_forest/reporting/figures/15_reference_vs_tuned_complexity.png",
+      "outputs/cross_validation/random_forest/reporting/figures/16_oof_actual_vs_predicted.png",
+      "outputs/cross_validation/random_forest/reporting/figures/17_oof_residual_distribution.png",
+      "outputs/cross_validation/random_forest/reporting/figures/18_oof_hourly_mae.png",
+      "outputs/cross_validation/random_forest/reporting/figures/19_oof_timeseries_comparison.png",
+      "outputs/cross_validation/random_forest/reporting/figures/20_reference_grouped_feature_importance.png"
+    ],
+    "all_current_hashes_match_7d5_before_and_after": true,
+    "all_current_hashes_match_7d5_manifest": true,
+    "finding": "7D.4 snapshot omitted these paths, so it provides no prior checksum comparison. Current 7D.5 before/after snapshots and manifest match the PNGs. Cause/time of generation before the 7D.5 baseline is not established."
+  },
+  "reference_configuration": {
+    "loss": "squared_error",
+    "learning_rate": 0.1,
+    "n_estimators": 100,
+    "subsample": 1.0,
+    "max_depth": 3,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": null,
+    "random_state": 42,
+    "n_iter_no_change": null
+  },
+  "synthetic": {
+    "fit_calls": 2,
+    "predict_calls": 2,
+    "fixtures": 2,
+    "checks_passed": 20,
+    "diagnostics": [
+      {
+        "fixture_id": "synthetic_fold_1",
+        "input_rows": 8,
+        "raw_columns": 11,
+        "engineered_columns": 18,
+        "transformed_columns": 44,
+        "matrix_type": "csr_matrix",
+        "dtype": "float64",
+        "unknown_category_rows": 8,
+        "finite_values": true,
+        "n_estimators_fitted": 6,
+        "estimators_shape": [
+          6,
+          1
+        ],
+        "n_features_in": 44,
+        "feature_importance_sum": 1.0,
+        "train_score_count": 6,
+        "stage_final_matches_full_prediction": true
+      },
+      {
+        "fixture_id": "synthetic_fold_2",
+        "input_rows": 8,
+        "raw_columns": 11,
+        "engineered_columns": 18,
+        "transformed_columns": 47,
+        "matrix_type": "csr_matrix",
+        "dtype": "float64",
+        "unknown_category_rows": 8,
+        "finite_values": true,
+        "n_estimators_fitted": 6,
+        "estimators_shape": [
+          6,
+          1
+        ],
+        "n_features_in": 47,
+        "feature_importance_sum": 1.0,
+        "train_score_count": 6,
+        "stage_final_matches_full_prediction": true
+      }
+    ]
+  },
+  "search_space_cardinality": 1944,
+  "candidate_count": 30,
+  "reference_candidate_id": "gb_cv_001",
+  "candidate_proposal_fingerprint": "1a38b2bacb91048603be396228ec5ce200558180914f9b2501c822cf845b6ac3",
+  "proposed_research_budget": {
+    "reference_fits": 5,
+    "tuning_candidate_fold_evaluations": 150,
+    "total_separate_fit_calls": 155,
+    "sequential": true,
+    "executed": false
+  },
+  "ranking_policy": [
+    "mean fold clipped MAE ascending",
+    "population SD MAE ascending",
+    "pooled OOF MAE ascending",
+    "candidate ID ascending"
+  ],
+  "ranking_policy_approved": false,
+  "baseline_and_model_reference_metrics": [
+    {
+      "method": "Global Mean",
+      "mean_fold_mae": 109.2829234807281,
+      "std_fold_mae": 10.659826377865304,
+      "mean_fold_rmse": 138.54632000979564,
+      "std_fold_rmse": 17.56179561987781,
+      "mean_fold_r2": -0.04290566883060944,
+      "std_fold_r2": 0.030874834060664998,
+      "pooled_oof_mae": 109.25537447906278,
+      "pooled_oof_rmse": 139.61285271419436,
+      "pooled_oof_r2": -0.016497895067388413,
+      "source": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "scope": "saved retrospective outer-train CV artifact; no new evaluation"
+    },
+    {
+      "method": "Hourly Mean",
+      "mean_fold_mae": 63.06759493880717,
+      "std_fold_mae": 5.533182530718018,
+      "mean_fold_rmse": 92.25063912813926,
+      "std_fold_rmse": 8.673455985147847,
+      "mean_fold_r2": 0.5316224312324141,
+      "std_fold_r2": 0.05001975104108827,
+      "pooled_oof_mae": 63.043438122272235,
+      "pooled_oof_rmse": 92.62601668452807,
+      "pooled_oof_r2": 0.5525735468842152,
+      "source": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "scope": "saved retrospective outer-train CV artifact; no new evaluation"
+    },
+    {
+      "method": "Hour × Workingday Mean",
+      "mean_fold_mae": 48.917016725237545,
+      "std_fold_mae": 8.64280763693375,
+      "mean_fold_rmse": 72.97068162974382,
+      "std_fold_rmse": 9.863127322982098,
+      "mean_fold_r2": 0.7066027544020398,
+      "std_fold_r2": 0.054544674412621015,
+      "pooled_oof_mae": 48.88074402434355,
+      "pooled_oof_rmse": 73.59302055360439,
+      "pooled_oof_r2": 0.7175582209689177,
+      "source": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+      "scope": "saved retrospective outer-train CV artifact; no new evaluation"
+    },
+    {
+      "method": "Linear Regression",
+      "mean_fold_mae": 53.5209494168937,
+      "std_fold_mae": 10.925864545091011,
+      "mean_fold_rmse": 73.27587439026922,
+      "std_fold_rmse": 12.982808449761798,
+      "mean_fold_r2": 0.7015314933819998,
+      "std_fold_r2": 0.08329331506644223,
+      "pooled_oof_mae": 53.51529905595496,
+      "pooled_oof_rmse": 74.40954301690547,
+      "pooled_oof_r2": 0.7112560082711701,
+      "source": "outputs/cross_validation/linear_regression/linear_cv_summary_metrics.csv",
+      "scope": "saved retrospective outer-train CV artifact; no new evaluation"
+    },
+    {
+      "method": "Random Forest Reference",
+      "mean_fold_mae": 48.19218133791957,
+      "std_fold_mae": 15.93214586966809,
+      "mean_fold_rmse": 72.59691968206326,
+      "std_fold_rmse": 20.026188085117045,
+      "mean_fold_r2": 0.6841902894289369,
+      "std_fold_r2": 0.16459982852850316,
+      "pooled_oof_mae": 48.21657141496858,
+      "pooled_oof_rmse": 75.32896263151005,
+      "pooled_oof_r2": 0.7040763637717167,
+      "source": "outputs/cross_validation/random_forest/reference/random_forest_reference_summary_metrics.csv",
+      "scope": "saved retrospective outer-train CV artifact; no new evaluation"
+    },
+    {
+      "method": "Random Forest Tuned",
+      "mean_fold_mae": 47.44063724553631,
+      "std_fold_mae": 16.231131092091523,
+      "mean_fold_rmse": 71.52862163394146,
+      "std_fold_rmse": 20.1823444039384,
+      "mean_fold_r2": 0.6926068449611235,
+      "std_fold_r2": 0.16589647285043496,
+      "pooled_oof_mae": 47.46103396178506,
+      "pooled_oof_rmse": 74.33718792447802,
+      "pooled_oof_r2": 0.7118172787676551,
+      "source": "outputs/cross_validation/random_forest/tuning/random_forest_tuning_summary_metrics.csv",
+      "scope": "saved retrospective outer-train CV artifact; no new evaluation"
+    }
+  ],
+  "hourly_mean_20pct_threshold": {
+    "reference_method": "Hourly Mean",
+    "metric": "mean_fold_mae",
+    "reference_value": 63.06759493880717,
+    "target_reduction_pct": 20.0,
+    "target_threshold": 50.45407595104574,
+    "pooled_oof_mae": 63.043438122272235,
+    "pooled_target_threshold": 50.43475049781779,
+    "source": "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+    "scope": "reference threshold only; no GB result exists"
+  },
+  "known_limitations": [
+    "Observed weather is historical, not verified forecast weather.",
+    "Gap=0 relies on the group's label availability assumption.",
+    "18 features are not final feature selection.",
+    "No GB research CV or tuning results exist.",
+    "Random Forest figure generation provenance before the 7D.5 baseline remains untracked."
+  ],
+  "pending_decisions": [
+    "Approve tuning proposal and ranking policy before 7E.2 execution.",
+    "Review academic interpretations and operational weather/label assumptions."
+  ],
+  "flags": {
+    "research_execution_authorized": false,
+    "gradient_boosting_reference_cv_started": false,
+    "gradient_boosting_tuning_started": false,
+    "gradient_boosting_tuning_plan_approved": false,
+    "outer_validation_evaluated": false,
+    "test_evaluated": false,
+    "final_model_selected": false,
+    "final_model_refitted": false,
+    "operational_readiness": false,
+    "academic_acceptance": false
+  },
+  "artifact_verification": {
+    "csv_count": 5,
+    "json_count": 6,
+    "csv_files": [
+      "gradient_boosting_cv_candidate_proposal.csv",
+      "gradient_boosting_cv_reference_metrics.csv",
+      "gradient_boosting_cv_serialization_checks.csv",
+      "gradient_boosting_cv_synthetic_checks.csv",
+      "gradient_boosting_cv_synthetic_diagnostics.csv"
+    ],
+    "json_files": [
+      "gradient_boosting_cv_checkpoint_contract.json",
+      "gradient_boosting_cv_pipeline_configuration.json",
+      "gradient_boosting_cv_preparation_report.json",
+      "gradient_boosting_cv_search_space.json",
+      "gradient_boosting_cv_tuning_proposal.json",
+      "step7e2_handoff.json"
+    ],
+    "strict_json": "PASS",
+    "nonempty_csv": "PASS",
+    "candidate_count": 30,
+    "candidate_unique_fingerprints": 30,
+    "reference_included": true,
+    "search_space_cardinality": 1944,
+    "synthetic_transformed_dimensions": [
+      44,
+      47
+    ]
+  },
+  "test_results": {
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+    "before_count": 532,
+    "after_count": 553,
+    "new_node_ids": 21,
+    "preserved_old_node_ids": 532,
+    "removed_node_ids": 0,
+    "passed": 553,
+    "failed": 0,
+    "skipped": 0,
+    "status": "PASS",
+    "inventory": "outputs/verification/gradient_boosting_cv_7e1_test_inventory.json"
+  },
+  "pip_check": {
+    "command": ".\\.venv\\Scripts\\python.exe -m pip check",
+    "status": "PASS",
+    "output": "No broken requirements found."
+  },
+  "protected_sha256": {
+    "before": "outputs/verification/gradient_boosting_cv_7e1_protected_sha256_before.json",
+    "after": "outputs/verification/gradient_boosting_cv_7e1_protected_sha256_after.json",
+    "protected_count": 684,
+    "unchanged_count": 680,
+    "changed_allowed": [
+      "README.md",
+      "docs/AI_USAGE.md",
+      "docs/project_progress.md",
+      "docs/temporal_cross_validation.md"
+    ],
+    "changed_outside_scope": [],
+    "missing_paths": [],
+    "status": "PASS"
+  },
+  "source_reference_configuration": {
+    "saved_report": "outputs/models/gradient_boosting/gradient_boosting_training_report.json",
+    "explicit_parameters": {
+      "loss": "squared_error",
+      "learning_rate": 0.1,
+      "n_estimators": 100,
+      "subsample": 1.0,
+      "max_depth": 3,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "max_features": null,
+      "random_state": 42,
+      "n_iter_no_change": null
+    },
+    "match": "PASS"
+  },
+  "final_preparation_status": "PASS"
+}

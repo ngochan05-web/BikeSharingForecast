@@ -1,0 +1,7 @@
+method,validation_mae,validation_rmse,validation_r2,mae_rank,rmse_rank,r2_rank,initial_validation_rank,ranking_scope,handoff_status
+Random Forest,90.0988948150278,123.33556735604701,0.6729442739054752,1,1,1,1,"initial validation; descriptive; primary ordering MAE ascending, ties by method name",PENDING
+Gradient Boosting,96.25152928218053,131.5861640671557,0.6277235714746576,2,2,2,2,"initial validation; descriptive; primary ordering MAE ascending, ties by method name",PENDING
+Linear Regression,103.49065022977514,142.39452400857797,0.5640550394774899,3,3,3,3,"initial validation; descriptive; primary ordering MAE ascending, ties by method name",technical handoff exists; group review remains
+Hour × Workingday Mean,125.8426423551082,169.8010812030036,0.3800937888278436,4,4,4,4,"initial validation; descriptive; primary ordering MAE ascending, ties by method name",baseline reference
+Hourly Mean,134.10333654150375,187.72719119999326,0.2422962272157584,5,5,5,5,"initial validation; descriptive; primary ordering MAE ascending, ties by method name",baseline reference
+Global Mean,187.74684218016552,246.49053941709215,-0.30630802758859743,6,6,6,6,"initial validation; descriptive; primary ordering MAE ascending, ties by method name",baseline reference

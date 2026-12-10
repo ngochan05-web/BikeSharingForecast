@@ -1,0 +1,8 @@
+{
+  "selected_method_id": "random_forest_reference",
+  "runner_up_method_id": "random_forest_tuned",
+  "top_two_clipped_mae_absolute_difference": 0.049866733755038695,
+  "scope": "Outer Validation",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "status": "PASS"
+}

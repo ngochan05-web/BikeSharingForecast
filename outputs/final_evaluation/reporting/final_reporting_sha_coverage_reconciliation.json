@@ -1,0 +1,12 @@
+{
+  "source": "outputs/verification/final_evaluation_7g4_protected_sha256_after.json",
+  "classification": "historical_coverage_limitation_reconciled_forward",
+  "historical_sha_before_unavailable": 2,
+  "historical_paths": [
+    "outputs/verification/final_model_selection_7f4_protected_sha256_after.json",
+    "outputs/verification/final_model_selection_7f5_protected_sha256_after.json"
+  ],
+  "7g5_before_inventory_includes_current_hashes": true,
+  "historical_snapshots_modified": false,
+  "note": "No historical digest is invented. Both current files are included in the new 7G.5 before inventory and protected from this step onward."
+}

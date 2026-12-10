@@ -1,0 +1,5 @@
+page,verification_type,status,evidence
+Dashboard,AppTest rendering,PASS,Page render tests and complete route navigation passed.
+Dataset,AppTest rendering,PASS,Page render tests and complete route navigation passed.
+Data Analytics,AppTest rendering,PASS,Page render tests and complete route navigation passed.
+Dashboard/Dataset/Data Analytics,Browser visual inspection,PENDING,Browser host unavailable; no screenshot was fabricated.

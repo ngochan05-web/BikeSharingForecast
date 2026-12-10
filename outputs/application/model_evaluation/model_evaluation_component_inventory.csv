@@ -1,0 +1,10 @@
+﻿component,status,source_ids
+Overview KPIs,PASS,canonical Final Test/configuration/selection summaries
+Baseline and initial models,PASS_WITH_ACADEMIC_REVIEW_PENDING,"baseline_metrics, initial_model_metrics, initial_model_report"
+Temporal CV,PASS,baseline/RF/GB aggregate CV summaries
+Hyperparameter tuning,PASS,RF/GB candidate summary and reports
+Final selection and lock,PASS,"selection decision, comparison, configuration lock"
+Final Test,PASS,canonical aggregate metrics
+Error Analysis,PASS,aggregate residual and group summaries
+Feature Importance,PASS,saved MDI tables
+Accepted figures,PASS,checksum-pinned PNGs

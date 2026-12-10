@@ -1,0 +1,48 @@
+﻿check_id,check,status,blocking,evidence
+ANA-01,Valid 9D.2 handoff,PASS,False,step9d3_handoff.json reports Dataset technical acceptance and readiness true
+ANA-02,Accepted EDA content sources checksum/schema verified,PASS,False,36 allowlisted sources verified against pre-edit snapshot
+ANA-03,Train-only scope verified,PASS,False,10437 rows ? 2011-01-01 00:00:00 to 2012-03-15 23:00:00
+ANA-04,EDA KPI source values verified,PASS,False,target statistics and hourly aggregates from saved Train-only tables
+ANA-05,Target distribution integrated,PASS,False,saved target table and original figure 01
+ANA-06,Hourly demand integrated,PASS,False,24 saved hourly rows; chart from aggregate table
+ANA-07,Calendar and monthly/seasonal aggregates integrated,PASS,False,"saved monthly, season, weekday and day-type aggregates"
+ANA-08,Weather analysis and small-group warning integrated,PASS,False,category 4 n=3; warning threshold used in UI
+ANA-09,Normalized environmental values preserved,PASS,False,saved bins shown without physical-unit conversion
+ANA-10,Pearson matrix verified,PASS,False,finite symmetric matrix and saved source checksum
+ANA-11,Spearman matrix verified,PASS,False,finite symmetric matrix and saved source checksum
+ANA-12,Historical/final feature schemas distinguished,PASS,False,"11 raw, 18 final parent, 114 transformed; historical 20"
+ANA-13,Feature evidence integrated,PASS,False,24 accepted entries retained
+ANA-14,Student-owned observations preserved,PASS,False,12 rows; blank/unapproved fields not filled by app
+ANA-15,Saved figure inventory verified,PASS,False,"12 original PNGs checksum, format, dimensions verified; all selectable"
+ANA-16,Interactive charts rendered,PASS,False,7 Plotly chart elements verified through AppTest
+ANA-17,Research questions mapped to evidence scope,PASS,False,descriptive vs predictive/operational questions explicitly distinguished
+ANA-18,Research limitations and provenance visible,PASS,False,limitation/provenance expanders and source table present
+ANA-19,Invalid/missing source fails closed,PASS,False,"allowlist, traversal, digest and PNG metadata regression checks pass"
+ANA-20,Dashboard regression suite,PASS,False,"existing suite included in 1,044 passing pytest items"
+ANA-21,Dataset regression suite,PASS,False,"existing suite included in 1,044 passing pytest items"
+ANA-22,Seven-page navigation registry preserved,PASS,False,7 registered pages; no registry modification
+ANA-23,Streamlit startup verified,PASS,False,local server started at 127.0.0.1:8501 and stopped after check
+ANA-24,Data Analytics render verified,PASS,False,"AppTest has no exception; 6 tabs, 7 charts, 12 gallery options"
+ANA-25,Actual model deserialization remains zero,PASS,False,no model service/loader imported or called
+ANA-26,Actual demo prediction remains zero,PASS,False,no prediction call
+ANA-27,Research fit/predict/refit remain zero,PASS,False,no research estimator calls
+ANA-28,Standalone preprocessing transform remains zero,PASS,False,no transform execution
+ANA-29,Research dataset access remains zero,PASS,False,raw/processed dataset paths excluded
+ANA-30,Dataset hashing remains zero,PASS,False,raw/processed dataset files not opened or hashed
+ANA-31,Research EDA execution remains zero,PASS,False,EDA module/notebook not run
+ANA-32,Research statistics recomputation remains zero,PASS,False,only saved aggregate values used
+ANA-33,External API calls remain zero,PASS,False,no network/API calls
+ANA-34,New regression tests pass,PASS,False,12/12 new tests pass
+ANA-35,Full pytest suite passes,PASS,False,"1,044 passed; 0 failed; 0 skipped"
+ANA-36,"1,032 pre-existing node IDs preserved",PASS,False,"current 1,044 collection = 1,032 prior + 12 added; no old tests removed or renamed"
+ANA-37,pip check passes,PASS,False,No broken requirements found
+ANA-38,Protected SHA-256 verification,PASS,False,"all 1,973 baseline paths checked after implementation"
+ANA-39,Academic acceptance remains false,PASS,False,not asserted by technical checks
+ANA-40,Operational readiness remains false,PASS,False,not asserted by technical checks
+ANA-41,Browser screenshot and visual inspection,PENDING,False,CUA browser access host unavailable; screenshot count 0; AppTest is not a browser screenshot
+ANA-42,Responsive viewport matrix,PENDING,False,Desktop/tablet/mobile viewport measurements were not available
+ANA-43,Browser navigation round trip,PENDING,False,Navigation registry preserved; browser interaction could not be exercised
+ANA-44,Pandas runtime matches requirements pin,PENDING,False,runtime 3.1.1 vs requirements pandas==3.0.6; no environment change
+ANA-45,Historical dataset source-count discrepancy reconciled,PENDING,False,"9D.2 preserves 17,379/17,389 discrepancy; dataset not reopened"
+ANA-46,Four inherited provenance limitations resolved,PENDING,False,carried forward unchanged: historical_step7_digest_gap; gradient_boosting_temporary_log_provenance; dataset_fresh_sha_not_reverified; historical_scipy_version_not_recorded_in_sidecar
+ANA-47,Daily per-date artifact content access stayed within 9D.3 scope,FAIL,True,A preliminary generic schema probe read the first 2 rows before the daily table was excluded. The final Analytics service allowlist excludes the file and no later content reads occurred.

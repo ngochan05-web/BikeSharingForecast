@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "identity_fields": [
+    "candidate_id",
+    "fold_id",
+    "row_identifier",
+    "positional_index",
+    "dataframe_index"
+  ],
+  "time_fields": [
+    "timestamp",
+    "forecast_origin",
+    "forecast_hour_index"
+  ],
+  "timestamp_source": "confirmed fold membership or typed datetime metadata; never integer position",
+  "required_provenance": [
+    "configuration_fingerprint",
+    "dataset_fingerprint",
+    "cv_contract_fingerprint",
+    "candidate_proposal_fingerprint",
+    "attempt_id"
+  ],
+  "payload_fields": [
+    "actual",
+    "raw_prediction",
+    "clipped_prediction",
+    "fold_metrics",
+    "prediction_diagnostics",
+    "preprocessing_diagnostics",
+    "runtime",
+    "model_complexity",
+    "checkpoint_sha256"
+  ],
+  "write_policy": "atomic create; no silent overwrite; verify embedded digest and all provenance on resume; complete only after validation",
+  "resource_policy": "sequential candidate-fold execution; no n_jobs; no nested parallelism"
+}

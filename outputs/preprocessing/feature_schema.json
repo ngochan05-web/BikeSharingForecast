@@ -1,0 +1,125 @@
+{
+  "dataset_name": "UCI Bike Sharing Dataset — hour.csv",
+  "target_column": "cnt",
+  "raw_feature_columns": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "categorical_features": [
+    "season",
+    "mnth",
+    "hr",
+    "weekday",
+    "weathersit"
+  ],
+  "binary_features": [
+    "holiday",
+    "workingday"
+  ],
+  "numerical_features": [
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "metadata_columns": [
+    "instant",
+    "dteday",
+    "timestamp"
+  ],
+  "excluded_columns": [
+    "cnt",
+    "casual",
+    "registered",
+    "instant",
+    "yr"
+  ],
+  "exclusion_reasons": {
+    "cnt": "Biến mục tiêu; không đưa vào X.",
+    "casual": "Thành phần trực tiếp của cnt; gây rò rỉ mục tiêu.",
+    "registered": "Thành phần trực tiếp của cnt; gây rò rỉ mục tiêu.",
+    "instant": "Mã định danh bản ghi, không phải đặc trưng nghiệp vụ.",
+    "yr": "Mã năm nhị phân 2011–2012; không ngoại suy trực tiếp sang 2026–2028.",
+    "dteday/timestamp": "Metadata quản lý/thứ tự; chỉ dùng dẫn xuất lịch, không đưa datetime thô vào X."
+  },
+  "feature_availability": {
+    "calendar_features": {
+      "columns": [
+        "mnth",
+        "hr",
+        "weekday",
+        "holiday",
+        "workingday",
+        "season"
+      ],
+      "availability": "Có thể biết trước từ timestamp và lịch phù hợp Washington D.C.; cách ánh xạ season còn cần nhóm kiểm tra."
+    },
+    "weather_features": {
+      "columns": [
+        "weathersit",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed"
+      ],
+      "availability": "Dữ liệu UCI là quan sát lịch sử; dự báo vận hành cần dự báo thời tiết hoặc kịch bản có sẵn tại thời điểm dự đoán."
+    }
+  },
+  "expected_dtypes": {
+    "instant": "int64",
+    "dteday": "datetime64[us]",
+    "season": "int64",
+    "yr": "int64",
+    "mnth": "int64",
+    "hr": "int64",
+    "holiday": "int64",
+    "weekday": "int64",
+    "workingday": "int64",
+    "weathersit": "int64",
+    "temp": "float64",
+    "atemp": "float64",
+    "hum": "float64",
+    "windspeed": "float64",
+    "casual": "int64",
+    "registered": "int64",
+    "cnt": "int64",
+    "timestamp": "datetime64[us]"
+  },
+  "feature_order": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "candidate_engineered_features": [
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "is_morning_rush",
+    "is_evening_rush",
+    "is_rush_hour",
+    "day_period",
+    "hr_workingday_interaction"
+  ],
+  "review_status": "pending_student_review",
+  "student_decision": "",
+  "encoding_or_scaling_applied": false
+}

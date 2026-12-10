@@ -1,0 +1,70 @@
+{
+  "step": "9D.4",
+  "recorded_at_utc": "2026-12-08T21:33:31.713653+00:00",
+  "pytest": {
+    "baseline_node_ids": 1069,
+    "final_node_ids": 1075,
+    "preserved": 1069,
+    "removed": 0,
+    "added": 6,
+    "passed": 1075,
+    "failed": 0,
+    "skipped": 0,
+    "full_command": ".venv\\Scripts\\python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider",
+    "full_log": "outputs/verification/application_9d4_pytest_full.log",
+    "inventory": "outputs/verification/application_9d4_test_inventory.json"
+  },
+  "targeted_runs": {
+    "previous_page_suite": {
+      "passed": 83,
+      "failed": 0
+    },
+    "final_integration_module": {
+      "passed": 6,
+      "failed": 0
+    },
+    "note": "Initial authoring attempts exposed three incorrect test expectations; assertions were corrected to match saved scope field, formatted metadata discrepancy, and rendered Dashboard title. Final focused and full runs passed."
+  },
+  "pip_check": {
+    "status": "PASS",
+    "output": "No broken requirements found."
+  },
+  "streamlit_runtime": {
+    "startup_attempts": 1,
+    "successful_startups": 1,
+    "address": "127.0.0.1:8501",
+    "url": "http://127.0.0.1:8501",
+    "health_check_status": 200,
+    "server_stopped": true,
+    "startup_exception": false
+  },
+  "browser": {
+    "inventory_attempts": 1,
+    "host_status": "UNAVAILABLE",
+    "error": "Browser access host unavailable",
+    "browser_navigation_verified": false,
+    "screenshots_saved": 0,
+    "viewport_matrix_verified": false
+  },
+  "execution_counters": {
+    "actual_model_deserialization": 0,
+    "actual_demo_prediction": 0,
+    "research_fit": 0,
+    "research_predict": 0,
+    "research_refit": 0,
+    "preprocessing_transform": 0,
+    "raw_dataset_access": 0,
+    "raw_dataset_hashing": 0,
+    "processed_dataset_access": 0,
+    "processed_dataset_hashing": 0,
+    "restricted_artifact_access": 0,
+    "restricted_artifact_hashing": 0,
+    "daily_demand_csv_access": 0,
+    "daily_demand_csv_hashing": 0,
+    "research_eda_execution": 0,
+    "figure_regeneration": 0,
+    "research_statistics_recomputation": 0,
+    "external_api_calls": 0
+  },
+  "note": "Counters refer only to 9D.4. Approved summary artifacts were read through application services/tests; their individual read calls were not aggregated into one counter."
+}

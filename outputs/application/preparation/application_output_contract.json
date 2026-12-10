@@ -1,0 +1,18 @@
+{
+  "columns": [
+    "timestamp",
+    "forecast_origin",
+    "forecast_hour_index",
+    "method_id",
+    "configuration_fingerprint",
+    "raw_prediction",
+    "clipped_prediction",
+    "weather_source_or_scenario",
+    "assumption_label"
+  ],
+  "prediction_policy": "clipped_prediction=max(0, raw_prediction); retain raw values; no rounding in calculations.",
+  "identity": "Timestamp and row/hour identity must be carried explicitly; never join by row position.",
+  "target_definition": "System-wide hourly bicycle rentals (cnt), not bikes in stock or station-level demand.",
+  "export": "CSV only to outputs/application/exports (or a user-selected noncanonical destination after review); never overwrite canonical research artifacts.",
+  "no_actual_target_in_prediction_output": true
+}

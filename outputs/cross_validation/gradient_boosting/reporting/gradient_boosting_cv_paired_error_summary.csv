@@ -1,0 +1,3 @@
+﻿comparison_method,n,mean_absolute_error_difference,gb_better_rows,comparison_better_rows,ties
+GB Reference,5251,-2.6948185471512183,2846,2219,186
+RF Tuned,5251,0.03363788575196868,2289,2962,0

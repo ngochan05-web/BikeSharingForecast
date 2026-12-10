@@ -1,0 +1,6 @@
+﻿stage,status,check_count,pending_nonblocking_count,blocking_failure_count,evidence
+8A,PASS,1,0,0,"Stage-specific saved checks and handoff artifacts verified; pending=0, fail=0"
+8B,PASS,1,2,0,"Stage-specific saved checks and handoff artifacts verified; pending=2, fail=0"
+8C,PASS,3,0,0,"Stage-specific saved checks and handoff artifacts verified; pending=0, fail=0"
+8D,PASS,2,0,0,"Stage-specific saved checks and handoff artifacts verified; pending=0, fail=0"
+8E,PASS,3,3,0,"Stage-specific saved checks and handoff artifacts verified; pending=3, fail=0"

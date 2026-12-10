@@ -1,0 +1,158 @@
+{
+  "confirmed_schema_reference": "outputs/cross_validation/cv_feature_schema_confirmed.json",
+  "confirmed_temporal_contract_reference": "outputs/cross_validation/temporal_cv_contract_confirmed.json",
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "outer_temporal_boundaries": {
+    "train": {
+      "start": "2011-01-01 00:00:00",
+      "end": "2012-03-15 23:00:00",
+      "start_date": "2011-01-01",
+      "end_date": "2012-03-15",
+      "row_count": 10437,
+      "actual_ratio": 0.6005523908165027
+    },
+    "validation": {
+      "start": "2012-03-16 00:00:00",
+      "end": "2012-08-07 23:00:00",
+      "start_date": "2012-03-16",
+      "end_date": "2012-08-07",
+      "row_count": 3478,
+      "actual_ratio": 0.2001265895621152
+    },
+    "test": {
+      "start": "2012-08-08 00:00:00",
+      "end": "2012-12-31 23:00:00",
+      "start_date": "2012-08-08",
+      "end_date": "2012-12-31",
+      "row_count": 3464,
+      "actual_ratio": 0.19932101962138213
+    }
+  },
+  "fold_count": 5,
+  "gap_hours": 0,
+  "forecast_origin_schedule": {
+    "origin_time": "00:00 on each validation calendar day",
+    "issued_predictions_per_origin": 24,
+    "missing_actual_hours": "Do not impute or score missing actuals; score only observed target timestamps.",
+    "confirmation_source": "group follow-up response for Step 7A.1"
+  },
+  "forecast_mode": "fixed-origin 24-hour operational target; each origin issues 24 consecutive hourly predictions.",
+  "forecast_horizon_hours": 24,
+  "raw_input_features": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "derived_features": [
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "day_period",
+    "hour_workingday"
+  ],
+  "candidate_features": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "day_period",
+    "hour_workingday"
+  ],
+  "feature_groups": {
+    "categorical": [
+      "season",
+      "mnth",
+      "hr",
+      "weekday",
+      "weathersit",
+      "day_period",
+      "hour_workingday"
+    ],
+    "binary": [
+      "holiday",
+      "workingday",
+      "is_weekend"
+    ],
+    "numerical": [
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos"
+    ]
+  },
+  "excluded_features": [
+    "is_rush_hour",
+    "is_nonworking_peak"
+  ],
+  "linear_preprocessing": {
+    "one_hot_encoder": {
+      "handle_unknown": "ignore",
+      "drop": null,
+      "dtype": "float64",
+      "sparse_output": true
+    },
+    "numeric": {
+      "transformer": "StandardScaler",
+      "with_mean": true,
+      "with_std": true
+    },
+    "binary": "passthrough",
+    "remainder": "drop",
+    "sparse_threshold": 1.0
+  },
+  "tree_preprocessing": {
+    "one_hot_encoder": {
+      "handle_unknown": "ignore",
+      "drop": null,
+      "dtype": "float64",
+      "sparse_output": true
+    },
+    "numeric": "passthrough",
+    "binary": "passthrough",
+    "remainder": "drop",
+    "sparse_threshold": 1.0
+  },
+  "linear_regression": {
+    "fit_intercept": true,
+    "positive": false
+  },
+  "linear_estimator_parameters_actual": {
+    "copy_X": true,
+    "fit_intercept": true,
+    "n_jobs": null,
+    "positive": false,
+    "tol": 1e-06
+  },
+  "fold_local_fit_policy": "Fresh complete Pipeline.fit(X_fold_train, y_fold_train); validation only transformed/predicted.",
+  "random_state": 42,
+  "python_version": "3.13.7",
+  "scikit_learn_version": "1.9.1",
+  "transformed_dimension_policy": "Learned from each fold's train categories; dimension can vary by fold.",
+  "synthetic_fixtures_only": true
+}

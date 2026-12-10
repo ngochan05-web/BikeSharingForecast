@@ -1,0 +1,8 @@
+﻿step,acceptance_artifact,handoff,technical_status,academic_status,limitation
+7A,outputs/cross_validation/temporal_cv_design_report.json,outputs/cross_validation/step7b_handoff_confirmed.json,EVIDENCE_AVAILABLE,PENDING,Summarized from saved prior-step artifacts; no experiments rerun.
+7B,outputs/cross_validation/baselines/baseline_cv_report.json,outputs/cross_validation/baselines/step7c_handoff.json,EVIDENCE_AVAILABLE,PENDING,Summarized from saved prior-step artifacts; no experiments rerun.
+7C,outputs/cross_validation/linear_regression/linear_cv_final_report.json,outputs/cross_validation/linear_regression/step7d_handoff.json,EVIDENCE_AVAILABLE,PENDING,Summarized from saved prior-step artifacts; no experiments rerun.
+7D,outputs/cross_validation/random_forest/acceptance/random_forest_cv_final_report.json,outputs/cross_validation/random_forest/acceptance/step7e_handoff.json,EVIDENCE_AVAILABLE,PENDING,Summarized from saved prior-step artifacts; no experiments rerun.
+7E,outputs/cross_validation/gradient_boosting/acceptance/gradient_boosting_cv_final_report.json,outputs/cross_validation/gradient_boosting/acceptance/step7f_handoff.json,EVIDENCE_AVAILABLE,PENDING,Summarized from saved prior-step artifacts; no experiments rerun.
+7F,outputs/model_selection/acceptance/final_model_selection_acceptance_report.json,outputs/model_selection/acceptance/step7g_handoff.json,EVIDENCE_AVAILABLE,PENDING,Summarized from saved prior-step artifacts; no experiments rerun.
+7G,outputs/final_evaluation/reporting/final_evaluation_reporting_report.json,outputs/final_evaluation/reporting/step7g6_handoff.json,EVIDENCE_AVAILABLE,PENDING,Summarized from saved prior-step artifacts; no experiments rerun.

@@ -1,0 +1,31 @@
+{
+  "step": "8E handoff",
+  "source_step": "8D",
+  "technical_acceptance": "PASS",
+  "residual_analysis_complete": true,
+  "grouped_error_analysis_complete": true,
+  "feature_importance_analysis_complete": true,
+  "feature_importance_provenance_verified": true,
+  "transformed_feature_alignment_verified": true,
+  "grouped_feature_importance_verified": true,
+  "feature_family_importance_verified": true,
+  "model_interpretation_complete": true,
+  "model_interpretation_visualization_complete": true,
+  "model_interpretation_notebook_verified": true,
+  "canonical_final_test_metrics_preserved": true,
+  "ready_for_limitations_and_practical_applications_preparation": true,
+  "limitations_and_practical_applications_complete": false,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "research_dataset_access_authorized": false,
+  "metadata_only_access_authorized": false,
+  "research_model_deserialization_authorized": false,
+  "model_selection_reopened": false,
+  "test_evaluation_reopened": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "pending_provenance": [
+    "Historical Step 7 SHA before-digest limitation",
+    "Gradient Boosting temporary-log provenance remains PENDING"
+  ]
+}

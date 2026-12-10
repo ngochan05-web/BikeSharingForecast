@@ -1,0 +1,12 @@
+{
+  "authorization_type": "final_test_evaluation",
+  "authorized": false,
+  "prerequisites": [
+    "accepted final refit checkpoint",
+    "configuration fingerprint verified",
+    "pipeline and baseline artifact integrity verified",
+    "protocol locked",
+    "explicit group authorization"
+  ],
+  "target_accessed": false
+}

@@ -1,0 +1,38 @@
+{
+  "status": "confirmed_for_step_7f3_only",
+  "source": "Current user request: BƯỚC 7F.3, section 3; authorization is limited to this step's eight method evaluations.",
+  "candidate_methods": [
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean",
+    "linear_regression_cv",
+    "random_forest_reference",
+    "random_forest_tuned",
+    "gradient_boosting_reference",
+    "gradient_boosting_tuned"
+  ],
+  "all_eight_eligible_for_step_7f4_consideration": true,
+  "baselines_may_be_considered_as_final_alternatives": true,
+  "primary_metric": "clipped MAE ascending",
+  "secondary_metric": "clipped RMSE ascending",
+  "tertiary_metric": "clipped R2 descending when defined",
+  "numeric_tolerance": {
+    "rtol": 1e-10,
+    "atol": 1e-10,
+    "meaning": "floating point tie detection only"
+  },
+  "remaining_tie": "group_review_required",
+  "no_tie_break_by_cv_sd_or_method_id": true,
+  "cv_sd_runtime_complexity_interpretability": "supplementary evidence only",
+  "weighted_composite_score": false,
+  "practical_equivalence_margin": false,
+  "clipping": "maximum(raw_prediction, 0)",
+  "round_before_metric": false,
+  "random_state": 42,
+  "success_criterion": "at least 20% MAE reduction versus Hourly Mean fitted on outer-train",
+  "no_tuning_on_outer_validation": true,
+  "outer_test_access": false,
+  "final_model_selection_in_7f3": false,
+  "academic_acceptance": false,
+  "fingerprint": "6e5c1d28fc9ef966c5d16bb2498133dcc359cc1bd967719a740058cae66c34ab"
+}

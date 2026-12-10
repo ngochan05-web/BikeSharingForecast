@@ -1,0 +1,14 @@
+check_id,check_category,check_description,expected_condition,actual_result,evidence_reference,status,limitation
+splits_conserved,temporal_split,Tổng các split bằng số dòng cleaned,True,True,outputs/preprocessing/split_summary.csv,passed,Validation/test chỉ được transform để xác thực schema; không dùng target hoặc metric.
+splits_chronological,temporal_split,"Các khoảng thời gian đúng thứ tự, không chồng lấn",True,True,outputs/eda/eda_scope.json,passed,Validation/test chỉ được transform để xác thực schema; không dùng target hoặc metric.
+reconstruction,temporal_split,Ghép lại các split tái tạo cleaned source,True,True,src/data_splitting.validate_data_splits,passed,Validation/test chỉ được transform để xác thực schema; không dùng target hoặc metric.
+feature_counts,feature_schema,11 raw + 9 derived = 20 candidates,11/9/20,11/9/20,outputs/preprocessing/engineered_feature_schema.json,passed,Validation/test chỉ được transform để xác thực schema; không dùng target hoặc metric.
+feature_groups,feature_schema,"Ba nhóm bao phủ đủ, không giao nhau",True,True,outputs/preprocessing/engineered_feature_schema.json,passed,Validation/test chỉ được transform để xác thực schema; không dùng target hoặc metric.
+leakage_columns,data_leakage,Cột cấm không xuất hiện trong feature schema,True,True,outputs/preprocessing/feature_schema.json,passed,Validation/test chỉ được transform để xác thực schema; không dùng target hoặc metric.
+part_d_artifacts,artifact_completeness,16 báo cáo A-D và 6 PNG đọc được,22,22,outputs/preprocessing/preparation_artifact_manifest.csv,passed,Validation/test chỉ được transform để xác thực schema; không dùng target hoặc metric.
+linear_train_transform,pipeline,Transform có shape đúng và giữ hàng,True,True,10437x116,passed,Validation/test chỉ được transform để xác thực schema; không dùng target hoặc metric.
+linear_validation_transform,pipeline,Transform có shape đúng và giữ hàng,True,True,3478x116,passed,Validation/test chỉ được transform để xác thực schema; không dùng target hoặc metric.
+linear_test_transform,pipeline,Transform có shape đúng và giữ hàng,True,True,3464x116,passed,Validation/test chỉ được transform để xác thực schema; không dùng target hoặc metric.
+tree_train_transform,pipeline,Transform có shape đúng và giữ hàng,True,True,10437x116,passed,Validation/test chỉ được transform để xác thực schema; không dùng target hoặc metric.
+tree_validation_transform,pipeline,Transform có shape đúng và giữ hàng,True,True,3478x116,passed,Validation/test chỉ được transform để xác thực schema; không dùng target hoặc metric.
+tree_test_transform,pipeline,Transform có shape đúng và giữ hàng,True,True,3464x116,passed,Validation/test chỉ được transform để xác thực schema; không dùng target hoặc metric.

@@ -1,0 +1,79 @@
+{
+  "step": "8C",
+  "confirmation_status": "CONFIRMED_BY_USER",
+  "source": "explicit user reply in the current conversation",
+  "scope": "the user's current confirmation of the Step 8C protocol decisions and narrowly scoped metadata access",
+  "methods": [
+    "random_forest_reference",
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean"
+  ],
+  "residual_definition": "actual - clipped_prediction",
+  "metrics": [
+    "MAE",
+    "RMSE",
+    "R2",
+    "Bias",
+    "MedianAE",
+    "WAPE",
+    "P90",
+    "P95",
+    "maximum_absolute_error",
+    "under/overprediction rates"
+  ],
+  "small_group_warning": "1..29 observations; do not imply significance",
+  "peak_windows_source": "outer-train EDA; unchanged",
+  "metadata_access_authorization": {
+    "step": "8C",
+    "authorization_status": "AUTHORIZED",
+    "confirmation_source": "Explicit user reply in chat, current Step 8C request",
+    "confirmed_scope": "metadata-only access for exactly the 3,464 locked Final Test row identities",
+    "source_path": "data/processed/hour_cleaned.csv",
+    "columns": [
+      "instant",
+      "dteday",
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "row_scope": "exact locked Final Test row_identifier + timestamp identities",
+    "join_keys": [
+      "row_identifier",
+      "timestamp"
+    ],
+    "target_columns_accessed": false,
+    "forbidden_columns": [
+      "cnt",
+      "casual",
+      "registered"
+    ],
+    "research_fit_authorized": false,
+    "research_predict_authorized": false,
+    "refit_authorized": false,
+    "tuning_authorized": false,
+    "dataset_fingerprint_before_access": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+    "physical_csv_scan_may_be_chunked": true,
+    "materialize_only_matched_metadata_rows": true,
+    "final_test_membership_must_remain_locked": true,
+    "academic_acceptance": false,
+    "operational_readiness": false
+  },
+  "environment_bin_confirmation": "not supplied; continuous normalized variables are used; no fixed bins applied",
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "refit_authorized": false,
+  "tuning_authorized": false,
+  "model_selection_reopened": false,
+  "test_evaluation_reopened": false,
+  "academic_acceptance": false,
+  "operational_readiness": false
+}

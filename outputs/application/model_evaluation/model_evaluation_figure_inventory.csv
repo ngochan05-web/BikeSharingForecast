@@ -1,0 +1,7 @@
+﻿source_id,relative_path,scope,checksum_verification,provenance
+figure_final_mae,outputs/final_evaluation/reporting/figures/01_final_test_mae_comparison.png,final_test,PASS,"[{""manifest_path"": ""outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv"", ""status"": ""PASS""}]"
+figure_final_rmse,outputs/final_evaluation/reporting/figures/02_final_test_rmse_comparison.png,final_test,PASS,"[{""manifest_path"": ""outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv"", ""status"": ""PASS""}]"
+figure_final_r2,outputs/final_evaluation/reporting/figures/03_final_test_r2_comparison.png,final_test,PASS,"[{""manifest_path"": ""outputs/final_evaluation/reporting/final_reporting_artifact_manifest.csv"", ""status"": ""PASS""}]"
+figure_residual_hist,outputs/error_analysis/residual/figures/01_residual_histogram.png,error,PASS,"[{""manifest_path"": ""outputs/error_analysis/residual/residual_analysis_artifact_manifest.csv"", ""status"": ""verified; Step 8B""}]"
+figure_grouped_hourly,outputs/error_analysis/grouped/figures/01_hourly_mae.png,error,PASS,"[{""manifest_path"": ""outputs/error_analysis/grouped/grouped_error_analysis_artifact_manifest.csv"", ""status"": ""verified""}]"
+figure_importance_family,outputs/error_analysis/interpretation/figures/03_feature_family_importance.png,importance,PASS,"[{""manifest_path"": ""outputs/error_analysis/interpretation/model_interpretation_artifact_manifest.csv"", ""status"": ""PRESENT""}]"

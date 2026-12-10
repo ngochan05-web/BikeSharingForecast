@@ -1,0 +1,26 @@
+{
+  "step": "9E",
+  "created_at_utc": "2026-12-08T22:34:30.865832+00:00",
+  "old_node_ids": 1075,
+  "collected_node_ids": 1086,
+  "preserved_node_ids": 1075,
+  "missing_node_ids": [],
+  "new_node_ids": [
+    "tests/test_application_model_evaluation_9e.py::test_accepted_figure_bytes_are_read_only_and_checksum_verified",
+    "tests/test_application_model_evaluation_9e.py::test_approved_aggregate_sources_load_with_manifest_pinned_checksums",
+    "tests/test_application_model_evaluation_9e.py::test_checksum_mismatch_stops_before_csv_parser",
+    "tests/test_application_model_evaluation_9e.py::test_final_test_negative_r2_and_distinct_schema_stages_are_preserved",
+    "tests/test_application_model_evaluation_9e.py::test_gradient_boosting_cv_and_tuning_summaries_keep_execution_counts_distinct",
+    "tests/test_application_model_evaluation_9e.py::test_missing_approved_source_and_invalid_json_fail_closed",
+    "tests/test_application_model_evaluation_9e.py::test_model_evaluation_allowlist_excludes_row_level_and_restricted_sources",
+    "tests/test_application_model_evaluation_9e.py::test_model_evaluation_page_renders_eight_tabs_and_approved_summaries",
+    "tests/test_application_model_evaluation_9e.py::test_model_evaluation_route_is_preserved_in_seven_page_registry",
+    "tests/test_application_model_evaluation_9e.py::test_step6_initial_model_metrics_are_aggregate_and_academic_review_stays_pending",
+    "tests/test_application_model_evaluation_9e.py::test_unknown_source_and_scope_mismatch_are_denied_before_content_io"
+  ],
+  "pytest_passed": 1086,
+  "pytest_failed": 0,
+  "pytest_skipped": 0,
+  "pip_check": "PASS",
+  "full_suite_log": "outputs/verification/application_9e_pytest_full.txt"
+}

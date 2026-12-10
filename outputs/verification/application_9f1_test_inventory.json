@@ -1,0 +1,26 @@
+{
+  "step": "9F.1",
+  "old_inventory_source": "outputs/verification/application_9e_test_inventory_after_collect.txt",
+  "created_at_utc": "2026-12-09T03:49:48+00:00",
+  "old_node_ids": 1086,
+  "collected_node_ids": 1095,
+  "preserved_node_ids": 1086,
+  "missing_node_ids": [],
+  "new_node_ids": [
+    "tests/test_application_demand_prediction_9f1.py::test_denied_prediction_does_not_call_synthetic_predictor",
+    "tests/test_application_demand_prediction_9f1.py::test_fixed_origin_adapter_requires_all_24_weather_rows_and_orders_hours",
+    "tests/test_application_demand_prediction_9f1.py::test_prediction_page_renders_request_modes_and_keeps_execution_locked",
+    "tests/test_application_demand_prediction_9f1.py::test_real_authorization_guard_fails_closed_without_9f1_grant",
+    "tests/test_application_demand_prediction_9f1.py::test_request_adapter_rejects_invalid_domain_missing_weather_and_empty_labels",
+    "tests/test_application_demand_prediction_9f1.py::test_single_hour_calendar_adapter_keeps_metadata_out_of_raw_features",
+    "tests/test_application_demand_prediction_9f1.py::test_synthetic_csv_export_preserves_full_precision_and_utf8",
+    "tests/test_application_demand_prediction_9f1.py::test_synthetic_prediction_service_uses_fake_predictor_and_output_contract[fixed_origin_24_hour-_daily_request-24-expected_shape1]",
+    "tests/test_application_demand_prediction_9f1.py::test_synthetic_prediction_service_uses_fake_predictor_and_output_contract[single_hour-_single_request-1-expected_shape0]"
+  ],
+  "pytest_passed": 1095,
+  "pytest_failed": 0,
+  "pytest_skipped": 0,
+  "full_suite_log": "outputs/verification/application_9f1_pytest_full.txt",
+  "collect_log": "outputs/verification/application_9f1_test_inventory_after_collect.txt",
+  "pip_check": "PASS"
+}

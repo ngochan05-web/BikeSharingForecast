@@ -1,0 +1,20 @@
+{
+  "identity_fields_distinct": [
+    "row_identifier",
+    "positional_index",
+    "dataframe_index",
+    "timestamp",
+    "forecast_origin",
+    "forecast_hour_index"
+  ],
+  "timestamp_source": "verified membership/metadata typed as datetime",
+  "reject": [
+    "integer timestamp",
+    "duplicate or missing row identity",
+    "timestamp mismatch",
+    "forecast origin mismatch",
+    "forecast hour outside 0..23",
+    "out-of-scope row",
+    "row-order-only joins"
+  ]
+}

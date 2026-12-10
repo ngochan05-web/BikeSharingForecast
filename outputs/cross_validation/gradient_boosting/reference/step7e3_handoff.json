@@ -1,0 +1,121 @@
+{
+  "step": "7E.3 handoff",
+  "gradient_boosting_reference_cv_completed": true,
+  "ready_for_gradient_boosting_tuning_preparation": true,
+  "ready_for_gradient_boosting_tuning_execution": false,
+  "gradient_boosting_tuning_plan_approved": false,
+  "gradient_boosting_tuning_started": false,
+  "outer_validation_evaluated": false,
+  "test_evaluated": false,
+  "final_model_selected": false,
+  "final_model_refitted": false,
+  "operational_readiness": false,
+  "academic_acceptance": false,
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "cv_contract_fingerprint": "68b2101fd52d5be16d08714342f80048660da3e73bf9ba9c2ffaf702882ca827",
+  "candidate_proposal_fingerprint": "1a38b2bacb91048603be396228ec5ce200558180914f9b2501c822cf845b6ac3",
+  "reference_configuration": {
+    "loss": "squared_error",
+    "learning_rate": 0.1,
+    "n_estimators": 100,
+    "subsample": 1.0,
+    "max_depth": 3,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": null,
+    "random_state": 42,
+    "n_iter_no_change": null,
+    "warm_start": false
+  },
+  "reference_summary": {
+    "prediction_type": "clipped",
+    "n_folds": 5,
+    "total_oof_samples": 5251,
+    "defined_r2_folds": 5,
+    "undefined_r2_folds": 0,
+    "mean_fold_mae": 50.17568635571298,
+    "std_fold_mae": 11.600467487355353,
+    "min_fold_mae": 38.83791890318045,
+    "max_fold_mae": 70.31995987851835,
+    "mean_fold_rmse": 72.36768634166688,
+    "std_fold_rmse": 15.942032831518812,
+    "mean_fold_r2": 0.6959852536193353,
+    "std_fold_r2": 0.12937898052633992,
+    "pooled_oof_mae": 50.18949039468824,
+    "pooled_oof_rmse": 74.11965411187356,
+    "pooled_oof_r2": 0.7135014361409238,
+    "pooled_oof_r2_status": "defined",
+    "evaluation_scope": "outer-train temporal folds only; retrospective observed weather"
+  },
+  "reference_fold_metrics": "gradient_boosting_reference_fold_metrics.csv",
+  "reference_oof_predictions": "gradient_boosting_reference_oof_predictions.csv",
+  "checkpoint_inventory": {
+    "successful_fits_this_invocation": 5,
+    "successful_predicts_this_invocation": 5,
+    "fit_helper_calls_this_invocation": 5,
+    "successful_estimator_fit_calls_this_invocation": 5,
+    "predict_calls_this_invocation": 5,
+    "successful_fit_calls_represented_by_checkpoints": 5,
+    "successful_predict_calls_represented_by_checkpoints": 5,
+    "checkpoint_reuses": 0,
+    "failed_attempts": [
+      {
+        "fold_id": "fold_1",
+        "attempt_id": "gb-reference-20261207T152134",
+        "error_type": "ValueError",
+        "error": "Only declared search parameters may vary; forbidden=['loss', 'n_iter_no_change', 'random_state'], extra=['loss', 'n_iter_no_change', 'random_state']",
+        "predict_call_count": 0,
+        "checkpoint_written": false,
+        "fit_helper_call_count": 1,
+        "successful_estimator_fit_call_count": 0,
+        "execution_stage": "Parameter validation failed before estimator fit; no predict or checkpoint write occurred.",
+        "counted_as_research_estimator_fit": false
+      }
+    ],
+    "cumulative_fit_calls_in_valid_checkpoints": 5,
+    "cumulative_predict_calls_in_valid_checkpoints": 5,
+    "fit_seconds": 3.0048757000040496,
+    "predict_seconds": 0.09399259999918286,
+    "run_wall_seconds": 8.0710227999989,
+    "attempt_id": "gb-reference-20261207T152356",
+    "authorization": {
+      "step": "7E.2",
+      "authorized_scope": "one Gradient Boosting Reference CV run; five confirmed folds only",
+      "authorization_source": "user request supplied with Step 7E.2 pasted specification",
+      "authorization_recorded_at": "2026-12-07",
+      "tuning_authorized": false,
+      "outer_validation_or_test_authorized": false,
+      "final_model_selection_authorized": false,
+      "academic_acceptance": false
+    }
+  },
+  "checkpoint_directory": "checkpoints/",
+  "proposed_candidate_count": 30,
+  "proposed_tuning_fit_budget": 150,
+  "tuning_authorized": false,
+  "reuse_reference_checkpoint_in_tuning": "not authorized; requires a separately approved reuse policy",
+  "known_limitations": [
+    "Retrospective validation uses historical observed weather, not weather forecasts available at each origin.",
+    "Gap=0 depends on the group-confirmed but vendor-unverified label availability assumption.",
+    "The 18-feature CV policy is not final feature selection.",
+    "No independent outer-validation or test evaluation was performed.",
+    "No tuning, candidate ranking or final model selection was performed.",
+    "This Washington, D.C. 2011–2012 result does not establish performance in Vietnam or 2026–2028."
+  ],
+  "preparation_report": "../preparation/gradient_boosting_cv_preparation_report.json",
+  "execution_deviations": [
+    {
+      "description": "An initial invocation passed fixed parameters that the CV helper intentionally rejects; it stopped before estimator fit, prediction, or checkpoint creation.",
+      "failed_attempt_artifact": "gradient_boosting_reference_failed_attempt.json",
+      "fit_helper_calls": 1,
+      "successful_estimator_fit_calls": 0,
+      "predict_calls": 0
+    },
+    {
+      "description": "The first completed --run-cv process wrote all fold outputs, then returned exit code 1 from a KeyError in its final console summary because the displayed counter key had been renamed.",
+      "artifact_generation_completed": true,
+      "model_refit_or_repredicted_during_fix": false,
+      "fix": "Updated only the final status message to use the recorded accounting fields."
+    }
+  ]
+}

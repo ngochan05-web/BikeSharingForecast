@@ -1,0 +1,1157 @@
+{
+  "model_name": "Three simple baselines",
+  "dataset_fingerprint_sha256": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "contract_reference": "outputs/cross_validation/temporal_cv_contract_confirmed.json",
+  "evaluation_mode": "retrospective",
+  "outer_train_only": true,
+  "outer_train_rows_read": 10437,
+  "train_only_read_audit": {
+    "rows_requested": 10437,
+    "rows_read": 10437,
+    "columns_read": [
+      "timestamp",
+      "hr",
+      "workingday",
+      "cnt"
+    ],
+    "read_start": "2011-01-01 00:00:00",
+    "read_end": "2012-03-15 23:00:00",
+    "outer_train_end": "2012-03-15 23:00:00",
+    "validation_start": "2012-03-16 00:00:00"
+  },
+  "outer_validation_or_test_targets_loaded": false,
+  "feature_columns_used": [
+    "hr",
+    "workingday"
+  ],
+  "fold_boundaries": [
+    {
+      "fold_id": "fold_1",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-08-08 23:00:00",
+      "train_rows": 5186,
+      "validation_start": "2011-08-09 00:00:00",
+      "validation_end": "2011-09-21 23:00:00",
+      "validation_rows": 1040,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_2",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-09-21 23:00:00",
+      "train_rows": 6226,
+      "validation_start": "2011-09-22 00:00:00",
+      "validation_end": "2011-11-04 23:00:00",
+      "validation_rows": 1055,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_3",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-11-04 23:00:00",
+      "train_rows": 7281,
+      "validation_start": "2011-11-05 00:00:00",
+      "validation_end": "2011-12-18 23:00:00",
+      "validation_rows": 1055,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_4",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-12-18 23:00:00",
+      "train_rows": 8336,
+      "validation_start": "2011-12-19 00:00:00",
+      "validation_end": "2012-01-31 23:00:00",
+      "validation_rows": 1050,
+      "gap_hours": 0
+    },
+    {
+      "fold_id": "fold_5",
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2012-01-31 23:00:00",
+      "train_rows": 9386,
+      "validation_start": "2012-02-01 00:00:00",
+      "validation_end": "2012-03-15 23:00:00",
+      "validation_rows": 1051,
+      "gap_hours": 0
+    }
+  ],
+  "baseline_configurations": {
+    "global_mean": {
+      "class": "GlobalMeanRegressor",
+      "fit_scope": "fold_train_only"
+    },
+    "hourly_mean": {
+      "class": "HourlyMeanRegressor",
+      "fit_scope": "fold_train_only"
+    },
+    "hour_workingday_mean": {
+      "class": "HourWorkingdayMeanRegressor",
+      "fit_scope": "fold_train_only"
+    }
+  },
+  "fit_operations": 30,
+  "expected_fit_operations": 15,
+  "fold_metrics": [
+    {
+      "method": "global_mean",
+      "fold_id": "fold_1",
+      "train_rows": 5186,
+      "validation_rows": 1040,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-08-08 23:00:00",
+      "validation_start": "2011-08-09 00:00:00",
+      "validation_end": "2011-09-21 23:00:00",
+      "n_samples": 1040,
+      "mae": 121.68568928179418,
+      "rmse": 156.86486540623036,
+      "r2": -0.09815205244961533,
+      "r2_status": "defined",
+      "r2_defined": true,
+      "r2_undefined_reason": "",
+      "prediction_policy": "unclipped baseline mean; verified nonnegative; no rounding",
+      "evaluation_scope": "observed fold-validation rows; retrospective"
+    },
+    {
+      "method": "global_mean",
+      "fold_id": "fold_2",
+      "train_rows": 6226,
+      "validation_rows": 1055,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-09-21 23:00:00",
+      "validation_start": "2011-09-22 00:00:00",
+      "validation_end": "2011-11-04 23:00:00",
+      "n_samples": 1055,
+      "mae": 115.44054621880724,
+      "rmse": 148.82271329279186,
+      "r2": -0.036163300107573626,
+      "r2_status": "defined",
+      "r2_defined": true,
+      "r2_undefined_reason": "",
+      "prediction_policy": "unclipped baseline mean; verified nonnegative; no rounding",
+      "evaluation_scope": "observed fold-validation rows; retrospective"
+    },
+    {
+      "method": "global_mean",
+      "fold_id": "fold_3",
+      "train_rows": 7281,
+      "validation_rows": 1055,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-11-04 23:00:00",
+      "validation_start": "2011-11-05 00:00:00",
+      "validation_end": "2011-12-18 23:00:00",
+      "n_samples": 1055,
+      "mae": 97.60698305203897,
+      "rmse": 118.21320173153327,
+      "r2": -0.008353240912182258,
+      "r2_status": "defined",
+      "r2_defined": true,
+      "r2_undefined_reason": "",
+      "prediction_policy": "unclipped baseline mean; verified nonnegative; no rounding",
+      "evaluation_scope": "observed fold-validation rows; retrospective"
+    },
+    {
+      "method": "global_mean",
+      "fold_id": "fold_4",
+      "train_rows": 8336,
+      "validation_rows": 1050,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-12-18 23:00:00",
+      "validation_start": "2011-12-19 00:00:00",
+      "validation_end": "2012-01-31 23:00:00",
+      "n_samples": 1050,
+      "mae": 95.43903665112877,
+      "rmse": 116.34132026733734,
+      "r2": -0.04966779344718031,
+      "r2_status": "defined",
+      "r2_defined": true,
+      "r2_undefined_reason": "",
+      "prediction_policy": "unclipped baseline mean; verified nonnegative; no rounding",
+      "evaluation_scope": "observed fold-validation rows; retrospective"
+    },
+    {
+      "method": "global_mean",
+      "fold_id": "fold_5",
+      "train_rows": 9386,
+      "validation_rows": 1051,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2012-01-31 23:00:00",
+      "validation_start": "2012-02-01 00:00:00",
+      "validation_end": "2012-03-15 23:00:00",
+      "n_samples": 1051,
+      "mae": 116.24236219987134,
+      "rmse": 152.4894993510853,
+      "r2": -0.022191957236495696,
+      "r2_status": "defined",
+      "r2_defined": true,
+      "r2_undefined_reason": "",
+      "prediction_policy": "unclipped baseline mean; verified nonnegative; no rounding",
+      "evaluation_scope": "observed fold-validation rows; retrospective"
+    },
+    {
+      "method": "hour_workingday_mean",
+      "fold_id": "fold_1",
+      "train_rows": 5186,
+      "validation_rows": 1040,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-08-08 23:00:00",
+      "validation_start": "2011-08-09 00:00:00",
+      "validation_end": "2011-09-21 23:00:00",
+      "n_samples": 1040,
+      "mae": 62.75424519472355,
+      "rmse": 87.57088793107582,
+      "r2": 0.6577601146096761,
+      "r2_status": "defined",
+      "r2_defined": true,
+      "r2_undefined_reason": "",
+      "prediction_policy": "unclipped baseline mean; verified nonnegative; no rounding",
+      "evaluation_scope": "observed fold-validation rows; retrospective"
+    },
+    {
+      "method": "hour_workingday_mean",
+      "fold_id": "fold_2",
+      "train_rows": 6226,
+      "validation_rows": 1055,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-09-21 23:00:00",
+      "validation_start": "2011-09-22 00:00:00",
+      "validation_end": "2011-11-04 23:00:00",
+      "n_samples": 1055,
+      "mae": 51.693438321484514,
+      "rmse": 75.08045113780359,
+      "r2": 0.7362797270579515,
+      "r2_status": "defined",
+      "r2_defined": true,
+      "r2_undefined_reason": "",
+      "prediction_policy": "unclipped baseline mean; verified nonnegative; no rounding",
+      "evaluation_scope": "observed fold-validation rows; retrospective"
+    },
+    {
+      "method": "hour_workingday_mean",
+      "fold_id": "fold_3",
+      "train_rows": 7281,
+      "validation_rows": 1055,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-11-04 23:00:00",
+      "validation_start": "2011-11-05 00:00:00",
+      "validation_end": "2011-12-18 23:00:00",
+      "n_samples": 1055,
+      "mae": 35.99294424459076,
+      "rmse": 57.17157532858876,
+      "r2": 0.7641471891186398,
+      "r2_status": "defined",
+      "r2_defined": true,
+      "r2_undefined_reason": "",
+      "prediction_policy": "unclipped baseline mean; verified nonnegative; no rounding",
+      "evaluation_scope": "observed fold-validation rows; retrospective"
+    },
+    {
+      "method": "hour_workingday_mean",
+      "fold_id": "fold_4",
+      "train_rows": 8336,
+      "validation_rows": 1050,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-12-18 23:00:00",
+      "validation_start": "2011-12-19 00:00:00",
+      "validation_end": "2012-01-31 23:00:00",
+      "n_samples": 1050,
+      "mae": 46.58485241774503,
+      "rmse": 69.45235200455404,
+      "r2": 0.6259257519450776,
+      "r2_status": "defined",
+      "r2_defined": true,
+      "r2_undefined_reason": "",
+      "prediction_policy": "unclipped baseline mean; verified nonnegative; no rounding",
+      "evaluation_scope": "observed fold-validation rows; retrospective"
+    },
+    {
+      "method": "hour_workingday_mean",
+      "fold_id": "fold_5",
+      "train_rows": 9386,
+      "validation_rows": 1051,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2012-01-31 23:00:00",
+      "validation_start": "2012-02-01 00:00:00",
+      "validation_end": "2012-03-15 23:00:00",
+      "n_samples": 1051,
+      "mae": 47.559603447643894,
+      "rmse": 75.57814174669694,
+      "r2": 0.7489009892788538,
+      "r2_status": "defined",
+      "r2_defined": true,
+      "r2_undefined_reason": "",
+      "prediction_policy": "unclipped baseline mean; verified nonnegative; no rounding",
+      "evaluation_scope": "observed fold-validation rows; retrospective"
+    },
+    {
+      "method": "hourly_mean",
+      "fold_id": "fold_1",
+      "train_rows": 5186,
+      "validation_rows": 1040,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-08-08 23:00:00",
+      "validation_start": "2011-08-09 00:00:00",
+      "validation_end": "2011-09-21 23:00:00",
+      "n_samples": 1040,
+      "mae": 72.30115523503653,
+      "rmse": 103.88319048965353,
+      "r2": 0.5183831488863774,
+      "r2_status": "defined",
+      "r2_defined": true,
+      "r2_undefined_reason": "",
+      "prediction_policy": "unclipped baseline mean; verified nonnegative; no rounding",
+      "evaluation_scope": "observed fold-validation rows; retrospective"
+    },
+    {
+      "method": "hourly_mean",
+      "fold_id": "fold_2",
+      "train_rows": 6226,
+      "validation_rows": 1055,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-09-21 23:00:00",
+      "validation_start": "2011-09-22 00:00:00",
+      "validation_end": "2011-11-04 23:00:00",
+      "n_samples": 1055,
+      "mae": 62.36960846397047,
+      "rmse": 93.36923856381594,
+      "r2": 0.592152876398129,
+      "r2_status": "defined",
+      "r2_defined": true,
+      "r2_undefined_reason": "",
+      "prediction_policy": "unclipped baseline mean; verified nonnegative; no rounding",
+      "evaluation_scope": "observed fold-validation rows; retrospective"
+    },
+    {
+      "method": "hourly_mean",
+      "fold_id": "fold_3",
+      "train_rows": 7281,
+      "validation_rows": 1055,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-11-04 23:00:00",
+      "validation_start": "2011-11-05 00:00:00",
+      "validation_end": "2011-12-18 23:00:00",
+      "n_samples": 1055,
+      "mae": 56.3998927740447,
+      "rmse": 80.64495584896225,
+      "r2": 0.5307166398522329,
+      "r2_status": "defined",
+      "r2_defined": true,
+      "r2_undefined_reason": "",
+      "prediction_policy": "unclipped baseline mean; verified nonnegative; no rounding",
+      "evaluation_scope": "observed fold-validation rows; retrospective"
+    },
+    {
+      "method": "hourly_mean",
+      "fold_id": "fold_4",
+      "train_rows": 8336,
+      "validation_rows": 1050,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2011-12-18 23:00:00",
+      "validation_start": "2011-12-19 00:00:00",
+      "validation_end": "2012-01-31 23:00:00",
+      "n_samples": 1050,
+      "mae": 58.88312074683154,
+      "rmse": 84.4588768520207,
+      "r2": 0.44680977195599303,
+      "r2_status": "defined",
+      "r2_defined": true,
+      "r2_undefined_reason": "",
+      "prediction_policy": "unclipped baseline mean; verified nonnegative; no rounding",
+      "evaluation_scope": "observed fold-validation rows; retrospective"
+    },
+    {
+      "method": "hourly_mean",
+      "fold_id": "fold_5",
+      "train_rows": 9386,
+      "validation_rows": 1051,
+      "train_start": "2011-01-01 00:00:00",
+      "train_end": "2012-01-31 23:00:00",
+      "validation_start": "2012-02-01 00:00:00",
+      "validation_end": "2012-03-15 23:00:00",
+      "n_samples": 1051,
+      "mae": 65.38419747415259,
+      "rmse": 98.89693388624383,
+      "r2": 0.5700497190693388,
+      "r2_status": "defined",
+      "r2_defined": true,
+      "r2_undefined_reason": "",
+      "prediction_policy": "unclipped baseline mean; verified nonnegative; no rounding",
+      "evaluation_scope": "observed fold-validation rows; retrospective"
+    }
+  ],
+  "summary_metrics": [
+    {
+      "method": "hour_workingday_mean",
+      "n_folds": 5,
+      "total_oof_samples": 5251,
+      "mean_fold_mae": 48.917016725237545,
+      "std_fold_mae": 8.64280763693375,
+      "min_fold_mae": 35.99294424459076,
+      "max_fold_mae": 62.75424519472355,
+      "mean_fold_rmse": 72.97068162974382,
+      "std_fold_rmse": 9.863127322982098,
+      "mean_fold_r2": 0.7066027544020398,
+      "std_fold_r2": 0.054544674412621015,
+      "defined_r2_folds": 5,
+      "undefined_r2_folds": 0,
+      "pooled_oof_mae": 48.88074402434355,
+      "pooled_oof_rmse": 73.59302055360439,
+      "pooled_oof_r2": 0.7175582209689177,
+      "pooled_oof_r2_status": "defined",
+      "mean_mae_rank": 1,
+      "evaluation_scope": "outer-train temporal folds; observed validation targets only"
+    },
+    {
+      "method": "hourly_mean",
+      "n_folds": 5,
+      "total_oof_samples": 5251,
+      "mean_fold_mae": 63.06759493880717,
+      "std_fold_mae": 5.533182530718018,
+      "min_fold_mae": 56.3998927740447,
+      "max_fold_mae": 72.30115523503653,
+      "mean_fold_rmse": 92.25063912813926,
+      "std_fold_rmse": 8.673455985147847,
+      "mean_fold_r2": 0.5316224312324141,
+      "std_fold_r2": 0.05001975104108827,
+      "defined_r2_folds": 5,
+      "undefined_r2_folds": 0,
+      "pooled_oof_mae": 63.043438122272235,
+      "pooled_oof_rmse": 92.62601668452807,
+      "pooled_oof_r2": 0.5525735468842152,
+      "pooled_oof_r2_status": "defined",
+      "mean_mae_rank": 2,
+      "evaluation_scope": "outer-train temporal folds; observed validation targets only"
+    },
+    {
+      "method": "global_mean",
+      "n_folds": 5,
+      "total_oof_samples": 5251,
+      "mean_fold_mae": 109.2829234807281,
+      "std_fold_mae": 10.659826377865304,
+      "min_fold_mae": 95.43903665112877,
+      "max_fold_mae": 121.68568928179418,
+      "mean_fold_rmse": 138.54632000979564,
+      "std_fold_rmse": 17.56179561987781,
+      "mean_fold_r2": -0.04290566883060944,
+      "std_fold_r2": 0.030874834060664998,
+      "defined_r2_folds": 5,
+      "undefined_r2_folds": 0,
+      "pooled_oof_mae": 109.25537447906278,
+      "pooled_oof_rmse": 139.61285271419436,
+      "pooled_oof_r2": -0.016497895067388413,
+      "pooled_oof_r2_status": "defined",
+      "mean_mae_rank": 3,
+      "evaluation_scope": "outer-train temporal folds; observed validation targets only"
+    }
+  ],
+  "improvements": [
+    {
+      "reference_method": "global_mean",
+      "candidate_method": "hourly_mean",
+      "aggregation_scope": "mean_fold",
+      "reference_mae": 109.2829234807281,
+      "candidate_mae": 63.06759493880717,
+      "difference_candidate_minus_reference": -46.21532854192093,
+      "improvement_pct": 42.28961586122917,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "global_mean",
+      "candidate_method": "hourly_mean",
+      "aggregation_scope": "pooled_oof",
+      "reference_mae": 109.25537447906278,
+      "candidate_mae": 63.043438122272235,
+      "difference_candidate_minus_reference": -46.211936356790545,
+      "improvement_pct": 42.29717446590821,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "global_mean",
+      "candidate_method": "hourly_mean",
+      "aggregation_scope": "fold_1",
+      "reference_mae": 121.68568928179418,
+      "candidate_mae": 72.30115523503653,
+      "difference_candidate_minus_reference": -49.38453404675765,
+      "improvement_pct": 40.58368271423865,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "global_mean",
+      "candidate_method": "hourly_mean",
+      "aggregation_scope": "fold_2",
+      "reference_mae": 115.44054621880724,
+      "candidate_mae": 62.36960846397047,
+      "difference_candidate_minus_reference": -53.07093775483677,
+      "improvement_pct": 45.972528278102175,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "global_mean",
+      "candidate_method": "hourly_mean",
+      "aggregation_scope": "fold_3",
+      "reference_mae": 97.60698305203897,
+      "candidate_mae": 56.3998927740447,
+      "difference_candidate_minus_reference": -41.20709027799427,
+      "improvement_pct": 42.21735882977224,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "global_mean",
+      "candidate_method": "hourly_mean",
+      "aggregation_scope": "fold_4",
+      "reference_mae": 95.43903665112877,
+      "candidate_mae": 58.88312074683154,
+      "difference_candidate_minus_reference": -36.55591590429724,
+      "improvement_pct": 38.302896997928656,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "global_mean",
+      "candidate_method": "hourly_mean",
+      "aggregation_scope": "fold_5",
+      "reference_mae": 116.24236219987134,
+      "candidate_mae": 65.38419747415259,
+      "difference_candidate_minus_reference": -50.85816472571875,
+      "improvement_pct": 43.751833465214155,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "global_mean",
+      "candidate_method": "hour_workingday_mean",
+      "aggregation_scope": "mean_fold",
+      "reference_mae": 109.2829234807281,
+      "candidate_mae": 48.917016725237545,
+      "difference_candidate_minus_reference": -60.365906755490556,
+      "improvement_pct": 55.23818802865025,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "global_mean",
+      "candidate_method": "hour_workingday_mean",
+      "aggregation_scope": "pooled_oof",
+      "reference_mae": 109.25537447906278,
+      "candidate_mae": 48.88074402434355,
+      "difference_candidate_minus_reference": -60.37463045471923,
+      "improvement_pct": 55.26010115528839,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "global_mean",
+      "candidate_method": "hour_workingday_mean",
+      "aggregation_scope": "fold_1",
+      "reference_mae": 121.68568928179418,
+      "candidate_mae": 62.75424519472355,
+      "difference_candidate_minus_reference": -58.93144408707063,
+      "improvement_pct": 48.42923143624545,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "global_mean",
+      "candidate_method": "hour_workingday_mean",
+      "aggregation_scope": "fold_2",
+      "reference_mae": 115.44054621880724,
+      "candidate_mae": 51.693438321484514,
+      "difference_candidate_minus_reference": -63.74710789732273,
+      "improvement_pct": 55.22072615326662,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "global_mean",
+      "candidate_method": "hour_workingday_mean",
+      "aggregation_scope": "fold_3",
+      "reference_mae": 97.60698305203897,
+      "candidate_mae": 35.99294424459076,
+      "difference_candidate_minus_reference": -61.61403880744821,
+      "improvement_pct": 63.12462170314065,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "global_mean",
+      "candidate_method": "hour_workingday_mean",
+      "aggregation_scope": "fold_4",
+      "reference_mae": 95.43903665112877,
+      "candidate_mae": 46.58485241774503,
+      "difference_candidate_minus_reference": -48.85418423338374,
+      "improvement_pct": 51.1888907805797,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "global_mean",
+      "candidate_method": "hour_workingday_mean",
+      "aggregation_scope": "fold_5",
+      "reference_mae": 116.24236219987134,
+      "candidate_mae": 47.559603447643894,
+      "difference_candidate_minus_reference": -68.68275875222744,
+      "improvement_pct": 59.08582504038572,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "hourly_mean",
+      "candidate_method": "hour_workingday_mean",
+      "aggregation_scope": "mean_fold",
+      "reference_mae": 63.06759493880717,
+      "candidate_mae": 48.917016725237545,
+      "difference_candidate_minus_reference": -14.150578213569624,
+      "improvement_pct": 22.437161631578878,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "hourly_mean",
+      "candidate_method": "hour_workingday_mean",
+      "aggregation_scope": "pooled_oof",
+      "reference_mae": 63.043438122272235,
+      "candidate_mae": 48.88074402434355,
+      "difference_candidate_minus_reference": -14.162694097928686,
+      "improvement_pct": 22.4649773549156,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "hourly_mean",
+      "candidate_method": "hour_workingday_mean",
+      "aggregation_scope": "fold_1",
+      "reference_mae": 72.30115523503653,
+      "candidate_mae": 62.75424519472355,
+      "difference_candidate_minus_reference": -9.54691004031298,
+      "improvement_pct": 13.204367218307775,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "hourly_mean",
+      "candidate_method": "hour_workingday_mean",
+      "aggregation_scope": "fold_2",
+      "reference_mae": 62.36960846397047,
+      "candidate_mae": 51.693438321484514,
+      "difference_candidate_minus_reference": -10.676170142485958,
+      "improvement_pct": 17.11758403718911,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "hourly_mean",
+      "candidate_method": "hour_workingday_mean",
+      "aggregation_scope": "fold_3",
+      "reference_mae": 56.3998927740447,
+      "candidate_mae": 35.99294424459076,
+      "difference_candidate_minus_reference": -20.406948529453942,
+      "improvement_pct": 36.182601642897524,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "hourly_mean",
+      "candidate_method": "hour_workingday_mean",
+      "aggregation_scope": "fold_4",
+      "reference_mae": 58.88312074683154,
+      "candidate_mae": 46.58485241774503,
+      "difference_candidate_minus_reference": -12.298268329086504,
+      "improvement_pct": 20.885897644527045,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    },
+    {
+      "reference_method": "hourly_mean",
+      "candidate_method": "hour_workingday_mean",
+      "aggregation_scope": "fold_5",
+      "reference_mae": 65.38419747415259,
+      "candidate_mae": 47.559603447643894,
+      "difference_candidate_minus_reference": -17.82459402650869,
+      "improvement_pct": 27.261318047919815,
+      "improvement_status": "defined",
+      "evaluation_scope": "outer-train temporal folds; retrospective"
+    }
+  ],
+  "reference_targets": [
+    {
+      "reference_method": "hourly_mean",
+      "aggregation_scope": "mean_fold_mae",
+      "reference_mae": 63.06759493880717,
+      "target_reduction_pct": 20.0,
+      "target_mae": 50.45407595104574,
+      "evaluation_scope": "outer-train temporal CV; future ML CV only"
+    },
+    {
+      "reference_method": "hourly_mean",
+      "aggregation_scope": "pooled_oof_mae",
+      "reference_mae": 63.043438122272235,
+      "target_reduction_pct": 20.0,
+      "target_mae": 50.43475049781779,
+      "evaluation_scope": "outer-train temporal CV; future ML CV only"
+    }
+  ],
+  "fallback_diagnostics": [
+    {
+      "method": "global_mean",
+      "fold_id": "fold_1",
+      "validation_rows": 1040,
+      "direct_prediction_count": 1040,
+      "hourly_fallback_count": 0,
+      "global_fallback_count": 0,
+      "fallback_count": 0,
+      "fallback_pct": 0.0
+    },
+    {
+      "method": "global_mean",
+      "fold_id": "fold_2",
+      "validation_rows": 1055,
+      "direct_prediction_count": 1055,
+      "hourly_fallback_count": 0,
+      "global_fallback_count": 0,
+      "fallback_count": 0,
+      "fallback_pct": 0.0
+    },
+    {
+      "method": "global_mean",
+      "fold_id": "fold_3",
+      "validation_rows": 1055,
+      "direct_prediction_count": 1055,
+      "hourly_fallback_count": 0,
+      "global_fallback_count": 0,
+      "fallback_count": 0,
+      "fallback_pct": 0.0
+    },
+    {
+      "method": "global_mean",
+      "fold_id": "fold_4",
+      "validation_rows": 1050,
+      "direct_prediction_count": 1050,
+      "hourly_fallback_count": 0,
+      "global_fallback_count": 0,
+      "fallback_count": 0,
+      "fallback_pct": 0.0
+    },
+    {
+      "method": "global_mean",
+      "fold_id": "fold_5",
+      "validation_rows": 1051,
+      "direct_prediction_count": 1051,
+      "hourly_fallback_count": 0,
+      "global_fallback_count": 0,
+      "fallback_count": 0,
+      "fallback_pct": 0.0
+    },
+    {
+      "method": "hour_workingday_mean",
+      "fold_id": "fold_1",
+      "validation_rows": 1040,
+      "direct_prediction_count": 1040,
+      "hourly_fallback_count": 0,
+      "global_fallback_count": 0,
+      "fallback_count": 0,
+      "fallback_pct": 0.0
+    },
+    {
+      "method": "hour_workingday_mean",
+      "fold_id": "fold_2",
+      "validation_rows": 1055,
+      "direct_prediction_count": 1055,
+      "hourly_fallback_count": 0,
+      "global_fallback_count": 0,
+      "fallback_count": 0,
+      "fallback_pct": 0.0
+    },
+    {
+      "method": "hour_workingday_mean",
+      "fold_id": "fold_3",
+      "validation_rows": 1055,
+      "direct_prediction_count": 1055,
+      "hourly_fallback_count": 0,
+      "global_fallback_count": 0,
+      "fallback_count": 0,
+      "fallback_pct": 0.0
+    },
+    {
+      "method": "hour_workingday_mean",
+      "fold_id": "fold_4",
+      "validation_rows": 1050,
+      "direct_prediction_count": 1050,
+      "hourly_fallback_count": 0,
+      "global_fallback_count": 0,
+      "fallback_count": 0,
+      "fallback_pct": 0.0
+    },
+    {
+      "method": "hour_workingday_mean",
+      "fold_id": "fold_5",
+      "validation_rows": 1051,
+      "direct_prediction_count": 1051,
+      "hourly_fallback_count": 0,
+      "global_fallback_count": 0,
+      "fallback_count": 0,
+      "fallback_pct": 0.0
+    },
+    {
+      "method": "hourly_mean",
+      "fold_id": "fold_1",
+      "validation_rows": 1040,
+      "direct_prediction_count": 1040,
+      "hourly_fallback_count": 0,
+      "global_fallback_count": 0,
+      "fallback_count": 0,
+      "fallback_pct": 0.0
+    },
+    {
+      "method": "hourly_mean",
+      "fold_id": "fold_2",
+      "validation_rows": 1055,
+      "direct_prediction_count": 1055,
+      "hourly_fallback_count": 0,
+      "global_fallback_count": 0,
+      "fallback_count": 0,
+      "fallback_pct": 0.0
+    },
+    {
+      "method": "hourly_mean",
+      "fold_id": "fold_3",
+      "validation_rows": 1055,
+      "direct_prediction_count": 1055,
+      "hourly_fallback_count": 0,
+      "global_fallback_count": 0,
+      "fallback_count": 0,
+      "fallback_pct": 0.0
+    },
+    {
+      "method": "hourly_mean",
+      "fold_id": "fold_4",
+      "validation_rows": 1050,
+      "direct_prediction_count": 1050,
+      "hourly_fallback_count": 0,
+      "global_fallback_count": 0,
+      "fallback_count": 0,
+      "fallback_pct": 0.0
+    },
+    {
+      "method": "hourly_mean",
+      "fold_id": "fold_5",
+      "validation_rows": 1051,
+      "direct_prediction_count": 1051,
+      "hourly_fallback_count": 0,
+      "global_fallback_count": 0,
+      "fallback_count": 0,
+      "fallback_pct": 0.0
+    }
+  ],
+  "integrity_checks": [
+    {
+      "check_id": "dataset_fingerprint",
+      "category": "technical_integrity",
+      "check_name": "dataset_fingerprint",
+      "expected": "PASS",
+      "actual": "sha256=e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+      "status": "PASS",
+      "evidence_source": "generated baseline CV artifacts / verified training slice",
+      "notes": ""
+    },
+    {
+      "check_id": "five_folds_and_three_methods",
+      "category": "technical_integrity",
+      "check_name": "five_folds_and_three_methods",
+      "expected": "PASS",
+      "actual": "rows=15",
+      "status": "PASS",
+      "evidence_source": "generated baseline CV artifacts / verified training slice",
+      "notes": ""
+    },
+    {
+      "check_id": "fit_isolation",
+      "category": "technical_integrity",
+      "check_name": "fit_isolation",
+      "expected": "PASS",
+      "actual": "baseline_fit_operations=15",
+      "status": "PASS",
+      "evidence_source": "generated baseline CV artifacts / verified training slice",
+      "notes": ""
+    },
+    {
+      "check_id": "oof_count",
+      "category": "technical_integrity",
+      "check_name": "oof_count",
+      "expected": "PASS",
+      "actual": "oof_rows=15753; expected_from_fold_metadata=15753",
+      "status": "PASS",
+      "evidence_source": "generated baseline CV artifacts / verified training slice",
+      "notes": ""
+    },
+    {
+      "check_id": "oof_key_unique",
+      "category": "technical_integrity",
+      "check_name": "oof_key_unique",
+      "expected": "PASS",
+      "actual": "unique(method, timestamp)",
+      "status": "PASS",
+      "evidence_source": "generated baseline CV artifacts / verified training slice",
+      "notes": ""
+    },
+    {
+      "check_id": "three_predictions_per_timestamp",
+      "category": "technical_integrity",
+      "check_name": "three_predictions_per_timestamp",
+      "expected": "PASS",
+      "actual": "all observed outer-train validation timestamps have 3 methods",
+      "status": "PASS",
+      "evidence_source": "generated baseline CV artifacts / verified training slice",
+      "notes": ""
+    },
+    {
+      "check_id": "oof_error_formulas",
+      "category": "technical_integrity",
+      "check_name": "oof_error_formulas",
+      "expected": "PASS",
+      "actual": "residual=actual-prediction; absolute/squared errors recomputed",
+      "status": "PASS",
+      "evidence_source": "generated baseline CV artifacts / verified training slice",
+      "notes": ""
+    },
+    {
+      "check_id": "finite_metrics_and_predictions",
+      "category": "technical_integrity",
+      "check_name": "finite_metrics_and_predictions",
+      "expected": "PASS",
+      "actual": "all OOF values and MAE/RMSE finite",
+      "status": "PASS",
+      "evidence_source": "generated baseline CV artifacts / verified training slice",
+      "notes": ""
+    },
+    {
+      "check_id": "nonnegative_no_clipping",
+      "category": "technical_integrity",
+      "check_name": "nonnegative_no_clipping",
+      "expected": "PASS",
+      "actual": "mean baselines produce nonnegative values; clipping not applied",
+      "status": "PASS",
+      "evidence_source": "generated baseline CV artifacts / verified training slice",
+      "notes": ""
+    },
+    {
+      "check_id": "fold_profile_weighted_means",
+      "category": "technical_integrity",
+      "check_name": "fold_profile_weighted_means",
+      "expected": "PASS",
+      "actual": "group counts/sums reconcile to each fold train target",
+      "status": "PASS",
+      "evidence_source": "generated baseline CV artifacts / verified training slice",
+      "notes": ""
+    },
+    {
+      "check_id": "metric_recomputation",
+      "category": "technical_integrity",
+      "check_name": "metric_recomputation",
+      "expected": "PASS",
+      "actual": "fold metrics recomputed from saved OOF values",
+      "status": "PASS",
+      "evidence_source": "generated baseline CV artifacts / verified training slice",
+      "notes": ""
+    },
+    {
+      "check_id": "pooled_sample_totals",
+      "category": "technical_integrity",
+      "check_name": "pooled_sample_totals",
+      "expected": "PASS",
+      "actual": "summary sample count equals saved OOF count",
+      "status": "PASS",
+      "evidence_source": "generated baseline CV artifacts / verified training slice",
+      "notes": ""
+    },
+    {
+      "check_id": "outer_validation_and_test_isolation",
+      "category": "technical_integrity",
+      "check_name": "outer_validation_and_test_isolation",
+      "expected": "PASS",
+      "actual": "read_audit={\"rows_requested\": 10437, \"rows_read\": 10437, \"columns_read\": [\"timestamp\", \"hr\", \"workingday\", \"cnt\"], \"read_start\": \"2011-01-01 00:00:00\", \"read_end\": \"2012-03-15 23:00:00\", \"outer_train_end\": \"2012-03-15 23:00:00\", \"validation_start\": \"2012-03-16 00:00:00\"}; nrows-limited train slice only",
+      "status": "PASS",
+      "evidence_source": "generated baseline CV artifacts / verified training slice",
+      "notes": ""
+    }
+  ],
+  "artifact_references": [
+    "outputs/cross_validation/baselines/baseline_cv_fold_metrics.csv",
+    "outputs/cross_validation/baselines/baseline_cv_summary_metrics.csv",
+    "outputs/cross_validation/baselines/baseline_cv_oof_predictions.csv",
+    "outputs/cross_validation/baselines/baseline_cv_global_mean_profile.csv",
+    "outputs/cross_validation/baselines/baseline_cv_hourly_mean_profile.csv",
+    "outputs/cross_validation/baselines/baseline_cv_hour_workingday_profile.csv",
+    "outputs/cross_validation/baselines/baseline_cv_fallback_diagnostics.csv",
+    "outputs/cross_validation/baselines/baseline_cv_improvements.csv",
+    "outputs/cross_validation/baselines/baseline_cv_reference_targets.csv",
+    "outputs/cross_validation/baselines/baseline_cv_integrity_checks.csv",
+    "outputs/cross_validation/baselines/baseline_cv_observations.csv",
+    "outputs/cross_validation/baselines/figures/01_baseline_cv_fold_mae.png",
+    "outputs/cross_validation/baselines/figures/02_baseline_cv_mean_mae.png",
+    "outputs/cross_validation/baselines/figures/03_baseline_cv_rmse_r2.png",
+    "outputs/cross_validation/baselines/figures/04_baseline_cv_mean_vs_pooled_mae.png",
+    "outputs/cross_validation/baselines/figures/05_baseline_cv_hourly_profiles.png",
+    "outputs/cross_validation/baselines/figures/06_baseline_cv_oof_first_week.png",
+    "outputs/cross_validation/baselines/figures/07_baseline_cv_improvements.png",
+    "outputs/cross_validation/baselines/figures/08_baseline_cv_reference_targets.png",
+    "outputs/cross_validation/baselines/baseline_cv_execution_log.json",
+    "outputs/cross_validation/baselines/baseline_cv_report.json",
+    "outputs/cross_validation/baselines/step7c_handoff.json"
+  ],
+  "figure_inventory": [
+    "outputs/cross_validation/baselines/figures/01_baseline_cv_fold_mae.png",
+    "outputs/cross_validation/baselines/figures/02_baseline_cv_mean_mae.png",
+    "outputs/cross_validation/baselines/figures/03_baseline_cv_rmse_r2.png",
+    "outputs/cross_validation/baselines/figures/04_baseline_cv_mean_vs_pooled_mae.png",
+    "outputs/cross_validation/baselines/figures/05_baseline_cv_hourly_profiles.png",
+    "outputs/cross_validation/baselines/figures/06_baseline_cv_oof_first_week.png",
+    "outputs/cross_validation/baselines/figures/07_baseline_cv_improvements.png",
+    "outputs/cross_validation/baselines/figures/08_baseline_cv_reference_targets.png"
+  ],
+  "forecast_origin": "00:00 daily; validation rows are scored only where actual targets are observed; no model re-fit/update within fold.",
+  "weather_limitation": "Baselines use calendar fields only. Historical observed weather is not used or claimed as forecast weather.",
+  "known_limitations": [
+    "Retrospective outer-train fold scores are not operational 24-hour forecast validation.",
+    "29 missing timestamps are not imputed or scored.",
+    "No ML CV, outer validation evaluation, test evaluation, tuning or final model selection was performed."
+  ],
+  "pending_items": [
+    "Student interpretation and academic review remain group-owned.",
+    "Operational weather source remains unverified for future model CV."
+  ],
+  "baseline_cv_completed": true,
+  "ml_cv_completed": false,
+  "tuning_completed": false,
+  "test_evaluated": false,
+  "final_model_selected": false,
+  "academic_acceptance": false,
+  "runtime_seconds": 2.8183483999964665,
+  "successful_run_fit_operations": 15,
+  "execution_attempts": [
+    {
+      "attempt": 1,
+      "status": "failed_pre_fit",
+      "fit_operations": 0,
+      "failure": "Initial preflight read fold boundaries from the confirmed CV contract rather than the handoff; stopped before fitting."
+    },
+    {
+      "attempt": 2,
+      "status": "failed_after_fits",
+      "fit_operations": 15,
+      "failure": "All three baselines fit on each of five folds; aggregation stopped because fold_id was not attached to the fold result. No metrics/artifact CSVs were written."
+    },
+    {
+      "attempt": 3,
+      "status": "completed",
+      "fit_operations": 15,
+      "failure": null,
+      "fit_events": [
+        {
+          "fold_id": "fold_1",
+          "method": "global_mean"
+        },
+        {
+          "fold_id": "fold_1",
+          "method": "hourly_mean"
+        },
+        {
+          "fold_id": "fold_1",
+          "method": "hour_workingday_mean"
+        },
+        {
+          "fold_id": "fold_2",
+          "method": "global_mean"
+        },
+        {
+          "fold_id": "fold_2",
+          "method": "hourly_mean"
+        },
+        {
+          "fold_id": "fold_2",
+          "method": "hour_workingday_mean"
+        },
+        {
+          "fold_id": "fold_3",
+          "method": "global_mean"
+        },
+        {
+          "fold_id": "fold_3",
+          "method": "hourly_mean"
+        },
+        {
+          "fold_id": "fold_3",
+          "method": "hour_workingday_mean"
+        },
+        {
+          "fold_id": "fold_4",
+          "method": "global_mean"
+        },
+        {
+          "fold_id": "fold_4",
+          "method": "hourly_mean"
+        },
+        {
+          "fold_id": "fold_4",
+          "method": "hour_workingday_mean"
+        },
+        {
+          "fold_id": "fold_5",
+          "method": "global_mean"
+        },
+        {
+          "fold_id": "fold_5",
+          "method": "hourly_mean"
+        },
+        {
+          "fold_id": "fold_5",
+          "method": "hour_workingday_mean"
+        }
+      ]
+    }
+  ],
+  "verification_results": {
+    "test_inventory": "outputs/verification/baseline_cv_7b_test_inventory.json",
+    "pytest_before_count": 402,
+    "pytest_after_count": 423,
+    "pytest_added_node_ids": 21,
+    "pytest_removed_node_ids": 0,
+    "pytest_full_suite": {
+      "collected": 423,
+      "passed": 423,
+      "failed": 0,
+      "skipped": 0,
+      "command": ".venv/Scripts/python.exe -m pytest -v --basetemp=.pytest_tmp_codex -p no:cacheprovider"
+    },
+    "pytest_new_module": {
+      "collected": 21,
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0
+    },
+    "pip_check": "No broken requirements found.",
+    "notebook_06": {
+      "cells": 24,
+      "code_cells": 10,
+      "code_cells_executed": 10,
+      "errors": 0,
+      "original_12_cell_sources_preserved": true,
+      "execution_kernel": "project .venv"
+    },
+    "figure_visual_review": "All eight figures reviewed together in a readable contact sheet; no obvious clipped labels, obstructed legend, or broken layout observed.",
+    "protected_file_snapshot": "outputs/verification/baseline_cv_7b_protected_sha256_before.json"
+  },
+  "step7c_handoff_readiness": {
+    "ready_for_ml_cv": false,
+    "reasons": [
+      "Gradient Boosting and Random Forest handoffs remain PENDING and require separate technical readiness review.",
+      "Operational availability of forecast weather has not been verified; retrospective observed-weather scoring is not operational forecast evidence.",
+      "Baseline CV does not implement or validate ML preprocessing/model fitting per fold."
+    ],
+    "academic_acceptance": false
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "policy_id": "bikeflow.analytics.artifact_access.9d3_1",
+  "version": "1.0",
+  "scope": "application:data_analytics",
+  "mode": "fail_closed",
+  "classification_source": "Code-owned source identifier mapping plus fixed allowlisted registry metadata; never infer access permission from file contents.",
+  "allowed_classes": [
+    "approved_aggregate_summary",
+    "approved_eda_register",
+    "approved_research_metadata",
+    "approved_eda_figure"
+  ],
+  "denied_by_default": [
+    "restricted_row_level_artifact",
+    "unapproved_time_granularity_artifact",
+    "unknown_artifact"
+  ],
+  "required_order": [
+    "resolve source identifier",
+    "verify registry membership and code-owned class",
+    "verify operation and scope",
+    "verify registered canonical relative path and artifact kind",
+    "deny or allow",
+    "contain resolved path inside workspace",
+    "verify file checksum",
+    "read or decode authorized content",
+    "validate schema",
+    "record outcome"
+  ],
+  "protected_operations_require_pre_authorization": [
+    "content read",
+    "CSV parsing",
+    "JSON parsing",
+    "header/schema probe",
+    "preview",
+    "hash file contents",
+    "image decoding",
+    "cache retrieval"
+  ],
+  "denial_behavior": "Reject before source content I/O; no direct-read, pandas fallback, hardcoded-stat fallback, or alternate dataset fallback.",
+  "path_policy": {
+    "absolute_paths": false,
+    "parent_traversal": false,
+    "workspace_escape": false,
+    "data_directory": false,
+    "untrusted_contract_path_argument": false
+  },
+  "daily_per_date_artifact": {
+    "artifact_id": "daily_demand",
+    "classification": "restricted_or_unapproved_time_granularity_artifact",
+    "content_access": "DENY",
+    "allowlist_entry": false,
+    "do_not_probe_or_hash": true
+  },
+  "audit_fields": [
+    "artifact_id",
+    "artifact_classification",
+    "requested_operation",
+    "authorization_decision",
+    "reason_code",
+    "access_scope",
+    "content_io_attempted",
+    "content_io_completed",
+    "verification_result"
+  ],
+  "bootstrap_exception": "Only two fixed code-owned Analytics contract/snapshot metadata paths are read at service initialization; arbitrary caller paths cannot be supplied.",
+  "limitations": [
+    "Application control does not prevent all shell/notebook commands outside the application process.",
+    "No OS-wide file access sandbox is claimed.",
+    "No persistent global audit daemon is implemented; per-service access events are returned for the controlled load."
+  ],
+  "cumulative_historical_incidents": 1,
+  "new_actual_denied_attempts_during_remediation": 0,
+  "actual_daily_content_reads_during_remediation": 0,
+  "actual_daily_hashes_during_remediation": 0
+}

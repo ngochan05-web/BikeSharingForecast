@@ -1,0 +1,7 @@
+feature_a,feature_b,saved_eda_pearson,saved_eda_spearman,eda_scope,interpretation_limit
+temp,atemp,0.9920066182128509,0.9939344036283804,outer-train saved EDA,correlation is not causal; missing coefficients were not recomputed
+hr,hour_sin,,,not available in saved EDA matrix,correlation is not causal; missing coefficients were not recomputed
+mnth,month_sin,,,not available in saved EDA matrix,correlation is not causal; missing coefficients were not recomputed
+weekday,is_weekend,,,not available in saved EDA matrix,correlation is not causal; missing coefficients were not recomputed
+hr,hour_workingday,,,not available in saved EDA matrix,correlation is not causal; missing coefficients were not recomputed
+hr,day_period,,,not available in saved EDA matrix,correlation is not causal; missing coefficients were not recomputed

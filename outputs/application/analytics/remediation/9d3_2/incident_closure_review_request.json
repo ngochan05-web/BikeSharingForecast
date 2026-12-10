@@ -1,0 +1,28 @@
+{
+  "incident_id": "ANALYTICS-9D3-ACCESS-001",
+  "step": "9D.3.2",
+  "review_type": "EXCEPTION_REVIEW_FOR_MISSING_IMMEDIATE_PREPATCH_DIGEST",
+  "historical_execution_compliance": "FAIL",
+  "historical_reference_reconciliation": "PASS_WITH_DISCLOSED_LIMITATION_FOR_DIGESTED_SAFE_PATHS",
+  "exact_immediate_prepatch_snapshot_available": false,
+  "current_state_integrity": "PASS",
+  "figure02_impact": "NO_IMPACT_OBSERVED_WITHIN_AVAILABLE_EVIDENCE",
+  "request_to_group": [
+    "Review whether to accept the documented limitation that Analytics Service has no exact pre-first-patch digest/backup.",
+    "Review that no changed digest was found among digest-bearing A/B overlap and B-to-C changes match the allowed list.",
+    "Review the Figure 02 source dependency and unchanged image digest evidence.",
+    "If accepting the limitation, record the group decision, reviewer, and rationale in a separate confirmation record."
+  ],
+  "exception_authorized": false,
+  "incident_closure_authorized": false,
+  "incident_closed": false,
+  "9d4_readiness": false,
+  "full_pytest": {
+    "passed": 1069,
+    "failed": 0,
+    "skipped": 0
+  },
+  "pip_check": "PASS",
+  "ready_for_exception_review": true,
+  "ready_for_incident_closure_review": false
+}

@@ -1,0 +1,28 @@
+{
+  "step": "7E.3",
+  "current_step_tuning_authorized": true,
+  "authorization_source": "User's current Step 7E.3 request",
+  "authorization_scope": {
+    "candidate_count": 30,
+    "confirmed_folds": 5,
+    "logical_evaluations": 150,
+    "reference_checkpoint_reuse": "at most five, only after exact provenance and prediction verification",
+    "outer_validation_or_test": false,
+    "best_candidate_refit": false,
+    "final_model_selection": false
+  },
+  "research_execution_authorized": true,
+  "ranking_policy": {
+    "primary_metric": "mean fold clipped MAE",
+    "keys": [
+      "mean fold clipped MAE ascending",
+      "population SD MAE ascending",
+      "pooled OOF MAE ascending",
+      "candidate ID ascending"
+    ],
+    "approved_from_current_user_request": true
+  },
+  "candidate_proposal_fingerprint": "1a38b2bacb91048603be396228ec5ce200558180914f9b2501c822cf845b6ac3",
+  "academic_acceptance": false,
+  "recorded_at_local_date": "2026-12-07"
+}

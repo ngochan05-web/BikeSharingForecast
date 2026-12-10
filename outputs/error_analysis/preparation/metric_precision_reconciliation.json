@@ -1,0 +1,52 @@
+{
+  "canonical_full_precision": {
+    "outputs/final_evaluation/test/final_test_metrics.csv": {
+      "mae": 86.25909276366437,
+      "rmse": 123.08346027901418,
+      "r2": 0.6877159934807124
+    },
+    "outputs/final_evaluation/acceptance/final_evaluation_recomputed_metrics.csv": {
+      "mae": 86.25909276366437,
+      "rmse": 123.08346027901418,
+      "r2": 0.6877159934807124
+    },
+    "outputs/final_evaluation/test/final_test_evaluation_report.json": {
+      "mae": 86.25909276366437,
+      "rmse": 123.08346027901418,
+      "r2": 0.6877159934807124
+    }
+  },
+  "all_method_clipped_metrics": {
+    "global_mean": {
+      "mae": 174.72225691450654,
+      "rmse": 232.14297767635645,
+      "r2": -0.1108654249861476
+    },
+    "hourly_mean": {
+      "mae": 113.45093701671273,
+      "rmse": 166.9904176394208,
+      "r2": 0.42517790923842724
+    },
+    "hour_workingday_mean": {
+      "mae": 101.18190972166344,
+      "rmse": 144.51637084369344,
+      "r2": 0.5694888123250357
+    },
+    "random_forest_reference": {
+      "mae": 86.25909276366437,
+      "rmse": 123.08346027901418,
+      "r2": 0.6877159934807124
+    }
+  },
+  "maximum_cross_source_difference": 0.0,
+  "tolerance": 1e-10,
+  "r2_display_reconciliation": {
+    "historical_7g4_document_value": "0.687715",
+    "canonical_full_precision": 0.6877159934807124,
+    "standard_rounding_to_six_decimals": "0.687716",
+    "classification": "historical document truncation; canonical artifacts agree",
+    "historical_document": "docs/final_test_research.md",
+    "later_display_value": "0.687716",
+    "historical_artifacts_modified": false
+  }
+}

@@ -1,0 +1,6 @@
+viewport,width_px,height_px,status,evidence
+desktop_1440x900,1440,900,PENDING,Not separately resized and verified.
+laptop_1366x768,1366,768,PENDING,Not separately resized and verified.
+tablet_768x1024,768,1024,PENDING,Not separately resized and verified.
+mobile_390x844,390,844,PENDING,Not separately resized and verified.
+browser_window_observed,615,810,OBSERVED_LIMITED,Browser screenshot inspection; exact target viewport matrix not available in current browser control.

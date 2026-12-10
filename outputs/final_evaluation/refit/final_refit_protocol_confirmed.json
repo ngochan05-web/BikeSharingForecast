@@ -1,0 +1,32 @@
+{
+  "step": "7G.3 protocol confirmation",
+  "confirmation_source": "User's current 7G.3 request, stating the group reviewed and confirmed the listed protocol decisions",
+  "confirmation_provenance": "conversation instruction; no names or signatures inferred",
+  "development_rows": 13915,
+  "development_scope": "outer-train + outer-validation; 2011-01-01 00:00 through 2012-08-07 23:00",
+  "methods": [
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean",
+    "random_forest_reference"
+  ],
+  "selected_model": "random_forest_reference",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "metric_policy": {
+    "primary": "MAE",
+    "secondary": [
+      "RMSE",
+      "R2"
+    ],
+    "clipping": "max(0, raw_prediction)",
+    "round_before_metrics": false
+  },
+  "success_criterion": "20% MAE reduction versus Development-fitted Hourly Mean; evaluation deferred to separately authorized Test evaluation",
+  "weather_limitation": "retrospective observed weather; not verified forecast weather available at operational forecast origin",
+  "chronology": "preserve the locked chronological Development membership; no imputation of missing hours",
+  "separate_test_authorization": true,
+  "protocol_confirmed": true,
+  "academic_acceptance": false
+}

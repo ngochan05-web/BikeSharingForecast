@@ -1,0 +1,449 @@
+{
+  "step": "7F.5",
+  "technical_acceptance": true,
+  "academic_acceptance": false,
+  "selection": "random_forest_reference",
+  "runner_up": "random_forest_tuned",
+  "acceptance_counts": {
+    "pass": 18,
+    "fail": 0,
+    "pending": 2
+  },
+  "research_fit_calls_in_7f5": 0,
+  "research_predict_calls_in_7f5": 0,
+  "historical_research_execution": {
+    "logical_evaluations": 8,
+    "research_fit_calls": 9,
+    "research_predict_calls": 9,
+    "fit_budget": 9,
+    "predict_budget": 9,
+    "failed_linear_regression_attempts": 1,
+    "completed_checkpoints": 8,
+    "authorized_linear_regression_retry": true,
+    "status": "PASS"
+  },
+  "prediction_rows": 27824,
+  "metric_rows_recomputed": 16,
+  "max_metric_absolute_difference": 0.0,
+  "outer_validation_metrics": [
+    {
+      "method_id": "global_mean",
+      "prediction_type": "raw",
+      "n_samples": 3478,
+      "mae": 187.74684218016552,
+      "rmse": 246.49053941709215,
+      "r2": -0.30630802758859743,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    },
+    {
+      "method_id": "global_mean",
+      "prediction_type": "clipped",
+      "n_samples": 3478,
+      "mae": 187.74684218016552,
+      "rmse": 246.49053941709215,
+      "r2": -0.30630802758859743,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    },
+    {
+      "method_id": "hourly_mean",
+      "prediction_type": "raw",
+      "n_samples": 3478,
+      "mae": 134.10333654150375,
+      "rmse": 187.72719119999326,
+      "r2": 0.2422962272157584,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    },
+    {
+      "method_id": "hourly_mean",
+      "prediction_type": "clipped",
+      "n_samples": 3478,
+      "mae": 134.10333654150375,
+      "rmse": 187.72719119999326,
+      "r2": 0.2422962272157584,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "prediction_type": "raw",
+      "n_samples": 3478,
+      "mae": 125.8426423551082,
+      "rmse": 169.8010812030036,
+      "r2": 0.3800937888278436,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "prediction_type": "clipped",
+      "n_samples": 3478,
+      "mae": 125.8426423551082,
+      "rmse": 169.8010812030036,
+      "r2": 0.3800937888278436,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    },
+    {
+      "method_id": "linear_regression_cv",
+      "prediction_type": "raw",
+      "n_samples": 3478,
+      "mae": 104.07510177441495,
+      "rmse": 142.5078714814997,
+      "r2": 0.5633607301045961,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    },
+    {
+      "method_id": "linear_regression_cv",
+      "prediction_type": "clipped",
+      "n_samples": 3478,
+      "mae": 103.49048256634987,
+      "rmse": 142.394396018355,
+      "r2": 0.5640558231686889,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    },
+    {
+      "method_id": "random_forest_reference",
+      "prediction_type": "raw",
+      "n_samples": 3478,
+      "mae": 90.40283668775157,
+      "rmse": 123.37904534831873,
+      "r2": 0.672713647282672,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    },
+    {
+      "method_id": "random_forest_reference",
+      "prediction_type": "clipped",
+      "n_samples": 3478,
+      "mae": 90.40283668775157,
+      "rmse": 123.37904534831873,
+      "r2": 0.672713647282672,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    },
+    {
+      "method_id": "random_forest_tuned",
+      "prediction_type": "raw",
+      "n_samples": 3478,
+      "mae": 90.45270342150661,
+      "rmse": 123.22408327372717,
+      "r2": 0.6735352636635301,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    },
+    {
+      "method_id": "random_forest_tuned",
+      "prediction_type": "clipped",
+      "n_samples": 3478,
+      "mae": 90.45270342150661,
+      "rmse": 123.22408327372717,
+      "r2": 0.6735352636635301,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    },
+    {
+      "method_id": "gradient_boosting_reference",
+      "prediction_type": "raw",
+      "n_samples": 3478,
+      "mae": 97.62600246626924,
+      "rmse": 135.0942650361012,
+      "r2": 0.6076091143803812,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    },
+    {
+      "method_id": "gradient_boosting_reference",
+      "prediction_type": "clipped",
+      "n_samples": 3478,
+      "mae": 97.60591952657504,
+      "rmse": 135.09234482612678,
+      "r2": 0.6076202690735485,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    },
+    {
+      "method_id": "gradient_boosting_tuned",
+      "prediction_type": "raw",
+      "n_samples": 3478,
+      "mae": 92.64844724172886,
+      "rmse": 125.12777919340905,
+      "r2": 0.6633702004071853,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    },
+    {
+      "method_id": "gradient_boosting_tuned",
+      "prediction_type": "clipped",
+      "n_samples": 3478,
+      "mae": 92.5378567749752,
+      "rmse": 125.11402657064185,
+      "r2": 0.663444193380808,
+      "r2_status": "defined",
+      "evaluation_scope": "outer_validation_saved_predictions"
+    }
+  ],
+  "baseline_success_threshold": 107.28266923320301,
+  "methods_meeting_20_percent_outer_validation_target": [
+    "linear_regression_cv",
+    "random_forest_reference",
+    "random_forest_tuned",
+    "gradient_boosting_reference",
+    "gradient_boosting_tuned"
+  ],
+  "selected_vs_runner_up": {
+    "selected_clipped_mae": 90.40283668775157,
+    "runner_up_clipped_mae": 90.45270342150661,
+    "absolute_mae_difference": 0.049866733755038695,
+    "relative_mae_difference_pct_of_runner_up": 0.055130175073553486,
+    "statistical_significance_tested": false,
+    "practical_equivalence_claimed": false
+  },
+  "physical_source_artifact_count": 583,
+  "checkpoint_count": 8,
+  "cv_metrics_comparison": [
+    {
+      "method_id": "random_forest_reference",
+      "cv_mean_fold_clipped_mae": 48.19218133791957,
+      "cv_population_sd_mae_ddof0": 15.93214586966809,
+      "cv_pooled_oof_mae": 48.21657141496858,
+      "cv_pooled_oof_rmse": 75.32896263151005,
+      "cv_pooled_oof_r2": 0.7040763637717167
+    },
+    {
+      "method_id": "random_forest_tuned",
+      "cv_mean_fold_clipped_mae": 47.44063724553631,
+      "cv_population_sd_mae_ddof0": 16.231131092091523,
+      "cv_pooled_oof_mae": 47.46103396178506,
+      "cv_pooled_oof_rmse": 74.33718792447802,
+      "cv_pooled_oof_r2": 0.7118172787676551
+    },
+    {
+      "method_id": "gradient_boosting_tuned",
+      "cv_mean_fold_clipped_mae": 47.47656404095655,
+      "cv_population_sd_mae_ddof0": 18.429064559926108,
+      "cv_pooled_oof_mae": 47.49467184753703,
+      "cv_pooled_oof_rmse": 72.67021412704905,
+      "cv_pooled_oof_r2": 0.7245970670011554
+    },
+    {
+      "method_id": "gradient_boosting_reference",
+      "cv_mean_fold_clipped_mae": 50.17568635571298,
+      "cv_population_sd_mae_ddof0": 11.600467487355353,
+      "cv_pooled_oof_mae": 50.18949039468824,
+      "cv_pooled_oof_rmse": 74.11965411187356,
+      "cv_pooled_oof_r2": 0.7135014361409238
+    },
+    {
+      "method_id": "linear_regression_cv",
+      "cv_mean_fold_clipped_mae": 53.5209494168937,
+      "cv_population_sd_mae_ddof0": 10.925864545091011,
+      "cv_pooled_oof_mae": 53.51529905595496,
+      "cv_pooled_oof_rmse": 74.40954301690547,
+      "cv_pooled_oof_r2": 0.7112560082711701
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "cv_mean_fold_clipped_mae": 48.917016725237545,
+      "cv_population_sd_mae_ddof0": 8.64280763693375,
+      "cv_pooled_oof_mae": 48.88074402434355,
+      "cv_pooled_oof_rmse": 73.59302055360439,
+      "cv_pooled_oof_r2": 0.7175582209689177
+    },
+    {
+      "method_id": "hourly_mean",
+      "cv_mean_fold_clipped_mae": 63.06759493880717,
+      "cv_population_sd_mae_ddof0": 5.533182530718018,
+      "cv_pooled_oof_mae": 63.043438122272235,
+      "cv_pooled_oof_rmse": 92.62601668452807,
+      "cv_pooled_oof_r2": 0.5525735468842152
+    },
+    {
+      "method_id": "global_mean",
+      "cv_mean_fold_clipped_mae": 109.2829234807281,
+      "cv_population_sd_mae_ddof0": 10.659826377865304,
+      "cv_pooled_oof_mae": 109.25537447906278,
+      "cv_pooled_oof_rmse": 139.61285271419436,
+      "cv_pooled_oof_r2": -0.016497895067388413
+    }
+  ],
+  "test_target_rows_read": 0,
+  "outer_validation_previously_used_at_step6": true,
+  "test_evaluated": false,
+  "final_model_refitted": false,
+  "ready_for_test_execution": false,
+  "ready_for_7g_preparation": true,
+  "ready_for_final_refit_preparation": true,
+  "operational_readiness": false,
+  "known_pending": [
+    "academic acceptance",
+    "GB stale .tmp provenance"
+  ],
+  "known_limitations": [
+    "Outer validation was used at Step 6.",
+    "CV tuning ranks have selection bias.",
+    "Historical observed weather is not a forecast.",
+    "Gap=0 relies on the research label-availability assumption.",
+    "The 18-feature CV schema is not final academic feature selection."
+  ],
+  "checks": [
+    {
+      "check_id": "input_handoff",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "7F.4 selection lock and safety flags verified"
+    },
+    {
+      "check_id": "confirmed_cv_contract",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "18-feature proposal scope, fingerprint and 5-fold temporal contract verified"
+    },
+    {
+      "check_id": "research_execution_accounting",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "{\"logical_evaluations\": 8, \"research_fit_calls\": 9, \"research_predict_calls\": 9, \"fit_budget\": 9, \"predict_budget\": 9, \"failed_linear_regression_attempts\": 1, \"completed_checkpoints\": 8, \"authorized_linear_regression_retry\": true, \"status\": \"PASS\"}"
+    },
+    {
+      "check_id": "checkpoint_and_prediction_alignment",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "27824 prediction identities aligned to 8 embedded-hash validated checkpoints"
+    },
+    {
+      "check_id": "independent_metric_recomputation",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "16 metric rows; max absolute difference=0"
+    },
+    {
+      "check_id": "success_and_baseline_improvements",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Hourly MAE=134.103336542; threshold=107.282669233; methods meeting=5"
+    },
+    {
+      "check_id": "independent_selection_policy",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "8 complete methods; winner random_forest_reference; policy fingerprint 05f70c0920d770bb65e34f45b79fc2c025e71c021b8ee935e5acc09d6b5eaa14"
+    },
+    {
+      "check_id": "configuration_lock",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Locked configuration random_forest_reference; registry/checkpoint/fingerprints agree"
+    },
+    {
+      "check_id": "cv_provenance",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "8 saved method metrics independently matched source tables; RF recovered OOF and corrected GB results used"
+    },
+    {
+      "check_id": "test_isolation_and_scope",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Verified saved split and flags only; no test data/target loaded"
+    },
+    {
+      "check_id": "saved_artifact_manifest",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "583 unique physical source files inventoried across evidence roots"
+    },
+    {
+      "check_id": "historical_7f3_sha_reconciliation",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "{\"reported_protected_count\": 1047, \"unique_source_sha_records\": 1048, \"unchanged_count\": 1042, \"allowed_changed_count\": 6, \"unexpected_changed_count\": 0, \"missing_count\": 0, \"separate_runner_sha_matches\": true, \"metadata_count_discrepancy\": true, \"status\": \"PASS\"}"
+    },
+    {
+      "check_id": "figure_integrity_and_visual_qa",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "20 PNG checksums match 7F.4 report; prior contact-sheet/full-size review evidence reused"
+    },
+    {
+      "check_id": "notebook_evidence",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "Notebook unchanged; 62 cells, 34/34 executed successfully; no rerun"
+    },
+    {
+      "check_id": "academic_acceptance",
+      "status": "PENDING",
+      "blocking": false,
+      "evidence": "Technical acceptance only; student interpretation and academic review remain open"
+    },
+    {
+      "check_id": "known_gb_tmp_provenance",
+      "status": "PENDING",
+      "blocking": false,
+      "evidence": "Superseded partial .tmp retained; provenance remains unresolved and non-blocking per 7E.5.1"
+    },
+    {
+      "check_id": "test_inventory_preservation",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "663 old IDs preserved; 25 added; 0 removed"
+    },
+    {
+      "check_id": "full_test_suite",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "============================ 688 passed in 24.81s =============================, 0 failed, 0 skipped"
+    },
+    {
+      "check_id": "pip_check",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "No broken requirements found."
+    },
+    {
+      "check_id": "protected_sha256",
+      "status": "PASS",
+      "blocking": true,
+      "evidence": "1122 unchanged, 4 allowed changes, 0 unexpected, 0 missing; 25 new allowed files"
+    }
+  ],
+  "test_execution": {
+    "before_count": 663,
+    "after_count": 688,
+    "added_node_ids": 25,
+    "removed_node_ids": 0,
+    "old_node_ids_preserved": true,
+    "passed": 688,
+    "failed": 0,
+    "skipped": 0,
+    "log": "outputs/verification/final_model_selection_7f5_pytest_full.txt"
+  },
+  "pip_check": {
+    "status": "PASS",
+    "output": "No broken requirements found.",
+    "log": "outputs/verification/final_model_selection_7f5_pip_check.txt"
+  },
+  "protected_sha256": {
+    "snapshot_before": "outputs/verification/final_model_selection_7f5_protected_sha256_before.json",
+    "snapshot_after": "outputs/verification/final_model_selection_7f5_protected_sha256_after.json",
+    "protected_path_count": 1126,
+    "unchanged_count": 1122,
+    "allowed_changed_count": 4,
+    "unexpected_changed_count": 0,
+    "missing_count": 0,
+    "new_allowed_path_count": 25,
+    "status": "PASS"
+  },
+  "artifact_outputs": {
+    "directory": "outputs/model_selection/acceptance",
+    "manifest_rows": 583,
+    "check_csv": "final_model_selection_acceptance_checks.csv",
+    "metrics_csv": "final_model_selection_recomputed_metrics.csv",
+    "handoff": "step7g_handoff.json"
+  }
+}

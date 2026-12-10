@@ -1,0 +1,24 @@
+﻿check_id,status,evidence
+selected_model_is_locked_reference,PASS,"Configuration lock, model sidecar, and Step 8F identify Random Forest Reference."
+configuration_fingerprint_chain,PASS,"Configuration fingerprint agrees across lock, refit protocol, model sidecar, and Step 8F."
+preprocessing_fingerprint_chain,PASS,"Preprocessing fingerprint agrees across refit protocol, sidecar, and Step 8F."
+feature_schema_fingerprint_chain,PASS,"Feature schema fingerprint agrees across lock, refit protocol, and model sidecar."
+ordered_raw_schema_authority,PASS,"Lock, confirmed CV schema, and historical contract have the same ordered 11 raw inputs."
+raw_feature_data_types,PASS,Saved input contract records int64 calendar/weather codes and float64 normalized continuous inputs in raw feature order.
+ordered_parent_schema_authority,PASS,Lock and confirmed CV schema agree on the ordered 7 derived features and 18 parent features.
+feature_groups_partition_parent_schema,PASS,Confirmed groups partition all 18 parent features without overlap.
+historical_contract_classified_as_20_candidate_schema,PASS,Historical Step 5 proposal has 11 raw + 9 derived candidates; final locked pipeline uses CV18.
+historical_contract_raw_types_preserved,PASS,Historical contract records the same raw field order and int64/float64 types.
+pinned_model_artifact_checksum_chain,PASS,"Model SHA-256 metadata agrees across the sidecar, Step 8F, 9A verification, and final acceptance."
+fitted_preprocessing_metadata,PASS,"Saved diagnostics: strategy=tree: OHE + numeric/binary passthrough, matrix=csr_matrix/float64, unknown=ignore, transformed=114, names=114; no model load or refit."
+step8_handoff_incompleteness_reconciled_by_references,PASS,"8F left raw_schema and prediction_policy blank but references schema, legacy validator, and locked preprocessing; supplemental contract fills from canonical sources."
+categorical_domains_have_saved_contract_evidence,PASS,Categorical code bounds match the saved 9A contract; no domain expansion is inferred.
+continuous_weather_domain_not_overstated,PASS,Continuous weather inputs are typed float64 and finite normalized source values; no numeric bounds or unit conversion are asserted.
+step8_technical_acceptance,PASS,Canonical Step 8F handoff and acceptance report.
+step9a_preparation_complete,PASS,Saved Step 9A preparation report.
+all_inherited_step8_provenance_pending_preserved,PASS,"Inherited non-blocking Step 8F PENDING IDs retained: ['historical_step7_digest_gap', 'gradient_boosting_temporary_log_provenance', 'dataset_fresh_sha_not_reverified']."
+model_bytes_match_saved_sha256,PASS,Pinned model bytes hashed only; deserialization not performed; actual SHA-256=0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a.
+step9a_authorization_boundaries_preserved,PASS,Original Step 9A handoff retains all execution/acceptance authorizations as false.
+final_refit_and_final_acceptance_status,PASS,Saved refit and final evaluation acceptance metadata only; no refit or evaluation rerun.
+refit_manifest_model_entry,PASS,Pinned model artifact entry matches the refit manifest checksum and PASS status; bytes hashed only.
+two_original_9a_pending_items_verified,PASS,The two original 9A PENDING check IDs were read from the saved check register before supplemental resolution.

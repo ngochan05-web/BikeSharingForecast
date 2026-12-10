@@ -1,0 +1,35 @@
+﻿check_id,status,blocking,category,evidence
+final_evaluation_handoff_and_locked_model,PASS,True,technical,Final evaluation handoff technical/readiness=True/True; locked model=random_forest_reference (reference)
+step8f_handoff_inherited_flags,PASS,True,technical,"Verified 8E completion flags: [('residual_analysis_complete', True), ('grouped_error_analysis_complete', True), ('feature_importance_analysis_complete', True), ('model_interpretation_complete', True), ('limitations_and_practical_applications_complete', True), ('research_evidence_verified', True), ('research_limitations_documented', True), ('canonical_final_test_metrics_preserved', True)]"
+research_authorizations_closed,PASS,True,technical,"8E handoff explicitly disallows fit, predict, data access, metadata reopening, and model deserialization"
+8a_checks,PASS,True,technical,"outputs/error_analysis/preparation/error_analysis_preparation_checks.csv: {'PASS': 28, 'FAIL': 0, 'PENDING': 0}; blocking/unapproved unresolved rows=0"
+8b_residual_verification,PASS,True,technical,"{'PASS': 25, 'FAIL': 0, 'PENDING': 2}; blocking failures=[]"
+8c_acceptance_checks,PASS,True,technical,"outputs/error_analysis/grouped/grouped_error_analysis_acceptance_checks.csv: {'PASS': 12, 'FAIL': 0, 'PENDING': 0}; blocking/unapproved unresolved rows=0"
+8c_grouped_verification_and_access_closed,PASS,True,technical,"technical=True; data access during 8C was scoped and authorized; raw/processed flags=False/metadata-only, authorized; exactly 3,464 rows materialized; targets excluded"
+8d_acceptance_checks,PASS,True,technical,"outputs/error_analysis/interpretation/model_interpretation_acceptance_checks.csv: {'PASS': 35, 'FAIL': 0, 'PENDING': 0}; blocking/unapproved unresolved rows=0"
+8d_saved_importance_provenance,PASS,True,technical,technical=PASS; mandatory=True; deserializations=0
+8e_acceptance_checks,PASS,True,technical,"outputs/error_analysis/limitations/research_limitations_acceptance_checks.csv: {'PASS': 44, 'FAIL': 0, 'PENDING': 3}; blocking/unapproved unresolved rows=0"
+notebook_08_current_execution_evidence,PASS,True,technical,cells=58; code=26; saved errors=0; 8E execution=26/0 failed; old 41 source prefix preserved=True
+canonical_final_test_metrics_reconciled,PASS,True,technical,sources=3; max_difference=0.0; tolerance=1e-10
+historical_r2_display_difference_reconciled,PASS,True,technical,0.687715 was documented as historical truncation; canonical=0.6877159934807124; historical files changed=False
+locked_rf_reference_and_test_metrics,PASS,True,technical,selected=random_forest_reference; RF MAE=86.25909276366437; configuration fingerprint=f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210
+8c_metadata_authorization_closed,PASS,True,technical,status=CLOSED_AFTER_COMPLETION; target rows materialized=0; 8F itself uses saved artifacts only
+configuration_and_schema_lock_preserved,PASS,True,technical,"method=random_forest_reference; raw=11; derived=7; clipping=max(0, raw_prediction)"
+test_membership_and_final_test_scope,PASS,True,technical,residual rows=3464; method-row identities=13856; same membership=True; missing hours=40
+figure_manifest_checksums_and_visual_evidence,PASS,True,technical,41 manifest rows; 41 unique paths; new=39; reused=2; missing=0; checksum mismatches=0; visual evidence pending=0
+8e_created_no_new_figures,PASS,True,technical,8E reuses saved evidence and creates no PNG
+importance_saved_final_refit_alignment,PASS,True,technical,"source model=random_forest_reference; schema={'raw_feature_count': 11, 'raw_features': ['season', 'mnth', 'hr', 'holiday', 'weekday', 'workingday', 'weathersit', 'temp', 'atemp', 'hum', 'windspeed'], 'engineered_feature_count': 7, 'engineered_features': ['hour_sin', 'hour_cos', 'month_sin', 'month_cos', 'is_weekend', 'day_period', 'hour_workingday'], 'parent_feature_count': 18, 'transformed_feature_count': 114, 'feature_groups': {'categorical': 7, 'binary': 3, 'numerical': 8}, 'excluded_model_features': ['is_rush_hour', 'is_nonworking_peak']}; no estimator reload"
+transformed_feature_importance_mapping_alignment,PASS,True,technical,mapping rows=114; importance rows=114; transformed names and parent mapping aligned
+objective_register_statuses_reconciled,PASS,True,technical,"rows=8; statuses={'ACHIEVED': 3, 'PARTIALLY_ACHIEVED': 3, 'NOT_EVALUATED': 2}; values read from the saved register"
+objective_register_aligned_with_step1_scope,PASS,True,technical,"Mapped all eight 8E rows to the seven explicit Step 1 objectives or a labeled conditional extension; achievement statuses are preserved from the saved register, including OBJ07 NOT_EVALUATED."
+claims_and_applications_provenance,PASS,True,technical,claim rows=8; every claim has a source reference=True
+student_observation_registers_read_only,PASS,True,technical,63 observation rows across 8B-8E; existing student/reviewer fields are summarized and preserved
+three_inherited_provenance_items_preserved,PASS,True,technical,"pending=['historical_step7_digest_gap', 'gradient_boosting_temporary_log_provenance', 'dataset_fresh_sha_not_reverified']; no files edited and no dataset reopened"
+dataset_fresh_sha_not_reverified,PENDING,False,inherited_provenance,Dataset not opened or hashed in 8D/8E by scope; only inherited fingerprint used
+gradient_boosting_temporary_log_provenance,PENDING,False,inherited_provenance,Inherited temporary-log provenance remains unresolved; file left untouched
+historical_step7_digest_gap,PENDING,False,inherited_provenance,Inherited historical before digests remain unavailable; no reconstruction attempted
+8f_execution_scope_zero,PASS,True,technical,8F acceptance reads saved artifacts only; no fit/predict/model load/dataset access
+8e_protected_snapshot_has_no_prior_drift,PASS,True,technical,8E snapshot: unexpected=0; missing=0
+full_pytest_suite_and_node_id_preservation,PASS,True,technical,before=897; after=928; preserved=897; passed=928; failed=0; skipped=0
+pip_check,PASS,True,technical,No broken requirements found.
+protected_sha256_scope,PASS,True,technical,unchanged=1720; allowed=3; unexpected=0; missing=0; new=22; dataset opened/hashed=False

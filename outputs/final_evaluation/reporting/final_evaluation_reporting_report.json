@@ -1,0 +1,362 @@
+{
+  "step": "7G.5",
+  "reporting_complete": true,
+  "visualization_complete": true,
+  "reporting_notebook_verified": true,
+  "reporting_scope": "Saved Final Test artifacts only; no refit, predict, source dataset parse or Test-target reread.",
+  "input_handoff": "PASS",
+  "selected_model_id": "random_forest_reference",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "test_membership": {
+    "rows": 3464,
+    "start": "2012-08-08 00:00",
+    "end": "2012-12-31 23:00",
+    "calendar_days": 146,
+    "expected_hours": 3504,
+    "observed_hours": 3464,
+    "missing_hours": 40,
+    "membership_fingerprint": "2eb813b7d972967a0aa01bb94f16bb1f95873f930f3c39d25daef9e07967eb83"
+  },
+  "metric_verification": {
+    "status": "PASS",
+    "recomputed_metric_rows": 8,
+    "max_abs_difference_vs_7g4_metrics": 0.0,
+    "method": "src.metrics.calculate_regression_metrics applied to persisted actual/prediction identities",
+    "tolerance": {
+      "rtol": 1e-10,
+      "atol": 1e-10
+    },
+    "research_fit_calls": 0,
+    "research_predict_calls": 0
+  },
+  "success_assessment": [
+    {
+      "reference_method": "Hourly Mean",
+      "hourly_mean_test_mae": 113.45093701671273,
+      "target_mae_threshold": 90.7607496133702,
+      "selected_method": "Random Forest Reference",
+      "selected_test_mae": 86.25909276366437,
+      "absolute_mae_reduction": 27.19184425304836,
+      "improvement_pct": 23.967932718830397,
+      "distance_below_threshold": 4.5016568497058245,
+      "percentage_points_over_20pct_target": 3.967932718830397,
+      "improvement_vs_global_mean_pct": 50.63073572482991,
+      "improvement_vs_hour_workingday_pct": 14.748502967624894,
+      "research_success_criterion_achieved": true,
+      "scope": "Final Test observed rows; descriptive criterion only"
+    }
+  ],
+  "research_execution_accounting": {
+    "research_fit_calls": 0,
+    "research_predict_calls": 0,
+    "reporting_added_fit_predict_calls": 0,
+    "model_artifacts_loaded": false,
+    "source_dataset_parsed": false,
+    "test_target_reread": false
+  },
+  "source_model_sha_checks": [
+    {
+      "method_id": "global_mean",
+      "path": "outputs/final_evaluation/refit/models/global_mean.joblib",
+      "sha256": "8d9c6d0a7c6a29942c5446402974e9502c40768d61c25ad5700498b0f7a62c6f",
+      "status": "PASS"
+    },
+    {
+      "method_id": "hourly_mean",
+      "path": "outputs/final_evaluation/refit/models/hourly_mean.joblib",
+      "sha256": "74506436795facc4889a114788c297ca4cb930cd19df89cacf0ba09cbe650b15",
+      "status": "PASS"
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "path": "outputs/final_evaluation/refit/models/hour_workingday_mean.joblib",
+      "sha256": "298cac3353d98c10f61cf6cffc9f2306a56b0da362f855619d11328d22f5f826",
+      "status": "PASS"
+    },
+    {
+      "method_id": "random_forest_reference",
+      "path": "outputs/final_evaluation/refit/models/random_forest_reference.joblib",
+      "sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+      "status": "PASS"
+    }
+  ],
+  "source_prediction_checkpoint_checks": [
+    {
+      "method_id": "global_mean",
+      "path": "outputs/final_evaluation/test/checkpoints/global_mean_test_predictions.csv",
+      "sha256": "58d6ddb3bb00a5eed2d69945a097a64723b2541269ca2c7c3a65b41e18d2b26f",
+      "status": "PASS"
+    },
+    {
+      "method_id": "hourly_mean",
+      "path": "outputs/final_evaluation/test/checkpoints/hourly_mean_test_predictions.csv",
+      "sha256": "90caa89eb4614dd343b0be64988e861db48bf1e79f32ca816c8d564e656146d8",
+      "status": "PASS"
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "path": "outputs/final_evaluation/test/checkpoints/hour_workingday_mean_test_predictions.csv",
+      "sha256": "e45b46637546e5c9308440cb3c8dc6f20017465441d18b02636fcaff594a5e7c",
+      "status": "PASS"
+    },
+    {
+      "method_id": "random_forest_reference",
+      "path": "outputs/final_evaluation/test/checkpoints/random_forest_reference_test_predictions.csv",
+      "sha256": "68958333f088f4a2016414dc81f52c05725f3b793407ca72507e72be7ab4c4cc",
+      "status": "PASS"
+    }
+  ],
+  "integrity_checks": {
+    "pass": 12,
+    "fail": 0,
+    "pending": 2,
+    "blocking_failures": 0
+  },
+  "figure_count": 28,
+  "figure_inventory": [
+    {
+      "filename": "01_final_test_mae_comparison.png",
+      "sha256": "885029784640360ece4fb34c91c61204d869b79318c34bab0249d8cb606487c0",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "02_final_test_rmse_comparison.png",
+      "sha256": "00a570dd010f0c9f842e35490d517a9d609c6efd0c0780d4fff6f47045157d8e",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "03_final_test_r2_comparison.png",
+      "sha256": "cd4253982aa0a3605c025b9aadfb6214dc3041e21dfc5484ae6d9d156d978944",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "04_mae_improvement_vs_hourly_mean.png",
+      "sha256": "5320ced0a910652a788b8333110cf19d860aef3525ef7b31febb10cc729afbd4",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "05_research_success_threshold.png",
+      "sha256": "2ae7dbf2ca0b4346dc93a6a6bcf6dc5abaf8a4b611f7726d757522416581b9b5",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "06_random_forest_baseline_improvement.png",
+      "sha256": "49101cd2c7663325db30a9d4b9814873e54427d765231361fa544dffd9b9ac41",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "07_cross_stage_mae_comparison.png",
+      "sha256": "b242acefa99ec395d0e587b466358ef1bd15d319c5db26cd9dfdc1506ac2e105",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "08_raw_vs_clipped_metrics.png",
+      "sha256": "8cfc0f644fcb4cc46353481ccbaa4253f38e3e9a454f8ac011783f40ec09ed15",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "09_actual_vs_predicted_scatter.png",
+      "sha256": "1becff3f398f2865baba178951bf99136cd5d17767fe8f5c654645a3c3695568",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "10_final_test_full_timeline.png",
+      "sha256": "a0fc2a36b798f7a44893e53622f6ac9b9cf3224117313d11d7a4d4dcb7bc6e56",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "11_first_7_days.png",
+      "sha256": "a9efdc1a325470a6d71f63c7d0fb6108538939c70d0b280261bfd2e7a524f242",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "12_last_7_days.png",
+      "sha256": "b26497074578a463b60f2421a09d44200e2c490d48c8e88349d202c089c7535c",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "13_daily_mean_demand.png",
+      "sha256": "3e7fe3c676ae681fd0114ce9cb5fef36783378deed637ea2f3991f1411c6f63d",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "14_mean_hourly_demand_profile.png",
+      "sha256": "3472d752c62b8e295188cefb16917a01fd425774a7eaa5cc5706a29f86b6313f",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "15_residual_distribution.png",
+      "sha256": "a1d486e7303af578360cfbc984f5c34294682f03bcccbccc1a5d30d72ea95f77",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "16_absolute_error_distribution.png",
+      "sha256": "d62b9575898d005c9fd821ca6193ef4b8f6e9e5869dff880ac7b8bc77174f9dc",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "17_absolute_error_boxplot.png",
+      "sha256": "341e74ff3e9500cf653aabba567906695f7746bf4dd956585b1c1c6feeb7ee0b",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "18_residual_vs_predicted.png",
+      "sha256": "30023a68cc3d1800882702667e49de0168ff981cd567e0e444bac50bafc9d50e",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "19_hourly_mae_comparison.png",
+      "sha256": "d17a63aa62408df8808098a3d8d048ef80e2e37688b263fe71527497e607164b",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "20_hourly_mean_residual.png",
+      "sha256": "43bbd5ede680b51bd9c4ca8f8ff238b5e3a10ae52eb66619aad7bb86fb8312b9",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "21_monthly_mae_comparison.png",
+      "sha256": "07e7833462b940100bff8f941e0a7d360c4d5b4f2c40cc8375024080a6830394",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "22_hour_calendar_weekday_mae_heatmap.png",
+      "sha256": "aeb8dd1e975db6bd570c87e0c21013bca338c3fb3add65c326adc107017c4629",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "23_grouped_feature_importance.png",
+      "sha256": "c847208f8d6a45ae120fbecd07b709d6b9f1e58517fa51a56a60d0a93fbb32de",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "24_top15_transformed_feature_importance.png",
+      "sha256": "c56ab0d78d3db5799f6913b9cbf797b3d51905b07771c81c867cef952858f9fe",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "25_fit_runtime.png",
+      "sha256": "2b6714abb4ff9f0d456f154f2451b23231986cc87afe1b10377d701289b61f40",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "26_test_prediction_runtime.png",
+      "sha256": "e89ef70c68846268f64188fd8463666ab50d6b6b4d573d13110953c2a307794b",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "27_model_artifact_size.png",
+      "sha256": "ba53492ab3ceea92261b4b1cc7cfd600504bdaab0168d81b8d06cd09d7c3a19c",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    },
+    {
+      "filename": "28_final_test_data_coverage.png",
+      "sha256": "72fb7d91ece9fd6ff8aaf10c9f2be30afcef5d746882e1360d4bb4d36f8637ce",
+      "dpi": 300,
+      "visual_review_status": "PASS"
+    }
+  ],
+  "visual_review_status": "PASS",
+  "notebook_path": "notebooks/07_final_test_evaluation.ipynb",
+  "notebook_execution_status": "PASS",
+  "sha_coverage_reconciliation": {
+    "source": "outputs/verification/final_evaluation_7g4_protected_sha256_after.json",
+    "classification": "historical_coverage_limitation_reconciled_forward",
+    "historical_sha_before_unavailable": 2,
+    "historical_paths": [
+      "outputs/verification/final_model_selection_7f4_protected_sha256_after.json",
+      "outputs/verification/final_model_selection_7f5_protected_sha256_after.json"
+    ],
+    "7g5_before_inventory_includes_current_hashes": true,
+    "historical_snapshots_modified": false,
+    "note": "No historical digest is invented. Both current files are included in the new 7G.5 before inventory and protected from this step onward."
+  },
+  "known_limitations": [
+    "Final Test supports only the locked four-method comparison.",
+    "Observed weather is not forecast weather.",
+    "40 missing hourly slots were not imputed.",
+    "August 2012 is a partial Test month.",
+    "Calendar weekday summaries use timestamp calendar semantics; no workingday/holiday inference.",
+    "Importance is impurity-based and is not causal.",
+    "Operational readiness and academic acceptance remain false.",
+    "Outer validation was already used in Step 6 and is not untouched.",
+    "Temporal CV tuning has selection bias.",
+    "The results describe Washington, D.C. Capital Bikeshare in 2011-2012 only; not verified for Vietnam, 2026-2028 or operations."
+  ],
+  "pending_items": [
+    "Student team must write and review its own academic interpretation.",
+    "Historical SHA coverage limitation remains documented; forward protection starts with the 7G.5 before inventory.",
+    "Gradient Boosting .tmp provenance remains a non-blocking PENDING item."
+  ],
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "test_evaluated": true,
+  "final_model_selected": true,
+  "final_model_refitted": true,
+  "notebook_evidence": {
+    "path": "notebooks/07_final_test_evaluation.ipynb",
+    "cell_count": 16,
+    "code_cell_count": 7,
+    "executed_code_cells": 7,
+    "error_count": 0,
+    "python_executable": "<redacted-local-profile>\\Downloads\\BikeSharingForecast\\.venv\\Scripts\\python.exe",
+    "scope": "read saved reporting artifacts only"
+  },
+  "pytest": {
+    "before_count": 778,
+    "after_count": 801,
+    "passed": 801,
+    "failed": 0,
+    "skipped": 0,
+    "added_items": 23,
+    "removed_items": 0,
+    "old_node_ids_preserved": true
+  },
+  "pip_check": "PASS",
+  "historical_sha_coverage_status": "PENDING; current hashes captured for forward protection, historical before digests unavailable",
+  "known_pending": [
+    "Two prior 7F SHA snapshots have no historical before-digest; the limitation remains documented and does not affect frozen prediction or metric integrity.",
+    "Gradient Boosting stale .tmp provenance remains PENDING and was not modified.",
+    "Student group must independently review the artifacts and write academic interpretation."
+  ],
+  "protected_sha256_verification": {
+    "before_count": 1432,
+    "tracked_after_count": 1432,
+    "unchanged_count": 1429,
+    "changed_allowed_count": 3,
+    "changed_outside_scope_count": 0,
+    "missing_count": 0,
+    "new_allowed_count": 65,
+    "new_outside_scope_count": 0,
+    "after_snapshot": "outputs/verification/final_evaluation_7g5_protected_sha256_after.json",
+    "status": "PASS"
+  }
+}

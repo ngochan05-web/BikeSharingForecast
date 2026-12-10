@@ -1,0 +1,66 @@
+{
+  "reviewed_all": true,
+  "review_method": "Direct image inspection using the workspace image viewer",
+  "figures": [
+    {
+      "figure": "01_mean_fold_mae_comparison.png",
+      "status": "PASS",
+      "notes": "Labels, layout, axes, legend, and data presentation reviewed; no material clipping or rendering defect observed."
+    },
+    {
+      "figure": "02_fold_mae_comparison.png",
+      "status": "PASS",
+      "notes": "Labels, layout, axes, legend, and data presentation reviewed; no material clipping or rendering defect observed."
+    },
+    {
+      "figure": "03_raw_vs_clipped_mae.png",
+      "status": "PASS",
+      "notes": "Labels, layout, axes, legend, and data presentation reviewed; no material clipping or rendering defect observed."
+    },
+    {
+      "figure": "04_fold_rmse_and_r2.png",
+      "status": "PASS",
+      "notes": "Labels, layout, axes, legend, and data presentation reviewed; no material clipping or rendering defect observed."
+    },
+    {
+      "figure": "05_mae_stability.png",
+      "status": "PASS",
+      "notes": "Labels, layout, axes, legend, and data presentation reviewed; no material clipping or rendering defect observed."
+    },
+    {
+      "figure": "06_oof_actual_vs_predicted.png",
+      "status": "PASS",
+      "notes": "Labels, layout, axes, legend, and data presentation reviewed; no material clipping or rendering defect observed."
+    },
+    {
+      "figure": "07_oof_time_series.png",
+      "status": "PASS",
+      "notes": "Labels, layout, axes, legend, and data presentation reviewed; no material clipping or rendering defect observed."
+    },
+    {
+      "figure": "08_oof_residual_distribution.png",
+      "status": "PASS",
+      "notes": "Labels, layout, axes, legend, and data presentation reviewed; no material clipping or rendering defect observed."
+    },
+    {
+      "figure": "09_negative_prediction_rate.png",
+      "status": "PASS",
+      "notes": "Labels, layout, axes, legend, and data presentation reviewed; no material clipping or rendering defect observed."
+    },
+    {
+      "figure": "10_transformed_feature_dimensions.png",
+      "status": "PASS",
+      "notes": "Labels, layout, axes, legend, and data presentation reviewed; no material clipping or rendering defect observed."
+    },
+    {
+      "figure": "11_unknown_category_diagnostics.png",
+      "status": "PASS",
+      "notes": "Labels, layout, axes, legend, and data presentation reviewed; no material clipping or rendering defect observed."
+    },
+    {
+      "figure": "12_coefficient_stability.png",
+      "status": "PASS",
+      "notes": "Labels, layout, axes, legend, and data presentation reviewed; no material clipping or rendering defect observed."
+    }
+  ]
+}

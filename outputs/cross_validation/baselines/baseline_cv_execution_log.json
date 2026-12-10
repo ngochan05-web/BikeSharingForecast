@@ -1,0 +1,86 @@
+{
+  "scope": "Execution attempts for Step 7B; fit counts are cumulative and include failed runs.",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "failed_pre_fit",
+      "fit_operations": 0,
+      "failure": "Initial preflight read fold boundaries from the confirmed CV contract rather than the handoff; stopped before fitting."
+    },
+    {
+      "attempt": 2,
+      "status": "failed_after_fits",
+      "fit_operations": 15,
+      "failure": "All three baselines fit on each of five folds; aggregation stopped because fold_id was not attached to the fold result. No metrics/artifact CSVs were written."
+    },
+    {
+      "attempt": 3,
+      "status": "completed",
+      "fit_operations": 15,
+      "failure": null,
+      "fit_events": [
+        {
+          "fold_id": "fold_1",
+          "method": "global_mean"
+        },
+        {
+          "fold_id": "fold_1",
+          "method": "hourly_mean"
+        },
+        {
+          "fold_id": "fold_1",
+          "method": "hour_workingday_mean"
+        },
+        {
+          "fold_id": "fold_2",
+          "method": "global_mean"
+        },
+        {
+          "fold_id": "fold_2",
+          "method": "hourly_mean"
+        },
+        {
+          "fold_id": "fold_2",
+          "method": "hour_workingday_mean"
+        },
+        {
+          "fold_id": "fold_3",
+          "method": "global_mean"
+        },
+        {
+          "fold_id": "fold_3",
+          "method": "hourly_mean"
+        },
+        {
+          "fold_id": "fold_3",
+          "method": "hour_workingday_mean"
+        },
+        {
+          "fold_id": "fold_4",
+          "method": "global_mean"
+        },
+        {
+          "fold_id": "fold_4",
+          "method": "hourly_mean"
+        },
+        {
+          "fold_id": "fold_4",
+          "method": "hour_workingday_mean"
+        },
+        {
+          "fold_id": "fold_5",
+          "method": "global_mean"
+        },
+        {
+          "fold_id": "fold_5",
+          "method": "hourly_mean"
+        },
+        {
+          "fold_id": "fold_5",
+          "method": "hour_workingday_mean"
+        }
+      ]
+    }
+  ],
+  "cumulative_fit_operations": 30
+}

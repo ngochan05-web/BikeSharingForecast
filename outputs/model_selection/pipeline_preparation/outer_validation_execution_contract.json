@@ -1,0 +1,31 @@
+{
+  "step": "7F.3 intended outer validation execution; not enabled by this preparation",
+  "methods": [
+    "global_mean",
+    "hourly_mean",
+    "hour_workingday_mean",
+    "linear_regression_cv",
+    "random_forest_reference",
+    "random_forest_tuned",
+    "gradient_boosting_reference",
+    "gradient_boosting_tuned"
+  ],
+  "expected_method_evaluations": 8,
+  "expected_successful_fits": 8,
+  "expected_outer_validation_predict_calls": 8,
+  "expected_prediction_identities": 27824,
+  "outer_train_metadata_rows": 10437,
+  "outer_validation_metadata_rows": 3478,
+  "outer_test_target_access": "prohibited",
+  "fit_only_on_outer_train": true,
+  "fresh_factory_per_method": true,
+  "preprocessing_fit_only_on_outer_train": true,
+  "reuse_cv_fold_estimator": false,
+  "round_before_metric": false,
+  "prediction_policy": "raw retained; clipped=max(0, raw)",
+  "test_evaluated": false,
+  "research_execution_authorized": false,
+  "selection_policy_approved": false,
+  "candidate_eligibility_approved": false,
+  "academic_acceptance": false
+}

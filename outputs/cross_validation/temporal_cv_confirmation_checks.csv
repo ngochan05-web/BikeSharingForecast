@@ -1,0 +1,20 @@
+check_id,category,requirement,evidence,status,limitation,action_required
+7a1_dataset_fingerprint,dataset fingerprint,dataset_fingerprint,Processed dataset SHA-256 matches 7A contract.,PASS,,
+7a1_outer_boundaries,outer boundaries,outer_boundaries,Outer split metadata matches EDA scope; test target was not read.,PASS,,
+7a1_fold_count_and_membership,fold count and membership,fold_count_and_membership,"Five fold IDs match timestamp-only membership; no duplicates, overlap, validation, or test timestamps.",PASS,,
+7a1_validation_coverage,validation coverage,validation_coverage,Recomputed expected/observed/missing hours from fold summary and membership.,PASS,,
+7a1_gap_policy,gap policy,gap_policy,Observed timestamp gap is 0 hours at all five boundaries; group assumption recorded.,PASS,,
+7a1_feature_schema,feature schema,feature_schema,"18 candidate features, correct groups, excluded features and no forbidden inputs.",PASS,,
+7a1_leakage_safeguards,leakage safeguards,leakage_safeguards,The two target-guided peak features are excluded; fold membership is timestamp/row metadata only and confined to outer train.,PASS,,
+7a1_feature_history,feature history,feature_history,No old evidence snapshot; do not infer the full historical reason for changed flags.,PENDING,No old evidence snapshot; do not infer the full historical reason for changed flags.,Group review/confirmation remains required.
+7a1_audit_weather_field,audit weather field,audit_weather_field,"The original 7A audit labels availability of calendar-derived peak flags as requiring weather forecast; those fields are excluded, but the inconsistency is retained for review because 7A artifacts are immutable here.",PENDING,"The original 7A audit labels availability of calendar-derived peak flags as requiring weather forecast; those fields are excluded, but the inconsistency is retained for review because 7A artifacts are immutable here.",Group review/confirmation remains required.
+7a1_label_availability,label availability,label_availability,"No-delay label publication is a research assumption, not provider-verified.",PENDING,"No-delay label publication is a research assumption, not provider-verified.",Group review/confirmation remains required.
+7a1_forecast_origin_schedule,forecast origin schedule,forecast_origin_schedule,Group confirmed one 00:00 origin per validation day and 24 hourly predictions; missing actual hours are not imputed or scored.,PASS,,
+7a1_weather_policy,weather policy,weather_policy,Historical observed weather is not an operational forecast; forecast/scenario source is not verified.,PENDING,Historical observed weather is not an operational forecast; forecast/scenario source is not verified.,Group review/confirmation remains required.
+7a1_metric_policy,metric policy,metric_policy,MAE primary; RMSE/R2 secondary; ddof=0; clipping and no-rounding specified.,PASS,,
+7a1_baseline_contract,baseline contract,baseline_contract,Existing baseline estimators support fold-train-only fitting and train-derived fallbacks.,PASS,,
+7a1_preprocessing_contract,preprocessing contract,preprocessing_contract,Existing Pipeline factories support fresh per-fold preprocessing; no fit performed here.,PASS,,
+7a1_test_isolation,test isolation,test_isolation,Only test boundary metadata read; no X_test/y_test or target test access.,PASS,,
+7a1_baseline_cv_readiness,baseline cv readiness,baseline_cv_readiness,Ready for retrospective baseline CV on outer-train folds only; fit each baseline within each fold; no operational forecasting claim.,PASS,,
+7a1_model_cv_readiness,model cv readiness,model_cv_readiness,Future model CV needs a clear forecast-origin protocol and operational weather policy.,PENDING,Future model CV needs a clear forecast-origin protocol and operational weather policy.,Group review/confirmation remains required.
+7a1_academic_acceptance,academic acceptance,academic_acceptance,No academic acceptance is claimed; student interpretation/review remains outstanding.,PENDING,No academic acceptance is claimed; student interpretation/review remains outstanding.,Group review/confirmation remains required.

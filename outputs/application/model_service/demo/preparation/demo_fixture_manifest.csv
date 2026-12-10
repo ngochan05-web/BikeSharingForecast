@@ -1,0 +1,5 @@
+path,size_bytes,sha256,provenance
+outputs/application/model_service/demo/preparation/single_hour_synthetic_raw_input.csv,110,0d27e56bb6ce8c8829f21979b26a040f67420029f5cd8a4c07f8d18cae9f6dff,"synthetic fixture, authored for 9B.3 prep; no dataset-derived rows"
+outputs/application/model_service/demo/preparation/single_hour_synthetic_metadata.csv,382,49f1ceadfdba6823e76f0dd416623d61c87e1510e7220ae7ff98b6a943d205e1,"synthetic fixture, authored for 9B.3 prep; no dataset-derived rows"
+outputs/application/model_service/demo/preparation/daily_scenario_synthetic_raw_input.csv,837,2f84ef169aa72c8a5d77701b3a04362e3ff27eb3fb1fe50cdda64a6d39217fcc,"synthetic fixture, authored for 9B.3 prep; no dataset-derived rows"
+outputs/application/model_service/demo/preparation/daily_scenario_synthetic_metadata.csv,6742,85c8354f213ef7f5655c34f8b00d1ddf72bc70a73b971f7d3c620607d502bb91,"synthetic fixture, authored for 9B.3 prep; no dataset-derived rows"

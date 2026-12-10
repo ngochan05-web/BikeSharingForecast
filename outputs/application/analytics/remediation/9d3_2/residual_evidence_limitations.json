@@ -1,0 +1,61 @@
+{
+  "step": "9D.3.2",
+  "historical_incident_preserved": true,
+  "items": [
+    {
+      "id": "missing_immediate_prepatch_digest",
+      "status": "PENDING_BLOCKING_FOR_CLOSURE",
+      "detail": "9D.3 final snapshot lists Analytics Service among newly created paths without a digest. 9D.3.1 late-before snapshot has only a post-first-patch digest. No Git repository or trusted pre-patch backup/patch file was found."
+    },
+    {
+      "id": "exact_schema_probe_command_callsite",
+      "status": "PENDING",
+      "detail": "Original execution log confirms a two-row generic probe but does not retain the exact command/process/callsite."
+    },
+    {
+      "id": "figure02_source_dependency",
+      "status": "CONFIRMED",
+      "detail": "Accepted Figure 02 is generated from daily and monthly aggregate inputs in Step 4; this is historical research provenance, separate from the later application probe."
+    },
+    {
+      "id": "figure02_change_or_regeneration",
+      "status": "NO_IMPACT_OBSERVED_WITHIN_AVAILABLE_EVIDENCE",
+      "detail": "Saved digest remains identical across all available snapshots/current PNG; original 9D.3 log records no EDA rerun/regeneration."
+    },
+    {
+      "id": "possible_unlogged_copy_or_exposure",
+      "status": "UNKNOWN",
+      "detail": "Saved logs state the rows were not used for UI/analysis; they cannot prove absence of all unlogged copies or human exposure."
+    },
+    {
+      "id": "historical_dataset_count_discrepancy",
+      "status": "PENDING",
+      "detail": "17,379/17,389 discrepancy retained; no dataset access."
+    },
+    {
+      "id": "pandas_pin_mismatch",
+      "status": "PENDING",
+      "detail": "Runtime 3.1.1 vs requirements pin 3.0.6; no environment change."
+    },
+    {
+      "id": "browser_visual_qa",
+      "status": "PENDING",
+      "detail": "Browser host unavailable in prior evidence; no new browser/screenshot/viewport QA."
+    },
+    {
+      "id": "historical_provenance_limitations",
+      "status": "PENDING_PRESERVED",
+      "detail": "historical_step7_digest_gap; gradient_boosting_temporary_log_provenance; dataset_fresh_sha_not_reverified; historical_scipy_version_not_recorded_in_sidecar."
+    },
+    {
+      "id": "academic_acceptance",
+      "status": "NOT_GRANTED",
+      "detail": "Student academic review remains outstanding."
+    },
+    {
+      "id": "operational_readiness",
+      "status": "NOT_GRANTED",
+      "detail": "No operational readiness claim."
+    }
+  ]
+}

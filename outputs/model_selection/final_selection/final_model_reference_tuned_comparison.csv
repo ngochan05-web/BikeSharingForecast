@@ -1,0 +1,17 @@
+﻿model_family,reference_method,tuned_method,metric,reference_value,tuned_value,tuned_minus_reference,improvement_pct,interpretation_scope
+Random Forest,random_forest_reference,random_forest_tuned,cv_mean_fold_clipped_mae,48.19218133791957,47.44063724553631,-0.7515440923832628,1.5594730753387112,descriptive; no significance claim
+Random Forest,random_forest_reference,random_forest_tuned,cv_population_sd_mae_ddof0,15.93214586966809,16.231131092091523,0.2989852224234326,-1.8766161499477991,descriptive; no significance claim
+Random Forest,random_forest_reference,random_forest_tuned,cv_pooled_oof_mae,48.21657141496858,47.46103396178506,-0.7555374531835142,1.5669663582694344,descriptive; no significance claim
+Random Forest,random_forest_reference,random_forest_tuned,cv_pooled_oof_rmse,75.32896263151005,74.33718792447802,-0.991774707032036,,descriptive; no significance claim
+Random Forest,random_forest_reference,random_forest_tuned,cv_pooled_oof_r2,0.7040763637717167,0.7118172787676551,0.0077409149959384305,,descriptive; no significance claim
+Random Forest,random_forest_reference,random_forest_tuned,outer_validation_clipped_mae,90.40283668775157,90.45270342150661,0.049866733755038695,-0.05516058520074625,descriptive; no significance claim
+Random Forest,random_forest_reference,random_forest_tuned,outer_validation_clipped_rmse,123.37904534831873,123.22408327372717,-0.15496207459155187,,descriptive; no significance claim
+Random Forest,random_forest_reference,random_forest_tuned,outer_validation_clipped_r2,0.672713647282672,0.6735352636635301,0.0008216163808580923,,descriptive; no significance claim
+Gradient Boosting,gradient_boosting_reference,gradient_boosting_tuned,cv_mean_fold_clipped_mae,50.17568635571298,47.47656404095655,-2.69912231475643,5.379343085855186,descriptive; no significance claim
+Gradient Boosting,gradient_boosting_reference,gradient_boosting_tuned,cv_population_sd_mae_ddof0,11.600467487355353,18.429064559926108,6.828597072570755,-58.86484385231894,descriptive; no significance claim
+Gradient Boosting,gradient_boosting_reference,gradient_boosting_tuned,cv_pooled_oof_mae,50.18949039468824,47.49467184753703,-2.6948185471512147,5.369288522276804,descriptive; no significance claim
+Gradient Boosting,gradient_boosting_reference,gradient_boosting_tuned,cv_pooled_oof_rmse,74.11965411187356,72.67021412704905,-1.449439984824508,,descriptive; no significance claim
+Gradient Boosting,gradient_boosting_reference,gradient_boosting_tuned,cv_pooled_oof_r2,0.7135014361409238,0.7245970670011554,0.011095630860231687,,descriptive; no significance claim
+Gradient Boosting,gradient_boosting_reference,gradient_boosting_tuned,outer_validation_clipped_mae,97.60591952657504,92.5378567749752,-5.0680627515998395,5.19237232350438,descriptive; no significance claim
+Gradient Boosting,gradient_boosting_reference,gradient_boosting_tuned,outer_validation_clipped_rmse,135.09234482612678,125.11402657064185,-9.978318255484922,,descriptive; no significance claim
+Gradient Boosting,gradient_boosting_reference,gradient_boosting_tuned,outer_validation_clipped_r2,0.6076202690735485,0.663444193380808,0.055823924307259465,,descriptive; no significance claim

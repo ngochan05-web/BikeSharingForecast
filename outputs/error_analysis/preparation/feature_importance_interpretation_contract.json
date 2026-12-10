@@ -1,0 +1,16 @@
+{
+  "source_artifacts": [
+    "outputs/final_evaluation/refit/final_refit_transformed_feature_names.csv",
+    "outputs/final_evaluation/refit/final_refit_feature_importance.csv"
+  ],
+  "expected_input_features": 18,
+  "saved_transformed_features": 114,
+  "alignment_requirements": [
+    "feature index/name/importance row alignment",
+    "source feature/group mapping",
+    "importance row count matches transformed names"
+  ],
+  "interpretation": "impurity importance describes model use, not causation or direction of demand effect",
+  "new_inference": false,
+  "permutation_or_shap_in_8a": false
+}

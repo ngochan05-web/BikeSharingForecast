@@ -1,0 +1,10 @@
+{
+  "step": "9B.3",
+  "status": "succeeded",
+  "model_id": "random_forest_reference",
+  "model_sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "max_deserialization_attempts": 1,
+  "attempt_number": 1,
+  "automatic_retry": false
+}

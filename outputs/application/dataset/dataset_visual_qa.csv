@@ -1,0 +1,6 @@
+﻿check,status,evidence
+Streamlit startup and Dataset route,PASS,Local app rendered on 127.0.0.1:8501
+KPI readability at observed viewport,PASS,Adjusted to 3 plus 2 cards and rechecked
+Dataset to Dashboard navigation,PASS,Live browser transition observed
+Desktop/laptop/tablet/mobile matrix,PENDING,Not all requested viewports checked
+Screenshot persisted in workspace,PENDING,Observed in browser but not saved

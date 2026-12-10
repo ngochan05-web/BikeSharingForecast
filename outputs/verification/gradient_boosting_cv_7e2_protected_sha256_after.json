@@ -1,0 +1,37 @@
+{
+  "step": "7E.2 after",
+  "protected_count": 704,
+  "missing_paths": [],
+  "changed_paths": {
+    "README.md": {
+      "before": "0396fa8d76d83989cfbd44c21c02152c90cf913947c4ccd76892ad6a3249ae2f",
+      "after": "236bf6b88dab53d930dda2e5397bda923dd5f707cfd2ca175c843629991e0be4"
+    },
+    "docs/AI_USAGE.md": {
+      "before": "d21c105badd77ae822a0aba24711d0f6c6ce351dd37fb01b1c2ef56027502a24",
+      "after": "edf5be802e7541fa1953c7429930bf196def91c9c9c5487203fab9adb8bac9ff"
+    },
+    "docs/gradient_boosting_cv.md": {
+      "before": "2ea0b11cc6853802fabe57e05ac1ce207beb03e0ff450fc6da9ba3022fc3bf2c",
+      "after": "16638a6bcdd73c5e2b5688167e3b6593cf159dec19f9e425fdec3122bb6412c3"
+    },
+    "docs/project_progress.md": {
+      "before": "62f663121f4ba534822766e521086b2dce60e8c2f81b9e79cb50d7d187f3ba96",
+      "after": "f790dd27cd030e635ba720b42ec913b7bf18b0db60af3a4ba093b27c660f6e5a"
+    },
+    "docs/temporal_cross_validation.md": {
+      "before": "fa62d4f9665cf71e769ce4d0c7f7dd04cf34ed511aeafd35cde3ad8ef5ac215a",
+      "after": "930112f2342e7fd204212beafae4058c3ad63c70977dcbc590c6721a7eaa198d"
+    }
+  },
+  "unchanged_count": 699,
+  "allowed_document_changes": [
+    "README.md",
+    "docs/AI_USAGE.md",
+    "docs/gradient_boosting_cv.md",
+    "docs/project_progress.md",
+    "docs/temporal_cross_validation.md"
+  ],
+  "unexpected_changes": [],
+  "status": "PASS"
+}

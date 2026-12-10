@@ -1,0 +1,32 @@
+{
+  "reporting_scope": "artifact_only_final_test_reporting",
+  "selected_method_id": "random_forest_reference",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "prediction_freeze_fingerprint": "070ea4474eda45ad4396b43a32eecdcbe5be7cae95cebb8e4ff06be4e661b527",
+  "input_sources": [
+    "outputs/final_evaluation/test/final_test_predictions_frozen.csv",
+    "outputs/final_evaluation/test/final_test_actual_targets.csv",
+    "outputs/final_evaluation/test/final_test_metrics.csv",
+    "outputs/final_evaluation/refit/final_refit_fit_summary.csv",
+    "outputs/final_evaluation/refit/final_refit_feature_importance.csv",
+    "outputs/final_evaluation/refit/final_refit_transformed_feature_names.csv"
+  ],
+  "research_fit_calls": 0,
+  "research_predict_calls": 0,
+  "model_artifacts_loaded": false,
+  "python_version": "3.13.7",
+  "scikit_learn_version": "1.9.1",
+  "metric_policy": "MAE primary; RMSE and R2 supplementary; raw and clipped; clipping=max(0, raw); no rounding before metrics",
+  "calendar_policy": "Derived only from saved timestamps; calendar weekday labels Monday-Sunday; no workingday inferred; observed rows only; missing hours not imputed",
+  "feature_importance_scope": "saved impurity-based importance for final Development refit; no refit or permutation importance",
+  "known_limitations": [
+    "Final Test supports only the locked four-method comparison.",
+    "Observed weather is not forecast weather.",
+    "40 missing hourly slots were not imputed.",
+    "August 2012 is a partial Test month.",
+    "Calendar weekday summaries use timestamp calendar semantics; no workingday/holiday inference.",
+    "Importance is impurity-based and is not causal.",
+    "Operational readiness and academic acceptance remain false."
+  ]
+}

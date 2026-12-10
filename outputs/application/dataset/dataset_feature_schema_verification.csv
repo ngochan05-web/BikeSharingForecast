@@ -1,0 +1,22 @@
+﻿schema_layer,position,feature,count,status
+raw_input,1.0,season,11,PASS
+raw_input,2.0,mnth,11,PASS
+raw_input,3.0,hr,11,PASS
+raw_input,4.0,holiday,11,PASS
+raw_input,5.0,weekday,11,PASS
+raw_input,6.0,workingday,11,PASS
+raw_input,7.0,weathersit,11,PASS
+raw_input,8.0,temp,11,PASS
+raw_input,9.0,atemp,11,PASS
+raw_input,10.0,hum,11,PASS
+raw_input,11.0,windspeed,11,PASS
+derived_parent,1.0,hour_sin,7,PASS
+derived_parent,2.0,hour_cos,7,PASS
+derived_parent,3.0,month_sin,7,PASS
+derived_parent,4.0,month_cos,7,PASS
+derived_parent,5.0,is_weekend,7,PASS
+derived_parent,6.0,day_period,7,PASS
+derived_parent,7.0,hour_workingday,7,PASS
+parent_total,,raw plus derived,18,PASS
+fitted_transformed,,saved fitted preprocessing metadata,114,PASS
+historical_step5,,historical schema kept distinct,20,PASS

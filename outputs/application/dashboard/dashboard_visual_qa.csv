@@ -1,0 +1,7 @@
+﻿check_id,status,evidence,persisted_screenshot
+live_desktop_visual,PASS,Live localhost screenshot and page state inspected in Chrome; viewport 1536x816 at browser zoom 75%.,False
+kpi_and_chart_legibility,PASS,"Cards, labels, zero-origin MAE chart and donut chart visible without clipping in observed desktop view.",False
+lower_sections,PASS,"Model metadata, MDI chart, saved demo metrics and limitations inspected in live page.",False
+navigation_round_trip,PASS,Clicked D? li?u then T?ng quan; both pages rendered and seven sidebar buttons remained.,False
+desktop_1440x900_laptop_1366x768_matrix,PENDING,Exact requested viewport matrix not available in this browser-control session.,False
+persisted_runtime_screenshot,PENDING,Screenshots were inspected in the UI tool but its interface did not provide workspace file persistence.,False

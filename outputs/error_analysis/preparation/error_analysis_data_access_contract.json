@@ -1,0 +1,35 @@
+{
+  "saved_evaluation_artifacts": {
+    "proposed_future_access": true,
+    "fields": [
+      "actual",
+      "frozen raw/clipped predictions",
+      "residuals derived in future",
+      "row_identifier",
+      "timestamp",
+      "aggregate metrics"
+    ],
+    "join_key": [
+      "row_identifier",
+      "timestamp"
+    ],
+    "join_by_position": false
+  },
+  "test_feature_metadata": {
+    "8a_access": false,
+    "future_access": "requires scoped metadata-only authorization if saved artifacts do not contain variables",
+    "potential_fields": [
+      "calendar",
+      "weather code",
+      "normalized temperature",
+      "normalized humidity",
+      "normalized windspeed"
+    ]
+  },
+  "model_artifacts": {
+    "8a_access": "manifest and saved feature-importance metadata only",
+    "inference_or_deserialization": false,
+    "refit_or_mutation": false
+  },
+  "casual_registered_as_analysis_inputs": false
+}

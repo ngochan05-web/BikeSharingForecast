@@ -1,0 +1,34 @@
+{
+  "step": "8C",
+  "residual_analysis_complete": true,
+  "grouped_error_analysis_complete": true,
+  "temporal_error_analysis_complete": true,
+  "environmental_error_analysis_complete": true,
+  "grouped_metric_reconciliation_verified": true,
+  "test_membership_preserved": true,
+  "canonical_final_test_metrics_preserved": true,
+  "grouped_error_analysis_visualization_complete": true,
+  "grouped_error_analysis_notebook_verified": true,
+  "ready_for_feature_importance_analysis_preparation": true,
+  "feature_importance_analysis_complete": false,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "research_dataset_access_authorized": false,
+  "metadata_only_access_authorized": false,
+  "metadata_only_access_completed": true,
+  "model_selection_reopened": false,
+  "test_evaluation_reopened": false,
+  "academic_acceptance": false,
+  "operational_readiness": false,
+  "evidence": [
+    "outputs/error_analysis/grouped/grouped_error_analysis_verification.json",
+    "outputs/error_analysis/grouped/grouped_integrity_checks.csv",
+    "outputs/error_analysis/grouped/grouped_error_analysis_acceptance_checks.csv"
+  ],
+  "pending_limitations": [
+    "Historical 7F SHA before digests are unavailable for the earlier protected inventory; this limitation is retained.",
+    "Gradient Boosting temporary-log provenance remains PENDING: exact linkage to the failed attempt is unresolved; the partial log is not treated as a completed result.",
+    "Student interpretation and academic review remain pending."
+  ],
+  "next_scope": "Step 8D preparation only; this handoff does not authorize 8D execution."
+}

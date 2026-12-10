@@ -1,0 +1,12 @@
+{
+  "model_loading_authorized": false,
+  "demo_prediction_authorized": false,
+  "research_fit_authorized": false,
+  "research_predict_authorized": false,
+  "research_dataset_access_authorized": false,
+  "model_deserialization_authorized_in_9a": false,
+  "weather_api_calls_authorized": false,
+  "external_deployment_authorized": false,
+  "authorization_source": "outputs/error_analysis/acceptance/step9_handoff.json",
+  "authorization_review_required_before_any_load_or_prediction": true
+}

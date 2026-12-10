@@ -1,0 +1,38 @@
+﻿candidate_id,rows,identity_aligned,timestamp_aligned,actual_aligned,forecast_metadata_aligned
+gb_cv_001,5251,True,True,True,True
+gb_cv_002,5251,True,True,True,True
+gb_cv_003,5251,True,True,True,True
+gb_cv_004,5251,True,True,True,True
+gb_cv_005,5251,True,True,True,True
+gb_cv_006,5251,True,True,True,True
+gb_cv_007,5251,True,True,True,True
+gb_cv_008,5251,True,True,True,True
+gb_cv_009,5251,True,True,True,True
+gb_cv_010,5251,True,True,True,True
+gb_cv_011,5251,True,True,True,True
+gb_cv_012,5251,True,True,True,True
+gb_cv_013,5251,True,True,True,True
+gb_cv_014,5251,True,True,True,True
+gb_cv_015,5251,True,True,True,True
+gb_cv_016,5251,True,True,True,True
+gb_cv_017,5251,True,True,True,True
+gb_cv_018,5251,True,True,True,True
+gb_cv_019,5251,True,True,True,True
+gb_cv_020,5251,True,True,True,True
+gb_cv_021,5251,True,True,True,True
+gb_cv_022,5251,True,True,True,True
+gb_cv_023,5251,True,True,True,True
+gb_cv_024,5251,True,True,True,True
+gb_cv_025,5251,True,True,True,True
+gb_cv_026,5251,True,True,True,True
+gb_cv_027,5251,True,True,True,True
+gb_cv_028,5251,True,True,True,True
+gb_cv_029,5251,True,True,True,True
+gb_cv_030,5251,True,True,True,True
+GB Reference,5251,True,True,True,True
+RF Reference,5251,True,True,True,True
+RF Tuned,5251,True,True,True,True
+Linear Regression,5251,True,True,True,True
+Global Mean,5251,True,True,True,True
+Hourly Mean,5251,True,True,True,True
+Hour x Workingday Mean,5251,True,True,True,True

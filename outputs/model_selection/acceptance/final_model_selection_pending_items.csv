@@ -1,0 +1,3 @@
+item,status,blocking,evidence
+academic_acceptance,PENDING,False,Student interpretation and academic review remain the group's responsibility.
+GB stale temporary log provenance,PENDING,False,Retained and superseded partial attempt; no causal link to PermissionError established.

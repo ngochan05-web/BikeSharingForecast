@@ -1,0 +1,22 @@
+{
+  "artifact_scope": "research_test_prediction",
+  "completion_status": "COMPLETE",
+  "method_id": "hourly_mean",
+  "attempt_id": "7g4-hourly_mean-2ff39aa4759b452cb954f2fa435daa43",
+  "model_sha256": "74506436795facc4889a114788c297ca4cb930cd19df89cacf0ba09cbe650b15",
+  "configuration_fingerprint": "1035490fbc89f2d429d656560f50679dc530a6e976faa9ee5dbb1f51511e3c8e",
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "test_membership_fingerprint": "2eb813b7d972967a0aa01bb94f16bb1f95873f930f3c39d25daef9e07967eb83",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+  "authorization_fingerprint": "15c69786ad7430c5586a21cea1f6732635c217cc2c45f26c0388dcfd1de51fa1",
+  "metric_policy_fingerprint": "a1b623af96517ecdafc1994cf48827058f97629a8ee7d6e9d809d5582db5054b",
+  "row_count": 3464,
+  "payload_digest": "9056436db634dc33bb0a33e6dd1d2ca6446bee3f8398d1a25dcb99e2769252ce",
+  "sha256": "90caa89eb4614dd343b0be64988e861db48bf1e79f32ca816c8d564e656146d8",
+  "file_size_bytes": 339022,
+  "prediction_runtime_seconds": 0.0007591000030515715,
+  "contains_actual": false,
+  "test_target_accessed": false,
+  "created_at_local": "2026-12-08T03:12:20.571748+07:00"
+}

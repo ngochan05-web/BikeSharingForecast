@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "method_count": 4,
+  "records": [
+    {
+      "method_id": "global_mean",
+      "checkpoint_path": "outputs\\final_evaluation\\refit\\checkpoints\\global_mean.json",
+      "status": "PASS",
+      "model_sha256": "8d9c6d0a7c6a29942c5446402974e9502c40768d61c25ad5700498b0f7a62c6f",
+      "fitted_state_verified": true
+    },
+    {
+      "method_id": "hourly_mean",
+      "checkpoint_path": "outputs\\final_evaluation\\refit\\checkpoints\\hourly_mean.json",
+      "status": "PASS",
+      "model_sha256": "74506436795facc4889a114788c297ca4cb930cd19df89cacf0ba09cbe650b15",
+      "fitted_state_verified": true
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "checkpoint_path": "outputs\\final_evaluation\\refit\\checkpoints\\hour_workingday_mean.json",
+      "status": "PASS",
+      "model_sha256": "298cac3353d98c10f61cf6cffc9f2306a56b0da362f855619d11328d22f5f826",
+      "fitted_state_verified": true
+    },
+    {
+      "method_id": "random_forest_reference",
+      "checkpoint_path": "outputs\\final_evaluation\\refit\\checkpoints\\random_forest_reference.json",
+      "status": "PASS",
+      "model_sha256": "0b18ee6c8ad958e522247d74228028d1e4abf4e542e3daa93d89f9365d46676a",
+      "fitted_state_verified": true
+    }
+  ],
+  "verification_mode": "checksum + provenance + fitted-state attributes; no prediction"
+}

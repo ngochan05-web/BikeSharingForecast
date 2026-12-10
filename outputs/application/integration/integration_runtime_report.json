@@ -1,0 +1,30 @@
+{
+  "step": "9D.4",
+  "streamlit": {
+    "startup_attempts": 1,
+    "successful_startups": 1,
+    "address": "127.0.0.1:8501",
+    "url": "http://127.0.0.1:8501",
+    "health_check_status": 200,
+    "server_stopped": true,
+    "startup_exception": false
+  },
+  "apptest": {
+    "route_coverage": "7/7 registered pages",
+    "specific_navigation_sequences": "6/6 passed",
+    "focused_page_suite_run": "83 passed before the sixth integration test was added",
+    "final_integration_module": "6 passed",
+    "full_pytest": "1075 passed"
+  },
+  "browser": {
+    "inventory_attempts": 1,
+    "host_status": "UNAVAILABLE",
+    "error": "Browser access host unavailable",
+    "browser_navigation_verified": false,
+    "screenshots_saved": 0,
+    "viewport_matrix_verified": false
+  },
+  "page_render_assertions": "PASS",
+  "visual_qa": "AppTest only; browser visual inspection pending",
+  "performance_sla": "not defined or measured"
+}

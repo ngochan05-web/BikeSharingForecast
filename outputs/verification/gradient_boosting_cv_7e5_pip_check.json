@@ -1,0 +1,7 @@
+{
+  "command": ".venv\\Scripts\\python.exe -m pip check",
+  "clean": true,
+  "exit_code": 0,
+  "output": "No broken requirements found.",
+  "stderr": ""
+}

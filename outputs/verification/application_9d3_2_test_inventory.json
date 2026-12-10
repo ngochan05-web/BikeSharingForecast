@@ -1,0 +1,29 @@
+{
+  "step": "9D.3.2",
+  "baseline_inventory": "outputs/verification/application_9d3_1_test_inventory.json",
+  "before_count": 1058,
+  "collected_after_count": 1069,
+  "added_node_ids": [
+    "tests/test_application_analytics_evidence_reconciliation_9d3_2.py::test_four_way_reconciliation_marks_all_identical_digests_unchanged",
+    "tests/test_application_analytics_evidence_reconciliation_9d3_2.py::test_late_baseline_does_not_fabricate_a_missing_a_digest",
+    "tests/test_application_analytics_evidence_reconciliation_9d3_2.py::test_unexplained_b_to_c_change_is_visible_for_review",
+    "tests/test_application_analytics_evidence_reconciliation_9d3_2.py::test_missing_later_digest_is_not_replaced_with_current_or_inferred_value",
+    "tests/test_application_analytics_evidence_reconciliation_9d3_2.py::test_restricted_saved_digest_can_be_compared_but_is_not_reverified",
+    "tests/test_application_analytics_evidence_reconciliation_9d3_2.py::test_invalid_saved_digest_is_rejected[gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg]",
+    "tests/test_application_analytics_evidence_reconciliation_9d3_2.py::test_invalid_saved_digest_is_rejected[aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+    "tests/test_application_analytics_evidence_reconciliation_9d3_2.py::test_invalid_saved_digest_is_rejected[]",
+    "tests/test_application_analytics_evidence_reconciliation_9d3_2.py::test_invalid_saved_digest_is_rejected[None]",
+    "tests/test_application_analytics_evidence_reconciliation_9d3_2.py::test_duplicate_paths_and_traversal_are_rejected",
+    "tests/test_application_analytics_evidence_reconciliation_9d3_2.py::test_four_named_snapshots_are_required"
+  ],
+  "removed_node_ids": [],
+  "old_node_ids_preserved": true,
+  "preserved_old_node_count": 1058,
+  "inventory_status": "PASS",
+  "collection_exit_code": 0,
+  "full_suite_status": "PASS",
+  "pytest_passed": 1069,
+  "pytest_failed": 0,
+  "pytest_skipped": 0,
+  "historical_node_ids_preserved": 1058
+}

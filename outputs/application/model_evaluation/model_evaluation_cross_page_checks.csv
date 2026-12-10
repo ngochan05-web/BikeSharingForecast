@@ -1,0 +1,6 @@
+﻿item,model_evaluation,accepted_integration,status
+model_id,random_forest_reference,random_forest_reference,PASS
+test_rows,3464,3464,PASS
+raw,11,11,PASS
+parent,18,18,PASS
+transformed,114,114,PASS

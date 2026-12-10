@@ -1,0 +1,23 @@
+{
+  "status": "authorized_for_step_7f3_only",
+  "authorized": true,
+  "scope": "exactly eight outer-train fit and outer-validation predict evaluations",
+  "source": "Current user request: BƯỚC 7F.3, section 3; authorization is limited to this step's eight method evaluations.",
+  "recorded_at_utc": "2026-12-07T15:33:39.085722+00:00",
+  "candidate_registry_fingerprint": "ff5f39e65f7e57169c784b56d7435e9d9faa39956cb7dfbd23dccdd9353f98d0",
+  "dataset_fingerprint": "e9214426e557b2696f76a13d94da75d1e30284c0a52a364b68e1dc96b1b835c1",
+  "split_fingerprint": "03d20253e0445e9b828be14112e4b5ae089fb4d9cb8307d299786694f5cb0871",
+  "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+  "metric_policy_fingerprint": "43a648cc856fdc3a3191321dbd501f77b0073aeb5c15e88ca83a9661a05fd9ba",
+  "selection_policy_fingerprint": "6e5c1d28fc9ef966c5d16bb2498133dcc359cc1bd967719a740058cae66c34ab",
+  "eligibility_fingerprint": "033104569b41fd1b1baacecb217124bcf4434944b0f67435503050e3cee83c89",
+  "execution_configuration_fingerprint": "d264b7a7f40711516a49ccf48e3cdc9185ec1d7892b7df7a6034e5ecfef9b1e4",
+  "logical_evaluation_budget": 8,
+  "fit_call_budget": 8,
+  "predict_call_budget": 8,
+  "outer_test_target_access": false,
+  "final_model_selection": false,
+  "refit": false,
+  "test_evaluated": false,
+  "academic_acceptance": false
+}

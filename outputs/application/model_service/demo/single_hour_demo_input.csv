@@ -1,0 +1,2 @@
+row_identity,timestamp,forecast_origin,forecast_hour_index,weather_source_or_scenario,assumption_label,scenario_id,season,mnth,hr,holiday,weekday,workingday,weathersit,temp,atemp,hum,windspeed
+synthetic_single_000,2026-06-15T08:00:00,2026-06-15T00:00:00,8,synthetic_hypothetical_june_weekday,"Synthetic technical assumption only; not observed weather, a weather forecast, or ground-truth demand. Season code is supplied explicitly; no date-to-season inference is made.",synthetic_hypothetical_june_weekday,2,6,8,0,1,1,1,0.6,0.6,0.5,0.2

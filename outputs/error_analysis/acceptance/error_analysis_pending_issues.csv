@@ -1,0 +1,4 @@
+﻿issue_id,source,status,evidence,impact,blocking,remaining_requirement
+historical_step7_digest_gap,8E inherited evidence register,PENDING,Inherited historical before digests remain unavailable; no reconstruction attempted,Provenance limitation; no inference made beyond saved evidence.,False,Inherited historical before digests remain unavailable; no reconstruction attempted
+gradient_boosting_temporary_log_provenance,8E inherited evidence register,PENDING,Inherited temporary-log provenance remains unresolved; file left untouched,Provenance limitation; no inference made beyond saved evidence.,False,Inherited temporary-log provenance remains unresolved; file left untouched
+dataset_fresh_sha_not_reverified,8E inherited evidence register,PENDING,Dataset not opened or hashed in 8D/8E by scope; only inherited fingerprint used,Provenance limitation; no inference made beyond saved evidence.,False,Dataset not opened or hashed in 8D/8E by scope; only inherited fingerprint used

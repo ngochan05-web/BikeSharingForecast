@@ -1,0 +1,37 @@
+{
+  "name": "BikeFlow AI Modern Analytics Dashboard",
+  "status": "implemented_shell",
+  "language": "Vietnamese",
+  "framework": {
+    "name": "Streamlit",
+    "version": "1.67.0"
+  },
+  "palette": {
+    "sidebar": "#0F172A",
+    "primary": "#2563EB",
+    "secondary": "#14B8A6",
+    "background": "#F1F5F9",
+    "card": "#FFFFFF",
+    "text": "#0F172A",
+    "secondary_text": "#64748B",
+    "border": "#E2E8F0",
+    "success": "#059669",
+    "warning": "#F59E0B",
+    "error": "#DC2626"
+  },
+  "typography": {
+    "font": "system sans-serif",
+    "external_font_download": false
+  },
+  "spacing": {
+    "card_radius_px": "8-12",
+    "layout": "wide responsive Streamlit columns"
+  },
+  "brand": {
+    "logo": "bikeflow_app/assets/logo.svg",
+    "capital_bikeshare_logo_used": false
+  },
+  "streamlit_config": ".streamlit/config.toml",
+  "offline_first": true,
+  "unsafe_dynamic_html": false
+}

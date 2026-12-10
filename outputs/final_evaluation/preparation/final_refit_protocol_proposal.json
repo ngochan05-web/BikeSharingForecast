@@ -1,0 +1,284 @@
+{
+  "step": "7G.1",
+  "protocol_only": true,
+  "selected_locked_method": "random_forest_reference",
+  "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+  "model_configuration": {
+    "bootstrap": true,
+    "criterion": "squared_error",
+    "estimator": "RandomForestRegressor",
+    "max_depth": null,
+    "max_features": 1.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "n_estimators": 100,
+    "n_jobs": 2,
+    "random_state": 42
+  },
+  "feature_schema": {
+    "raw": [
+      "season",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "derived": [
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "day_period",
+      "hour_workingday"
+    ],
+    "categorical": [
+      "season",
+      "mnth",
+      "hr",
+      "weekday",
+      "weathersit",
+      "day_period",
+      "hour_workingday"
+    ],
+    "numerical": [
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos"
+    ],
+    "binary": [
+      "holiday",
+      "workingday",
+      "is_weekend"
+    ],
+    "count": 18,
+    "fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b"
+  },
+  "development_scope": {
+    "split": "development",
+    "start": "2011-01-01 00:00",
+    "end": "2012-08-07 23:00",
+    "observed_rows": 13915,
+    "calendar_days": 585,
+    "expected_naive_hourly_slots": 14040,
+    "missing_hourly_slots": 125,
+    "source": "locked prior split metadata; computed from endpoints"
+  },
+  "test_scope_metadata_only": {
+    "split": "test",
+    "start": "2012-08-08 00:00",
+    "end": "2012-12-31 23:00",
+    "observed_rows": 3464,
+    "calendar_days": 146,
+    "expected_naive_hourly_slots": 3504,
+    "missing_hourly_slots": 40,
+    "source": "locked prior split metadata; computed from endpoints"
+  },
+  "method_registry": [
+    {
+      "method_id": "global_mean",
+      "display_name": "Global Mean",
+      "family": "baseline",
+      "configuration_source": "global mean fitted on development target",
+      "configuration": {
+        "fit_scope": "development only",
+        "profile": "baseline"
+      },
+      "configuration_fingerprint": "795c1ac5b8c2f927910fa1f0afb23488543b7e3734d4947fcde351e52b4eb11c",
+      "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+      "preprocessing_strategy": "none",
+      "clipping_policy": "max(0, raw_prediction)",
+      "acceptance_status": "technical_source_verified; future group confirmation pending",
+      "eligibility_proposal": "proposed for same-split comparison; group confirmation pending",
+      "known_limitations": "retrospective observed-weather covariates; not operational forecast validation",
+      "preprocessing_fingerprint": "not_applicable_to_mean_baseline"
+    },
+    {
+      "method_id": "hourly_mean",
+      "display_name": "Hourly Mean",
+      "family": "baseline",
+      "configuration_source": "hourly profile fitted on development target",
+      "configuration": {
+        "fit_scope": "development only",
+        "profile": "baseline"
+      },
+      "configuration_fingerprint": "1035490fbc89f2d429d656560f50679dc530a6e976faa9ee5dbb1f51511e3c8e",
+      "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+      "preprocessing_strategy": "none",
+      "clipping_policy": "max(0, raw_prediction)",
+      "acceptance_status": "technical_source_verified; future group confirmation pending",
+      "eligibility_proposal": "proposed for same-split comparison; group confirmation pending",
+      "known_limitations": "retrospective observed-weather covariates; not operational forecast validation",
+      "preprocessing_fingerprint": "not_applicable_to_mean_baseline"
+    },
+    {
+      "method_id": "hour_workingday_mean",
+      "display_name": "Hour × Workingday Mean",
+      "family": "baseline",
+      "configuration_source": "pair → hourly → global fallback fitted on development target",
+      "configuration": {
+        "fit_scope": "development only",
+        "profile": "baseline"
+      },
+      "configuration_fingerprint": "b6e4cd46ba40718ef54685808abad910038682995465361c55d9c6cda124aef6",
+      "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+      "preprocessing_strategy": "none",
+      "clipping_policy": "max(0, raw_prediction)",
+      "acceptance_status": "technical_source_verified; future group confirmation pending",
+      "eligibility_proposal": "proposed for same-split comparison; group confirmation pending",
+      "known_limitations": "retrospective observed-weather covariates; not operational forecast validation",
+      "preprocessing_fingerprint": "not_applicable_to_mean_baseline"
+    },
+    {
+      "method_id": "random_forest_reference",
+      "display_name": "Random Forest Reference",
+      "family": "random_forest",
+      "configuration_source": "outputs/model_selection/final_selection/final_model_configuration_lock.json",
+      "configuration": {
+        "bootstrap": true,
+        "criterion": "squared_error",
+        "estimator": "RandomForestRegressor",
+        "max_depth": null,
+        "max_features": 1.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "n_estimators": 100,
+        "n_jobs": 2,
+        "random_state": 42
+      },
+      "configuration_fingerprint": "f3a6f7586176fdd5dc6d85d24484268e0f31c3598619c16d32760eefa90d5210",
+      "feature_schema_fingerprint": "f9ac0bc0c3aa1eef3e045ab9603a799959d4cd662830fa6c77cd2f3d169c910b",
+      "preprocessing_strategy": "tree: OHE + numeric/binary passthrough",
+      "clipping_policy": "max(0, raw_prediction)",
+      "acceptance_status": "technical_source_verified; future group confirmation pending",
+      "eligibility_proposal": "proposed for same-split comparison; group confirmation pending",
+      "known_limitations": "retrospective observed-weather covariates; not operational forecast validation",
+      "preprocessing_fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4"
+    }
+  ],
+  "forecast_protocol": {
+    "mode": "retrospective_fixed_origin",
+    "origin": "00:00 daily",
+    "horizon_hours": 24,
+    "forecast_hour_index": "0..23",
+    "model_updates_during_test": false,
+    "observed_weather_is_forecast_weather": false,
+    "gap_hours": 0,
+    "gap_basis": "previously confirmed label-availability assumption"
+  },
+  "metric_contract": {
+    "primary": "MAE",
+    "secondary": [
+      "RMSE",
+      "R2"
+    ],
+    "raw_and_clipped": true,
+    "clipping": "max(0, raw_prediction)",
+    "round_before_metrics": false,
+    "residual": "actual - clipped_prediction",
+    "undefined_r2": "null plus reason",
+    "rtol": 1e-10,
+    "atol": 1e-10
+  },
+  "baseline_contract": {
+    "fit_scope": "development_set_only",
+    "global_mean": "mean target over Development Set",
+    "hourly_mean": "mean target by hr over Development Set",
+    "hour_workingday_mean": "mean target by (hr, workingday) over Development Set",
+    "hour_workingday_fallback": [
+      "hour_workingday",
+      "hourly",
+      "global"
+    ],
+    "test_target_used_for_fit": false,
+    "reuse_outer_train_profiles": false
+  },
+  "success_criterion": {
+    "criterion": "at least 20% MAE reduction against Hourly Mean fitted on Development and evaluated on observed Test rows",
+    "threshold_formula": "0.8 * hourly_mean_test_mae",
+    "improvement_formula": "100 * (hourly_mean_test_mae - selected_method_test_mae) / hourly_mean_test_mae",
+    "computed_in_7g1": false
+  },
+  "execution_budget_proposal": {
+    "method_count": 4,
+    "refit_fits": 4,
+    "test_predict_calls": 4,
+    "prediction_identities": 13856,
+    "raw_clipped_metric_rows": 8,
+    "retry_authorized": false,
+    "requires_explicit_group_confirmation": true
+  },
+  "pending_group_approval": true,
+  "research_execution_authorized": false,
+  "test_target_accessed": false,
+  "limitations": [
+    "outer validation was used in Step 6",
+    "CV tuning ranking has selection bias",
+    "full dataset descriptive quality statistics were reviewed earlier",
+    "observed weather is retrospective rather than a forecast",
+    "gap=0 depends on label availability assumption",
+    "missing timestamps are not imputed",
+    "dataset covers Capital Bikeshare, Washington DC, 2011–2012",
+    "not validated for Ho Chi Minh City, 2026–2028, or station-level dispatch",
+    "GB temporary partial-attempt file provenance remains non-blocking PENDING",
+    "academic acceptance remains false"
+  ],
+  "stale_temporary_log_status": "PENDING_NONBLOCKING_SUPERSEDED_PARTIAL_ATTEMPT_LOG",
+  "source_acceptance_report": "outputs/model_selection/acceptance/final_model_selection_acceptance_report.json",
+  "prior_outer_validation_results_used_as_test_evidence": false,
+  "preprocessing_contract": {
+    "contract": {
+      "factory": "src.cv_preprocessing_pipeline.create_cv_tree_preprocessing_pipeline",
+      "feature_engineering_step": "CVFeatureEngineer",
+      "categorical_features": [
+        "season",
+        "mnth",
+        "hr",
+        "weekday",
+        "weathersit",
+        "day_period",
+        "hour_workingday"
+      ],
+      "encoder": {
+        "handle_unknown": "ignore",
+        "drop": null,
+        "sparse_output": true,
+        "dtype": "<class 'float'>"
+      },
+      "numerical_features": [
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "hour_sin",
+        "hour_cos",
+        "month_sin",
+        "month_cos"
+      ],
+      "numerical_transformer": "passthrough",
+      "binary_features": [
+        "holiday",
+        "workingday",
+        "is_weekend"
+      ],
+      "binary_transformer": "passthrough",
+      "remainder": "drop",
+      "sparse_threshold": 1.0,
+      "fit_scope": "fresh pipeline fit only on the future permitted training split"
+    },
+    "fingerprint": "191a8bebbfba15171995fd6fd75d59c351a6432882bcd16390355269998f85a4",
+    "source_file": "src/cv_preprocessing_pipeline.py",
+    "fingerprint_scope": "computed from actual unfitted factory configuration in 7G.1; not present as a separate field in the 7F.5 model lock"
+  }
+}
